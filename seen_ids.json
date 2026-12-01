@@ -14214,6 +14214,28 @@
     ],
     "postprocess": []
    }
+  },
+  "cs.CR:2611.34835": {
+   "genre_ids": [
+    "qec",
+    "pqc"
+   ],
+   "classifier": "gemini-3.6-flash",
+   "skip_votes": [],
+   "reviewed_at": "2026-12-01T22:21:33Z",
+   "policy": "48df5a31f4519d520c54",
+   "classification": {
+    "policy": "48df5a31f4519d520c54",
+    "base_genre_ids": [
+     "qec",
+     "pqc"
+    ],
+    "final_genre_ids": [
+     "qec",
+     "pqc"
+    ],
+    "postprocess": []
+   }
   }
  },
  "external_pending": {
@@ -14229,24 +14251,6 @@
    "abstract": "Optical inter-satellite links form the backbone of entire constellations in low Earth orbit, yet their security rests on keys alone. When an attacker obtains every key of a satellite, no secret is left to authenticate it again. Existing fixes fail, since ground rekeying encrypts new keys under the leaked ones, and post-compromise protocols assume an authenticated start. As a remedy, the satellite's orbit can take over as the trust anchor. The attacker then needs an impostor satellite that blocks and retransmits the beam, a chord beneath the curved orbit. Hence, the blocking point lies off free fall and costs the impostor continuous thrust. We formalize this position-gated adversary and prove, for satellites on a shared circular orbit, a tight lower bound on the propellant cost in delta-v of a point-mass craft that keeps blocking, however it moves. We present OrbitLock, a history-chained protocol that combines this position gate with ML-KEM. Each link authenticates on its own, and we sketch how combining links forces an impostor onto every link. Once the chain outlasts an impostor's propellant, every key back to the first is authenticated retroactively. A satellite thus needs no crosslink key before launch, so none can leak in the supply chain. The same mechanism heals the link after total key compromise, even without compromise awareness. A passive attacker is shut out at the next round, whereas an active one splits the chains and is exposed once its propellant runs out. The chain can then heal after an operator reset. As a result, every Starlink satellite has a partner on whose link a CubeSat-class impostor runs out of propellant in about two days. This holds against one rigid craft per link running the best attack we know, if each terminal enforces a 1 km exclusion zone, while the protocol only uses under 0.02% of the link.",
    "published": "2026-11-25T14:39:22Z",
    "updated": "2026-11-25T14:39:22Z",
-   "source_feed": "cs.CR",
-   "announce_type": "external"
-  },
-  "cs.CR:2611.34835": {
-   "id": "2611.34835",
-   "title": "Full Structure Recovery of Linearized Reed-Solomon Codes",
-   "link": "https://arxiv.org/abs/2611.34835",
-   "authors": "Valentina Astore, Martino Borello, Alain Couvreur",
-   "categories": [
-    "cs.CR",
-    "cs.IT",
-    "math.CO",
-    "math.IT"
-   ],
-   "primary": "cs.CR",
-   "abstract": "Linearized Reed-Solomon codes (LRS) are optimal sum-rank-metric codes that generalize both Reed-Solomon and Gabidulin codes, and benefit from excellent decoding capabilities, making them potentially interesting candidates for post-quantum code-based cryptography. Previous works have investigated the underlying geometric structure of LRS codes, identifying geometric invariants that distinguish them from random codes. Other works have proposed approaches to recovering the LRS structure from an arbitrary generator matrix, together with additional data. However, both the distinguishers and the recovery techniques proposed so far are either not fully general, or have a prohibitive computational complexity. In this paper, we propose a polynomial-time procedure for the full structure recovery of LRS codes from the sole knowledge of an arbitrary generator matrix. Our results show that, like their Hamming and rank metric counterparts, LRS codes cannot be used as they are for McEliece-like encryption. Our approach combines Overbeck-type attacks with suitable matrix manipulations and shortening techniques to recover the evaluation parameters across different ranges of code dimensions.",
-   "published": "2026-11-25T18:14:13Z",
-   "updated": "2026-11-25T18:14:13Z",
    "source_feed": "cs.CR",
    "announce_type": "external"
   }
@@ -27435,16 +27439,16 @@
     "source_feed": "quant-ph"
    },
    "genre_ids": [
-    "hardware"
+    "nisq"
    ],
-   "classifier": "tfidf",
+   "classifier": "gemini-3.5-flash-lite",
    "classification": {
     "policy": "48df5a31f4519d520c54",
     "base_genre_ids": [
-     "hardware"
+     "nisq"
     ],
     "final_genre_ids": [
-     "hardware"
+     "nisq"
     ],
     "postprocess": []
    },
@@ -27453,7 +27457,7 @@
    "need_translation": true,
    "allow_untranslated": false,
    "channels": {
-    "hardware": {
+    "nisq": {
      "status": "pending"
     }
    },
@@ -30463,21 +30467,88 @@
     }
    },
    "queued_at": "2026-12-01T17:20:44Z"
+  },
+  "2611.34835": {
+   "paper": {
+    "id": "2611.34835",
+    "title": "Full Structure Recovery of Linearized Reed-Solomon Codes",
+    "link": "https://arxiv.org/abs/2611.34835",
+    "authors": "Valentina Astore, Martino Borello, Alain Couvreur",
+    "categories": [
+     "cs.CR",
+     "cs.IT",
+     "math.CO",
+     "math.IT"
+    ],
+    "primary": "cs.CR",
+    "abstract": "Linearized Reed-Solomon codes (LRS) are optimal sum-rank-metric codes that generalize both Reed-Solomon and Gabidulin codes, and benefit from excellent decoding capabilities, making them potentially interesting candidates for post-quantum code-based cryptography. Previous works have investigated the underlying geometric structure of LRS codes, identifying geometric invariants that distinguish them from random codes. Other works have proposed approaches to recovering the LRS structure from an arbitrary generator matrix, together with additional data. However, both the distinguishers and the recovery techniques proposed so far are either not fully general, or have a prohibitive computational complexity. In this paper, we propose a polynomial-time procedure for the full structure recovery of LRS codes from the sole knowledge of an arbitrary generator matrix. Our results show that, like their Hamming and rank metric counterparts, LRS codes cannot be used as they are for McEliece-like encryption. Our approach combines Overbeck-type attacks with suitable matrix manipulations and shortening techniques to recover the evaluation parameters across different ranges of code dimensions.",
+    "published": "2026-11-25T18:14:13Z",
+    "updated": "2026-11-25T18:14:13Z",
+    "source_feed": "cs.CR",
+    "announce_type": "external",
+    "external_genre_ids": [
+     "qec",
+     "pqc"
+    ],
+    "external_classifier": "gemini-3.6-flash",
+    "external_classification": {
+     "policy": "48df5a31f4519d520c54",
+     "base_genre_ids": [
+      "qec",
+      "pqc"
+     ],
+     "final_genre_ids": [
+      "qec",
+      "pqc"
+     ],
+     "postprocess": []
+    }
+   },
+   "genre_ids": [
+    "qec",
+    "pqc"
+   ],
+   "classifier": "gemini-3.6-flash",
+   "classification": {
+    "policy": "48df5a31f4519d520c54",
+    "base_genre_ids": [
+     "qec",
+     "pqc"
+    ],
+    "final_genre_ids": [
+     "qec",
+     "pqc"
+    ],
+    "postprocess": []
+   },
+   "abstract_translated": null,
+   "title_translated": null,
+   "need_translation": true,
+   "allow_untranslated": false,
+   "channels": {
+    "qec": {
+     "status": "pending"
+    },
+    "pqc": {
+     "status": "pending"
+    }
+   },
+   "queued_at": "2026-12-01T22:21:33Z"
   }
  },
  "external_cursors": {
-  "cs.CR": "2026-12-01T17:15:37Z",
-  "cs.CC": "2026-12-01T17:15:40Z",
-  "cs.IT": "2026-12-01T17:15:44Z"
+  "cs.CR": "2026-12-01T22:20:33Z",
+  "cs.CC": "2026-12-01T22:20:36Z",
+  "cs.IT": "2026-12-01T22:20:41Z"
  },
  "feed_cursors": {
   "quant-ph": "2026-11-11T07:41:15.607094+00:00"
  },
  "oai_cursors": {
-  "physics:quant-ph": "2026-12-01T17:15:29Z",
-  "cs:cs:CR": "2026-12-01T17:15:33Z",
-  "cs:cs:CC": "2026-12-01T17:15:37Z",
-  "cs:cs:IT": "2026-12-01T17:15:41Z"
+  "physics:quant-ph": "2026-12-01T22:20:26Z",
+  "cs:cs:CR": "2026-12-01T22:20:30Z",
+  "cs:cs:CC": "2026-12-01T22:20:33Z",
+  "cs:cs:IT": "2026-12-01T22:20:38Z"
  },
  "translation_alerts": {},
  "translation_status": {

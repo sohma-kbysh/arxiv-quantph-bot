@@ -14687,6 +14687,28 @@
     ],
     "postprocess": []
    }
+  },
+  "cs.CR:2612.04023": {
+   "genre_ids": [
+    "pqc",
+    "qec"
+   ],
+   "classifier": "gemini-3.5-flash-lite",
+   "skip_votes": [],
+   "reviewed_at": "2026-12-03T08:50:00Z",
+   "policy": "48df5a31f4519d520c54",
+   "classification": {
+    "policy": "48df5a31f4519d520c54",
+    "base_genre_ids": [
+     "pqc",
+     "qec"
+    ],
+    "final_genre_ids": [
+     "pqc",
+     "qec"
+    ],
+    "postprocess": []
+   }
   }
  },
  "external_pending": {},
@@ -28558,21 +28580,814 @@
     }
    },
    "queued_at": "2026-12-03T03:33:14Z"
+  },
+  "2612.03989": {
+   "paper": {
+    "id": "2612.03989",
+    "title": "Multiphoton classical shadow tomography in noisy linear-optical networks: Adjoint-tower inversion and coherent crosstalk",
+    "link": "https://arxiv.org/abs/2612.03989",
+    "authors": "Attila Baumann, Zsolt Kis, Janos Koltai, Gabor Vattay",
+    "announce_type": "new",
+    "categories": [
+     "quant-ph",
+     "cond-mat.dis-nn",
+     "cs.ET",
+     "math-ph",
+     "math.MP"
+    ],
+    "primary": "quant-ph",
+    "abstract": "We formulate a Clebsch-Gordan-free theory of n-photon classical shadow tomography in M-mode linear-optical interferometers under ideal Haar-random operation and per-shot GUE(M) crosstalk U_noisy = U exp(i sigma H). Expanding the shadow channel and its inverse in the (n+1)-dimensional adjoint-tower basis of r-photon partial traces gives closed-form Fock matrix elements via overlap contractions, rational photon-number-resolving (PNR) inverse coefficients from Dougall's 5F4 identity with odd-mode zeros at M = 3, 5, ..., 2(n-r)-1, and a one-pass Horner inversion faster by a factor of min(n, M) than Casimir-Lagrange interpolation for dense operators. Direct collision-free click-threshold detection is invertible if and only if M >= n+1, with a kernel of dimension n^2 - 1 at M = n >= 2, a depolarizing collapse at (n, M) = (3, 4), sample efficiency relative to PNR restricted to M = Omega(n^2) with a loss-canceling ratio estimator, and direct inversion bounds for pseudo-PNR optical fan-out. Under GUE(M) crosstalk, unitary invariance keeps the noise channel U(M)-equivariant to all orders in sigma, with n-independent eigenvalues given by a finite Hermite-Gaussian sum that tends to the PNR channel as sigma -> infinity and stays positive for all sigma at M = 2. Through sixth order in sigma, the channel matches a Markovian semigroup at a renormalized time; at second order, the mode-hopping Lindblad generator acts bidiagonally on the adjoint tower and allows one-pass Horner calibration, while a frozen H leaves an O(sigma^2) floor. We derive a parameter-free finite-N MSE law, link shot noise and crosstalk to shared mode-overlap invariants via U(1)^M superselection and Glauber coherence exclusion, and show that bunched coherences with overlap >= n beat coincidence populations in both metrics, with the protected fraction decaying as M^-(ceil(2 sqrt(n)) - 1) at large M.",
+    "source_feed": "quant-ph"
+   },
+   "genre_ids": [
+    "sim"
+   ],
+   "classifier": "gemini-3.5-flash-lite",
+   "classification": {
+    "policy": "48df5a31f4519d520c54",
+    "base_genre_ids": [
+     "sim"
+    ],
+    "final_genre_ids": [
+     "sim"
+    ],
+    "postprocess": []
+   },
+   "abstract_translated": null,
+   "title_translated": null,
+   "need_translation": true,
+   "allow_untranslated": false,
+   "channels": {
+    "sim": {
+     "status": "pending"
+    }
+   },
+   "queued_at": "2026-12-03T08:50:00Z"
+  },
+  "2612.04039": {
+   "paper": {
+    "id": "2612.04039",
+    "title": "Classical reproduction of quantum advantage experiments on thermalizing many-body dynamics",
+    "link": "https://arxiv.org/abs/2612.04039",
+    "authors": "Youkang Wang, Xiao-Yong Wei, Qing Li",
+    "announce_type": "new",
+    "categories": [
+     "quant-ph"
+    ],
+    "primary": "quant-ph",
+    "abstract": "A recent experiment on an IBM superconducting processor drove a Floquet Ising magnet on 51 and 74 qubits and, with error mitigation, measured its magnetization to percent-level precision, together with spin correlators, in a regime where leading classical simulations fail: tensor networks do not converge, and sparse Pauli-path simulations on the Fugaku supercomputer remain truncation dependent. The result was posted as a challenge to classical methods on the Quantum Advantage Tracker. These methods compute the time-evolved quantum state or the time-evolved observable, whose entanglement and operator spreading grow with time, so their cost becomes prohibitive at late times. We show that this computation is not needed for the quantities measured. At late times the processor is in a prethermal state, in which local observables take the values of a thermal (Gibbs) state of an effective Hamiltonian at the energy of the initial state, and such a state has short-range correlations that small patches capture. We turn this known physics into a classical algorithm without adjustable parameters. Running in less than one hour on a single GPU, it reproduces the measured magnetization to 0.016 and two correlators to 0.008, a 3% to 4% agreement, and exact patches of up to 34 qubits reproduce the oscillations about the prethermal plateau. The same method applies to other experiments. It reproduces two quenches on a 56-qubit trapped-ion processor, one within the device uncertainty and the other to 1.4 standard deviations, and, given the measured energy of each run, the long-ramp correlators of a 65-qubit analogue XY simulator. For the observables of these experiments, a quantum advantage is therefore not established, and experiments aiming at one in simulating dynamics should show that their data lie outside the window that equilibrium statistical mechanics determines.",
+    "source_feed": "quant-ph"
+   },
+   "genre_ids": [
+    "other"
+   ],
+   "classifier": "gemini-3.5-flash-lite",
+   "classification": {
+    "policy": "48df5a31f4519d520c54",
+    "base_genre_ids": [
+     "other"
+    ],
+    "final_genre_ids": [
+     "other"
+    ],
+    "postprocess": []
+   },
+   "abstract_translated": null,
+   "title_translated": null,
+   "need_translation": true,
+   "allow_untranslated": false,
+   "channels": {
+    "other": {
+     "status": "pending"
+    }
+   },
+   "queued_at": "2026-12-03T08:50:00Z"
+  },
+  "2612.04086": {
+   "paper": {
+    "id": "2612.04086",
+    "title": "Microwave-Driven Quantum State Transfer between Fluxoniums",
+    "link": "https://arxiv.org/abs/2612.04086",
+    "authors": "P. A. Gladilovich, R. A. Migdisov, A. V. Sabluk, N. A. Maleeva",
+    "announce_type": "new",
+    "categories": [
+     "quant-ph",
+     "cond-mat.supr-con"
+    ],
+    "primary": "quant-ph",
+    "abstract": "We numerically investigate a microwave-driven quantum state transfer between two fluxoniums coupled through a common half-wave bus resonator. Local microwave flux drives activate resonator-mediated transfer while both qubits remain at fixed dc sweet-spot bias, without direct driving of the bus or modulation of the qubit-bus couplings. Unitary multilevel simulations yield an excitation-transfer fidelity of 99.977% on a 50 ns timescale using rectangular drive pulses. Process reconstruction for arbitrary-state transfer using the same control sequence gives a phase-corrected fidelity of 99.810%, with the remaining process error dominated by imperfect ground-branch preservation. The optimal control parameters for excitation transfer and ground-branch preservation differ, indicating that excitation-transfer optimization alone is insufficient for high-fidelity arbitrary-state transfer.",
+    "source_feed": "quant-ph"
+   },
+   "genre_ids": [
+    "hardware"
+   ],
+   "classifier": "gemini-3.5-flash-lite",
+   "classification": {
+    "policy": "48df5a31f4519d520c54",
+    "base_genre_ids": [
+     "hardware"
+    ],
+    "final_genre_ids": [
+     "hardware"
+    ],
+    "postprocess": []
+   },
+   "abstract_translated": null,
+   "title_translated": null,
+   "need_translation": true,
+   "allow_untranslated": false,
+   "channels": {
+    "hardware": {
+     "status": "pending"
+    }
+   },
+   "queued_at": "2026-12-03T08:50:00Z"
+  },
+  "2612.04107": {
+   "paper": {
+    "id": "2612.04107",
+    "title": "An epsilon-framework analysis of the split-trust AY19 protocol",
+    "link": "https://arxiv.org/abs/2612.04107",
+    "authors": "Ryan Parker, Daniel Shiu, Sophie Stevens",
+    "announce_type": "new",
+    "categories": [
+     "quant-ph"
+    ],
+    "primary": "quant-ph",
+    "abstract": "We present a prepare-and-measure Quantum Key Distribution protocol, AY19, that establishes a shared secret between two receivers which is distributed using a transmitter. AY19 extends BB84 to an adversarial split-trust model. In this threat model, we consider two types of attacker: an adversary (external to the transmitter and receivers) with access to a universal quantum computer or an internal adversary (namely the transmitter) with access only to the prepared quantum states. We show that the protocol is secure if only one such adversary is present. This split-trust model enables a weaker trust assumption than standard prepare-and-measure QKD protocols, such as BB84. We quantify security as per the Portmann-Renner epsilon-framework and derive secure key rates. The secure key rate for AY19 compares favourably to that of the BBM92 entanglement-based protocol; our key rate is weaker than the BB84 secure key rate, but with a relaxation of the trust assumptions. This marks a new direction for quantum communications protocols in keeping with cybersecurity's zero-trust philosophy.",
+    "source_feed": "quant-ph"
+   },
+   "genre_ids": [
+    "crypto"
+   ],
+   "classifier": "gemini-3.5-flash-lite",
+   "classification": {
+    "policy": "48df5a31f4519d520c54",
+    "base_genre_ids": [
+     "crypto"
+    ],
+    "final_genre_ids": [
+     "crypto"
+    ],
+    "postprocess": []
+   },
+   "abstract_translated": null,
+   "title_translated": null,
+   "need_translation": true,
+   "allow_untranslated": false,
+   "channels": {
+    "crypto": {
+     "status": "pending"
+    }
+   },
+   "queued_at": "2026-12-03T08:50:00Z"
+  },
+  "2612.04207": {
+   "paper": {
+    "id": "2612.04207",
+    "title": "Evaluation of Helium Cryogenic Plant Integration for Future Quantum Computing Data Centers: An Efficiency Analysis and Cost Assessment",
+    "link": "https://arxiv.org/abs/2612.04207",
+    "authors": "Grzegorz Lukasz Tatkowski, Matthew Dubiel, Matthew Ian Hollister, David Kendellen, Benjamin Alldritt, Yao Lu, Yannis Pandiscas, Benjamin Hansen, Akshay Murthy, Richard Stanek, Anna Grassellino, Sam Posen, Mark Fredric Rosa",
+    "announce_type": "new",
+    "categories": [
+     "quant-ph",
+     "physics.app-ph"
+    ],
+    "primary": "quant-ph",
+    "abstract": "As efforts to realize large-scale fault-tolerant universal quantum computers continue, significant challenges are emerging pertaining to low temperature cryogenic infrastructure. In particular, the precooling of 3He/4He dilution refrigerators to liquid helium temperatures using present cryocooler technology appears increasingly unattractive at future superconducting qubit-based quantum data center scales. These limitations are examined here, and the use of widely demonstrated and commercially available helium cryogenic plant technology as an alternative to conventional cryocooler-based precooling is evaluated.",
+    "source_feed": "quant-ph"
+   },
+   "genre_ids": [
+    "hardware"
+   ],
+   "classifier": "gemini-3.5-flash-lite",
+   "classification": {
+    "policy": "48df5a31f4519d520c54",
+    "base_genre_ids": [
+     "hardware"
+    ],
+    "final_genre_ids": [
+     "hardware"
+    ],
+    "postprocess": []
+   },
+   "abstract_translated": null,
+   "title_translated": null,
+   "need_translation": true,
+   "allow_untranslated": false,
+   "channels": {
+    "hardware": {
+     "status": "pending"
+    }
+   },
+   "queued_at": "2026-12-03T08:50:00Z"
+  },
+  "2612.04231": {
+   "paper": {
+    "id": "2612.04231",
+    "title": "An Efficient, Universal and Scalable Quantum Compiler",
+    "link": "https://arxiv.org/abs/2612.04231",
+    "authors": "Tao Zhang, Linghui Chen, Hui Zhai",
+    "announce_type": "new",
+    "categories": [
+     "quant-ph"
+    ],
+    "primary": "quant-ph",
+    "abstract": "Efficient quantum circuit compilation is essential for both near-term and fault-tolerant quantum computing. However, existing compilers struggle to simultaneously achieve universality, scalability, and high optimization performance. Here, we present a quantum compilation algorithm LuWu based on the ZX-calculus, discovered through a human-AI collaboration. By operating directly in the ZX-calculus, the compiler guarantees exact equivalence without requiring circuit verification and applies universally to arbitrary quantum circuits. Its runtime scales nearly linearly with the number of qubits, enabling scalability to large circuits. On benchmarks reaching 8,192 qubits, it achieves 7.3x higher composite optimization performance than Qiskit O3 while running 7.1x faster. Moreover, optimization rules discovered on small circuits generalize directly to large-scale circuits. Our compiler further extends naturally to non-unitary and dynamic quantum circuits. The design principles underlying this compilation algorithm are also discussed.",
+    "source_feed": "quant-ph"
+   },
+   "genre_ids": [
+    "algo"
+   ],
+   "classifier": "gemini-3.5-flash-lite",
+   "classification": {
+    "policy": "48df5a31f4519d520c54",
+    "base_genre_ids": [
+     "algo"
+    ],
+    "final_genre_ids": [
+     "algo"
+    ],
+    "postprocess": []
+   },
+   "abstract_translated": null,
+   "title_translated": null,
+   "need_translation": true,
+   "allow_untranslated": false,
+   "channels": {
+    "algo": {
+     "status": "pending"
+    }
+   },
+   "queued_at": "2026-12-03T08:50:00Z"
+  },
+  "2612.04256": {
+   "paper": {
+    "id": "2612.04256",
+    "title": "Disentanglement speed in disordered spin chains under single-site measurements",
+    "link": "https://arxiv.org/abs/2612.04256",
+    "authors": "Lan Mi, Madhumita Sarkar, Ralph Jason Costales, Sougato Bose, Roopayan Ghosh",
+    "announce_type": "new",
+    "categories": [
+     "quant-ph",
+     "cond-mat.dis-nn"
+    ],
+    "primary": "quant-ph",
+    "abstract": "Local quantum measurements offer a way to intervene in many-body dynamics without modifying the Hamiltonian. We study a disordered Heisenberg chain in which a single edge spin is repeatedly subjected to nonselective projective measurements in the $X$ or $Z$ basis, and compare each monitored evolution with a matched unmeasured one. The measurements suppress the half-chain logarithmic negativity and we ask how fast this disentanglement proceeds. We find that the speed of disentanglement depends nonmonotonically on the measurement interval: it is slowest for very frequent measurements, which approach a local Zeno limit, and is maximal at an intermediate interval that scales inversely with disorder and is set by local energy scales at the measured site, while its effect on entanglement is controlled by the many-body dynamics. Disorder confines the disturbance near the measured spin, where its local imprint grows even as the suppression of entanglement across the chain weakens. $X$-basis measurements, which are incompatible with the conserved magnetization, suppress entanglement more strongly than Z-basis measurements, particularly for infrequent measurements. A spectral analysis of the one-cycle measurement channel accounts for the Zeno limit, the scaling of the optimal interval and the basis dependence. Our results establish single-site measurements as a controllable, physical intervention for probing how quantum coherence at one site shapes entanglement in disordered many-body systems.",
+    "source_feed": "quant-ph"
+   },
+   "genre_ids": [
+    "foundations"
+   ],
+   "classifier": "gemini-3.5-flash-lite",
+   "classification": {
+    "policy": "48df5a31f4519d520c54",
+    "base_genre_ids": [
+     "foundations"
+    ],
+    "final_genre_ids": [
+     "foundations"
+    ],
+    "postprocess": []
+   },
+   "abstract_translated": null,
+   "title_translated": null,
+   "need_translation": true,
+   "allow_untranslated": false,
+   "channels": {
+    "foundations": {
+     "status": "pending"
+    }
+   },
+   "queued_at": "2026-12-03T08:50:00Z"
+  },
+  "2612.04259": {
+   "paper": {
+    "id": "2612.04259",
+    "title": "Error Detection versus Zero-Noise Extrapolation for Logical CCZ Magic in the [[8,3,2]] Code on Heavy-Hex and Trapped-Ion Processors",
+    "link": "https://arxiv.org/abs/2612.04259",
+    "authors": "Filipe Martins Vono, Val\\'eria Gonzaga Santos, Andr\\'e Oliveira Naufel de Toledo",
+    "announce_type": "new",
+    "categories": [
+     "quant-ph"
+    ],
+    "primary": "quant-ph",
+    "abstract": "We establish when single-block Pauli readouts and two-copy Bell measurements certify logical non-stabilizerness (magic) of a CCZ gate in the [[8,3,2]] 3D color code, and benchmark [[8,3,2]] error detection against gate-folded zero-noise extrapolation (ZNE) across 12 hardware jobs on IBM Heron r2 (ibm_fez, ibm_kingston) and IonQ Forte Enterprise. Our central result is un-post-selected single-block certification of encoded magic on IBM Heron r2 (verbatim identical transpiled preparation circuits submitted in 4 interleaved blocks across {XXX, XZZ, ZXZ, ZZX}, 4,096 shots/context; all +/- intervals are 95% CIs). Extending our LP and nonlinear stabilizer bounds across all 32 syndrome sectors of the 8-qubit decoder (32 x 1,080 vertices), we prove that the 5/6 = 83.33% win-rate ceiling holds in every sector despite differing physical Z_L representatives. With 100% acceptance (zero post-selection), raw 8-qubit readout certifies magic at 87.92 +/- 0.58% (+15.6 SE) on ibm_fez and 87.66 +/- 0.58% (+14.6 SE) on ibm_kingston, with held-out 32-sector LP margins +0.422 +/- 0.057 and +0.532 +/- 0.080. A 9-qubit Z-hook flag configuration (89.7%/89.1% uniform acceptance, chi^2 p=0.865, 0.931) reaches 88.15 +/- 0.60% and 89.40 +/- 0.58%. Second, we construct an exact separable-stabilizer counterexample (8 three-vertex graph-state pairs) reproducing all 64 Bell outcomes of |G_CCZ>^2 (W_2 = log2(32/11) = 1.5406 bits, swap expectation 1), and prove via Holder's inequality that any factorized product of stabilizer mixtures satisfies W_2 < 0.4422 bits. Third, our fixed-layout IBM v2 ZNE benchmark (12,288 shots, exact 3.000x CZ folding) and all-to-all IonQ Forte Enterprise 32-CNOT run (63.3% acceptance, swap 0.979 +/- 0.029, W_2 = 1.678 +/- 0.291 bits) quantify noise-scaling sensitivity and routing overhead.",
+    "source_feed": "quant-ph"
+   },
+   "genre_ids": [
+    "ft",
+    "qec"
+   ],
+   "classifier": "gemini-3.5-flash-lite",
+   "classification": {
+    "policy": "48df5a31f4519d520c54",
+    "base_genre_ids": [
+     "ft",
+     "qec"
+    ],
+    "final_genre_ids": [
+     "ft",
+     "qec"
+    ],
+    "postprocess": []
+   },
+   "abstract_translated": null,
+   "title_translated": null,
+   "need_translation": true,
+   "allow_untranslated": false,
+   "channels": {
+    "ft": {
+     "status": "pending"
+    },
+    "qec": {
+     "status": "pending"
+    }
+   },
+   "queued_at": "2026-12-03T08:50:00Z"
+  },
+  "2612.04308": {
+   "paper": {
+    "id": "2612.04308",
+    "title": "Entanglement-enhanced multimode boson bunching",
+    "link": "https://arxiv.org/abs/2612.04308",
+    "authors": "L\\'eo Pioge, Nicolas J. Cerf, Leonardo Novo",
+    "announce_type": "new",
+    "categories": [
+     "quant-ph"
+    ],
+    "primary": "quant-ph",
+    "abstract": "Boson bunching is a paradigmatic signature of quantum interference and is typically maximal when photons are indistinguishable in all internal degrees of freedom. This is exemplified by the seminal Hong-Ou-Mandel experiment, in which two identical photons always exit a balanced beam splitter in the same mode. Accordingly, in multiphoton experiments, the probability that all photons exit an interferometer within a given subset of modes has been viewed as a potential experimental witness of indistinguishability, which may be suited for validating large-scale quantum interferometry experiments. Whether such a multimode bunching probability may indeed be always maximal for a product state of fully indistinguishable photons (compared with other - separable or entangled - states) is linked to the permanent-on-top conjecture for positive-semidefinite matrices, which was disproved in 2016. As a consequence, it has since been known that there exist counterexamples of partially distinguishable photons that are entangled in their internal degrees of freedom and, yet, are more likely to bunch than fully indistinguishable photons. These counterexamples, however, rely on high-dimensional entangled states, found numerically, obscuring the physical mechanism underlying this effect. Here, we exploit a reformulation of the permanent-on-top conjecture due to Bapat and Sunder - or more precisely a weaker form due to Pate - in order to construct simple interferometric scenarios with five polarization-entangled photons exhibiting entanglement-enhanced two-mode bunching. Our setup simply consists of a Fourier interferometer followed by a beam splitter coupled to an ancillary mode. We identify the mechanism responsible for this enhancement, in particular the fact that entanglement in the input state leads to modified suppression laws in the Fourier interferometer.",
+    "source_feed": "quant-ph"
+   },
+   "genre_ids": [
+    "qit"
+   ],
+   "classifier": "gemini-3.5-flash-lite",
+   "classification": {
+    "policy": "48df5a31f4519d520c54",
+    "base_genre_ids": [
+     "qit"
+    ],
+    "final_genre_ids": [
+     "qit"
+    ],
+    "postprocess": []
+   },
+   "abstract_translated": null,
+   "title_translated": null,
+   "need_translation": true,
+   "allow_untranslated": false,
+   "channels": {
+    "qit": {
+     "status": "pending"
+    }
+   },
+   "queued_at": "2026-12-03T08:50:00Z"
+  },
+  "2612.04316": {
+   "paper": {
+    "id": "2612.04316",
+    "title": "Electromechanics based on inductive coupling in a DC-SQUID with highly transparent Josephson junctions",
+    "link": "https://arxiv.org/abs/2612.04316",
+    "authors": "T. Cubaynes, S. Klingel, T. Althuon, C. S\\\"urgers, W. Wernsdorfer",
+    "announce_type": "new",
+    "categories": [
+     "quant-ph",
+     "cond-mat.mes-hall"
+    ],
+    "primary": "quant-ph",
+    "abstract": "Cavity optomechanical and electromechanical systems provide powerful platforms for controlling the quantum states of mechanical resonators. The preparation of arbitrary mechanical quantum states, however, requires a source of nonlinearity that enables individual mechanical energy levels to be resolved and manipulated. This is commonly achieved by coupling the resonator to an additional nonlinear element, at the cost of increased device complexity and additional dissipation. An alternative approach is to exploit the intrinsic nonlinearity of the photon-phonon interaction itself, which requires reaching the single-photon strong-coupling regime. Here, we propose an electromechanical platform using an inductive coupling between a carbon nanotube (CNT) nanomechanical resonator and a superconducting transmission-line resonator. We show that, in addition to flux-mediated coupling, an additional coupling channel emerges, characteristic of suspended superconductor-normal-superconductor (SNS) Josephson junctions. We show that the single-photon strong-coupling regime is within reach using parameter values already achieved in previous experiments. Finally, we outline how reservoir-engineering protocols for generating mechanical Schr\\\"odinger cat states can be implemented in this platform.",
+    "source_feed": "quant-ph"
+   },
+   "genre_ids": [
+    "hardware"
+   ],
+   "classifier": "gemini-3.5-flash-lite",
+   "classification": {
+    "policy": "48df5a31f4519d520c54",
+    "base_genre_ids": [
+     "hardware"
+    ],
+    "final_genre_ids": [
+     "hardware"
+    ],
+    "postprocess": []
+   },
+   "abstract_translated": null,
+   "title_translated": null,
+   "need_translation": true,
+   "allow_untranslated": false,
+   "channels": {
+    "hardware": {
+     "status": "pending"
+    }
+   },
+   "queued_at": "2026-12-03T08:50:00Z"
+  },
+  "2612.04346": {
+   "paper": {
+    "id": "2612.04346",
+    "title": "Thermodynamic uncertainty relations for a chiral three-terminal quantum machine",
+    "link": "https://arxiv.org/abs/2612.04346",
+    "authors": "Gaetano Sammartino, Antonio D'Abbruzzo, Vittorio Giovannetti, Vasco Cavina",
+    "announce_type": "new",
+    "categories": [
+     "quant-ph",
+     "cond-mat.stat-mech"
+    ],
+    "primary": "quant-ph",
+    "abstract": "We derive thermodynamic uncertainty relations for a chiral quantum machine with three terminals, the minimal number for which work extraction can coexist with refrigeration or heat pumping, using harmonic oscillators or two-level systems as the working medium. We find that the mean entropy production is not sufficient to tightly bound the relative fluctuations of the stochastic work. Resolving the work into the three pairwise transport channels of the cycle, we bound its relative fluctuations through two additional quantities. The first measures the irreversibility of the process, and we relate it to the pseudo-entropy production that controls uncertainty relations for Markov jump processes. The second quantifies how much the channel contributions to the work oppose one another, and it tightens the bound in every hybrid regime that produces work. Finally, new uncertainty relations that depend only on the mean entropy production can be obtained from our bounds. For an oscillator-based machine these relations are tighter than other inequalities found in the literature in the same setting.",
+    "source_feed": "quant-ph"
+   },
+   "genre_ids": [
+    "foundations"
+   ],
+   "classifier": "gemini-3.5-flash-lite",
+   "classification": {
+    "policy": "48df5a31f4519d520c54",
+    "base_genre_ids": [
+     "foundations"
+    ],
+    "final_genre_ids": [
+     "foundations"
+    ],
+    "postprocess": []
+   },
+   "abstract_translated": null,
+   "title_translated": null,
+   "need_translation": true,
+   "allow_untranslated": false,
+   "channels": {
+    "foundations": {
+     "status": "pending"
+    }
+   },
+   "queued_at": "2026-12-03T08:50:00Z"
+  },
+  "2611.31458": {
+   "paper": {
+    "id": "2611.31458",
+    "title": "A fermionic framework for quantum machine learning benchmarks",
+    "link": "https://arxiv.org/abs/2611.31458",
+    "authors": "J\\'er\\'emie Gince, Ayana Sarkar, Stefanos Kourtis",
+    "announce_type": "cross",
+    "categories": [
+     "cond-mat.str-el",
+     "quant-ph"
+    ],
+    "primary": "cond-mat.str-el",
+    "abstract": "We present a framework for building and benchmarking scalable machine learning (ML) models based on simulating free-fermion systems. Our fermionic ML (FermiML) framework is (i) versatile enough to encompass kernel methods and neural networks, (ii) applicable to classification and regression, and (iii) scalable to real-world datasets. FermiML models are quantum circuits sharing the building blocks of most quantum ML (QML) models: (parameterized) qubit rotations and entangling gates. This allows us to build fermionic surrogates that mimic the architecture, and hence the quantum resources and inductive bias, of any QML model while remaining efficiently classically simulable. We thus benchmark QML models against close fermionic counterparts on equal footing and ascertain whether a purported QML gain truly stems from classically inaccessible resources or is an accidental side-effect. Across 31 configurations from five classification datasets, we benchmark quantum kitchen sinks (QKS), instantaneous quantum polynomial (IQP) and generic parameterized quantum circuit (PQC) models against fermionic surrogates. Fermionic-QKS significantly outperforms QKS and is statistically indistinguishable from IQP and PQC; fermionic-PQC outperforms IQP and QKS and ties PQC in 28 configurations. We introduce fermionic fidelity and Pfaffian covariance kernels for regression and establish QML baselines for this harder task. Finally, we introduce a fermionic energy-based classifier scalable to large text and image datasets, which outperforms prominent QML models on images, beats or closely trails them on text, and stays close to classical baselines throughout. Our results show that while performance depends sensitively on architecture, FermiML yields fermionic surrogates that challenge or outperform their unrestricted counterparts and those that match the scale of classical baselines on real-world datasets.",
+    "source_feed": "quant-ph"
+   },
+   "genre_ids": [
+    "qml"
+   ],
+   "classifier": "gemini-3.5-flash-lite",
+   "classification": {
+    "policy": "48df5a31f4519d520c54",
+    "base_genre_ids": [
+     "qml"
+    ],
+    "final_genre_ids": [
+     "qml"
+    ],
+    "postprocess": []
+   },
+   "abstract_translated": null,
+   "title_translated": null,
+   "need_translation": true,
+   "allow_untranslated": false,
+   "channels": {
+    "qml": {
+     "status": "pending"
+    }
+   },
+   "queued_at": "2026-12-03T08:50:00Z"
+  },
+  "2612.04013": {
+   "paper": {
+    "id": "2612.04013",
+    "title": "Single-Crystal Epitaxial {\\alpha}-Ta(111) and {\\alpha}-Ta(110) Films on c- and a-Plane Sapphire by Sputter Epitaxy",
+    "link": "https://arxiv.org/abs/2612.04013",
+    "authors": "Nate Price, Jos\\'e Guti\\'errez-Londo\\~no, Carlos A. Corona-Garc\\'ia, Rodrigo Ponce-P\\'erez, Kurt Eyink, Jonathan Guerrero-S\\'anchez, Joseph P. Corbett",
+    "announce_type": "cross",
+    "categories": [
+     "cond-mat.mtrl-sci",
+     "quant-ph"
+    ],
+    "primary": "cond-mat.mtrl-sci",
+    "abstract": "Whether sputtered $\\alpha$-Ta can form macroscopic single-variant crystals and what atomic structures their sapphire interfaces adopt remain unsettled. We grow $\\alpha$-Ta by ultrahigh-vacuum DC magnetron sputter epitaxy at 650 $^\\circ$C on c- and a-plane sapphire, followed by in situ annealing at 1000 $^\\circ$C for 25 and 15 h, respectively. X-ray diffraction, rocking curves, pole figures, and reciprocal space maps establish single-variant $\\alpha$-Ta(111) on Al$_2$O$_3$(0001) and $\\alpha$-Ta(110) on Al$_2$O$_3$(11$\\bar{2}$0), without detectable $\\beta$-Ta. For $\\alpha$-Ta(111), the $\\{222\\}$ pole triad rotated 60$^\\circ$ from sapphire $\\{024\\}$ poles excludes the 180$^\\circ$ rotation twin and establishes $\\alpha$-Ta$\\langle1\\bar{1}0\\rangle\\parallel$Al$_2$O$_3\\langle11\\bar{2}0\\rangle$, with a 222 rocking curve width of 0.278$^\\circ$. For $\\alpha$-Ta(110), asymmetric reflections and $\\{200\\}$ poles establish $\\alpha$-Ta(110)$\\parallel$Al$_2$O$_3$(11$\\bar{2}$0) and $\\alpha$-Ta$\\langle111\\rangle\\parallel$Al$_2$O$_3$[0001], excluding the 70.5$^\\circ$ rotated variant. Its rocking curve exhibits a 0.057$^\\circ$ coherent component atop a broad diffuse base characteristic of semicoherent interfaces. X-ray reflectivity resolves native oxide, Ta, and an interfacial layer of intermediate electron density, while atomic force microscopy reveals monolayer steps on Ta(110). First-principles calculations identify energetically preferred interface configurations as functions of Ta and O chemical potentials, termination-dependent ionic and covalent Ta--O bonding, and energetically unfavorable oxygen migration from sapphire into Ta. Combined with oxygen-controlled orientation selection established in a companion growth map, these results define a sputter-epitaxy route to single-variant $\\alpha$-Ta in two orientations with structurally specified interfaces.",
+    "source_feed": "quant-ph"
+   },
+   "genre_ids": [
+    "hardware"
+   ],
+   "classifier": "gemini-3.5-flash-lite",
+   "classification": {
+    "policy": "48df5a31f4519d520c54",
+    "base_genre_ids": [
+     "hardware"
+    ],
+    "final_genre_ids": [
+     "hardware"
+    ],
+    "postprocess": []
+   },
+   "abstract_translated": null,
+   "title_translated": null,
+   "need_translation": true,
+   "allow_untranslated": false,
+   "channels": {
+    "hardware": {
+     "status": "pending"
+    }
+   },
+   "queued_at": "2026-12-03T08:50:00Z"
+  },
+  "2612.04032": {
+   "paper": {
+    "id": "2612.04032",
+    "title": "Hadrons without quarks",
+    "link": "https://arxiv.org/abs/2612.04032",
+    "authors": "A. D. Alhaidari, Ahmed Jellal",
+    "announce_type": "cross",
+    "categories": [
+     "hep-th",
+     "math-ph",
+     "math.MP",
+     "quant-ph"
+    ],
+    "primary": "hep-th",
+    "abstract": "Quarks have never been observed in isolation, yet the standard description of hadrons rests on quarks, gluons, color charge, and the machinery of QCD. Here we show that hadrons can be described with none of that. Within the recently proposed structure-inclusive algebraic formulation of quantum field theory (SAQFT), a particle is faithfully represented by a set of orthogonal polynomials in the energy, called the \"spectral polynomials\". The internal structure of a particle is carried by the discrete \"mass points\" in the polynomials' spectrum, although this mathematical term does not imply the existence of a corresponding physical mass. Thus, a hadron is an elementary field consisting of spectral modes with a mix of continuous and discrete parts. Consequently, to describe hadrons there is no need to postulate constituent particles like quarks; mass points will do the job. What is required is just to come up with a scheme within SAQFT in which a collision can change the number of mass points in the discrete spectrum of the associated spectral polynomials. We do that using a non-perturbative algebraic scheme built on a conventional Yukawa-type interaction Lagrangian. We apply the scheme to a hypothetical but physically relevant model in which a baryon-antibaryon pair annihilates into a neutral scalar meson. For spectral polynomials, we use the continuous dual Hahn orthogonal polynomials with three and two mass points, respectively. The framework is inherently free of divergences and opens a concrete, testable route to the structure of hadrons.",
+    "source_feed": "quant-ph"
+   },
+   "genre_ids": [
+    "other"
+   ],
+   "classifier": "gemini-3.5-flash-lite",
+   "classification": {
+    "policy": "48df5a31f4519d520c54",
+    "base_genre_ids": [
+     "other"
+    ],
+    "final_genre_ids": [
+     "other"
+    ],
+    "postprocess": []
+   },
+   "abstract_translated": null,
+   "title_translated": null,
+   "need_translation": true,
+   "allow_untranslated": false,
+   "channels": {
+    "other": {
+     "status": "pending"
+    }
+   },
+   "queued_at": "2026-12-03T08:50:00Z"
+  },
+  "2612.04055": {
+   "paper": {
+    "id": "2612.04055",
+    "title": "Common decoherence sweet-spots in hole spin qubits with aligned quantization axes",
+    "link": "https://arxiv.org/abs/2612.04055",
+    "authors": "Federico Poggiali, Marion Bassi, Cornelius Carlsson, Dario Denora, Lucas E. A. Stehouwer, Davide Costa, Davide Degli Esposti, Menno Veldhorst, Asser Elsayed, Giordano Scappucci",
+    "announce_type": "cross",
+    "categories": [
+     "cond-mat.mes-hall",
+     "quant-ph"
+    ],
+    "primary": "cond-mat.mes-hall",
+    "abstract": "The strong spin-orbit interaction of holes enables fast and local qubit control, but also couples spin qubits to charge noise. Decoherence sweet spots can suppress dephasing by rendering qubits first-order insensitive to charge noise at specific magnetic field orientations. Extending this protection to qubit arrays, however, requires aligned quantization axes and a uniform response to electric fields, which can be disrupted by lattice distortions and electrostatic non-uniformity. Here we study the anisotropic coherence enhancement of two hole spin qubits in low-disorder Ge/SiGe heterostructures grown on a Ge wafer. The qubits, 200 nm apart and embedded in a quantum dot crossbar array, have matching $g$-tensors and retain well-aligned quantization axes for any considered magnetic-field orientation. By mapping the longitudinal spin-electric susceptibility, we identify common decoherence sweet spots and demonstrate that coherence enhancement requires the concurrent suppression of charge and hyperfine noise. Under these conditions and in the low-field regime, we measure an extended Hahn-echo coherence time of 396(5) $\\mu$s corresponding to a quality factor of 364. These demonstrations provide a basis for extending noise-protected operation from a minimal two-site array to larger spin-qubit devices.",
+    "source_feed": "quant-ph"
+   },
+   "genre_ids": [
+    "hardware"
+   ],
+   "classifier": "gemini-3.5-flash-lite",
+   "classification": {
+    "policy": "48df5a31f4519d520c54",
+    "base_genre_ids": [
+     "hardware"
+    ],
+    "final_genre_ids": [
+     "hardware"
+    ],
+    "postprocess": []
+   },
+   "abstract_translated": null,
+   "title_translated": null,
+   "need_translation": true,
+   "allow_untranslated": false,
+   "channels": {
+    "hardware": {
+     "status": "pending"
+    }
+   },
+   "queued_at": "2026-12-03T08:50:00Z"
+  },
+  "2612.04099": {
+   "paper": {
+    "id": "2612.04099",
+    "title": "Exposing Open-Boundary Spectra and Complex Momenta from Bulk Measurements",
+    "link": "https://arxiv.org/abs/2612.04099",
+    "authors": "Ao Yang, Chen Fang",
+    "announce_type": "cross",
+    "categories": [
+     "cond-mat.mes-hall",
+     "cond-mat.str-el",
+     "quant-ph"
+    ],
+    "primary": "cond-mat.mes-hall",
+    "abstract": "In non-Hermitian systems, opening a boundary can reshape the bulk spectrum and introduce complex momenta, yet leaves deep-bulk dynamics unchanged. Here we show that probing a periodic bulk with a weak static potential exposes both the open-boundary spectrum and complex momenta in the first-order variation of the retarded Green's function. The potential scatters outgoing waves into returning ones of equal energy and spatial decay rate; temporal evolution and spatial profiles of the variation then determine this energy and the corresponding momenta. An exact selection rule shows that this outgoing-returning pairing generally differs from open-boundary pairing, yet the two coincide along the upper envelope of the open-boundary spectrum. With multiple scatterings, higher-order variations extend this mechanism to higher dimensions. Because the readout acts directly on retarded Green's functions, it extends to interacting systems with finite-lifetime quasiparticles.",
+    "source_feed": "quant-ph"
+   },
+   "genre_ids": [
+    "other"
+   ],
+   "classifier": "gemini-3.5-flash-lite",
+   "classification": {
+    "policy": "48df5a31f4519d520c54",
+    "base_genre_ids": [
+     "other"
+    ],
+    "final_genre_ids": [
+     "other"
+    ],
+    "postprocess": []
+   },
+   "abstract_translated": null,
+   "title_translated": null,
+   "need_translation": true,
+   "allow_untranslated": false,
+   "channels": {
+    "other": {
+     "status": "pending"
+    }
+   },
+   "queued_at": "2026-12-03T08:50:00Z"
+  },
+  "2612.04303": {
+   "paper": {
+    "id": "2612.04303",
+    "title": "Detecting the Unruh effect with Landau levels at a magnetically stabilized laser node",
+    "link": "https://arxiv.org/abs/2612.04303",
+    "authors": "Charles H. -T. Wang, Gianluca Gregori, Robert Bingham, Aidan Tarras",
+    "announce_type": "cross",
+    "categories": [
+     "gr-qc",
+     "hep-th",
+     "physics.plasm-ph",
+     "quant-ph"
+    ],
+    "primary": "gr-qc",
+    "abstract": "We study the Unruh effect for an electron driven by a laser standing wave and confined by a strong uniform magnetic field, whose Landau levels act as the detector. The detector obeys a Markovian master equation whose rates are given by a function of the orbit. For the orbit that a sinusoidal laser force actually produces, given in closed form by Jacobi elliptic functions, we evaluate this function with an exact average over the oscillation period. At weak coupling the result reproduces the exactly solved oscillator detector where the parameters overlap, and the temperature exceeds the Unruh value when the detector frequency is comparable to or larger than the proper oscillation frequency. The magnetic node of the standing wave, on which the orbit relies, is unstable for a free electron; the field stabilizes it only within bands of a Hill equation set by the proper acceleration and the cyclotron frequency. A CO$_2$ laser at a peak proper acceleration of $7\\times10^{22}$ m/s$^2$ with a field of 1000 T stays in a stable band throughout a 3 ps pulse, at an Unruh temperature of about 300 K. With the electromagnetic coupling of the Landau dipole the pulse excites $2.5\\times10^{-8}$ of the electrons, about seven times the scalar-model value, while the parametric excitation by the motion itself is reversible and more than ten orders of magnitude smaller, as nonlinear simulations of an electron sheet confirm. Keeping the electrons on the node requires a focal radius of 0.5--1 mm, or 70--290 J per beam, and then gives 10 to 70 excitations per pulse from $3\\times10^8$ to $2\\times10^9$ electrons. The remaining requirements are single-pulse energies ten times those of present picosecond CO$_2$ lasers, transverse optical access to the field, laser timing to 0.1 $\\mu$s, axial confinement of the electrons, electrons cooled well below 77 K, and gated detection of the 10.7 $\\mu$m photons.",
+    "source_feed": "quant-ph"
+   },
+   "genre_ids": [
+    "other"
+   ],
+   "classifier": "gemini-3.5-flash-lite",
+   "classification": {
+    "policy": "48df5a31f4519d520c54",
+    "base_genre_ids": [
+     "other"
+    ],
+    "final_genre_ids": [
+     "other"
+    ],
+    "postprocess": []
+   },
+   "abstract_translated": null,
+   "title_translated": null,
+   "need_translation": true,
+   "allow_untranslated": false,
+   "channels": {
+    "other": {
+     "status": "pending"
+    }
+   },
+   "queued_at": "2026-12-03T08:50:00Z"
+  },
+  "2612.04345": {
+   "paper": {
+    "id": "2612.04345",
+    "title": "Flavor-incoherent Luttinger liquids from emergent paraparticles",
+    "link": "https://arxiv.org/abs/2612.04345",
+    "authors": "Chinmay Giridhar, Vir B. Bulchandani",
+    "announce_type": "cross",
+    "categories": [
+     "cond-mat.str-el",
+     "quant-ph"
+    ],
+    "primary": "cond-mat.str-el",
+    "abstract": "Long-standing results in quantum field theory imply that local measurements cannot reveal fundamental quantum particles with $R$-matrix exchange statistics (so-called ``paraparticles'') that differ from bosons or fermions. It was recently pointed out that this restriction does not apply to emergent paraparticle excitations in condensed matter. The simplest known models realizing such emergent paraparticles are the Maassarani-Mathieu spin chains for any spin $S \\geq 1$, which exhibit $2S$ distinct paraparticle flavors. We argue that the low-energy effective theory of these spin chains at generic filling fractions is a ``flavor-incoherent Luttinger liquid'', with a charge sector described by conventional Luttinger-liquid physics, which is accompanied by exponentially decaying single-particle correlation functions that reflect the exponential flavor degeneracy of the paraparticle Fermi sea. We show this by deriving (i) a non-trivial generalization of Haldane's bosonization identity for paraparticles (ii) an exact Toeplitz-determinant formula for ground-state single-particle correlation functions of the corresponding spin chains. We further obtain the generalized hydrodynamics of conserved charges that are local in paraparticle operators, such as the number and energy density, and show that this is generically ballistic. We discuss possible consequences of our results for the detection of emergent paraparticles in ultracold atomic systems.",
+    "source_feed": "quant-ph"
+   },
+   "genre_ids": [
+    "other"
+   ],
+   "classifier": "gemini-3.5-flash-lite",
+   "classification": {
+    "policy": "48df5a31f4519d520c54",
+    "base_genre_ids": [
+     "other"
+    ],
+    "final_genre_ids": [
+     "other"
+    ],
+    "postprocess": []
+   },
+   "abstract_translated": null,
+   "title_translated": null,
+   "need_translation": true,
+   "allow_untranslated": false,
+   "channels": {
+    "other": {
+     "status": "pending"
+    }
+   },
+   "queued_at": "2026-12-03T08:50:00Z"
+  },
+  "2612.04023": {
+   "paper": {
+    "id": "2612.04023",
+    "title": "Computational Bernoulli Smoothing and Worst-Case Errors in LPN Reductions",
+    "link": "https://arxiv.org/abs/2612.04023",
+    "authors": "Nathan Geier and Prashant Nalini Vasudevan",
+    "categories": [
+     "cs.CR"
+    ],
+    "primary": "cs.CR",
+    "abstract": "Learning Parity with Noise (LPN) is a central problem in modern post-quantum cryptography. Recently, Aggarwal et al. (TCC 2026) proposed a new approach toward establishing worst-case foundations for the hardness of LPN in the low-noise regime. Their reduction turns an average-case LPN solver into two algorithms such that, for every (worst-case) linear code, either one decodes noisy codewords of that code or the other distinguishes noisy codewords of its dual from uniform. Their main technique, computational code smoothing, relaxes a requirement of earlier reductions: noisy dual codewords need only be computationally pseudorandom, rather than statistically close to uniform. However, their result requires random Bernoulli errors for the decoding alternative (so only the code is worst case) and fixed-weight noise for the dual distinguishing alternative (rather than the more common Bernoulli noise). We remove both of these restrictions using a new analytical technique. As our main technical tool, we establish a computational Bernoulli perturbation bound for finite groups, which may be of independent interest. We show that if multiplying a random group element from some distribution $D$ by a fixed element with probability $\\beta<1/2$ produces an $\\varepsilon$-pseudorandom distribution, then $D$ itself is $\\varepsilon/(1-2\\beta)$-pseudorandom. This bound is tight. As a result, for Bernoulli-weighted sums in abelian groups, we show that revealing any $k$ coefficients increases the distinguishing advantage by at most a factor of $(1-2\\beta)^{-k}$. This can be viewed as the computational generalization of the Bernoulli smoothing technique of Yu and Zhang (CRYPTO 2021).",
+    "published": "2026-12-02T15:36:17Z",
+    "updated": "2026-12-02T15:36:17Z",
+    "source_feed": "cs.CR",
+    "announce_type": "external",
+    "external_genre_ids": [
+     "pqc",
+     "qec"
+    ],
+    "external_classifier": "gemini-3.5-flash-lite",
+    "external_classification": {
+     "policy": "48df5a31f4519d520c54",
+     "base_genre_ids": [
+      "pqc",
+      "qec"
+     ],
+     "final_genre_ids": [
+      "pqc",
+      "qec"
+     ],
+     "postprocess": []
+    }
+   },
+   "genre_ids": [
+    "pqc",
+    "qec"
+   ],
+   "classifier": "gemini-3.5-flash-lite",
+   "classification": {
+    "policy": "48df5a31f4519d520c54",
+    "base_genre_ids": [
+     "pqc",
+     "qec"
+    ],
+    "final_genre_ids": [
+     "pqc",
+     "qec"
+    ],
+    "postprocess": []
+   },
+   "abstract_translated": null,
+   "title_translated": null,
+   "need_translation": true,
+   "allow_untranslated": false,
+   "channels": {
+    "pqc": {
+     "status": "pending"
+    },
+    "qec": {
+     "status": "pending"
+    }
+   },
+   "queued_at": "2026-12-03T08:50:00Z"
   }
  },
  "external_cursors": {
-  "cs.CR": "2026-12-03T03:31:14Z",
-  "cs.CC": "2026-12-03T03:31:17Z",
-  "cs.IT": "2026-12-03T03:31:22Z"
+  "cs.CR": "2026-12-03T08:49:23Z",
+  "cs.CC": "2026-12-03T08:49:27Z",
+  "cs.IT": "2026-12-03T08:49:31Z"
  },
  "feed_cursors": {
   "quant-ph": "2026-11-11T07:41:15.607094+00:00"
  },
  "oai_cursors": {
-  "physics:quant-ph": "2026-12-03T03:31:06Z",
-  "cs:cs:CR": "2026-12-03T03:31:10Z",
-  "cs:cs:CC": "2026-12-03T03:31:14Z",
-  "cs:cs:IT": "2026-12-03T03:31:18Z"
+  "physics:quant-ph": "2026-12-03T08:49:16Z",
+  "cs:cs:CR": "2026-12-03T08:49:20Z",
+  "cs:cs:CC": "2026-12-03T08:49:24Z",
+  "cs:cs:IT": "2026-12-03T08:49:28Z"
  },
  "translation_alerts": {},
  "translation_status": {

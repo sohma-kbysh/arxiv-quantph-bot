@@ -27710,21 +27710,1457 @@
     }
    },
    "queued_at": "2026-12-03T08:50:00Z"
+  },
+  "2612.04400": {
+   "paper": {
+    "id": "2612.04400",
+    "title": "Intensity-Constrained Markov Random Field Maximum A Posteriori Estimation on Extended Bose-Hubbard Lattices",
+    "link": "https://arxiv.org/abs/2612.04400",
+    "authors": "Tatum Middleton",
+    "categories": [
+     "quant-ph",
+     "cond-mat.quant-gas",
+     "cs.CV"
+    ],
+    "primary": "quant-ph",
+    "abstract": "Current qubit-based encodings of maximum a posteriori (MAP) estimation problems on Markov random fields (MRFs) use multiple qubits to encode the multi-level pixel values of an image. We use a Fock-space encoding on the extended Bose-Hubbard Hamiltonian, in which each pixel is represented by a single bosonic site whose occupation is its label. Quadratic data and smoothness terms map exactly onto the extended Bose-Hubbard model, with site-dependent on-site repulsion, attractive pairwise interactions, and an external chemical potential representing a noisy data term. In practice, we use a zero-padding uniform on-site potential for hardware realism. Starting with a fixed particle number N, particle-number conservation enforces the total-intensity constraint throughout the evolution. Hopping dynamics are utilized for an adiabatic quantum algorithm, producing an atomic ground-state filling approximating the MAP labeling for fixed N. We present two-site time-dependent variational principle (TDVP) simulations on 7x7 lattices benchmarked against number-conserving classical algorithms. The simulations approximate the constrained optimum, with accuracy improving with longer ramps, but provide no evidence of quantum advantage. The mapping offers a hardware-native testbed for constrained analog quantum optimization.",
+    "published": "2026-12-01T04:24:52Z",
+    "updated": "2026-12-01T04:24:52Z",
+    "source_feed": "quant-ph",
+    "announce_type": "new"
+   },
+   "genre_ids": [
+    "algo"
+   ],
+   "classifier": "gemini-3.5-flash-lite",
+   "classification": {
+    "policy": "48df5a31f4519d520c54",
+    "base_genre_ids": [
+     "algo"
+    ],
+    "final_genre_ids": [
+     "algo"
+    ],
+    "postprocess": []
+   },
+   "abstract_translated": null,
+   "title_translated": null,
+   "need_translation": true,
+   "allow_untranslated": false,
+   "channels": {
+    "algo": {
+     "status": "pending"
+    }
+   },
+   "queued_at": "2026-12-04T01:56:46Z"
+  },
+  "2612.04403": {
+   "paper": {
+    "id": "2612.04403",
+    "title": "Harness or Fine-Tuning? Execution-Verified Agents for Qiskit-to-CUDA-Q Porting",
+    "link": "https://arxiv.org/abs/2612.04403",
+    "authors": "Ana Paula Appel",
+    "categories": [
+     "cs.LG",
+     "cs.SE",
+     "quant-ph"
+    ],
+    "primary": "cs.LG",
+    "abstract": "A previous study found that fine-tuning a small open model for Qiskit-to-CUDA-Q translation ties a 4-shot prompt and that no model translated any of 27 real QED-C kernels. We ask whether an agent harness -- a loop in which the model runs code and checks its result -- is an alternative to fine-tuning, which parts matter, what each option costs, and when to use both. With the same execution-based verifier (correct only if the kernel matches the Qiskit reference state), a 3B-active mixture-of-experts model (Nemotron Cascade 2 30B-A3B) reaches 97% [89-99] on 60 tasks and 93.8% on all 640 with the full harness, against 0% in a single attempt. API knowledge and verification in the loop are what matter; a weak run-only verifier keeps most of the gain. Models without tool-use post-training do not gain from the loop (dense 4B/7B; Llama 4 Scout, 17B active). A fine-tuned 7B code model matches the harness on the sample at a fifth of the compute, but drops on unseen style (80% vs. 90.5%) and real QED-C kernels (where the harness reaches 63-100%). A verifier-gated cascade -- fine-tuned 7B first, harness only on rejection -- reaches 98.9% on all 640 tasks, 5 points above either system alone, at a third of the harness compute. Translating every prompt from Portuguese to English changed no result significantly on 60 tasks. The choice depends on whether the base model can use the loop and on how far inputs drift from training.",
+    "published": "2026-12-01T12:12:31Z",
+    "updated": "2026-12-01T12:12:31Z",
+    "source_feed": "quant-ph",
+    "announce_type": "cross"
+   },
+   "genre_ids": [
+    "other"
+   ],
+   "classifier": "gemini-3.5-flash-lite",
+   "classification": {
+    "policy": "48df5a31f4519d520c54",
+    "base_genre_ids": [
+     "other"
+    ],
+    "final_genre_ids": [
+     "other"
+    ],
+    "postprocess": []
+   },
+   "abstract_translated": null,
+   "title_translated": null,
+   "need_translation": true,
+   "allow_untranslated": false,
+   "channels": {
+    "other": {
+     "status": "pending"
+    }
+   },
+   "queued_at": "2026-12-04T01:56:46Z"
+  },
+  "2612.04428": {
+   "paper": {
+    "id": "2612.04428",
+    "title": "Limits of spin-alignment-based entanglement certification in vector-current decays",
+    "link": "https://arxiv.org/abs/2612.04428",
+    "authors": "Chunyang Chen, Yuhao Peng",
+    "categories": [
+     "hep-ph",
+     "quant-ph"
+    ],
+    "primary": "hep-ph",
+    "abstract": "Spin-density tomography is now used to search for entanglement at colliders and in engineered quantum devices, but the object inferred from two-body decay angles is often a compressed spin-1 observable. We derive the exact tree-level map from a massive vector source to two final fermions of arbitrary masses and show that it is generically a rank-three Bell-state demultiplexer with channel weights (1,1,\\mu). Here \\mu is the longitudinal-to-transverse current weight, with the exact formula \\mu=(m_1+m_2)/M_V; for equal masses this reduces to 2m_f/M_V. Every spin-summed decay angular distribution depends only on the symmetric part \\rho_S of the spin-1 density matrix. The antisymmetric spin-orientation part \\rho_A is invisible to that entire data set, yet it can change two-fermion concurrence. While special rank-1 alignment states force \\rho_A=0 and allow certification, spin-alignment data are not in general sufficient to certify entanglement. We formalize this via the extremal concurrences C_min(S,\\mu) and C_max(S,\\mu) over the positive-semidefinite alignment fibre F(S) and give an exact three-parameter positive-partial-transpose (PPT) feasibility test. We exhibit both an explicit continuous family at \\mu=0.9 (separable vs. entangled with concurrence 0.3109(1)) and a tree-level QED realization in polarized e^-(P_L)e^+ -> V\\gamma. Finally, we show that a minimal three-setting single-spin completion closes the gap with lower bias than full nine-setting tomography.",
+    "published": "2026-12-02T02:39:55Z",
+    "updated": "2026-12-02T02:39:55Z",
+    "source_feed": "quant-ph",
+    "announce_type": "cross"
+   },
+   "genre_ids": [
+    "foundations"
+   ],
+   "classifier": "gemini-3.5-flash-lite",
+   "classification": {
+    "policy": "48df5a31f4519d520c54",
+    "base_genre_ids": [
+     "foundations"
+    ],
+    "final_genre_ids": [
+     "foundations"
+    ],
+    "postprocess": []
+   },
+   "abstract_translated": null,
+   "title_translated": null,
+   "need_translation": true,
+   "allow_untranslated": false,
+   "channels": {
+    "foundations": {
+     "status": "pending"
+    }
+   },
+   "queued_at": "2026-12-04T01:56:46Z"
+  },
+  "2612.04479": {
+   "paper": {
+    "id": "2612.04479",
+    "title": "$3+1$D $SU(2)$ Yang--Mills lattice gauge theory with tree tensor networks --- gauge observables, entanglement, and magic",
+    "link": "https://arxiv.org/abs/2612.04479",
+    "authors": "Raghav G. Jha, Jaber I. Taher, Bojko N. Bakalov, Alexander F. Kemper",
+    "categories": [
+     "quant-ph",
+     "hep-lat",
+     "hep-th",
+     "nucl-th"
+    ],
+    "primary": "quant-ph",
+    "abstract": "We present the first study of the ground state of $(3{+}1)$-dimensional SU(2) Hamiltonian lattice gauge theory with staggered fermions in the hardcore-gluon truncation, using gauge-invariant dressed sites and tree tensor networks (TTNs). Solving the non-Abelian Gauss law at every vertex gives a local Hamiltonian with site dimensions $13$, $30$, $72$, and $178$ at corner, edge, face, and bulk vertices. On a $4\\times4\\times4$ lattice, which corresponds to $384$ qubits, we follow the electric, magnetic, and particle densities, the entanglement and bounds on nonlocal magic from strong to weak coupling. Exact diagonalization of the $2\\times2\\times2$ lattice shows that the entanglement comes from mesons (quark--antiquark pairs joined by flux through the cut) at strong coupling and from closed flux loops that pierce the cut at weak coupling; the two channels exchange dominance at $g\\approx1.2$, close to the first-order perturbative estimate $g\\approx1.25$. On the $4\\times4\\times4$ lattice at bond dimension $256$, the mean plaquette rises as $g$ decreases, and the particle density has a broad maximum at intermediate coupling around $g \\approx 1.2$. The entanglement entropy and the upper bound on the nonlocal magic are nearly proportional and are among the observables most sensitive to the bond dimension. Unlike in one and two spatial dimensions, the upper bound on nonlocal magic shows no clear peak in the crossover region, possibly because it has not converged. Our TTN states capture most of the meson contribution to the entanglement but little of the loop contribution. Since the entanglement of a gapped ground state is conjectured to grow with the area of the cut, the bond dimension needed to reproduce it grows at least exponentially with that area, which makes three-dimensional non-Abelian gauge theories at weak coupling natural targets for fault-tolerant quantum computers",
+    "published": "2026-12-02T19:00:01Z",
+    "updated": "2026-12-02T19:00:01Z",
+    "source_feed": "quant-ph",
+    "announce_type": "new"
+   },
+   "genre_ids": [
+    "sim"
+   ],
+   "classifier": "gemini-3.5-flash-lite",
+   "classification": {
+    "policy": "48df5a31f4519d520c54",
+    "base_genre_ids": [
+     "sim"
+    ],
+    "final_genre_ids": [
+     "sim"
+    ],
+    "postprocess": []
+   },
+   "abstract_translated": null,
+   "title_translated": null,
+   "need_translation": true,
+   "allow_untranslated": false,
+   "channels": {
+    "sim": {
+     "status": "pending"
+    }
+   },
+   "queued_at": "2026-12-04T01:56:46Z"
+  },
+  "2612.04483": {
+   "paper": {
+    "id": "2612.04483",
+    "title": "Symmetry-sensitive quantum information measures in a model of charged black hole evaporation",
+    "link": "https://arxiv.org/abs/2612.04483",
+    "authors": "Giuseppe Di Giulio, Thomas K\\\"ogel, Ren\\'e Meyer",
+    "categories": [
+     "hep-th",
+     "gr-qc",
+     "quant-ph"
+    ],
+    "primary": "hep-th",
+    "abstract": "We consider a model describing the evaporation of a charged black hole and study the interplay between the quantum information of the emitted radiation and the symmetries of the system. Our goal is to understand how different gauge sectors contribute to the entanglement between the radiation and the black hole, and how to quantify the breaking of the apparent global symmetries additionally present in our model, which is expected to be induced by quantum gravitational effects. We generalize the model of Penington, Shenker, Stanford and Yang by coupling Jackiw-Teitelboim (JT) gravity to a topological BF gauge theory. This allows us to combine the JT gravitational path integral with techniques from topological field theory. We compute symmetry-resolved entanglement entropies to determine how the entanglement of the radiation is split among the gauge sectors, and relative entropies and entanglement asymmetry to quantify the breaking of the global symmetries. The analysis is performed for a generic compact gauge group and in both the canonical and microcanonical ensembles. We find that radiation in distinct symmetry sectors contributes differently to the entanglement and is associated with a charge-dependent Page time. Moreover, we find that relative entropy and entanglement asymmetry detect the symmetry breaking only after the Page time, when enough Hawking quanta have been collected to characterize the evaporating black hole.",
+    "published": "2026-12-02T19:00:01Z",
+    "updated": "2026-12-02T19:00:01Z",
+    "source_feed": "quant-ph",
+    "announce_type": "cross"
+   },
+   "genre_ids": [
+    "qit"
+   ],
+   "classifier": "gemini-3.5-flash-lite",
+   "classification": {
+    "policy": "48df5a31f4519d520c54",
+    "base_genre_ids": [
+     "qit"
+    ],
+    "final_genre_ids": [
+     "qit"
+    ],
+    "postprocess": []
+   },
+   "abstract_translated": null,
+   "title_translated": null,
+   "need_translation": true,
+   "allow_untranslated": false,
+   "channels": {
+    "qit": {
+     "status": "pending"
+    }
+   },
+   "queued_at": "2026-12-04T01:56:46Z"
+  },
+  "2612.04484": {
+   "paper": {
+    "id": "2612.04484",
+    "title": "Strain Tuning of Diamond Group-IV Color Centers Coherently Coupled to Nanophotonic Cavities",
+    "link": "https://arxiv.org/abs/2612.04484",
+    "authors": "Leonardo G. C. Wienhoven, Leanne Oosterlaan, Daniel Bedialauneta Rodriguez, Tetsuro Ishiguro, Yanik Herrmann, Timo Doln\\'e, Julius Fischer, Niv Bharos, Tim Turan, Kenichi Kawaguchi and Ronald Hanson",
+    "categories": [
+     "quant-ph"
+    ],
+    "primary": "quant-ph",
+    "abstract": "Diamond group-IV color centers coherently coupled to photonic crystal cavities are promising spin-photon interfaces for quantum technologies. However, in-situ tuning of their optical frequencies remains a key challenge: efficient strain-based tuning has been demonstrated in waveguide devices, but in state-of-the-art hole-based cavities the applied strain field is spatially mismatched with the cavity mode maximum. Here, we present a micro-electromechanical system (MEMS) architecture based on overcoupled fishbone cavities in which the applied strain field overlaps with the optical cavity mode. We benchmark the performance of the design on fabricated devices containing tin-vacancy centers and demonstrate strain tuning of four coherently coupled emitters. The best-performing emitter combines a coherent cooperativity of 15(2) with a strain-tuning range of 3.2(3) GHz, projected to exceed 12 GHz near pull-in. These results establish our MEMS cavity architecture as a viable platform toward scalable, cavity-enhanced diamond spin-photon interfaces.",
+    "published": "2026-12-02T19:00:01Z",
+    "updated": "2026-12-02T19:00:01Z",
+    "source_feed": "quant-ph",
+    "announce_type": "new"
+   },
+   "genre_ids": [
+    "hardware"
+   ],
+   "classifier": "gemini-3.5-flash-lite",
+   "classification": {
+    "policy": "48df5a31f4519d520c54",
+    "base_genre_ids": [
+     "hardware"
+    ],
+    "final_genre_ids": [
+     "hardware"
+    ],
+    "postprocess": []
+   },
+   "abstract_translated": null,
+   "title_translated": null,
+   "need_translation": true,
+   "allow_untranslated": false,
+   "channels": {
+    "hardware": {
+     "status": "pending"
+    }
+   },
+   "queued_at": "2026-12-04T01:56:46Z"
+  },
+  "2612.04486": {
+   "paper": {
+    "id": "2612.04486",
+    "title": "Impurity Detection of Ground-State Phases in Two-Dimensional Quantum Magnets",
+    "link": "https://arxiv.org/abs/2612.04486",
+    "authors": "Mostafa Ali and Ceren B. Dag",
+    "categories": [
+     "cond-mat.str-el",
+     "quant-ph"
+    ],
+    "primary": "cond-mat.str-el",
+    "abstract": "Single-spin impurities offer a local probe of quantum magnetism, with their coherence and entanglement to their hosts providing access to magnetic order and low-energy excitations. Motivated by rare-earth dopants that couple directly to neighboring host spins, we investigate a spin-1/2 impurity locally coupled to a two-dimensional quantum magnet on a square lattice, described by the transverse-field anisotropic XY model, encompassing the Ising and XX limits. Using density-matrix renormalization group and time evolution on tensor networks, we show that the impurity dynamics distinguish the host's ground-state phases through two complementary signatures. In the Ising limit, coherent oscillations in impurity magnetization identify the ferromagnetic phase, with the frequency directly tracking its order parameter. Near the quantum critical point, impurity-host entanglement instead peaks close to its maximal value. In the XX model, nearly maximal entanglement persists throughout the gapless easy-plane phase due to the presence of Goldstone modes. Remarkably, entanglement remains finite, but small, in the gapped XX paramagnet, where the impurity couples to magnon states, with its dynamics reflecting the magnon gap and band dispersion. We thus establish impurity-host entanglement in impurity-doped two-dimensional quantum magnets as a local dynamical signature of gaplessness, independent of whether it originates from quantum criticality or spontaneous continuous-symmetry breaking.",
+    "published": "2026-12-02T19:00:01Z",
+    "updated": "2026-12-02T19:00:01Z",
+    "source_feed": "quant-ph",
+    "announce_type": "cross"
+   },
+   "genre_ids": [
+    "other"
+   ],
+   "classifier": "gemini-3.5-flash-lite",
+   "classification": {
+    "policy": "48df5a31f4519d520c54",
+    "base_genre_ids": [
+     "other"
+    ],
+    "final_genre_ids": [
+     "other"
+    ],
+    "postprocess": []
+   },
+   "abstract_translated": null,
+   "title_translated": null,
+   "need_translation": true,
+   "allow_untranslated": false,
+   "channels": {
+    "other": {
+     "status": "pending"
+    }
+   },
+   "queued_at": "2026-12-04T01:56:46Z"
+  },
+  "2612.04492": {
+   "paper": {
+    "id": "2612.04492",
+    "title": "Entanglement asymmetry from replica wormholes",
+    "link": "https://arxiv.org/abs/2612.04492",
+    "authors": "Francesco Benini, Ohad Mamroud, Neil Talwar, Michele Tortora, Paul Veltman",
+    "categories": [
+     "hep-th",
+     "cond-mat.stat-mech",
+     "gr-qc",
+     "quant-ph"
+    ],
+    "primary": "hep-th",
+    "abstract": "Exact global symmetries are widely believed to be forbidden in quantum gravity. We investigate their nonperturbative violation within effective field theory by computing the entanglement asymmetry of Hawking radiation in two-dimensional Jackiw-Teitelboim gravity coupled to conformal matter and external reservoirs. Although the perturbative theory possesses a global $\\mathrm{U}(1)$ symmetry, replica wormholes produce nonvanishing radiation asymmetry after the Page time, demonstrating that the exact Hamiltonian cannot preserve the symmetry. At late times, the asymmetry exhibits universal logarithmic growth, in agreement with predictions from Page's model. Our computation leads to an island prescription for symmetry-averaged density matrices. The associated island is nested within the ordinary island, suggesting a geometric manifestation of the conditional expectation implementing symmetry averaging.",
+    "published": "2026-12-02T19:00:02Z",
+    "updated": "2026-12-02T19:00:02Z",
+    "source_feed": "quant-ph",
+    "announce_type": "cross"
+   },
+   "genre_ids": [
+    "other"
+   ],
+   "classifier": "gemini-3.5-flash-lite",
+   "classification": {
+    "policy": "48df5a31f4519d520c54",
+    "base_genre_ids": [
+     "other"
+    ],
+    "final_genre_ids": [
+     "other"
+    ],
+    "postprocess": []
+   },
+   "abstract_translated": null,
+   "title_translated": null,
+   "need_translation": true,
+   "allow_untranslated": false,
+   "channels": {
+    "other": {
+     "status": "pending"
+    }
+   },
+   "queued_at": "2026-12-04T01:56:46Z"
+  },
+  "2612.04499": {
+   "paper": {
+    "id": "2612.04499",
+    "title": "Simulating Bianchi-I cosmological creation of entangled photon pairs in an accelerating dielectric waveguide",
+    "link": "https://arxiv.org/abs/2612.04499",
+    "authors": "Adri\\'an del R\\'{\\i}o and Dimitrios Kranas",
+    "categories": [
+     "gr-qc",
+     "physics.optics",
+     "quant-ph"
+    ],
+    "primary": "gr-qc",
+    "abstract": "We investigate photon pair creation and quantum entanglement generated in a cylindrical waveguide filled with an accelerating dielectric medium. Using the Gordon optical metric, we show that the dielectric motion induces an effective anisotropic Bianchi type-I cosmological geometry for the Maxwell field. Working with self-dual potentials and imposing suitable boundary conditions, we obtain a complete basis of solutions of the Maxwell equations and show that the dynamics of the electromagnetic modes reduce to those of a scalar field in an effective (1+1)-dimensional expanding universe, with the dielectric acceleration playing the role of an effective Hubble expansion rate. We then develop a covariant variational formulation compatible with these boundary conditions, and identify the conserved symplectic structure required for quantization. For an analytically solvable acceleration profile, we determine in closed form the Bogoliubov coefficients relating the asymptotic IN and OUT creation/annihilation operators, and characterize the resulting photon pair production. We finally employ the Gaussian-state formalism to investigate the quantum correlations generated by the evolution, quantifying the entanglement between opposite-helicity photon modes through logarithmic negativity. We further quantify the effects of initial thermal fluctuations and squeezing on entanglement generation. Our results establish a tractable framework for cosmological particle creation and quantum entanglement in an optical analogue-gravity setting.",
+    "published": "2026-12-02T19:00:04Z",
+    "updated": "2026-12-02T19:00:04Z",
+    "source_feed": "quant-ph",
+    "announce_type": "cross"
+   },
+   "genre_ids": [
+    "other"
+   ],
+   "classifier": "gemini-3.5-flash-lite",
+   "classification": {
+    "policy": "48df5a31f4519d520c54",
+    "base_genre_ids": [
+     "other"
+    ],
+    "final_genre_ids": [
+     "other"
+    ],
+    "postprocess": []
+   },
+   "abstract_translated": null,
+   "title_translated": null,
+   "need_translation": true,
+   "allow_untranslated": false,
+   "channels": {
+    "other": {
+     "status": "pending"
+    }
+   },
+   "queued_at": "2026-12-04T01:56:46Z"
+  },
+  "2612.04502": {
+   "paper": {
+    "id": "2612.04502",
+    "title": "Combinatorial optimization with Majorana fermions",
+    "link": "https://arxiv.org/abs/2612.04502",
+    "authors": "J\\'er\\'emie Gince, Muhammad Zubair, Ahsan Javed Awan, Stefanos Kourtis",
+    "categories": [
+     "cond-mat.str-el",
+     "quant-ph"
+    ],
+    "primary": "cond-mat.str-el",
+    "abstract": "We present two families of approximate optimization algorithms based on the dynamics of Majorana fermions and benchmark them on the maximum cut (MaxCut) problem at large scales. The first family, called Majorana QAOA ($\\gamma$QAOA), expresses the state prepared by the quantum approximate optimization algorithm (QAOA) as a superposition of fermionic Gaussian states. We turn $\\gamma$QAOA into a polynomial-time heuristic by bounding the number of Gaussian branches in the superposition in different ways. The second family, called Majorana mean field ($\\gamma$MF), optimizes the parameters of a single fermionic Gaussian state directly, thus running in polynomial time for any graph. We benchmark $\\gamma$QAOA and $\\gamma$MF against QAOA and the Goemans-Williamson (GW) algorithm, with the same hyperplane rounding for all four methods, and against the ADAPT-Clifford heuristic, on random weighted graphs over the full range of edge densities. Both $\\gamma$QAOA and $\\gamma$MF solve instances beyond the reach of classically simulated QAOA, with $\\gamma$MF scaling to graphs with $10^5$ vertices. At small scales, we observe negligible performance differences between QAOA and $\\gamma$QAOA. At larger scales, $\\gamma$MF outperforms GW on dense graphs, but local-search post-processing favors GW, while GW is always better on sparse graphs. Our results highlight the utility of $\\gamma$QAOA as a classical surrogate for QAOA, simulable up to the onset of MegaQuOp scales, and the competitiveness of $\\gamma$MF as a standalone solver for combinatorial optimization well beyond them.",
+    "published": "2026-12-02T19:00:04Z",
+    "updated": "2026-12-02T19:00:04Z",
+    "source_feed": "quant-ph",
+    "announce_type": "cross"
+   },
+   "genre_ids": [
+    "algo"
+   ],
+   "classifier": "gemini-3.5-flash-lite",
+   "classification": {
+    "policy": "48df5a31f4519d520c54",
+    "base_genre_ids": [
+     "algo"
+    ],
+    "final_genre_ids": [
+     "algo"
+    ],
+    "postprocess": []
+   },
+   "abstract_translated": null,
+   "title_translated": null,
+   "need_translation": true,
+   "allow_untranslated": false,
+   "channels": {
+    "algo": {
+     "status": "pending"
+    }
+   },
+   "queued_at": "2026-12-04T01:56:46Z"
+  },
+  "2612.04505": {
+   "paper": {
+    "id": "2612.04505",
+    "title": "Quantum metrology with states adaptively driven out of equilibrium",
+    "link": "https://arxiv.org/abs/2612.04505",
+    "authors": "Takanao Ishii, Hari Kumar Yadalam, Mark T. Mitchison, Masahito Ueda, Janet Anders, Jes\\'us Rubio",
+    "categories": [
+     "quant-ph",
+     "cond-mat.mes-hall",
+     "cond-mat.quant-gas",
+     "physics.data-an"
+    ],
+    "primary": "quant-ph",
+    "abstract": "Thermal equilibrium metrology offers a robust quantum sensing strategy, yet its precision is fundamentally constrained by the equilibrium state at a given temperature. Here, we show that this limit can be substantially surpassed by adaptively driving the system out of equilibrium. While such enhancements have been demonstrated in thermometry and other specific models, we establish a general result for Hamiltonian parameter estimation, namely the supremum of the quantum Fisher information for states driven out of equilibrium by unitary control, optimised over time-dependent control Hamiltonians. The optimal control protocol is an instantaneous kick followed by a quench to the initial thermal equilibrium state, obviating the need for complex time-dependent control. To extend this advantage to broad prior distributions, we further develop an adaptive Bayesian protocol that integrates iterative prior updates with the kick-and-quench scheme. Numerical simulations indicate that this adaptive protocol achieves Heisenberg scaling with respect to the total driving time. These results pave the way for the experimental realisation of out-of-equilibrium quantum sensing with dramatically enhanced precision.",
+    "published": "2026-12-02T19:00:05Z",
+    "updated": "2026-12-02T19:00:05Z",
+    "source_feed": "quant-ph",
+    "announce_type": "new"
+   },
+   "genre_ids": [
+    "sensing"
+   ],
+   "classifier": "gemini-3.5-flash-lite",
+   "classification": {
+    "policy": "48df5a31f4519d520c54",
+    "base_genre_ids": [
+     "sensing"
+    ],
+    "final_genre_ids": [
+     "sensing"
+    ],
+    "postprocess": []
+   },
+   "abstract_translated": null,
+   "title_translated": null,
+   "need_translation": true,
+   "allow_untranslated": false,
+   "channels": {
+    "sensing": {
+     "status": "pending"
+    }
+   },
+   "queued_at": "2026-12-04T01:56:46Z"
+  },
+  "2612.04508": {
+   "paper": {
+    "id": "2612.04508",
+    "title": "A hybrid magnon-optical quantum system in a stoichiometric erbium antiferromagnet",
+    "link": "https://arxiv.org/abs/2612.04508",
+    "authors": "Matt Shmukler, Mulundano Machiya, Bartek Fecko, Haitao Zhang and Tian Zhong",
+    "categories": [
+     "quant-ph",
+     "cond-mat.str-el",
+     "physics.optics"
+    ],
+    "primary": "quant-ph",
+    "abstract": "An ideal quantum system would combine strong interactions among its constituents with long-lived coherence. In practice, solid-state emitters follow the opposite design rule: dilution into non-magnetic hosts isolates them from decohering interactions at the expense of collective response. Here we defy this rule and realize a hybrid quantum system in which coherent optical emitters and magnons of the same atomic species coexist and couple within a single lattice. Our testbed is stoichiometric Er$_2$O$_3$, a fully concentrated antiferromagnet whose erbium ions are both optical emitters and part of the magnetic order. The ions retain telecom-wavelength optical transitions with sub-gigahertz inhomogeneous linewidths and homogeneous linewidths down to 10.9(1) kHz. A magnon-assisted optical sideband couples these transitions to the lattice's own magnons. Tuning the magnon spectrum with a magnetic field switches the optical coherence off and on, and its temperature dependence tracks the same magnon energies. Near defects, clock-like optical transitions with a zero-field avoided crossing show the longest coherence. Magnons thus control optical coherence, and defects in the stoichiometric lattice host a new type of zero-field clock state. Our results open a new class of stoichiometric rare-earth magnets as hybrid magnon-optical systems for quantum transduction, memory and networking.",
+    "published": "2026-12-02T19:00:05Z",
+    "updated": "2026-12-02T19:00:05Z",
+    "source_feed": "quant-ph",
+    "announce_type": "new"
+   },
+   "genre_ids": [
+    "hardware"
+   ],
+   "classifier": "gemini-3.5-flash-lite",
+   "classification": {
+    "policy": "48df5a31f4519d520c54",
+    "base_genre_ids": [
+     "hardware"
+    ],
+    "final_genre_ids": [
+     "hardware"
+    ],
+    "postprocess": []
+   },
+   "abstract_translated": null,
+   "title_translated": null,
+   "need_translation": true,
+   "allow_untranslated": false,
+   "channels": {
+    "hardware": {
+     "status": "pending"
+    }
+   },
+   "queued_at": "2026-12-04T01:56:46Z"
+  },
+  "2612.04514": {
+   "paper": {
+    "id": "2612.04514",
+    "title": "A digital twin of non-equilibrium flow in a strongly interacting Fermi gas",
+    "link": "https://arxiv.org/abs/2612.04514",
+    "authors": "Andrew Jreissaty, Tommaso Bonaccorsi, Jannes Nys, Yaakov Yudkin, Michael M\\\"uhlematter, Simon Wili, Meng-Zi Huang, Juan Carrasquilla, Tilman Esslinger",
+    "categories": [
+     "quant-ph",
+     "cond-mat.quant-gas"
+    ],
+    "primary": "quant-ph",
+    "abstract": "Describing the non-equilibrium dynamics of strongly interacting quantum matter is a fundamental challenge across many areas of modern physics. The breakdown of the conventional quasiparticle picture makes it prohibitively complex to predict the dynamics of strongly correlated systems, even with state-of-the-art numerical tools. A powerful alternative comes in the form of ultracold atomic quantum simulators, which provide a highly controlled environment for investigating quantum many-body systems and generating data at the boundaries of our current theoretical understanding. In this context, the unitary Fermi gas stands out as an intrinsically strongly correlated system with well-understood equilibrium properties, opening the door to capturing its non-equilibrium dynamics through a data-driven predictive approach that learns directly from experiment. Here, we train a digital twin on quantum simulation data of the transport dynamics of a strongly correlated unitary Fermi gas in a two-terminal setup, where two reservoirs are connected by a channel of tunable width. Our model reliably reproduces the observed dynamics including unusually fast entropy flow and exotic non-equilibrium steady states, while accurately predicting the behavior of previously unseen experiments. With the potential to extend to broader classes of channel geometries, disordered potentials, and experimental setups, this framework bridges analog quantum simulation and deep learning for the study and autonomous exploration of strongly correlated quantum matter.",
+    "published": "2026-12-02T19:00:08Z",
+    "updated": "2026-12-02T19:00:08Z",
+    "source_feed": "quant-ph",
+    "announce_type": "new"
+   },
+   "genre_ids": [
+    "sim"
+   ],
+   "classifier": "gemini-3.5-flash-lite",
+   "classification": {
+    "policy": "48df5a31f4519d520c54",
+    "base_genre_ids": [
+     "sim"
+    ],
+    "final_genre_ids": [
+     "sim"
+    ],
+    "postprocess": []
+   },
+   "abstract_translated": null,
+   "title_translated": null,
+   "need_translation": true,
+   "allow_untranslated": false,
+   "channels": {
+    "sim": {
+     "status": "pending"
+    }
+   },
+   "queued_at": "2026-12-04T01:56:46Z"
+  },
+  "2612.04518": {
+   "paper": {
+    "id": "2612.04518",
+    "title": "Determinism, superdeterminism, and measurement independence in Bell-type setups",
+    "link": "https://arxiv.org/abs/2612.04518",
+    "authors": "Francesco Giacosa",
+    "categories": [
+     "quant-ph",
+     "hep-ph"
+    ],
+    "primary": "quant-ph",
+    "abstract": "We discuss determinism and superdeterminism in the context of Bell-type setups by treating measurement settings and measurement outcomes on the same footing. Namely, in a fully deterministic description, not only the outcomes (answers), but also the measurement settings (questions) must be predetermined. As we show within a general and microscopic deterministic framework, the observed conditional probabilities typically used in Bell studies can be expressed in terms of underlying ontic response functions, taking values 0 or 1, and their ensemble averages. Starting from this observation, we show in detail how the usual Bell framework, including measurement independence, is recovered under quite natural microscopic assumptions, in particular when the local and shared hidden variables are independent of one another and each measurement setting is determined solely by the corresponding local variable. Relaxing measurement independence allows for superdeterministic correlations that can violate Bell inequalities and, in principle, reproduce quantum correlations within a local deterministic framework. Explicit deterministic models, developed for CHSH and Bell--Wigner-type systems, illustrate, within a realization of our microscopic approach, how correlations exceeding the local boundary may emerge. However, as the general arguments and the specific models show, superdeterminism also permits correlations \\textit{beyond} those allowed by quantum theory, raising a fundamental question: what mechanism, if any, selects precisely the quantum correlations observed in Nature and excludes all others?",
+    "published": "2026-12-02T19:00:14Z",
+    "updated": "2026-12-02T19:00:14Z",
+    "source_feed": "quant-ph",
+    "announce_type": "new"
+   },
+   "genre_ids": [
+    "foundations"
+   ],
+   "classifier": "gemini-3.5-flash-lite",
+   "classification": {
+    "policy": "48df5a31f4519d520c54",
+    "base_genre_ids": [
+     "foundations"
+    ],
+    "final_genre_ids": [
+     "foundations"
+    ],
+    "postprocess": []
+   },
+   "abstract_translated": null,
+   "title_translated": null,
+   "need_translation": true,
+   "allow_untranslated": false,
+   "channels": {
+    "foundations": {
+     "status": "pending"
+    }
+   },
+   "queued_at": "2026-12-04T01:56:46Z"
+  },
+  "2612.04519": {
+   "paper": {
+    "id": "2612.04519",
+    "title": "Nontriviality proof of the three-fermion QCA in 3d",
+    "link": "https://arxiv.org/abs/2612.04519",
+    "authors": "Jeffrey Kwan, David M. Long, Jeongwan Haah",
+    "categories": [
+     "math-ph",
+     "cond-mat.str-el",
+     "math.MP",
+     "quant-ph"
+    ],
+    "primary": "math-ph",
+    "abstract": "We prove that the QCA on a three-dimensional lattice of qubits which disentangles the three-fermion Walker--Wang model is \\emph{not} a composition of a finite depth unitary circuit and a shift. We prove this by showing that the associated boundary algebra on a two-dimensional lattice is not bounded-spread isomorphic to a tensor product algebra. To this end, we analyze a topologically ordered Hamiltonian in the boundary algebra and its emergent anyon theory of three fermions. If the algebra were bounded-spread isomorphic to a tensor product algebra, then a fermionization gives a state without intrinsic topological order, which we show can be disentangled by some fermionic QCA. Using the triviality of every fermionic QCA in two dimensions, we bosonize the trivialized fermionic state and find an emergent boson, which did not exist before the disentangling QCA, leading to a contradiction.",
+    "published": "2026-12-02T19:00:15Z",
+    "updated": "2026-12-02T19:00:15Z",
+    "source_feed": "quant-ph",
+    "announce_type": "cross"
+   },
+   "genre_ids": [
+    "other"
+   ],
+   "classifier": "gemini-3.5-flash-lite",
+   "classification": {
+    "policy": "48df5a31f4519d520c54",
+    "base_genre_ids": [
+     "other"
+    ],
+    "final_genre_ids": [
+     "other"
+    ],
+    "postprocess": []
+   },
+   "abstract_translated": null,
+   "title_translated": null,
+   "need_translation": true,
+   "allow_untranslated": false,
+   "channels": {
+    "other": {
+     "status": "pending"
+    }
+   },
+   "queued_at": "2026-12-04T01:56:46Z"
+  },
+  "2612.04521": {
+   "paper": {
+    "id": "2612.04521",
+    "title": "Large scale variational preparation of MPS with optimal depth scaling in correlation length",
+    "link": "https://arxiv.org/abs/2612.04521",
+    "authors": "Riccardo Cioli, David Aram Korbany",
+    "categories": [
+     "quant-ph",
+     "cond-mat.stat-mech",
+     "cond-mat.str-el"
+    ],
+    "primary": "quant-ph",
+    "abstract": "We propose a classical variational algorithm to approximately compile a quantum many-body state of finite correlation length $\\xi$, represented as a matrix product state (MPS), into a shallow-depth quantum circuit of two-qubit gates. The algorithm truncates the prepared state at every intermediate depth, making the cost function efficiently computable but non-linear. To compute the non-trivial gradient, we implement automatic differentiation rules. We study spin chains of up to $300$ sites, and find the depths of the circuits to be consistent with the optimal $\\tilde O(\\xi)$ scaling. An explicit dependence on the bond dimension of the MPS representing the state is excluded.",
+    "published": "2026-12-02T19:00:35Z",
+    "updated": "2026-12-02T19:00:35Z",
+    "source_feed": "quant-ph",
+    "announce_type": "new"
+   },
+   "genre_ids": [
+    "sim"
+   ],
+   "classifier": "gemini-3.5-flash-lite",
+   "classification": {
+    "policy": "48df5a31f4519d520c54",
+    "base_genre_ids": [
+     "sim"
+    ],
+    "final_genre_ids": [
+     "sim"
+    ],
+    "postprocess": []
+   },
+   "abstract_translated": null,
+   "title_translated": null,
+   "need_translation": true,
+   "allow_untranslated": false,
+   "channels": {
+    "sim": {
+     "status": "pending"
+    }
+   },
+   "queued_at": "2026-12-04T01:56:46Z"
+  },
+  "2612.04550": {
+   "paper": {
+    "id": "2612.04550",
+    "title": "Minimum Presentations of Real and Complex Clifford Operators",
+    "link": "https://arxiv.org/abs/2612.04550",
+    "authors": "Justin Makary",
+    "categories": [
+     "quant-ph"
+    ],
+    "primary": "quant-ph",
+    "abstract": "We determine the minimum number of equations presenting real and complex Clifford operators on fixed gate signatures, with exact phases and no ancillas. With ordered wires the minima are ten and eight, respectively; with structural wire permutations both minima are seven. An arity filtration separates the equations needed at each wire count. Gate counts, single-qubit axis permutations, and determinant signs give the lower bounds, while explicit circuit derivations establish completeness of lists attaining them. For ordered wires, Bass-Serre theory gives finite generating sets for the identities left after imposing lower-arity equations; we used these to help construct the lists.",
+    "published": "2026-12-02T19:33:33Z",
+    "updated": "2026-12-02T19:33:33Z",
+    "source_feed": "quant-ph",
+    "announce_type": "new"
+   },
+   "genre_ids": [
+    "qit"
+   ],
+   "classifier": "gemini-3.5-flash-lite",
+   "classification": {
+    "policy": "48df5a31f4519d520c54",
+    "base_genre_ids": [
+     "qit"
+    ],
+    "final_genre_ids": [
+     "qit"
+    ],
+    "postprocess": []
+   },
+   "abstract_translated": null,
+   "title_translated": null,
+   "need_translation": true,
+   "allow_untranslated": false,
+   "channels": {
+    "qit": {
+     "status": "pending"
+    }
+   },
+   "queued_at": "2026-12-04T01:56:46Z"
+  },
+  "2612.04574": {
+   "paper": {
+    "id": "2612.04574",
+    "title": "Whispering-gallery-like magnons enhance optomagnonic coupling in YIG microdisk resonators",
+    "link": "https://arxiv.org/abs/2612.04574",
+    "authors": "D.M. Krichevsky, S.S. Demirchyan, D.V. Konkov, and V.I. Belotelov",
+    "categories": [
+     "physics.optics",
+     "cond-mat.other",
+     "quant-ph"
+    ],
+    "primary": "physics.optics",
+    "abstract": "The conversion between microwave and optical photons is essential for quantum information transfer. Magnetic dielectric resonators provide a promising platform for such conversion. Recently, disk-shaped resonators have been shown to exhibit stronger optomagnonic coupling between TE and TM optical modes mediated by the Kittel magnon mode than their spherical counterparts. Here, we show that employing whispering-gallery-like magnon modes in yttrium iron garnet (YIG) microdisks offers two key advantages: enhanced optomagnonic coupling and greater flexibility in satisfying the triple-resonance condition. Unlike the uniform Kittel mode, whispering-gallery-like magnons enable coupling between TE and TM optical whispering-gallery modes with nonadjacent azimuthal indices, allowing optical mode pairs to be selected such that their frequency separation matches the magnon frequency. For disks with a thickness of 1 micrometer and radii ranging from 20 to 50 micrometers, we calculate the vacuum coupling rate G and find up to 4-fold enhancement relative to that of the Kittel mode in the corresponding disk. This enhancement is primarily attributed to the reduced effective magnon mode volume arising from the spatial localization of whispering-gallery-like magnons. The maximum coupling rate reaches 2.2 kHz for a disk radius of 20 micrometers, compared with 0.84 kHz for the Kittel mode. Our results demonstrate that whispering-gallery-like magnon modes provide a route toward simultaneously enhancing optomagnonic coupling and achieving triple resonance in magnetic dielectric microresonators.",
+    "published": "2026-12-02T19:56:44Z",
+    "updated": "2026-12-02T19:56:44Z",
+    "source_feed": "quant-ph",
+    "announce_type": "cross"
+   },
+   "genre_ids": [
+    "hardware"
+   ],
+   "classifier": "gemini-3.5-flash-lite",
+   "classification": {
+    "policy": "48df5a31f4519d520c54",
+    "base_genre_ids": [
+     "hardware"
+    ],
+    "final_genre_ids": [
+     "hardware"
+    ],
+    "postprocess": []
+   },
+   "abstract_translated": null,
+   "title_translated": null,
+   "need_translation": true,
+   "allow_untranslated": false,
+   "channels": {
+    "hardware": {
+     "status": "pending"
+    }
+   },
+   "queued_at": "2026-12-04T01:56:46Z"
+  },
+  "2612.04638": {
+   "paper": {
+    "id": "2612.04638",
+    "title": "Noise-induced quantum advantage in nonlinear differential equations",
+    "link": "https://arxiv.org/abs/2612.04638",
+    "authors": "Sergey Bravyi, Adam Byrne, Mykhaylo Zayats, Sergiy Zhuk, Alexander Zlokapa",
+    "categories": [
+     "quant-ph"
+    ],
+    "primary": "quant-ph",
+    "abstract": "We study the computational complexity of solving differential equations $dX(t)/dt=f(X(t))$, where $X(t)$ is an $N$-dimensional vector and $f$ is a homogeneous quadratic map. The problem is to estimate a scalar observable function of the solution $X(T)$ for a given initial condition $X(0)$ and a final time $T$. We also consider a noisy version of this problem where both the equation and the initial condition are perturbed with Gaussian noise. In the noisy problem, the goal is to estimate the expected value of the observable function over the noise. We show that for a broad class of such observable estimation problems, specified succinctly by classical circuits of size $poly(\\log N)$, the original noise-free problem is hard for the complexity class $PP=PostBQP$ while the noisy problem is $BQP$-complete. Assuming widely believed separations between complexity classes, our results provide an example of noise-induced quantum advantage: the problem can be solved efficiently only on a quantum computer and only if the problem is noisy. Here we only consider noise in the problem itself and assume fault-tolerant quantum computation with no logical errors.",
+    "published": "2026-12-02T21:13:20Z",
+    "updated": "2026-12-02T21:13:20Z",
+    "source_feed": "quant-ph",
+    "announce_type": "new"
+   },
+   "genre_ids": [
+    "complexity",
+    "algo"
+   ],
+   "classifier": "gemini-3.5-flash-lite",
+   "classification": {
+    "policy": "48df5a31f4519d520c54",
+    "base_genre_ids": [
+     "complexity",
+     "algo"
+    ],
+    "final_genre_ids": [
+     "complexity",
+     "algo"
+    ],
+    "postprocess": []
+   },
+   "abstract_translated": null,
+   "title_translated": null,
+   "need_translation": true,
+   "allow_untranslated": false,
+   "channels": {
+    "complexity": {
+     "status": "pending"
+    },
+    "algo": {
+     "status": "pending"
+    }
+   },
+   "queued_at": "2026-12-04T01:56:46Z"
+  },
+  "2612.04655": {
+   "paper": {
+    "id": "2612.04655",
+    "title": "Genuine advantages of coherent feedback-control in quantum metrology",
+    "link": "https://arxiv.org/abs/2612.04655",
+    "authors": "Leonardo S. V. Santos and Stefan Nimmrichter",
+    "categories": [
+     "quant-ph"
+    ],
+    "primary": "quant-ph",
+    "abstract": "Quantum metrology seeks maximal precision in parameter estimation. Advances across platforms make coherent control in entanglement-assisted protocols increasingly feasible, yet when it offers a genuine advantage remains unclear. Here, we develop a general framework to address this question. Modelling repeated queries to a parameter-dependent channel as quantum combs, we derive upper bounds for all classical feedback-control strategies; violations certify a genuine coherent advantage. We apply the framework to thermometry, identifying regimes where quantum memory improves precision and nearly doubles the information rate. We also establish phase-sensing advantages in a proposed coupling of free electrons to a trapped-ion quantum processor, using additional ions as quantum memories. Our results clarify when precision gains from coherent feedback-control justify its experimental overhead.",
+    "published": "2026-12-02T21:36:38Z",
+    "updated": "2026-12-02T21:36:38Z",
+    "source_feed": "quant-ph",
+    "announce_type": "new"
+   },
+   "genre_ids": [
+    "sensing"
+   ],
+   "classifier": "gemini-3.5-flash-lite",
+   "classification": {
+    "policy": "48df5a31f4519d520c54",
+    "base_genre_ids": [
+     "sensing"
+    ],
+    "final_genre_ids": [
+     "sensing"
+    ],
+    "postprocess": []
+   },
+   "abstract_translated": null,
+   "title_translated": null,
+   "need_translation": true,
+   "allow_untranslated": false,
+   "channels": {
+    "sensing": {
+     "status": "pending"
+    }
+   },
+   "queued_at": "2026-12-04T01:56:46Z"
+  },
+  "2612.04660": {
+   "paper": {
+    "id": "2612.04660",
+    "title": "Many-body symmetry protected bulk-boundary correspondences for Bosonic dynamical matrices",
+    "link": "https://arxiv.org/abs/2612.04660",
+    "authors": "Alan Gardin, Emilio Cobanera, Giuseppe Carlo Tettamanzi",
+    "categories": [
+     "quant-ph",
+     "cond-mat.mes-hall"
+    ],
+    "primary": "quant-ph",
+    "abstract": "The tenfold way of Fermionic insulators and superconductors owes much of its experimental reach to many-body symmetries: an experiment can respect or break the physical, many-body symmetries that protect a boundary mode. We carry out the equivalent program of grounding Bosonic topology on many-body symmetries without assuming dynamic or thermodynamic stability of the quadratic Bosonic Hamiltonians. Three many-body symmetry operations chosen on physical grounds, time reversal, particle number and on-site squeezing, define seven symmetry classes, and no many-body symmetry of Bosons induces a chiral constraint on the Bosonic dynamical matrix. For Bosons, unlike for Fermions, there is an incomplete overlap between the classification problem and bulk-boundary correspondences. A boundary sees only the invariants that involve its normal direction. Hence, four of the seven Bosonic classes have infinitely many bulk phases and, up to three dimensions, no protected boundary zero modes. In each many-body symmetry class, the symmetries single out a block of the dynamical matrix and the index theorem it calls for. Where the dynamical matrix is normal, the bulk-boundary correspondences are those of the tenfold way. A Pfaffian signals a Boson zero mode in one dimension and Chern numbers count chiral boundary bands in two. Where the dynamical matrix is not normal, the structure of its zero invariant subspace is read from the matrix itself. In the squeezing class, winding numbers count commuting conserved boundary quadratures of one canonical type ('x-like' or 'p-like'), which form flat bands in two and three dimensions. Protection is controlled by the singular-value gap that we call the protecting gap to distinguish it from the band gap. Beyond three dimensions, strong invariants force boundary zero modes and, in four dimensions, even in the Bosonic class without symmetry constraints.",
+    "published": "2026-12-02T21:41:11Z",
+    "updated": "2026-12-02T21:41:11Z",
+    "source_feed": "quant-ph",
+    "announce_type": "new"
+   },
+   "genre_ids": [
+    "other"
+   ],
+   "classifier": "gemini-3.5-flash-lite",
+   "classification": {
+    "policy": "48df5a31f4519d520c54",
+    "base_genre_ids": [
+     "other"
+    ],
+    "final_genre_ids": [
+     "other"
+    ],
+    "postprocess": []
+   },
+   "abstract_translated": null,
+   "title_translated": null,
+   "need_translation": true,
+   "allow_untranslated": false,
+   "channels": {
+    "other": {
+     "status": "pending"
+    }
+   },
+   "queued_at": "2026-12-04T01:56:46Z"
+  },
+  "2612.04667": {
+   "paper": {
+    "id": "2612.04667",
+    "title": "The Computational Reach of Classical Analogues of Hamiltonian Decoded Quantum Interferometry",
+    "link": "https://arxiv.org/abs/2612.04667",
+    "authors": "Nadav Carmel, Netanel H. Lindner",
+    "categories": [
+     "quant-ph"
+    ],
+    "primary": "quant-ph",
+    "abstract": "Hamiltonian decoded quantum interferometry (HDQI) prepares a purification of the state $\\rho_{\\mathcal{P}_{\\ell}}(H)=\\mathcal{P}_{\\ell}(H)^{\\dagger}\\mathcal{P}_{\\ell}(H)/\\mathrm{Tr}\\left(\\mathcal{P}_{\\ell}(H)^{\\dagger}\\mathcal{P}_{\\ell}(H)\\right)$ for a Hamiltonian $H$ and a polynomial $\\mathcal{P}_{\\ell}$ of degree $\\ell$, given a condition on the structure of $H$ and quantum access to a state that contains information on both the Hamiltonian and the polynomial, called HDQI's pilot state. It is important to identify physical quantities and Hamiltonians for which HDQI offers an advantage over classical computational methods. We examine the reach of classical algorithms working under conditions analogous to those of HDQI. To this end, we find conditions under which expectation values in the output state of HDQI reduce to inner products which can be evaluated efficiently classically, involving classical approximate representations of the pilot state. We use this to perform physically motivated tasks, such as computation of expectation values, time dependent correlation functions and bit string sampling from states of the form $\\rho_{\\mathcal{P}_{\\ell}}(H)$. We also find new types of Hamiltonians, defined by a condition on their anticommutation graph, for which the pilot state corresponding to $\\mathcal P_\\ell$ is a matrix product state with bond dimension $\\ell+1$. We show that these Hamiltonians define a class which generalizes the two known classes of Hamiltonians amenable to HDQI. These results allow us to narrow down the conditions under which HDQI may have a quantum advantage.",
+    "published": "2026-12-02T21:47:52Z",
+    "updated": "2026-12-02T21:47:52Z",
+    "source_feed": "quant-ph",
+    "announce_type": "new"
+   },
+   "genre_ids": [
+    "algo",
+    "sim"
+   ],
+   "classifier": "gemini-3.5-flash-lite",
+   "classification": {
+    "policy": "48df5a31f4519d520c54",
+    "base_genre_ids": [
+     "algo",
+     "sim"
+    ],
+    "final_genre_ids": [
+     "algo",
+     "sim"
+    ],
+    "postprocess": []
+   },
+   "abstract_translated": null,
+   "title_translated": null,
+   "need_translation": true,
+   "allow_untranslated": false,
+   "channels": {
+    "algo": {
+     "status": "pending"
+    },
+    "sim": {
+     "status": "pending"
+    }
+   },
+   "queued_at": "2026-12-04T01:56:46Z"
+  },
+  "2612.04756": {
+   "paper": {
+    "id": "2612.04756",
+    "title": "Shots Are Not Enough: Mask Coverage and Shot Precision in Adversarial Evaluation of Stochastic Quantum Neural Networks",
+    "link": "https://arxiv.org/abs/2612.04756",
+    "authors": "Pablo Rivas",
+    "categories": [
+     "cs.LG",
+     "cs.CR",
+     "quant-ph"
+    ],
+    "primary": "cs.LG",
+    "abstract": "Stochastic quantum neural networks (QNNs) couple finite circuit measurements with random gate masks, so adversarial evaluation must resolve both measurement precision and stochastic-support coverage. We study this interaction in a frozen five-seed ideal-circuit evaluation spanning two datasets, two QNN architectures, three budgets ($B\\in\\{128,512,2048\\}$), and three mask--shot allocations. Larger budgets modestly strengthen attacks, whereas fixed-budget reallocations have small, directionally inconsistent effects. Under matched scientific settings, the validation-selected SPSA configuration is weaker than parameter shift in all 18 predeclared strata per dataset; observed physical costs differ by estimator. An exact 512-mask oracle for the one-qubit model and quantitatively certified operational-$K$ references for the two-qubit model separate shot error from incomplete stochastic coverage. At $B2048$, all twelve calibration rows pass the frozen downstream loss, success, and denominator tolerances; gradient-fidelity shortfalls determine the remaining six-clause certification boundary. A checkpoint-common re-score of all 69,120 saved two-qubit endpoints removes native denominator variation and preserves the headline conclusions across three deterministic reference banks. Thus mask coverage, shot precision, estimator structure, and physical execution cost are distinct axes of stochastic-QNN robustness evaluation.",
+    "published": "2026-12-03T00:08:24Z",
+    "updated": "2026-12-03T00:08:24Z",
+    "source_feed": "quant-ph",
+    "announce_type": "cross"
+   },
+   "genre_ids": [
+    "qml",
+    "nisq"
+   ],
+   "classifier": "gemini-3.5-flash-lite",
+   "classification": {
+    "policy": "48df5a31f4519d520c54",
+    "base_genre_ids": [
+     "qml",
+     "nisq"
+    ],
+    "final_genre_ids": [
+     "qml",
+     "nisq"
+    ],
+    "postprocess": []
+   },
+   "abstract_translated": null,
+   "title_translated": null,
+   "need_translation": true,
+   "allow_untranslated": false,
+   "channels": {
+    "qml": {
+     "status": "pending"
+    },
+    "nisq": {
+     "status": "pending"
+    }
+   },
+   "queued_at": "2026-12-04T01:56:46Z"
+  },
+  "2612.04758": {
+   "paper": {
+    "id": "2612.04758",
+    "title": "Quantum magneto-electric effect: Applying Spin-1 Maxwell Hamiltonian to Viscous Topological Materials",
+    "link": "https://arxiv.org/abs/2612.04758",
+    "authors": "Todd Van Mechelen, Wenbo Sun, and Zubin Jacob",
+    "categories": [
+     "quant-ph",
+     "cond-mat.mes-hall",
+     "physics.optics"
+    ],
+    "primary": "quant-ph",
+    "abstract": "Magneto-electric (ME) materials enable voltage control of magnetism and bianisotropic control of light, yet these functionalities generally rely on the local (long-wavelength) ME response $\\eta(\\omega,0)$. Recent works show that nonlocal electromagnetic (EM) response, such as momentum-dependent gyroelectric response originating from Hall viscosity, leads to topological electromagnetic phases in two dimensional (2D) materials, but only with broken time reversal symmetry. Here, we reveal that the spatially nonlocal ME response $\\eta(\\omega, \\mathbf k)$ can give rise to a spin-1 time-reversal-invariant topological EM phase in 2D ME materials, which we refer to as the quantum magneto-electric effect (QMEE). Our theory leverages the Dirac-Maxwell correspondence and applies the spin-1 Maxwell Hamiltonians to uncover the topology of symmetry-enforced degenerate photonic bands in time-reversal-invariant ME materials, analogous to Kramers degenerate electronic bands. We show that the spatial dispersion (nonlocality) of the ME response, which we refer to as the ME viscosity in analogy to the Hall viscosity, introduces a momentum-dependent effective photon mass $m_{ph}(k)$ that opens a topological bandgap without lifting the bulk degeneracy. The degenerate photonic bands carry opposite Chern numbers $C_\\pm=\\pm2$, leading to non-trivial bulk topology characterized by the parity Chern number $C_p=2$. We further introduce the unique edge signature of this topological electromagnetic phase, a pair of massless helical spin-1 QMEE edge states that connect the bulk band gap and are protected against backscattering. Our results establish the QMEE as the time-reversal-invariant counterpart of the quantum gyroelectric effect and reveal nonlocality as a topological degree of freedom of ME materials, paving the way for robust ME devices.",
+    "published": "2026-12-03T00:15:50Z",
+    "updated": "2026-12-03T00:15:50Z",
+    "source_feed": "quant-ph",
+    "announce_type": "new"
+   },
+   "genre_ids": [
+    "other"
+   ],
+   "classifier": "gemini-3.5-flash-lite",
+   "classification": {
+    "policy": "48df5a31f4519d520c54",
+    "base_genre_ids": [
+     "other"
+    ],
+    "final_genre_ids": [
+     "other"
+    ],
+    "postprocess": []
+   },
+   "abstract_translated": null,
+   "title_translated": null,
+   "need_translation": true,
+   "allow_untranslated": false,
+   "channels": {
+    "other": {
+     "status": "pending"
+    }
+   },
+   "queued_at": "2026-12-04T01:56:46Z"
+  },
+  "2612.04771": {
+   "paper": {
+    "id": "2612.04771",
+    "title": "Single-mode vacuum squeezing with an integrated photonic Fabry-Perot Bragg-grating microresonator",
+    "link": "https://arxiv.org/abs/2612.04771",
+    "authors": "Ruijian Wang, Yang Zhang, Chengdao Yu, Masoud Heidari Khouzani, Shadrach Sarpong, Steven Bowers, Olivier Pfister, Xu Yi, Mario Dagenais, and Scott A. Diddams",
+    "categories": [
+     "physics.optics",
+     "quant-ph"
+    ],
+    "primary": "physics.optics",
+    "abstract": "Photonic integrated circuits open new opportunities to use the Kerr nonlinearity for generating non-classical states of light in nanophotonic waveguides, addressing impactful applications in quantum computing and metrology. Previous work has exclusively used traveling-wave microring designs to generate and study vacuum and bright quadrature squeezing. Instead, we introduce an integrated linear Fabry-Perot microcavity architecture in 300 nm low-loss silicon nitride that has the benefits of bandgap and dispersion engineering with waveguide Bragg-grating mirrors. With such Fabry-Perot Bragg grating (FPBG) cavities we demonstrate single-mode quadrature squeezing of 0.61 $\\pm$ 0.10 dB, and further show 19 dB of variance in the anti-squeezed quadrature. The design flexibility of the FPBG offers new approaches to minimize nonlinear parasitic loss channels and engineer the cavity escape efficiency, thereby broadening the range of nonlinear integrated circuits for quantum photonic applications.",
+    "published": "2026-12-03T00:44:14Z",
+    "updated": "2026-12-03T00:44:14Z",
+    "source_feed": "quant-ph",
+    "announce_type": "cross"
+   },
+   "genre_ids": [
+    "hardware"
+   ],
+   "classifier": "gemini-3.5-flash-lite",
+   "classification": {
+    "policy": "48df5a31f4519d520c54",
+    "base_genre_ids": [
+     "hardware"
+    ],
+    "final_genre_ids": [
+     "hardware"
+    ],
+    "postprocess": []
+   },
+   "abstract_translated": null,
+   "title_translated": null,
+   "need_translation": true,
+   "allow_untranslated": false,
+   "channels": {
+    "hardware": {
+     "status": "pending"
+    }
+   },
+   "queued_at": "2026-12-04T01:56:46Z"
+  },
+  "2612.04787": {
+   "paper": {
+    "id": "2612.04787",
+    "title": "A novel monomial-space method for quasi-exact solvability",
+    "link": "https://arxiv.org/abs/2612.04787",
+    "authors": "Siyu Li, Ian Marquette, Sarah Post, Yao-Zhong Zhang",
+    "categories": [
+     "math-ph",
+     "math.MP",
+     "quant-ph"
+    ],
+    "primary": "math-ph",
+    "abstract": "Quasi-exact solvability is usually studied by algebraization or direct analytic methods such as the Bethe ansatz. We develop a novel grading method that connects these approaches without assuming an algebraic realization in advance. We derive the necessary and sufficient linear conditions for tridiagonal actions of a second-order differential operator with polynomial coefficients on a finite monomial space which may omit intermediate powers and/or the constant monomial. These conditions determine the admissible parameters, finite matrix representation and directed action graph. For polynomial algebra closure, we distinguish identities of differential operators from relations that hold only on finite modules. Local Liouville and gauge transformations connect the algebraic sectors of ordinary and weighted Schr\\\"odinger equations. Our construction yields two strongly connected sectors joined by a one-way ladder connection. The resulting module is a non-split extension of two irreducible sectors. The finite matrix can develop a Jordan block at resonant parameter values, although the corresponding physical Schr\\\"odinger problem remains diagonalizable. For a real hyperbolic realization, the invariant sector gives normalizable algebraic bound states and the quotient sector gives non-normalizable formal solutions. We prove that a connected tridiagonal monomial module of a second-order differential operator with at least four basis monomials must have equally spaced exponents. For exceptional three-state sectors, we obtain explicit eigenvectors, including cases with elliptic Liouville quadrature. For degree bounds $(5,4,3)$ on subspaces of $\\mathcal L_6=\\operatorname{span}\\{1,z,\\ldots,z^6\\}$, we classify all $127$ nonempty exponent sets, obtain their generic action graphs and degree reductions, compare them with the standard $sl(2)$ realization and derive the corresponding Fuchsian equations.",
+    "published": "2026-12-03T01:11:51Z",
+    "updated": "2026-12-03T01:11:51Z",
+    "source_feed": "quant-ph",
+    "announce_type": "cross"
+   },
+   "genre_ids": [
+    "other"
+   ],
+   "classifier": "gemini-3.5-flash-lite",
+   "classification": {
+    "policy": "48df5a31f4519d520c54",
+    "base_genre_ids": [
+     "other"
+    ],
+    "final_genre_ids": [
+     "other"
+    ],
+    "postprocess": []
+   },
+   "abstract_translated": null,
+   "title_translated": null,
+   "need_translation": true,
+   "allow_untranslated": false,
+   "channels": {
+    "other": {
+     "status": "pending"
+    }
+   },
+   "queued_at": "2026-12-04T01:56:46Z"
+  },
+  "2612.04798": {
+   "paper": {
+    "id": "2612.04798",
+    "title": "The Promise and Challenges of Quantum Computing Potential Energy Surfaces",
+    "link": "https://arxiv.org/abs/2612.04798",
+    "authors": "Bryan Clark, Lucas K. Wagner, Brenda M. Rubenstein",
+    "categories": [
+     "quant-ph",
+     "physics.chem-ph"
+    ],
+    "primary": "quant-ph",
+    "abstract": "Machine learned interatomic potentials (MLIPs) are now accurate enough that their errors are often smaller than those of the density functional theory data used to train them. Further progress requires more accurate reference data, and quantum computers have been proposed as a source. We frame this proposal as an error budget: quantum data offer advantage for generating potentials only if their total error, including basis set, statistical, and hardware errors, is smaller than that of the best classical method affordable for the same system, and only if enough data can be produced. We review the main quantum algorithms and recent demonstrations of potentials trained on quantum data in this light. The machine learning side of the workflow is ready: sparse, noisy data combined with transfer learning yield usable potentials. The electronic structure side - quantum data produced by quantum hardware - is not yet competitive, since current hardware demonstrations treat systems that classical methods already solve virtually exactly, in basis sets too small to be useful at this time. Nevertheless, we write this commentary so that researchers can evaluate the use of quantum data for MLIPs as quantum hardware continues to improve, hopefully to the point of advantage.",
+    "published": "2026-12-03T01:25:37Z",
+    "updated": "2026-12-03T01:25:37Z",
+    "source_feed": "quant-ph",
+    "announce_type": "new"
+   },
+   "genre_ids": [
+    "qml"
+   ],
+   "classifier": "gemini-3.5-flash-lite",
+   "classification": {
+    "policy": "48df5a31f4519d520c54",
+    "base_genre_ids": [
+     "qml"
+    ],
+    "final_genre_ids": [
+     "qml"
+    ],
+    "postprocess": []
+   },
+   "abstract_translated": null,
+   "title_translated": null,
+   "need_translation": true,
+   "allow_untranslated": false,
+   "channels": {
+    "qml": {
+     "status": "pending"
+    }
+   },
+   "queued_at": "2026-12-04T01:56:46Z"
+  },
+  "2612.04807": {
+   "paper": {
+    "id": "2612.04807",
+    "title": "Limits to simultaneous mechanical cooling through a single optical mode",
+    "link": "https://arxiv.org/abs/2612.04807",
+    "authors": "M. Darvishi and B. M. Rodr\\'iguez-Lara",
+    "categories": [
+     "quant-ph"
+    ],
+    "primary": "quant-ph",
+    "abstract": "Suppressing the thermal fluctuations of mechanical modes below one phonon opens their motion to quantum science and technology applications. We derive a lower bound on the mean fluctuation occupations of two mechanical modes sharing one optical mode with parametric amplification and pump-phase noise. For Brownian reservoirs and fixed mechanical parameters and coupling ratios, we determine the mechanical frequency separation below which simultaneous subphonon cooling cannot occur and the pump-phase-noise threshold for this cooling. Using published parameters, we show that parametric amplification provides simultaneous subphonon cooling where driving alone cannot at equal or lower cavity-drive power. For noiseless parametric amplification, our optimized fluctuation occupations lie close to twice our lower bound near mechanical degeneracy, analogous to the damping-dependent limit in single-mode sideband cooling. Our results may help assess the feasibility and noise tolerance of protocols requiring simultaneous mechanical fluctuations below one phonon.",
+    "published": "2026-12-03T01:39:30Z",
+    "updated": "2026-12-03T01:39:30Z",
+    "source_feed": "quant-ph",
+    "announce_type": "new"
+   },
+   "genre_ids": [
+    "sensing"
+   ],
+   "classifier": "gemini-3.5-flash-lite",
+   "classification": {
+    "policy": "48df5a31f4519d520c54",
+    "base_genre_ids": [
+     "sensing"
+    ],
+    "final_genre_ids": [
+     "sensing"
+    ],
+    "postprocess": []
+   },
+   "abstract_translated": null,
+   "title_translated": null,
+   "need_translation": true,
+   "allow_untranslated": false,
+   "channels": {
+    "sensing": {
+     "status": "pending"
+    }
+   },
+   "queued_at": "2026-12-04T01:56:46Z"
+  },
+  "2612.04812": {
+   "paper": {
+    "id": "2612.04812",
+    "title": "An $O(p^{-1})$ Scaling Law for Counterdiabatic-Inspired QAOA",
+    "link": "https://arxiv.org/abs/2612.04812",
+    "authors": "Ayan Biswas, Navin Kashyap, Aditya Gopalan",
+    "categories": [
+     "quant-ph"
+    ],
+    "primary": "quant-ph",
+    "abstract": "Parameter training in the quantum approximate optimization algorithm (QAOA) becomes prohibitively expensive at large circuit depths, motivating the use of prescribed (zero-training) parameter schedules. For certain parameter schedules, we analyze how the residual energy decays with the circuit depth $p$. A baseline analysis of piecewise-constant schedules gives a residual-energy upper bound of $O(p^{-2/3})$. Our main contribution is the rigorous derivation of an improved $O(p^{-1})$ upper bound on the residual energy for counterdiabatic (CD)-inspired QAOA (arXiv:2106.15645). In both cases, our analysis assumes that the target energy level of the time-varying Hamiltonian in QAOA stays separated from the rest of the spectrum by at least a fixed positive gap throughout the evolution. In simulations, we observe residual-energy decay consistent with $O(p^{-1})$ for the CD-inspired schedule up to depths $p > 10^7$ on canonical models, the asymmetric Ising model and MaxCut on regular graphs, and up to $p \\approx 7\\times10^6$ on syndrome decoding of linear codes. Given the same computational time budget, we empirically observe that the untrained CD-inspired schedule reaches lower errors than gradient-based and derivative-free optimization of all $2p$ angles. However, when the CD-inspired schedule is compared against other prescribed schedules, such as Trotterized Quantum Annealing, its advantage depends on the problem. In this work, we devote particular attention to the syndrome decoding application.",
+    "published": "2026-12-03T01:46:14Z",
+    "updated": "2026-12-03T01:46:14Z",
+    "source_feed": "quant-ph",
+    "announce_type": "new"
+   },
+   "genre_ids": [
+    "nisq",
+    "qec"
+   ],
+   "classifier": "gemini-3.5-flash-lite",
+   "classification": {
+    "policy": "48df5a31f4519d520c54",
+    "base_genre_ids": [
+     "nisq"
+    ],
+    "final_genre_ids": [
+     "nisq",
+     "qec"
+    ],
+    "postprocess": [
+     {
+      "rule": "qec_adjacent_coding",
+      "matched_terms": [
+       "linear codes",
+       "syndrome decoding"
+      ],
+      "added_genre_ids": [
+       "qec"
+      ],
+      "removed_genre_ids": []
+     }
+    ]
+   },
+   "abstract_translated": null,
+   "title_translated": null,
+   "need_translation": true,
+   "allow_untranslated": false,
+   "channels": {
+    "nisq": {
+     "status": "pending"
+    },
+    "qec": {
+     "status": "pending"
+    }
+   },
+   "queued_at": "2026-12-04T01:56:46Z"
+  },
+  "2612.04815": {
+   "paper": {
+    "id": "2612.04815",
+    "title": "Probing the Quantum Nature of Inflation with a Superconducting-Circuit Analogue",
+    "link": "https://arxiv.org/abs/2612.04815",
+    "authors": "Haruna Katayama, Tomohiro Fujita",
+    "categories": [
+     "gr-qc",
+     "cond-mat.supr-con",
+     "quant-ph"
+    ],
+    "primary": "gr-qc",
+    "abstract": "In standard cosmology, the large-scale structure of the Universe originates from quantum fluctuations during inflation, yet this quantum origin remains unverified by observations. Here, we propose a superconducting-circuit analogue of inflation that brings its quantum dynamics into a controllable laboratory setting. By modulating the magnetic flux applied to a ring-shaped dc-SQUID array, we show how the Mukhanov-Sasaki dynamics of (3+1)-dimensional inflation can be reproduced in a one-dimensional circuit, including the amplification and squeezing of vacuum fluctuations. As a concrete first target, we derive a quantum consistency relation connecting the cosmologically observable power spectrum to the underlying quantum entanglement. We then show that two-port microwave quadrature measurements can access both quantities, enabling a laboratory test of this prediction. Our proposal opens a new avenue for exploring the quantum properties of inflation that are difficult to access directly through observations of the Universe.",
+    "published": "2026-12-03T01:51:56Z",
+    "updated": "2026-12-03T01:51:56Z",
+    "source_feed": "quant-ph",
+    "announce_type": "cross"
+   },
+   "genre_ids": [
+    "hardware"
+   ],
+   "classifier": "gemini-3.5-flash-lite",
+   "classification": {
+    "policy": "48df5a31f4519d520c54",
+    "base_genre_ids": [
+     "hardware"
+    ],
+    "final_genre_ids": [
+     "hardware"
+    ],
+    "postprocess": []
+   },
+   "abstract_translated": null,
+   "title_translated": null,
+   "need_translation": true,
+   "allow_untranslated": false,
+   "channels": {
+    "hardware": {
+     "status": "pending"
+    }
+   },
+   "queued_at": "2026-12-04T01:56:46Z"
+  },
+  "2612.04827": {
+   "paper": {
+    "id": "2612.04827",
+    "title": "An $O\\big(g^{-2}\\log(g^{-1})\\big)$ bound on the time complexity of adiabatic ground-state tracking",
+    "link": "https://arxiv.org/abs/2612.04827",
+    "authors": "Joseph Cunningham",
+    "categories": [
+     "quant-ph"
+    ],
+    "primary": "quant-ph",
+    "abstract": "Adiabatic quantum computing transforms a ground state of a Hamiltonian $H_0$ into a ground state of a Hamiltonian $H_1$ by transporting it along an interpolating path of ground states of Hamiltonians $H(s)$, for $s \\in [0,1]$. The time required to do this depends essentially on $g$, the gap between the ground energy and the rest of the spectrum. It is generally thought that the time complexity should scale as $O(1/g^2)$ and indeed there exists a proof of an $O\\big(1/g^2\\log(g^{-1})^{\\alpha}\\big)$ bound on the time complexity for Gevrey class paths of Hamiltonians, but only under the additional assumption that all derivatives of $H(s)$ vanish at $s=0$ and $s=1$, which excludes nonconstant analytic paths, such as linear interpolations. The standard bound that applies in these cases is $O(1/g^3)$. This paper presents an $O(1/g^{5/2})$ bound for twice continuously differentiable paths and an $O\\big(1/g^2\\log(g^{-1})^{\\alpha}\\big)$ bound for Gevrey class paths of Hamiltonians, without the assumption that all the derivatives vanish at the endpoints, but with the additional assumption that the eigenstate of interest is in the ground space. In particular, for analytic paths ($\\alpha=1$), including linear interpolations, the bound is $O\\bigl(g^{-2}\\log(1/g)\\bigr)$.",
+    "published": "2026-12-03T02:08:18Z",
+    "updated": "2026-12-03T02:08:18Z",
+    "source_feed": "quant-ph",
+    "announce_type": "new"
+   },
+   "genre_ids": [
+    "algo",
+    "complexity"
+   ],
+   "classifier": "gemini-3.5-flash-lite",
+   "classification": {
+    "policy": "48df5a31f4519d520c54",
+    "base_genre_ids": [
+     "algo",
+     "complexity"
+    ],
+    "final_genre_ids": [
+     "algo",
+     "complexity"
+    ],
+    "postprocess": []
+   },
+   "abstract_translated": null,
+   "title_translated": null,
+   "need_translation": true,
+   "allow_untranslated": false,
+   "channels": {
+    "algo": {
+     "status": "pending"
+    },
+    "complexity": {
+     "status": "pending"
+    }
+   },
+   "queued_at": "2026-12-04T01:56:46Z"
+  },
+  "2612.04840": {
+   "paper": {
+    "id": "2612.04840",
+    "title": "Relaxation Beyond the State: Selecting Hidden Modes in Heat Fluctuations",
+    "link": "https://arxiv.org/abs/2612.04840",
+    "authors": "G. D. de Moraes Neto, Clebson Cruz, Norton G. de Almeida and M. H. Y. Moussa",
+    "categories": [
+     "quant-ph"
+    ],
+    "primary": "quant-ph",
+    "abstract": "Relaxation in open systems is usually characterized by the approach of the state to stationarity. We show that modes absent from the entire unconditioned state trajectory can remain visible in heat fluctuations. Correlations between energy exchanges expose these modes because conditioning on an earlier exchange accesses spectral components absent from the unconditioned evolution. For initial states exhibiting strong Mpemba relaxation, we derive a criterion identifying the first heat cumulant whose difference from stationary initialization retains the slowest decay rate. For finite-dimensional classical and quantum Markov dynamics with a unique full-rank stationary state and a simple real slow eigenvalue separated in decay rate from the rest of the nonstationary spectrum, successive cancellations impose linear constraints on the initial state deviation, despite the nonlinear dependence of cumulants on preparation. The rank of counting responses determines accessible cumulant orders. Classical thermal conductors exhibit selection through fourth order, while coherence in a degenerate energy manifold adds control without changing initial energy probabilities. We also show that temporal integration can hide slow correlations detectable in time-resolved measurements, and that monitoring a selected reservoir or jointly tuning anharmonicity and initial occupations controls their contributions to heat cumulants. Thus state relaxation and preparation-dependent environmental fluctuations need not share a timescale, providing tools for relaxation spectroscopy and control of transient heat fluctuations.",
+    "published": "2026-12-03T02:20:13Z",
+    "updated": "2026-12-03T02:20:13Z",
+    "source_feed": "quant-ph",
+    "announce_type": "new"
+   },
+   "genre_ids": [
+    "foundations"
+   ],
+   "classifier": "gemini-3.5-flash-lite",
+   "classification": {
+    "policy": "48df5a31f4519d520c54",
+    "base_genre_ids": [
+     "foundations"
+    ],
+    "final_genre_ids": [
+     "foundations"
+    ],
+    "postprocess": []
+   },
+   "abstract_translated": null,
+   "title_translated": null,
+   "need_translation": true,
+   "allow_untranslated": false,
+   "channels": {
+    "foundations": {
+     "status": "pending"
+    }
+   },
+   "queued_at": "2026-12-04T01:56:46Z"
+  },
+  "2612.04887": {
+   "paper": {
+    "id": "2612.04887",
+    "title": "Tighter bounds on the quantum capacity of the additive Gaussian noise channel",
+    "link": "https://arxiv.org/abs/2612.04887",
+    "authors": "Mao Lin",
+    "categories": [
+     "quant-ph"
+    ],
+    "primary": "quant-ph",
+    "abstract": "The quantum capacity of the additive Gaussian noise channel ${N}_{\\sigma}$ is known to be positive for $\\sigma<1/\\sqrt e$, where a thermal input suffices, and zero for $\\sigma\\ge1/\\sqrt2$, where the channel is antidegradable, and remains undetermined for intermediate $\\sigma$. We improve both the lower and upper bounds in this work. We first show that $1/\\sqrt e$ is the threshold of every single-mode Gaussian input, so that a non-Gaussian input is necessary to surpass the thermal-state lower bound. We then exhibit one such family of inputs, the three-component squeezed cat codes, and certify that their coherent information is positive up to $\\sigma=0.6304>1/\\sqrt e$, narrowing the undetermined interval to $0.6304<\\sigma<1/\\sqrt2$. On the upper side, a degradable extension of ${N}_{\\sigma}$ yields a closed-form bound on the quantum capacity, the best known for $0.3639<\\sigma<1/\\sqrt2$, and we prove that no bound built from such a degradable extension can vanish before $1/\\sqrt2$.",
+    "published": "2026-12-03T03:07:10Z",
+    "updated": "2026-12-03T03:07:10Z",
+    "source_feed": "quant-ph",
+    "announce_type": "new"
+   },
+   "genre_ids": [
+    "qit"
+   ],
+   "classifier": "gemini-3.5-flash-lite",
+   "classification": {
+    "policy": "48df5a31f4519d520c54",
+    "base_genre_ids": [
+     "qit"
+    ],
+    "final_genre_ids": [
+     "qit"
+    ],
+    "postprocess": []
+   },
+   "abstract_translated": null,
+   "title_translated": null,
+   "need_translation": true,
+   "allow_untranslated": false,
+   "channels": {
+    "qit": {
+     "status": "pending"
+    }
+   },
+   "queued_at": "2026-12-04T01:56:46Z"
   }
  },
  "external_cursors": {
-  "cs.CR": "2026-12-03T08:49:23Z",
-  "cs.CC": "2026-12-03T08:49:27Z",
-  "cs.IT": "2026-12-03T08:49:31Z"
+  "cs.CR": "2026-12-04T01:55:55Z",
+  "cs.CC": "2026-12-04T01:55:59Z",
+  "cs.IT": "2026-12-04T01:56:03Z"
  },
  "feed_cursors": {
   "quant-ph": "2026-11-11T07:41:15.607094+00:00"
  },
  "oai_cursors": {
-  "physics:quant-ph": "2026-12-03T08:49:16Z",
-  "cs:cs:CR": "2026-12-03T08:49:20Z",
-  "cs:cs:CC": "2026-12-03T08:49:24Z",
-  "cs:cs:IT": "2026-12-03T08:49:28Z"
+  "physics:quant-ph": "2026-12-04T01:55:47Z",
+  "cs:cs:CR": "2026-12-04T01:55:52Z",
+  "cs:cs:CC": "2026-12-04T01:55:56Z",
+  "cs:cs:IT": "2026-12-04T01:56:00Z"
  },
  "translation_alerts": {},
  "translation_status": {

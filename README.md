@@ -2,7 +2,7 @@
 
 This bot fetches the official arXiv RSS feed (`rss.arxiv.org/rss/quant-ph`) three times a day (Monday-Saturday), reconciles it against arXiv's OAI-PMH announcement records so an empty or stale RSS snapshot cannot drop a day, classifies each paper into one or more of 15 genres, and posts it to every corresponding Discord channel through webhooks with a translated title and abstract. The embed footer of each post lists **all** genres assigned to the paper, so a multi-genre paper shows its full classification in every channel it appears in.
 
-In the current standard setup, Gemini is used for **classification only**, while translation is attempted through DeepL -> Azure Translator -> Google Cloud Translation (capped inside its free tier) -> Apps Script (when configured) -> Gemini (capped daily request budget). Normal quant-ph papers first use `gemini-3.5-flash-lite`; unresolved papers fall through to `gemini-3.6-flash`, then the deterministic TF-IDF/keyword fallback. Both models are paced at 7 seconds between requests. The bot uses **only the Python standard library**; `pip install` is not required.
+In the current standard setup, Gemini is used for **classification only**, while translation is attempted through DeepL -> Azure Translator -> Google Cloud Translation (capped inside its free tier) -> Apps Script (when configured) -> Gemini (capped daily request budget). Normal quant-ph papers first use `gemini-3.5-flash-lite`; unresolved papers fall through to `gemini-3.8-flash`, then the deterministic TF-IDF/keyword fallback. Both models are paced at 7 seconds between requests. The bot uses **only the Python standard library**; `pip install` is not required.
 
 The November 2026 update adds daily quant-ph API backfill, classification decision traces, route-aware read-only audits, and re-evaluation of fallback classifications that have not reached any channel. The configured final translation backend is [Apps Script](docs/FREE_TRANSLATION.md), which is skipped until an operator deploys the web app and sets its two secrets. Since 2026-11-12, Google Cloud Translation is back in the chain behind a bot-enforced cap below its monthly free credit, and Gemini translates as a last resort within a daily request budget (see "5. Translation fallback chain"). The new model setup has offline regression coverage, but its live account quotas and classification accuracy still need operational evaluation.
 
@@ -164,7 +164,7 @@ Every paper obtained from the quant-ph RSS feed uses the normal AI classificatio
 
 **Primary path: Gemini classification with a fixed fallback order**
 
-When `classify_with_llm: true` and `GEMINI_API_KEY` is available, the bot sends titles and abstracts in batches of `translate_batch_size` entries (default 5). Every batch tries `gemini_model_primary` (`gemini-3.5-flash-lite`) first, then `gemini_model_secondary` (`gemini-3.6-flash`) for entries still unresolved. TF-IDF no longer routes papers between models.
+When `classify_with_llm: true` and `GEMINI_API_KEY` is available, the bot sends titles and abstracts in batches of `translate_batch_size` entries (default 5). Every batch tries `gemini_model_primary` (`gemini-3.5-flash-lite`) first, then `gemini_model_secondary` (`gemini-3.8-flash`) for entries still unresolved. TF-IDF no longer routes papers between models.
 
 - Each model has its own circuit breaker. Rate limits and overload stop repeated attempts against that model; unresolved entries proceed to the next model, then the deterministic fallback.
 - Both models have a 7-second minimum interval, with `minimal` / `medium` thinking respectively, a 4096-token output cap, two retry attempts, and an overload give-up threshold of one. These settings limit waits; they do not guarantee free-tier capacity.
@@ -265,7 +265,7 @@ Delivery is verified per channel:
 }
 ```
 
-`classifier` records the selected model (`gemini-3.5-flash-lite`, `gemini-3.6-flash`) or `tfidf`. New queue/log entries also carry `classification`: the policy fingerprint, base and final genre IDs, and post-processing rules with matched terms and added/removed genres. Older history remains unchanged.
+`classifier` records the selected model (`gemini-3.5-flash-lite`, `gemini-3.8-flash`) or `tfidf`. New queue/log entries also carry `classification`: the policy fingerprint, base and final genre IDs, and post-processing rules with matched terms and added/removed genres. Older history remains unchanged.
 
 `title_translated`, `abstract_translated`, and `translation_language` are the language-neutral fields. `title_ja` and `abstract_ja` are still written for backward compatibility with older logs and the existing Japanese workflow.
 
@@ -285,7 +285,7 @@ After posting, the bot sends one summary embed (in Japanese) to `DISCORD_WEBHOOK
 
 - Number of papers fetched from the feed and number of new post candidates
 - Number of papers posted successfully (and number of Discord messages), deferred for translation, and failed
-- Classification stats: per-model paper counts, e.g. `🏷 分類: gemini-3.5-flash-lite: 13件 / gemini-3.6-flash: 21件 / TF-IDF: 2件`
+- Classification stats: per-model paper counts, e.g. `🏷 分類: gemini-3.5-flash-lite: 13件 / gemini-3.8-flash: 21件 / TF-IDF: 2件`
 - Translation stats: successful translations per backend (DeepL / Azure / Apps Script; optional Google), and any backend disabled by the circuit breaker during the run
 - **The list of posted papers with the channels each one was sent to**, plus separate lists of deferred and failed papers
 
@@ -739,7 +739,7 @@ Classification-related settings in `config.json`:
 | `fallback_title_token_bonus` | `0.10` | Score bonus for a single-word keyword found in the title |
 | `fallback_abstract_token_bonus` | `0.03` | Score bonus for a single-word keyword found in the abstract |
 | `gemini_model_primary` | `"gemini-3.5-flash-lite"` | Primary classification model |
-| `gemini_model_secondary` | `"gemini-3.6-flash"` | Used for entries unresolved by the primary model |
+| `gemini_model_secondary` | `"gemini-3.8-flash"` | Used for entries unresolved by the primary model |
 | `gemini_min_intervals` | Both models: `7` | Per-model request spacing in seconds |
 | `gemini_thinking_levels` | Lite: `minimal`, Flash: `low` | Per-model thinking level |
 | `gemini_max_output_tokens` | `4096` | Output token cap |
@@ -766,7 +766,7 @@ Per-source keys inside `external_arxiv_queries`:
 The run log prints LLM usage. Example:
 
 ```text
-[info] Gemini usage: mode=classify-only, model=gemini-3.5-flash-lite+gemini-3.6-flash, requests=17, classified=82/82, tfidf_fallback=0, disabled_models=None
+[info] Gemini usage: mode=classify-only, model=gemini-3.5-flash-lite+gemini-3.8-flash, requests=17, classified=82/82, tfidf_fallback=0, disabled_models=None
 ```
 
 ### arXiv category hints
@@ -996,7 +996,7 @@ Note: users with `Administrator` bypass channel permission overwrites. Webhooks 
 
 arXiv の公式 RSS フィード (`rss.arxiv.org/rss/quant-ph`) を月〜土の1日3回取得し、arXiv OAI-PMH のアナウンス記録と突き合わせて(RSSが空・古い日でも取りこぼさない)、論文を15ジャンルのうち1つ以上に分類して、翻訳済みタイトル・abstract 訳とともに対応する Discord の各チャンネルへ Webhook で投稿する。各投稿の embed footer には、投稿先チャンネルのジャンルだけでなく**その論文に割り当てられた全ジャンル名**が表示されるため、複数ジャンルの論文はどのチャンネルで見ても分類の全体が分かる。
 
-現在の標準運用では、Gemini は**分類のみ**に使い、翻訳は DeepL → Azure Translator → Google Cloud Translation（無料枠内の上限付き） → Apps Script（設定済みの場合） → Gemini（日次リクエスト上限付き） の順に試行する。通常のquant-ph論文をまず `gemini-3.5-flash-lite` に送り、未分類分を `gemini-3.6-flash`、続いて決定的な TF-IDF・キーワード分類へ回す。両モデルともリクエスト間隔は7秒。**標準ライブラリのみで動作し、`pip install` は不要。**
+現在の標準運用では、Gemini は**分類のみ**に使い、翻訳は DeepL → Azure Translator → Google Cloud Translation（無料枠内の上限付き） → Apps Script（設定済みの場合） → Gemini（日次リクエスト上限付き） の順に試行する。通常のquant-ph論文をまず `gemini-3.5-flash-lite` に送り、未分類分を `gemini-3.8-flash`、続いて決定的な TF-IDF・キーワード分類へ回す。両モデルともリクエスト間隔は7秒。**標準ライブラリのみで動作し、`pip install` は不要。**
 
 2026年11月の更新で、quant-ph APIによる日次の取りこぼし回収、分類判断の履歴、取得経路を再現する読み取り専用監査、未配信のフォールバック分類の再評価を追加した。翻訳チェーンの最終段を[Apps Script](docs/FREE_TRANSLATION.md)に変更したが、運用者がWebアプリをデプロイして2つのSecretを設定するまではスキップする。2026-11-12からは、Google Cloud Translationを月間無料控除より低いbot側の上限付きでチェーンに戻し、Geminiも日次リクエスト上限内で最後の予備として翻訳に使う(「5. 翻訳フォールバックチェーン」参照)。新モデル構成はオフライン回帰試験で確認しており、実アカウントの利用枠と分類精度は今後の運用評価が必要。
 
@@ -1158,7 +1158,7 @@ quant-ph RSS から取得した論文は、primary category に関係なく通�
 
 **主経路: Gemini 分類を固定順に試行**
 
-`classify_with_llm: true` かつ `GEMINI_API_KEY` がある場合、タイトルと abstract を `translate_batch_size` 件ずつ（既定5件）送る。全バッチで `gemini_model_primary`（`gemini-3.5-flash-lite`）を先に使い、未分類分だけを `gemini_model_secondary`（`gemini-3.6-flash`）へ回す。TF-IDF によるモデル振り分けは行わない。
+`classify_with_llm: true` かつ `GEMINI_API_KEY` がある場合、タイトルと abstract を `translate_batch_size` 件ずつ（既定5件）送る。全バッチで `gemini_model_primary`（`gemini-3.5-flash-lite`）を先に使い、未分類分だけを `gemini_model_secondary`（`gemini-3.8-flash`）へ回す。TF-IDF によるモデル振り分けは行わない。
 
 - モデルごとに circuit breaker を持ち、レート制限や過負荷時は同じモデルへの繰り返しを止める。未分類分は次のモデル、その後に決定的なフォールバックへ進む。
 - 両モデルの最小間隔は7秒。thinking はそれぞれ `minimal` / `medium`、出力上限4096 token、再試行2回、過負荷の打ち切り閾値1。待ち時間を抑える設定であり、無料枠で処理しきれることは保証しない。
@@ -1259,7 +1259,7 @@ Google・Geminiの翻訳は、bot stateから予算を読み込んだプロセ�
 }
 ```
 
-`classifier` は分類したモデル（`gemini-3.5-flash-lite`、`gemini-3.6-flash`）または `tfidf` を記録する。新規のキュー・投稿ログには `classification` も保存し、方針のfingerprint、補正前後のジャンル、発火ルール・一致語・追加/削除ジャンルを区別する。古い履歴は書き換えない。
+`classifier` は分類したモデル（`gemini-3.5-flash-lite`、`gemini-3.8-flash`）または `tfidf` を記録する。新規のキュー・投稿ログには `classification` も保存し、方針のfingerprint、補正前後のジャンル、発火ルール・一致語・追加/削除ジャンルを区別する。古い履歴は書き換えない。
 
 `title_translated`, `abstract_translated`, `translation_language` は多言語対応用の汎用フィールド。`title_ja` と `abstract_ja` は、既存の日本語ログや従来運用との互換性のために引き続き保存される。
 
@@ -1280,7 +1280,7 @@ Google・Geminiの翻訳は、bot stateから予算を読み込んだプロセ�
 
 - フィードから取得した論文数と、新規投稿対象の論文数
 - 投稿に成功した論文数(と Discord メッセージ数)、翻訳持ち越し数、投稿失敗数
-- 分類の内訳: モデル別の投稿論文数(例: `🏷 分類: gemini-3.5-flash-lite: 13件 / gemini-3.6-flash: 21件 / TF-IDF: 2件`)
+- 分類の内訳: モデル別の投稿論文数(例: `🏷 分類: gemini-3.5-flash-lite: 13件 / gemini-3.8-flash: 21件 / TF-IDF: 2件`)
 - 翻訳の内訳: バックエンド別(DeepL / Azure / Apps Script、任意のGoogle)の成功数と、実行中に circuit breaker で停止したバックエンド
 - **投稿した論文の一覧と、それぞれの送信先チャンネル**。翻訳持ち越し・投稿失敗の論文一覧も別掲
 
@@ -1643,7 +1643,7 @@ python3 arxiv_bot.py
 | `fallback_title_token_bonus` | `0.10` | タイトル中の1単語キーワードへの加点 |
 | `fallback_abstract_token_bonus` | `0.03` | abstract 中の1単語キーワードへの加点 |
 | `gemini_model_primary` | `"gemini-3.5-flash-lite"` | 分類のプライマリモデル |
-| `gemini_model_secondary` | `"gemini-3.6-flash"` | プライマリモデルで未分類の論文に使用 |
+| `gemini_model_secondary` | `"gemini-3.8-flash"` | プライマリモデルで未分類の論文に使用 |
 | `gemini_min_intervals` | 両モデル: `7` | モデル別の最小リクエスト間隔（秒） |
 | `gemini_thinking_levels` | Lite: `minimal`, Flash: `low` | モデル別thinking設定 |
 | `gemini_max_output_tokens` | `4096` | 出力token上限 |
@@ -1670,7 +1670,7 @@ python3 arxiv_bot.py
 実行ログには LLM の利用状況が出力される。例:
 
 ```text
-[info] Gemini usage: mode=classify-only, model=gemini-3.5-flash-lite+gemini-3.6-flash, requests=17, classified=82/82, tfidf_fallback=0, disabled_models=None
+[info] Gemini usage: mode=classify-only, model=gemini-3.5-flash-lite+gemini-3.8-flash, requests=17, classified=82/82, tfidf_fallback=0, disabled_models=None
 ```
 
 ### arXiv カテゴリヒント

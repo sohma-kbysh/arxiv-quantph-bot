@@ -41,11 +41,50 @@ jobs:
           AUDIT_MODEL: ${{ inputs.model }}
           AUDIT_LIMIT: ${{ inputs.limit || '0' }}
         run: |
-          args=(--date "$AUDIT_DATE" --timezone "$AUDIT_TIMEZONE" --limit "$AUDIT_LIMIT")
-          if [ -n "$AUDIT_MODEL" ]; then
-            args+=(--model "$AUDIT_MODEL")
-          fi
-          python3 scripts/audit_classification.py "${args[@]}"
+          python3 - <<'PY_PROBE'
+          import concurrent.futures
+          import json
+          import os
+          import time
+          from urllib.error import HTTPError
+          from urllib.request import Request, urlopen
+
+          base = "https://generativelanguage.googleapis.com/v1beta/"
+          model = "gemini-3.8-flash"
+          prompt = 'Classify "Stochastic Decoding of Quantum LDPC Codes" as qec or qml. Reply with one label.'
+          headers = {"x-goog-api-key": os.environ["GEMINI_API_KEY"], "Content-Type": "application/json"}
+          requests = {
+              "GenerateContent": (f"models/{model}:generateContent", {
+                  "contents": [{"parts": [{"text": prompt}]}],
+                  "generationConfig": {"maxOutputTokens": 512, "thinkingConfig": {"thinkingLevel": "low"}},
+              }),
+              "Interactions": ("interactions", {
+                  "model": model, "input": prompt, "store": False,
+                  "generation_config": {"max_output_tokens": 512, "thinking_level": "low"},
+              }),
+          }
+
+          def probe(item):
+              name, (route, payload) = item
+              started = time.monotonic()
+              req = Request(base + route, data=json.dumps(payload).encode(), headers={
+                  **headers, **({"Api-Revision": "2026-05-20"} if name == "Interactions" else {}),
+              })
+              try:
+                  with urlopen(req, timeout=50) as response:
+                      data = json.load(response)
+                  found = "qec" in json.dumps(data).lower()
+                  result = f"HTTP 200, expected label present={found}"
+              except HTTPError as exc:
+                  err = json.load(exc).get("error", {})
+                  result = f"HTTP {exc.code} ({err.get('status', 'unknown')})"
+              except (OSError, ValueError) as exc:
+                  result = type(exc).__name__
+              print(f"[probe] {name}: {result} in {time.monotonic()-started:.1f}s", flush=True)
+
+          with concurrent.futures.ThreadPoolExecutor() as pool:
+              list(pool.map(probe, requests.items()))
+          PY_PROBE
 
       - name: Upload sanitized audit diagnostics
         if: ${{ always() }}

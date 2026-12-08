@@ -1,6 +1,108 @@
 {
- "generated_at": "2026-12-08T12:05:59Z",
+ "generated_at": "2026-12-08T15:19:41Z",
  "papers": [
+  {
+   "arxiv_id": "2612.11609",
+   "title": "Improving Weighted Union-Find Decoding Toward MWPM for Near-Term Surface-Code Quantum Computing",
+   "authors": [
+    "Heramb Kumar Karil",
+    "Selvagangai C.",
+    "Foram P. Shingala",
+    "Natarajan Venkatachalam"
+   ],
+   "published_at": null,
+   "abstract": "Real-time fault-tolerant quantum error correction (QEC) on planar surface codes motivates decoders combining high accuracy with hardware-amenable operations. Weighted Union-Find (WUF) is an attractive alternative to Minimum-Weight Perfect Matching (MWPM), but suffers a persistent logical error rate (LER) gap under realistic noise. We trace this gap to (i) boundary-sink ambiguity in opposing-boundary bridging clusters and (ii) premature halting (\"over-locality\") of hook-fault clusters. We evaluate two refinements in C++ on Stim rotated surface-code circuits (odd $3 \\le d \\le 13$; $10^6$ near-threshold, $10^8$ deep sub-threshold shots/point). Decoder 1 ($D_1$) applies multi-root minimum-weight tree peeling only to bridging clusters, improving upon WUF in all regimes. To overcome over-locality, we add growth-time-deficit secondary expansion, exposing a \"bliss point\" dilemma: unconditional growth helps $d \\in \\{3,5\\}$ but over-merges for $d \\ge 7$, degrading deep sub-threshold circuit-level logarithmic MWPM-gap closure ($0\\%$=WUF, $100\\%$=MWPM) to $-407.13\\%$ at $d=13$. Decoder 2 ($D_2$) resolves this via dual-path selection, choosing the lighter spanning-tree chain across both forests per shot. Without $(d,p)$-retuning, $D_2$ eliminates over-merging and preserves WUF-comparable thresholds ($0.7207\\%$ vs. $0.7186\\%$ circuit-level; $3.5657\\%$ vs. $3.5724\\%$ phenomenological), closing $+14.86\\%$ near threshold (up to $+19.78\\%$) and $+12.38\\%$ deep sub-threshold of the $d=13$ circuit-level gap ($+27.16\\%$ phenomenological). Finally, $P_{99.9}$ peeling workloads ($10^7$ shots/point, $d \\ge 5$) scale in detector count $N$ as $N^{0.76}, N^{0.63}$ for $D_1$ and $N^{1.06}, N^{1.12}$ for $D_2$'s extended branch (super-linear Mean), with an unoptimized serial multiplier up to $102.9\\times$ at $d=13$ motivating tighter growth bounds and FPGA/ASIC synthesis.",
+   "genre_ids": [
+    "qec",
+    "ft"
+   ]
+  },
+  {
+   "arxiv_id": "2612.11020",
+   "title": "Fault-tolerant quantum simulation of diatomic molecule--surface reactive scattering on fitted potential energy surfaces",
+   "authors": [
+    "Yingjian Liu",
+    "C\\'esar Feniou",
+    "Emiel Koridon",
+    "Jordi Tura",
+    "Stefano Polla"
+   ],
+   "published_at": null,
+   "abstract": "We present an end-to-end quantum algorithm with explicit fault-tolerant resource estimates for simulating the full six-dimensional nuclear dynamics of a diatomic molecule scattering from a metal surface on a classically fitted potential energy surface. Its central component is a quantum circuit that coherently evaluates the corrugation-reducing procedure (CRP) interpolant, an established representation of molecule--surface potentials, with a Toffoli count that scales polynomially with the number of qubits per spatial dimension. The first-quantized encoding thus retains its exponential compression, with a qubit count logarithmic in the grid size. For the benchmark H$_2$/Cu(111) system, exact gate-level simulation shows that the compiled circuit reproduces the floating-point evaluation of the tabulated CRP surface within the 43 meV chemical-accuracy scale at all tested configurations, and the circuit requires fewer than 2,000 peak logical qubits, $1.8 \\times 10^5$ Toffoli gates per time step, and about $1.1 \\times 10^9$ Toffoli gates per propagation shot. Our work opens the possibility of simulating nuclear quantum dynamics on realistic fitted potentials in higher-dimensional regimes inaccessible to conventional wave-packet methods, extending fault-tolerant quantum simulation of chemistry beyond electronic structure.",
+   "genre_ids": [
+    "sim",
+    "ft"
+   ]
+  },
+  {
+   "arxiv_id": "2612.10464",
+   "title": "A High-Rate qLDPC Code Encoding 970 Logical Qubits",
+   "authors": [
+    "Yuliang Xiong",
+    "Yicheng Guang",
+    "Yueqi Chen",
+    "Xun Gao"
+   ],
+   "published_at": null,
+   "abstract": "Fault-tolerant quantum algorithms operate on hundreds to thousands of logical qubits, so a code should be judged by the failure probability and the physical cost of holding all of them. Surface codes and bivariate bicycle (BB) codes encode few logical qubits per block, and such a task spans tens to hundreds of blocks. High-rate pair-partition codes can hold close to one thousand logical qubits in one block, but verified distance lower bounds and task-level evaluations are seldom established for such blocks. In this work, we present P241, a quasi-cyclic pair-partition code with parameters $\\code{2892}{970}{d}$ and weight-12 checks. We established $d\\geq32$ using a symmetry-reduced exhaustive search, and an explicit logical operator of weight 96 gives $d\\leq96$. Under data depolarization at $6.5\\%$ with perfect syndromes, P241 held 970 logical qubits in 2892 data qubits with a task failure probability of $1.30\\%$, whereas the 144- and 288-qubit BB codes needed 4.03 and 8.07 times as many data qubits and had task failure probabilities of $14.28\\%$ and $2.80\\%$. Under circuit-level noise, P241 used 4820 physical qubits including measurement ancillas, the fewest among the five codes compared. With a relay-BP decoder, we observed zero failures in 4096 samples in each of three noise conditions over six syndrome cycles, which bounds its task failure probability below $0.129\\%$ at 95\\% confidence.",
+   "genre_ids": [
+    "qec",
+    "ft"
+   ]
+  },
+  {
+   "arxiv_id": "2612.10090",
+   "title": "Real-Time Controller-Decoder Demonstration for Early Logical Non-Clifford Circuits",
+   "authors": [
+    "Yaniv Kurman",
+    "Tom Dvir",
+    "Avishai Ziv",
+    "Ethan Baratz",
+    "Dean Poulos",
+    "Lorenzo Leandro",
+    "Yoav Romach",
+    "Yonatan Cohen"
+   ],
+   "published_at": null,
+   "abstract": "Executing non-Clifford logical circuits under quantum error correction requires real-time control logic and controller-decoder coordination. In particular, magic-state preparation relies on heralded protocols with real-time decision making, and non-Clifford logic requires decoding-dependent pulse modification. Here, we show how an integrated controller-decoder system orchestrates these operations within a unified execution framework. As a representative workload, we implement logical iterative quantum phase estimation on a distance-3 surface code, where each shot performs heralded abort-and-retry state preparation and decoding-dependent feed-forward, with gate parameters updated from decoded logical outcomes within the same execution flow. Although no physical qubits are used, the system executes the full control and decoding workload as it would with quantum hardware. Using a CPU-based MWPM decoder, we measure latencies below 3.2 us and 2.84 us for 90% and 75% of shots, respectively, at a physical error rate of 0.3%, including decoding, bidirectional communication, and feed-forward processing. To further reduce this latency, we implement a real-time decoder-selection between an embedded decoder in the controller's Pulse Processing Unit (PPU) and the CPU decoder. The embedded decoder is used when all ancillary qubits are measured in |0>, achieving a deterministic decoding latency of 236 ns and reducing the average decoding latency to 349 ns (558 ns) at physical error rates of 0.1% (0.3%). These results demonstrate a controller-decoder orchestration framework for non-Clifford logical circuits that is independent of the error-correcting code, decoder implementation, and qubit modality. Moreover, this qubitless setup enables systematic exploration of the scaling, performance, and architecture of the classical hardware required for fault-tolerant quantum computing.",
+   "genre_ids": [
+    "ft",
+    "qec"
+   ]
+  },
+  {
+   "arxiv_id": "2612.09313",
+   "title": "Extended detector error model",
+   "authors": [
+    "Isaac H. Kim"
+   ],
+   "published_at": null,
+   "abstract": "We propose an extension of the detector error model for designing universal fault-tolerant quantum circuits, which is a natural generalization of \\texttt{stim}'s detector error model in the presence of $T$-gates. For many magic state preparation protocols, the model lets us simulate the exact measurement statistics of detectors and logical observables purely from Pauli stabilizer operations. This leads to a fast sampling method and a framework for finding Clifford corrections. We provide an open-source implementation, \\texttt{xtim}.",
+   "genre_ids": [
+    "ft",
+    "qec"
+   ]
+  },
+  {
+   "arxiv_id": "2612.08566",
+   "title": "ChatQEC: An Assistant for Quantum Error Correction with Cited Answers, Simulations, and Hardware Runs",
+   "authors": [
+    "Sharmin Afrose",
+    "Vicente A. Leyton-Ortega",
+    "Ethan Seefried",
+    "Nicholas Stapleton",
+    "Sangram Deshpande",
+    "Seung-Hwan Lim",
+    "Travis S. Humble",
+    "Tirthankar Ghosal"
+   ],
+   "published_at": null,
+   "abstract": "Quantum computers need quantum error correction (QEC) to run long computations, yet QEC is hard to learn and its software hard to use. General-purpose chat models do not close the gap: they quote wrong thresholds, confuse code parameters, and often cannot run the circuit they describe. We present ChatQEC, an assistant that answers QEC questions only from evidence it can cite or from a tool it actually ran, and refuses when it has neither. It combines a curated canonical wiki and a typed source registry with hybrid, authority-aware retrieval, and a tool loop in which the model can call 28 tools for QEC simulation, decoding, fault-tolerant compilation, and running circuits on IBM Quantum and IQM hardware. In one conversation, a learner can go from a cited definition to a simulated circuit to that circuit mapped onto a real device, and a researcher can compare decoders without writing a script. The ChatQEC web interface provides clickable citations and each tool's input and output. We evaluate tool use on two external QEC benchmarks, decoder-bench and FTPrimitiveBench, and compare ChatQEC with the same models answering without retrieval or tools. On 98 questions, four models pass 85-89% with ChatQEC and 49-63% without it, with the gain in computation and literature. ChatQEC is available at https://github.com/QSCSoftwareEcosystem/ChatQEC, and a narrated video is provided as supplementary material.",
+   "genre_ids": [
+    "qec",
+    "ft"
+   ]
+  },
   {
    "arxiv_id": "2612.11713",
    "title": "Online Neural Postselection of Fault-Tolerant Quantum Resources",

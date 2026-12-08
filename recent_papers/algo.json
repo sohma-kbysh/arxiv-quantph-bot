@@ -1,6 +1,76 @@
 {
- "generated_at": "2026-12-08T12:05:59Z",
+ "generated_at": "2026-12-08T15:19:41Z",
  "papers": [
+  {
+   "arxiv_id": "2612.11699",
+   "title": "Coherent covariance-scaled quantum random walks on an adaptive mesh",
+   "authors": [
+    "Amelia Fargason",
+    "Rasmit Devkota"
+   ],
+   "published_at": null,
+   "abstract": "A summary of the methods proposed in this work for generating covariance-scaled quantum random walks. (Left) For each step of the random walk, we pair sample parameter vectors $\\bm\\xi^{(a)}$ and $\\bm\\xi^{(b)}$ from the full history $X_N$, compute their differences, and multiply by a random sign. For our pair sum method, we sum over all pair differences; for our single random pair method, we only use a single random pair. After renormalization, this gives a single substep $\\bm\\Delta$, which may not necessarily have the desired distribution. Over many such steps $\\bm\\Delta$, however, the accumulated step distribution approaches the desired Gaussian with covariance proportional to that of the history plus a regularizer, $\\nu I_d + \\gamma^2 \\widehat\\Sigma_N$. On a quantum computer, this corresponds to modular addition of parameter values encoded in multi-qubit states. (Right) Before each step of the walk, we choose for each group of histories the finest mesh spacing on which every history and every point the next step can reach still fit. The mesh keeps the same number of points and stays centered on the initial parameter vector $\\bm\\xi^{(0)}$, so the resolution increases around it without adding qubits to label regions which are anyway not explored. This method comes with its own overhead: a small counter register and repeated additions controlled on it.",
+   "genre_ids": [
+    "algo"
+   ]
+  },
+  {
+   "arxiv_id": "2612.11332",
+   "title": "State preparation by Grover-type amplification in dimension-reducing Hilbert spaces",
+   "authors": [
+    "Fengyu Xu"
+   ],
+   "published_at": null,
+   "abstract": "We study a sequential method for preparing n-qubit states of the form \"a few prescribed amplitudes on |0>,...,|K-1> followed by a uniform tail\". Starting from the uniform superposition, the method amplifies the basis states |0>,|1>,... one after another with Grover-type iterations that live in the subspace of the states not yet processed, so the amplitudes already fixed are left untouched. The iterations require the reflection about the uniform superposition over the suffix {k,...,N-1}, N = 2^n, not a Hadamard sandwich. We give an explicit, ancilla-free circuit for this reflection with O(n^2) elementary gates per iteration, built from a uniform-range state preparation and a global bit flip, and we make each step land exactly on its target amplitude by replacing only the last Grover iteration with a phase-matched one. Each step amplifies its basis state only to the prescribed amplitude, not to unit amplitude, so it costs far fewer than sqrt(N) iterations when the target is comparable to the uniform amplitude. We prove that the total number of iterations is at most K + (pi/4) N sqrt(ln(1/w)), where w is the weight of the uniform tail, so the total gate count is O(n^2 (K + N sqrt(ln(1/w)))). This is tight up to constants (Theta(N^(3/2)) for exponentially decaying targets) and is O~(N) for polynomial dynamic range; for K amplitudes boosted by at most a factor r over the uniform background the iteration count is O(K(1+r)), independent of N. The circuit is deterministic, uses two parametrised modules (an oracle and a diffuser) in classically controlled loops, and every prefix of the chain is itself a valid state of the same family. Gate-level simulations up to n = 10 reproduce the prescribed states with errors below 3e-12. We do not claim an asymptotic advantage over optimal generic state-preparation circuits; we discuss where the construction is competitive and what remains open.",
+   "genre_ids": [
+    "algo"
+   ]
+  },
+  {
+   "arxiv_id": "2612.10206",
+   "title": "Dictionary-based block-encoding for block-sparse matrices",
+   "authors": [
+    "Yuhao Song",
+    "Chunlin Yang",
+    "Hongmei Yao",
+    "Zhaobing Fan"
+   ],
+   "published_at": null,
+   "abstract": "Most existing block-encoding protocols are element-wise and do not exploit the block structure of the matrix. Recently, a method has been proposed that can transform a classical differential equation into a Schr\\\"odinger-like equation whose Hamiltonian, under a suitable partition, has only diagonal non-zero blocks. Inspired by such Hamiltonians, we develop two dictionary-based block-encoding protocols that exploit this structure, classifying its non-zero blocks either by the encodings of the blocks or by their subnormalizations. For diagonal blocks both protocols reach a subnormalization given by the sum over keys, where each key contributes the common spectral norm of the blocks it collects. We prove this subnormalization bound and verify the encodings numerically for the wave equation for acoustic pressure and for Laplace's tidal equation, the first protocol giving the lower subnormalization and the second the lower complexity. Both block-encodings thus yield a compact input model for the Hamiltonians with diagonal non-zero blocks that arise from discretized PDEs.",
+   "genre_ids": [
+    "sim",
+    "algo"
+   ]
+  },
+  {
+   "arxiv_id": "2612.08813",
+   "title": "Instance hardness and hardware readiness for quantum optimization in breast-cancer screening: a pre-specified benchmark at operations and per-exam scale",
+   "authors": [
+    "Achraf Toufah",
+    "Rana Saad",
+    "Moulay Youssef El Hafidi"
+   ],
+   "published_at": null,
+   "abstract": "Quantum optimization is a promising direction for healthcare operations, and identifying the instances that are hard for state-of-the-art classical solvers is the first step towards targeting it. We present a pre-specified benchmark of quantum-optimization candidates at the two scales of a breast-cancer screening service: national screening operations and the per-exam imaging pipeline. Twelve operations candidates were enumerated; five were benchmarked on seeded synthetic instances calibrated to published Saudi screening statistics, and seven were assessed analytically. A pre-specified rule classified a candidate as classically certified when a classical solver proved an optimality gap of at most 1.0% within the operational time limit on every realistic instance. CP-SAT proved optimality at national scale for radiologist rostering (3,864 binary variables, 0.28-0.41 s), double-reading assignment and matched-cohort selection, and reached a worst proven gap of 0.16% for screening-site location, so four of five candidates were classically certified. Mobile-unit routing remains open: LKH-3 and OR-Tools routes agree to within about 2%, but the best valid lower bounds leave gaps of 72.7-96.8% at cluster and national scale. National instances exceed the larger current annealer clique-embedding ceiling by factors of 21.5 to 20,881. At the per-exam scale, cross-view lesion correspondence posed as a QUBO went beyond a linear assignment in 7 of 200 patient-sides (6 of 151 on a held-out cohort), three solvers returned identical matches, and the highest-confidence pairing had the highest dual-view ground-truth overlap in both analysis runs. We release the generators, formulations and embedding measurements as a readiness benchmark for future hardware and for tighter routing bounds.",
+   "genre_ids": [
+    "nisq",
+    "algo"
+   ]
+  },
+  {
+   "arxiv_id": "2612.10212",
+   "title": "Identifying Diagonal Clifford-Hierarchy Levels from Stabilizer R\\'{e}nyi Entropy",
+   "authors": [
+    "Hsueh-Hao Lu",
+    "En-Jui Kuo"
+   ],
+   "published_at": null,
+   "abstract": "Can stabilizer R\\'{e}nyi entropy reveal the Clifford-hierarchy level of an unknown diagonal gate? We study this question using known stabilizer probes, with one application of the gate per output state and exact access to the resulting entropy. For every fixed stabilizer probe on at least four qubits, we show that diagonal gates at different hierarchy levels can produce outputs with identical global Pauli moments of every integer order. Varying the probe changes the answer: the second stabilizer R\\'{e}nyi entropies of uniform superpositions over affine lines, planes, and cubes, recorded together with their supports, determine every non-Clifford hierarchy level exactly. Levels at most two remain indistinguishable. These probes also determine all stabilizer-input second-entropy responses for arbitrary diagonal unitaries, and support dimension three is necessary in general. We further give an adaptive randomized identification algorithm that requires no prior bound on the hierarchy level. Its query complexity is linear in the number of qubits at fixed level and error tolerance, with a doubly exponential dependence on the level. Finally, in a richer observation model that retains individual Pauli expectation values, we express higher Gowers norms through signed Pauli correlations and obtain two-sided hierarchy criteria for full-support stabilizer probes. The identification guarantees concern exact responses; efficient classical decoding and finite-shot guarantees without an additional precision bound remain open.",
+   "genre_ids": [
+    "algo",
+    "complexity"
+   ]
+  },
   {
    "arxiv_id": "2612.11694",
    "title": "Batched Grover Search for Problems in Computational Geometry",

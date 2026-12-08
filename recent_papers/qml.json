@@ -1,6 +1,54 @@
 {
- "generated_at": "2026-12-08T12:05:59Z",
+ "generated_at": "2026-12-08T15:19:41Z",
  "papers": [
+  {
+   "arxiv_id": "2612.10250",
+   "title": "Differentiable Quantum Architecture Search with Quantum Transfer Learning for Brain Foundation Model",
+   "authors": [
+    "Junghoon Justin Park",
+    "Taeyang Lee",
+    "Kyumin Lee",
+    "Anna Jung",
+    "Yeonghyeon Park",
+    "Jiook Cha"
+   ],
+   "published_at": null,
+   "abstract": "Brain foundation models are bottlenecked in clinical deployment by data scarcity and the parameter overhead of classical classification heads. Quantum transfer learning is a candidate solution, but the manual, heuristic design of task-specific Variational Quantum Circuits (VQCs) remains a barrier, associated with barren plateaus and unclear hardware compatibility. We address this by extending the Q-DIVER framework, combining quantum transfer learning with Differentiable Quantum Architecture Search (DiffQAS) to jointly search circuit topology and training hyperparameters during end-to-end fine-tuning of large-scale EEG foundation models in noiseless simulation. Across three EEG classification benchmarks, the resulting fixed-topology quantum classifiers reach test performance competitive with a classical multi-layer-perceptron head on the same DIVER-1 backbone---strongest on ADFTD, trailing on the other two---using roughly 50x fewer classification-head parameters (2.10M) and roughly 3x fewer total trainable parameters. The extended Q-DIVER approach is thus a parameter-efficient alternative to classical heads for EEG classification with large pretrained backbones, though validation under realistic hardware noise remains future work.",
+   "genre_ids": [
+    "qml"
+   ]
+  },
+  {
+   "arxiv_id": "2612.09431",
+   "title": "Physics-Guided Machine Learning of PPT/NPT Structure in Graph-Derived Two-Qutrit States",
+   "authors": [
+    "Aryan Garg",
+    "Rohit Kumar",
+    "Deshraj Meena",
+    "Anurag Chauhan"
+   ],
+   "published_at": null,
+   "abstract": "Quantum states constructed from graphs have recently emerged as a useful tool in quantum information theory. In this study, we explore the $A_{\\alpha}$-graph construction, which assigns a one-parameter family of states to every weighted/unweighted graph, and ask whether its structure allows us to classify PPT/NPT character from a reduced number of observables. Because the states in this family are real by construction, only 44 of the 80 Gell-Mann observables are nonzero, and because each graph has a single threshold in $\\alpha$ separating PPT from NPT states, exact labels are easy to generate. A neural network trained on $1.5 \\times 10^{6}$ states separates PPT from NPT with 95.7\\% accuracy on graphs it has not seen during training. We use mutual information (MI) and SHAP analysis to investigate the individual contribution of each observable and construct reduced feature sets of 36 and 32 observables, finding that they retain 94.9\\% and 93.4\\% accuracy, respectively. We then test the models on PPT-entangled states that were completely absent from the training along with a set of separable states constructed from two separability conditions we derive. Almost all of the PPT-entangled states are classified as NPT while most of the matched separable states are classified as PPT. We present this as an observation rather than as evidence that such classifiers learn entanglement in general.",
+   "genre_ids": [
+    "qml",
+    "qit"
+   ]
+  },
+  {
+   "arxiv_id": "2612.11662",
+   "title": "Absence and Presence of Noise-Robust Quantum Learning Advantage",
+   "authors": [
+    "Weikang Li",
+    "Qi Ye",
+    "Dong-Ling Deng"
+   ],
+   "published_at": null,
+   "abstract": "Quantum memory allows a learner to store copies of an unknown state and measure them jointly, offering exponential sample advantages over single-copy strategies, yet shallow depth and decoherence threaten this separation. Whether constant-depth local sources under fixed-rate independent depolarization sustain a superpolynomial sample advantage at polynomial quantum copy cost, and whether it admits polynomial-time postprocessing, have remained open. Here, we resolve both questions and rigorously prove a sharp dimensional dichotomy linked to site percolation. In one dimension at any fixed nonzero noise rate, every $n$-qubit output state is trace-norm learnable from polynomially many single-qubit Pauli measurements, ruling out superpolynomial advantages for polynomial-copy quantum learners. By contrast, in two and three dimensions below a constant noise threshold, we construct fully separable states hiding linear-code correlations in unknown local Pauli bases. Distinguishing them from a reference state takes $\\exp[\\Omega(\\sqrt{n}/\\log n)]$ and $\\exp[\\Omega(n^{2/3}/\\log^2 n)]$ adaptive single-copy measurements, respectively, whereas pairwise inter-sample Bell tests on $64$ copies succeed by reading all three Pauli parities at once. An explicit two-dimensional code-based construction achieves this separation with constant-copy Bell tests and deterministic polynomial-time postprocessing.",
+   "genre_ids": [
+    "qec",
+    "qml"
+   ]
+  },
   {
    "arxiv_id": "2612.10917",
    "title": "Quantum Spectral Adapter: Parameter-Efficient Fine-Tuning of Large Language Models via Spectral-Block Parameterized Quantum Circuits",

@@ -1,0 +1,62 @@
+{
+ "generated_at": "2026-12-08T01:16:52Z",
+ "papers": [
+  {
+   "arxiv_id": "2612.07095",
+   "title": "Exact non-Clifford gates from non-Abelian topological order",
+   "authors": [
+    "Jakub Mare\\v{c}ek",
+    "Rufus Lawrence"
+   ],
+   "published_at": null,
+   "abstract": "Non-Abelian topological phases give non-Clifford logical gates between stabiliser codes. We study which of them are exact. For the $D(S_3)$ gate set, a Galois symmetry forbids an exact $T$ gate, even with postselection, and a congruence modulo 3 forbids an exact CCZ from uncoupled qutrits with clean ancillas. The same congruence singles out the strange state $|S\\rangle$. With two coupled qutrits, nine gates give an exact CCZ and return $|S\\rangle$. For RSA-2048, at suppression factors 20-30, the related $D_4$ and CCZ gates save up to 11% of qubits against Cain et al.'s factory.",
+   "genre_ids": [
+    "ft",
+    "algo"
+   ]
+  },
+  {
+   "arxiv_id": "2612.06657",
+   "title": "SNAP: a global synthesis protocol for quantum circuits",
+   "authors": [
+    "Sohan Ghosh",
+    "David Raveh",
+    "Lukasz Cincio",
+    "Isaac Kim"
+   ],
+   "published_at": null,
+   "abstract": "In fault-tolerant quantum computation, one often needs to synthesize arbitrary single-qubit rotations into a discrete gate set such as Clifford+T. It is commonly stated in the literature that these rotations are costly, especially when they need to be approximated to high precision. We introduce a synthesis method that can substantially reduce the cost of rotations for many applications of interest, such as state preparation and Trotterized time evolution. Instead of using the common approach where each rotation in the circuit is independently synthesized with a local error objective, we instead consider a global error objective. We build a library of \"cheap\" rotation angles which decompose into few T gates, and consider \"snapping\" a rotation angle to one of these cheap angles. The key idea is that with a global objective, we can efficiently estimate if the increased error from a SNAP can be recovered by modifying other angles in the quantum circuit. We find that the SNAP synthesis protocol gives substantial improvements for both state preparation and time evolution. Finally, we illustrate these improvements with an end-to-end resource analysis for a dynamic structure factor (DSF) calculation for a 1D XXZ chain on 80 qubits. For the largest circuit in the DSF calculations, we show that while local synthesis approaches would require 458k or 118k T gates (depending on the synthesis method), the SNAP protocol achieves the same error with 54k T gates.",
+   "genre_ids": [
+    "ft"
+   ]
+  },
+  {
+   "arxiv_id": "2612.07454",
+   "title": "Hardware-Aware Scheduling and Resource Estimates with qLDPC Codes on Neutral-Atom Arrays",
+   "authors": [
+    "Diane Zink",
+    "Louis Vignoli"
+   ],
+   "published_at": null,
+   "abstract": "Resource estimation provides key guidance for the design of efficient fault-tolerant quantum computers. In particular, quantum attack on ECC-256 is a cryptographically-relevant widespread benchmark. Quantum low-density parity-check (qLDPC) codes allow for spatially efficient computing architectures capable of such an application. We investigate how to implement a qLDPC-based architecture through physical operations on a reconfigurable neutral-atom array. To this end, we build a pipeline that compiles logical circuits into Pauli-product measurements and derives the atom configurations needed for syndrome extraction. For a low-qubit ECC-256 algorithm ($1200$ logical qubits, $9\\times10^7$ Toffoli gates) in a $[[510,16,24]]$ GB code architecture, after some space-time tradeoffs made possible by an explicit breakdown, we report an implementation cost of $180$ days and $101{,}900$ physical qubits that we compare against existing literature. Atom movement dominates the runtime, with a syndrome-extraction round of $11.7$~ms. Promising perspectives of neutral atom technology combined with recent progress in quantum error correction and quantum algorithms make these figures conservative estimates of future fault-tolerant quantum processors capabilities.",
+   "genre_ids": [
+    "ft",
+    "qec",
+    "hardware"
+   ]
+  },
+  {
+   "arxiv_id": "2612.06602",
+   "title": "Exploiting Pauli Commutation Don't-Cares for Global Clifford+T Optimization",
+   "authors": [
+    "Hanyu Wang",
+    "Jason Cong"
+   ],
+   "published_at": null,
+   "abstract": "T-count optimization is a central problem in quantum compilation, both for reducing fault-tolerant execution costs and for understanding non-Clifford resource requirements of quantum computing. Many existing methods exploit phase-polynomial identities but restrict optimization to commuting blocks. Recent work on multiproduct commutation relations (MCR) exposes optimization opportunities across Clifford frames by allowing certain blocks to be reordered. To quantitatively study the optimality gap of existing tools for global T optimization (GTO), we construct TEKO, a set of T-optimization examples with known optima. To our surprise, all examined methods leave significant optimality gaps when optimization requires seeing opportunities across multiple blocks. Indeed, even MCR does not characterize general block commutation. To resolve this, we derive an exact criterion by identifying Pauli commutation don't-cares (PCDCs). With PCDCs, our GTO flow not only completely closes the optimality gap on the evaluated TEKO instances but also reduces T-count, rotation count, and space-time volume in practical applications like arithmetic and Hamiltonian simulation.",
+   "genre_ids": [
+    "ft"
+   ]
+  }
+ ]
+}

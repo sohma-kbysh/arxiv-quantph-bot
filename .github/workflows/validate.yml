@@ -2,6 +2,14 @@ name: Validate bot changes
 
 on:
   pull_request:
+  push:
+    branches: [main]
+    paths:
+      - 'arxiv_bot.py'
+      - 'config.json'
+      - 'scripts/export_recent_papers.py'
+      - 'tests/**'
+      - '.github/workflows/**'
 
 permissions:
   contents: read
@@ -21,3 +29,6 @@ jobs:
           python-version: "3.12"
       - name: Run offline regression tests
         run: python -m unittest discover -s tests -v
+
+      - name: Generate recent papers from repository history
+        run: python scripts/export_recent_papers.py --output-dir "$RUNNER_TEMP/arxiv-recent"

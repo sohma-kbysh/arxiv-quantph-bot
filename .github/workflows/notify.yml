@@ -160,6 +160,15 @@ jobs:
           git pull --rebase origin main
           git push
 
+      - name: Publish recent papers
+        if: ${{ inputs.test_emergency_alert != true }}
+        run: |
+          python scripts/export_recent_papers.py
+          git add recent_papers.json recent_papers/
+          git diff --cached --quiet || git commit -m "update recent papers [skip ci]"
+          git pull --rebase origin main
+          git push
+
       - name: Surface acquisition or delivery failure
         if: ${{ inputs.test_emergency_alert != true && (steps.discover.outcome == 'failure' || steps.translate.outcome == 'failure' || steps.deliver.outcome == 'failure') }}
         run: |

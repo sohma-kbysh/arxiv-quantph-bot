@@ -269,6 +269,16 @@ Delivery is verified per channel:
 
 `title_translated`, `abstract_translated`, and `translation_language` are the language-neutral fields. `title_ja` and `abstract_ja` are still written for backward compatibility with older logs and the existing Japanese workflow.
 
+For recent posted papers, fetch `recent_papers.json` or a genre file such as
+`recent_papers/crypto.json`. Each file contains `generated_at` and a `papers`
+array with `arxiv_id`, `title`, `authors`, `published_at`, `abstract`, and
+`genre_ids`. The 72-hour window is measured from `generated_at` using the
+first Discord post time. `published_at` is the original arXiv submission
+time when available and `null` otherwise. Each paper is listed once per file.
+Genre files are present even when their paper lists are empty. Actions refresh
+the files after saving delivery receipts. To generate a local copy, run
+`python3 scripts/export_recent_papers.py --output-dir /tmp/arxiv-recent`.
+
 ### 7. Run report to the bot-emergency channel
 
 After posting, the bot sends one summary embed (in Japanese) to `DISCORD_WEBHOOK_BOT_EMERGENCY` **on every run, including fully successful ones**, so the channel doubles as an execution log. The report contains:
@@ -1252,6 +1262,17 @@ Google・Geminiの翻訳は、bot stateから予算を読み込んだプロセ�
 `classifier` は分類したモデル（`gemini-3.5-flash-lite`、`gemini-3.6-flash`）または `tfidf` を記録する。新規のキュー・投稿ログには `classification` も保存し、方針のfingerprint、補正前後のジャンル、発火ルール・一致語・追加/削除ジャンルを区別する。古い履歴は書き換えない。
 
 `title_translated`, `abstract_translated`, `translation_language` は多言語対応用の汎用フィールド。`title_ja` と `abstract_ja` は、既存の日本語ログや従来運用との互換性のために引き続き保存される。
+
+最近の投稿を取得するには `recent_papers.json`、ジャンルを絞るには
+`recent_papers/crypto.json` などを使う。各ファイルは `generated_at` と
+`papers` を持ち、各論文には `arxiv_id`、`title`、`authors`、`published_at`、
+`abstract`、`genre_ids` が入る。対象は `generated_at` の時点で Discord
+への初回投稿が72時間以内の論文。`published_at` は arXiv の初回投稿日で、
+取得できなかった場合は `null`。各ファイル内では論文IDで重複を除き、
+対象が0件のジャンルには空配列を出力する。Actions が配信の記録を保存した
+後に更新する。ローカルでは
+`python3 scripts/export_recent_papers.py --output-dir /tmp/arxiv-recent`
+で生成できる。
 
 ### 7. bot-emergency チャンネルへの実行レポート
 

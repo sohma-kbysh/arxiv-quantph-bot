@@ -61,3 +61,12 @@ jobs:
           git diff --cached --quiet || git commit -m "repost missing channels [skip ci]"
           git pull --rebase origin main
           git push
+
+      - name: Publish recent papers
+        if: ${{ inputs.dry_run != true }}
+        run: |
+          python scripts/export_recent_papers.py
+          git add recent_papers.json recent_papers/
+          git diff --cached --quiet || git commit -m "update recent papers [skip ci]"
+          git pull --rebase origin main
+          git push

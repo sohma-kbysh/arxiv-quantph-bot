@@ -3261,6 +3261,8 @@ def record_delivery_success(
     row["genre_names"] = [
         genre_map[gid]["name"] for gid in delivered if gid in genre_map
     ]
+    if paper.get("published") and not row.get("published_at"):
+        row["published_at"] = paper["published"]
     row["last_delivered_at"] = now
 
 

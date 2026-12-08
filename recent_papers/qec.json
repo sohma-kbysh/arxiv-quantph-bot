@@ -1,6 +1,125 @@
 {
- "generated_at": "2026-12-08T01:16:52Z",
+ "generated_at": "2026-12-08T12:05:59Z",
  "papers": [
+  {
+   "arxiv_id": "2612.11514",
+   "title": "Ultra-high-rate qLDPC codes with static qubits",
+   "authors": [
+    "Laura Pecorari",
+    "Guido Pupillo"
+   ],
+   "published_at": null,
+   "abstract": "Quantum error correction can enable reliable quantum computation, but its physical-qubit overhead remains a major obstacle. High-rate codes, which encode many logical qubits within one block, reduce this overhead, but at the highest rates their connectivity requirements have mostly tied them to reconfigurable qubit platforms. Here we show that compact ultra-high-rate quantum low-density parity-check codes can instead run on static processors. Removing selected checks from bivariate bicycle codes with heavier checks caps the distance at the check weight. We develop a family of codes that saturate this cap at rates up to $3/7$ with exactly certified distances up to $18$ with just a few hundred data qubits, while higher rates are reached below the cap. Their checks are either confined to a bounded disk, as required for neutral atoms coupled through atomic buses, or combine a compact core with a few long-range links, as suited to multilayer superconducting circuits. Under circuit-level noise at a physical error rate of $10^{-3}$, a distance-$16$ code reaches a logical error rate of $\\sim2\\times10^{-11}$ per logical qubit and round with fewer than four physical qubits per logical qubit, and an extrapolated $\\sim10^{-17}$ under erasure-dominated gate noise, as relevant for erasure conversion and detected atom loss. In static atom arrays, the estimated gate and readout times per logical qubit are two to three orders of magnitude shorter than in shuttling-based experiments. These results open a route to compact, fast quantum memories without qubit transport.",
+   "genre_ids": [
+    "qec"
+   ]
+  },
+  {
+   "arxiv_id": "2612.10265",
+   "title": "Unraveling the structure of topological entanglement entropy through irreducible correlations",
+   "authors": [
+    "Le-Yi Lu",
+    "D. L. Zhou"
+   ],
+   "published_at": null,
+   "abstract": "Topological entanglement entropy is an important tool for probing topological order and its long-range correlations. However, the occurrence of spurious topological entanglement entropy calls for a closer examination of the correlations underlying this quantity. Here, we investigate topological entanglement entropy in stabilizer codes using irreducible correlations and decompose it according to the nonlocality of the underlying correlations. This decomposition reveals how long-range correlations contribute to topological entanglement entropy and how localized long-range correlations give rise to spurious contributions. We further analyze the correlation structure of topological entanglement entropy numerically in selected stabilizer codes.",
+   "genre_ids": [
+    "qec"
+   ]
+  },
+  {
+   "arxiv_id": "2612.11713",
+   "title": "Online Neural Postselection of Fault-Tolerant Quantum Resources",
+   "authors": [
+    "Hongkun Chen",
+    "Grace M. Sommers",
+    "J. Wilson Staples",
+    "Yifan F. Zhang"
+   ],
+   "published_at": null,
+   "abstract": "Postselection can suppress logical errors in quantum error-correcting codes. Applying it to resource states before use allows rejected resources to be prepared again without restarting the entire computation. However, selection must then rely on incomplete detector records, making it challenging to assess the quality of resource states. We develop a general framework for scalable online postselection in fault-tolerant quantum computation, in which a neural network is trained to assess resource-state quality using only the partial detector record available at the time of selection. When applied to surface codes, our postselector substantially suppresses logical error rates. At moderate physical error rates and modest postselection rates, postselected resource states achieve performance comparable to perfect resource states, with the residual logical error dominated by noisy teleportation. We further show that postselection gains depend crucially on the spatiotemporal range of the available detector record, and offer a physical interpretation through statistical mechanics.",
+   "genre_ids": [
+    "ft",
+    "qec"
+   ]
+  },
+  {
+   "arxiv_id": "2612.11582",
+   "title": "Fault-Tolerant Compilation of Guppy Programs",
+   "authors": [
+    "Pablo Andres-Martinez",
+    "Henry Semenenko",
+    "Maximilian R\\\"usch",
+    "Callum Macpherson",
+    "Alec Edgington",
+    "Douglas Wilson",
+    "Seyon Sivarajah"
+   ],
+   "published_at": null,
+   "abstract": "We present Guppy FT, an open-source framework for fault-tolerant compilation of quantum programs written in Guppy. With Guppy FT, users with no QEC background can automatically encode their programs using quantum error correction (QEC) architectures that are independently developed by experts. QEC architecture developers enjoy all the expressivity Guppy provides to implement their gadgets, being able to create their own data structures and program arbitrary classical logic alongside their quantum gates. Guppy FT leverages the real-time capabilities of the Quantinuum software stack, enabling developers to program real-time criteria for the management of the QEC architecture's resources. We demonstrate the use of Guppy FT to automatically encode an application-inspired benchmark, and report results from running it on the Quantinuum Helios-1 quantum computer. The experiment uses a Steane code architecture that supports automated QEC cycle insertion and parallel preparation of resource states; both features are shown to contribute to error suppression.",
+   "genre_ids": [
+    "ft",
+    "qec"
+   ]
+  },
+  {
+   "arxiv_id": "2612.10436",
+   "title": "Wider, not deeper: Low-latency decoding of quantum LDPC codes by pruning degenerate faults",
+   "authors": [
+    "Hee-Youl Kwak",
+    "Sangbu Yun",
+    "Jaehee Kim",
+    "Youngjoo Lee",
+    "Young-Ik Sohn",
+    "Jong Yeon Lee",
+    "Dae-Young Yun"
+   ],
+   "published_at": null,
+   "abstract": "Accurate, low-latency decoding is essential for fault-tolerant computing with quantum low-density parity-check codes. Parallel ensembles of belief propagation (BP) decoders can avoid the accumulated latency of sequential decoders, but require diverse branches. We introduce WideBP, an ensemble in which each branch prunes a different set of degenerate faults without losing any logical class. The pruning changes which degenerate errors a branch keeps, turning degeneracy from an obstacle to BP into the source of this diversity. As the ensemble widens with more branches, WideBP becomes both more accurate and faster. On the $[[144,12,12]]$ bivariate-bicycle code at $p=0.1\\%$, it is more accurate than Relay-BP and decodes $29\\times$ faster on average and $464\\times$ faster in the worst case. Designed as a 28-nm ASIC decoder, WideBP reaches a logical error rate per round of $2.5\\times10^{-8}$ at a mean latency of $0.24\\,\\mu$s per round, below the $1\\,\\mu$s error-correction cycle of superconducting processors. On an ultra-high-rate $[[472,122,16]]$ code, WideBP also outperforms Relay-BP in both latency and logical error rate. These results establish ensemble width as a route to more accurate, lower-latency quantum decoding.",
+   "genre_ids": [
+    "qec",
+    "ft"
+   ]
+  },
+  {
+   "arxiv_id": "2612.09580",
+   "title": "Logical Bell-State Verification with Limited Syndrome Information",
+   "authors": [
+    "Yunguang Han",
+    "Zihan Yu",
+    "Xingyuan Bu",
+    "Mohamed Nawareg",
+    "Jiabin Yuan"
+   ],
+   "published_at": null,
+   "abstract": "We study the verification of logical Bell states specified by a Pauli recovery when destructive measurements reveal only basis-compatible syndrome information. If indistinguishable syndromes require opposite Pauli corrections, perfect completeness forces a parity test to accept both outcomes. For two identical blocks using the same decoder and local syndrome-record rules, with separate records and all syndrome pairs included, a positive verification gap requires a common pair of inferable corrected parities. Within the three destructive Pauli settings, the optimal gap is $1/2$, or $2/3$ when all three parities are inferable. In the latter case, equal sampling gives a homogeneous verifier that determines the recovered Bell fidelity and is optimal among single-copy measurements separable across the two blocks. For the Steane code, two maximum-likelihood decoders attain the same single-block success but yield gaps $0$ and $1/2$. A decoder with two inferable parities can correct every single-qubit error, whereas requiring all three under the same readout restrictions forces the optimal logical failure probability to be linear in the physical error probability. Thus a larger verification gap can come at the expense of the code's error suppression.",
+   "genre_ids": [
+    "ft",
+    "qec"
+   ]
+  },
+  {
+   "arxiv_id": "2612.08202",
+   "title": "Towards utility-scale quantum computing using 'LoPi' spin shuttling latticeworks",
+   "authors": [
+    "Zhenyu Cai",
+    "Tim Chan",
+    "Hamza Jnane",
+    "Richard Meister",
+    "Shaun Pexton",
+    "Adam Siegel",
+    "Armands Strikis",
+    "Zhu Sun",
+    "Thomas R. Bromley",
+    "Simon C. Benjamin"
+   ],
+   "published_at": null,
+   "abstract": "High-speed, high-fidelity spin qubit shuttling has been demonstrated in silicon devices. We explore the implications for full-scale QEC in a Looped Pipeline (LoPi) architecture. Using silicon-specific noise models we confirm that surface codes with strong logical error suppression ($\\Lambda\\sim 10$) are supported by current or near-current component fidelities. We model several scenarios; notably when shuttling and gate noise are biased towards phase, permissible two-qubit gate error rates can reach $0.3\\%$. Moreover, LoPi enables transversal operations between logical patches and we find that this benefits logical connectivity in memory, compute, and magic state generation. As an example we show that the common quantum addition subroutine becomes significantly more efficient, matching or exceeding the wall-clock speeds for superconducting systems. Allowing for practical issues such as coherent noise and $1\\%$ component dropout, we estimate that full utility-scale applications (e.g. FeMoco, RSA) are supported by a QPU occupying only a few square millimetres of chip surface.",
+   "genre_ids": [
+    "qec",
+    "ft"
+   ]
+  },
   {
    "arxiv_id": "2612.07655",
    "title": "Algebraic Methods for Constructing Sparse Quantum CSS Codes: Polynomial Supports, Prescribed Roots, and Covers",

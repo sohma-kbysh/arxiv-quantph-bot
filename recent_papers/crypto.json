@@ -1,6 +1,63 @@
 {
- "generated_at": "2026-12-08T01:16:52Z",
+ "generated_at": "2026-12-08T12:05:59Z",
  "papers": [
+  {
+   "arxiv_id": "2612.09036",
+   "title": "Quantum Pseudorandomness of Concatenation-Keyed Permutation-based Functions",
+   "authors": [
+    "Min Liang",
+    "Fengmei Liu"
+   ],
+   "published_at": "2026-12-05T17:00:42Z",
+   "abstract": "Permutation-based design has become the dominant paradigm for modern symmetric primitives, including the NIST standard SHA-3, Ascon, and ChaCha20. We study the quantum pseudorandomness of permutation-based functions in the quantum ideal permutation model with fully quantum access to all oracles. In quantum ideal permutation model, we prove the quantum pseudorandomness of three permutation-based functions---namely $E^{I}_k(x)=P(k\\parallel x)\\oplus(k\\parallel 0^m)$, $E^{II}_k(x)=P(k\\parallel x)\\oplus(k\\parallel x)$, and $E^{III}_k(x)=\\mathrm{trunc}_r(P(k\\parallel x))$. These three constructions are, in order, a variant of Even-Mansour cipher, the underlying structure of Salsa/ChaCha20, and the single-round keyed sponge. All these constructions use \\emph{concatenation} rather than \\emph{XOR} while absorbing the key. In order to achieve the quantum security proof, we propose a decoupling lemma which is useful for proving quantum security of concatenation-keyed constructions. Finally, we settle two minimality questions: $E^{I}_k$ is a minimal QPRP with only one permutation call, and the truncated construction $E^{III}_k(x)$ is the minimal QPRF obtainable from a single permutation call.",
+   "genre_ids": [
+    "pqc",
+    "crypto"
+   ]
+  },
+  {
+   "arxiv_id": "2612.10926",
+   "title": "Noise-Aware Simulation and Finite-Check Analysis of Local-Operations Quantum Secret Sharing",
+   "authors": [
+    "Kartick Sutradhar"
+   ],
+   "published_at": null,
+   "abstract": "Quantum secret sharing (QSS) distributes a secret among spatially separated participants so that only an authorized coalition can reconstruct it. Local operations and classical communication (LOCC) provide an attractive recovery model because participants need not perform a joint quantum operation. This paper presents a reproducible simulation-based performance study of the standard $(2,n)$ LOCC-QSS construction based on orthogonal multipartite $d$-qudit states. The study is motivated by the local distinguishability and security framework of Yang \\emph{et al.} and does not claim a new quantum sharing primitive. We formulate a transparent stochastic channel model in which each transmitted qudit is independently replaced by a maximally mixed state with probability $p$. This yields a closed-form check-error probability and a finite-sample probability of falsely aborting an honest session. We compare these quantities with a deliberately simplified intercept-measure- resend benchmark in which a disturbed check outcome is uniformly randomized. Monte Carlo experiments use $200\\,000$ trials per parameter point, prime dimensions $d\\in\\{3,5,7,11\\}$, $n=d$ participants/qudits, and four channel noise levels. The results show the expected trade-off: increasing the number of check rounds improves detection of the benchmark attack but also increases the probability of an honest abort under channel noise. We report analytic values alongside simulation estimates, standard errors, assumptions, and limitations so that the numerical results are auditable. The paper provides a baseline for subsequent density-matrix and device-level studies of LOCC-QSS.",
+   "genre_ids": [
+    "crypto"
+   ]
+  },
+  {
+   "arxiv_id": "2612.09687",
+   "title": "Modeling continuous variable quantum key distribution over space-division multiplexed multicore fibers",
+   "authors": [
+    "Ivana Gasulla",
+    "Francisco Javier Fraile-Pelaez",
+    "Jos\\'e Capmany"
+   ],
+   "published_at": null,
+   "abstract": "We extend a crosstalk aware model of space division multiplexed quantum key distribution in multicore fibers, previously developed for decoy state BB84 [Opt. Express 27(5), 7047 (2019)], to Gaussian modulated coherent state continuous variable QKD with homodyne or heterodyne detection. Intercore crosstalk from quantum and classical cores is mapped onto untrusted excess noise, and the per core modulation variances become coupled optimization variables. For 7 core fibers, continuous variable QKD is more sensitive than discrete variable QKD to crosstalk among quantum cores, because leaked power scales with the modulation variance, but tolerates copropagating classical channels better.",
+   "genre_ids": [
+    "crypto",
+    "network"
+   ]
+  },
+  {
+   "arxiv_id": "2612.11168",
+   "title": "The complexity of classical shadows and minimal quantum cryptography",
+   "authors": [
+    "Bruno Cavalar",
+    "Boyang Chen",
+    "Matthew Gray",
+    "Zhengfeng Ji"
+   ],
+   "published_at": null,
+   "abstract": "We characterize the existence of i.o.-EFI pairs by the infinitely-often weak hardness of a meta-complexity problem over uniformly samplable distributions. This partially solves an open question of [Cavalar, Chen, Coladangelo, Gray, Hu, Ji, and Li, ECCC TR25-221], who obtained a characterization with strong hardness holding only over non-uniformly samplable distributions. Along the way, we also introduce a new state complexity measure (shadow complexity) that measures the typical mutual algorithmic information between a quantum state and its classical shadows. This may be of independent interest.",
+   "genre_ids": [
+    "complexity",
+    "crypto"
+   ]
+  },
   {
    "arxiv_id": "2612.07326",
    "title": "Device-Independent Conference Key Agreement via Tripartite Routed Bell Tests",

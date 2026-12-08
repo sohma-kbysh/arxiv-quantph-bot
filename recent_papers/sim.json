@@ -1,6 +1,96 @@
 {
- "generated_at": "2026-12-08T01:16:52Z",
+ "generated_at": "2026-12-08T12:05:59Z",
  "papers": [
+  {
+   "arxiv_id": "2612.10993",
+   "title": "Phase-Stable OAM-Spectrum Detector",
+   "authors": [
+    "Nilakshi Senapati",
+    "Radhika Prasad",
+    "Anand K Jha"
+   ],
+   "published_at": null,
+   "abstract": "The existing methods for measuring the orbital angular momentum(OAM) spectrum require strict interferometric stability, which makes them unsuitable for field deployment. In this work, we present a Sagnac-interferometer-based OAM Schmidt-mode detector that enables accurate and intrinsically stable measurement of the OAM Schmidt spectrum of entangled photons. In contrast to existing interferometric implementations, the common-path architecture provides exceptional phase stability, making the technique robust and long-term stable without realignment, which is suitable for the practical quantum photonic applications.",
+   "genre_ids": [
+    "sensing",
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.10116",
+   "title": "Infrared-visible quantum control scheme for identifying multimode vibronic effects",
+   "authors": [
+    "James Lim",
+    "Seung Hun Choi",
+    "Nicola Lorenzoni",
+    "Namgee Cho",
+    "Dario Tamascelli",
+    "Young Min Rhee",
+    "Susana F. Huelga",
+    "Martin B. Plenio"
+   ],
+   "published_at": null,
+   "abstract": "Excitonic states in molecular systems couple to highly structured vibrational environments beyond the weak-coupling regime. Nonperturbative simulations of electronic-vibrational (vibronic) dynamics have revealed that excitonic transitions are influenced not only by resonant vibrational modes but also by the full vibrational environment including off-resonant modes. These multimode vibronic effects influence the interpretation of spectroscopic data and give rise to long-lived excitonic coherences at ambient conditions, not captured by conventional perturbative theories. However, methods for direct experimental verification of such effects are currently lacking. Here we propose a quantum control scheme using a sequence of infrared (IR) and visible pulses to unambiguously demonstrate the existence of multimode vibronic effects.",
+   "genre_ids": [
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.09592",
+   "title": "Polynomial and almost-linear light cones in lattice $\\phi^4$ systems",
+   "authors": [
+    "Cheng Shang",
+    "Donghoon Kim",
+    "Tomotaka Kuwahara"
+   ],
+   "published_at": null,
+   "abstract": "In this work, we investigate how fast local perturbations propagate in lattice $\\phi^4$ systems. Both the onsite energy and the intersite coupling $\\phi_i\\phi_j$ are unbounded, so the standard Lieb-Robinson argument does not apply. Unlike in Bose-Hubbard-type models, the boson number cannot be used instead, because the quartic onsite term changes the harmonic occupation even of an isolated oscillator. We focus on initial states in which a large onsite energy is unlikely: the $s$th moment of every onsite energy is at most $(Bs^\\kappa)^s$ for all integers $s\\ge1$, with fixed $B$ and $\\kappa$. Under this condition, we prove that a time-evolved local displacement operator is approximated by its evolution under the Hamiltonian restricted to a region of radius $O(t^3)$ at a fixed error. For stationary states with $\\kappa=4$, including ground states without any assumption of a uniform spectral gap, the radius improves to the almost-linear form $O(t\\log^2(t/\\epsilon))$ at an error $\\epsilon$. To prove these results, we track the onsite energy instead of the boson number. The energy current through a bond contains one momentum and one neighboring field, which scale as the $1/2$ and $1/4$ powers of the onsite energy, and these exponents add up to less than one. We keep this counting at every moment order by commuting the field and the momentum through powers of the onsite energy one at a time. As an application, we give a digital quantum simulation algorithm whose gate count is quasilinear in the system size and polylogarithmic in the inverse precision, for a supplied encoded initial state. The results extend to real onsite polynomials of arbitrary fixed even degree $2M\\ge4$ with a uniformly positive leading coefficient.",
+   "genre_ids": [
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.08627",
+   "title": "TensorMC: a Python library for tensor network calculations with Monte Carlo methods",
+   "authors": [
+    "Yantao Wu"
+   ],
+   "published_at": null,
+   "abstract": "TensorMC is a JAX-based Python library for the numerical simulation of ground states and time evolution of strongly correlated lattice models. It uses tensor network states, particularly projected entangled-pair states, as the wavefunction ansatz to perform variational Monte Carlo (VMC) calculations. The sampling is done using multiple Markov chains in parallel with batched tensors, designed to be run on GPUs. Bosonic, fermionic, and gauge-invariant ans\\\"atze share a common VMC driver. The library ships with a suite of paper-reproduction projects, each cross-checked against an independent exact benchmark, which provide the learning material and context for AI agents.",
+   "genre_ids": [
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.08449",
+   "title": "Large scale spectroscopy of quantum matter with quasiparticle neural quantum states",
+   "authors": [
+    "Niccol\\`o Baldelli",
+    "Filippo Vicentini"
+   ],
+   "published_at": null,
+   "abstract": "We introduce a quasiparticle ansatz for Neural Quantum States that gives access to spectral functions of large two dimensional systems, constructed from a ground state expressed as a Vision Transformer with a String Bond State head. We show that by projecting the Hamiltonian onto the tangent space of a single tensor of the head of the ground state, we can compute energies and spectral weights for localized excitations from a linear eigenvalue problem. We validate the method by computing the Dynamical Structure Factor of the square lattice Heisenberg model up to $48\\times48$ sites. We perform the same calculation for the triangular lattice on systems of up to $N=1728$ spins, and argue that the magnon at the $Y_1$ point lies above the continuum edge, suggesting its decay.",
+   "genre_ids": [
+    "sim",
+    "qml"
+   ]
+  },
+  {
+   "arxiv_id": "2612.09114",
+   "title": "Concolic End-to-end Error Budgeting for Fault-Tolerant Quantum Hamiltonian Simulation",
+   "authors": [
+    "Zirui Li",
+    "Chenxuan Li",
+    "Eddy Z. Zhang",
+    "Costin Iancu"
+   ],
+   "published_at": null,
+   "abstract": "Hamiltonian time evolution simulation is a leading application of fault-tolerant quantum computers, but the executed program is several approximations away from the domain physics. Existing compiler workflows typically assign a static unitary approximation error budget per compilation layer. This paper proposes a novel, dynamic end-to-end error budgeting approach spanning sampling, Trotterization, Clifford+$T$ synthesis and the fault-tolerant configuration (code distance and magic-state factories). We introduce three techniques: 1) bounding unitary together with observable error; 2) concolic error budgeting; 3) compiler techniques to satisfy concolic budgets. Domain science is concerned with the precision of the program observable rather than the unitary approximation error: tracking them together, with the Trotter error budgeted directly at the observable for the task's own initial state, allows for coarser approximation budgets. {\\it Concolic} budgeting introduces a mix of {\\it conc}rete and symb{\\it olic} error tracking: adding a step of concrete process error evaluation can tighten overall compiler error estimation, so that the same accuracy target is met by a cheaper program. Compared with the existing per-stage static error allocation, we observe more than $70\\times$ lower total execution cost (space-time volume times number of shots) on each of nine types of Hamiltonians.",
+   "genre_ids": [
+    "sim",
+    "ft"
+   ]
+  },
   {
    "arxiv_id": "2612.07481",
    "title": "Gate-based Majorana braiding: Quantum simulation and top-transmon proposal",

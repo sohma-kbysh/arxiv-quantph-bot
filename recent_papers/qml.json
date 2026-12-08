@@ -1,6 +1,55 @@
 {
- "generated_at": "2026-12-08T01:16:52Z",
+ "generated_at": "2026-12-08T12:05:59Z",
  "papers": [
+  {
+   "arxiv_id": "2612.10917",
+   "title": "Quantum Spectral Adapter: Parameter-Efficient Fine-Tuning of Large Language Models via Spectral-Block Parameterized Quantum Circuits",
+   "authors": [
+    "Zhaoqun Sun",
+    "Ningyi Xie",
+    "Jinshan Zhang",
+    "Jiaqi Liu",
+    "Wending Zhao"
+   ],
+   "published_at": null,
+   "abstract": "Spectral parameter-efficient fine-tuning exploits the spectral structure of pretrained weights to guide task-specific updates, enabling more effective use of a limited trainable parameter budget. However, broader spectral coverage increases the parameter cost of joint dense transformations. We introduce a multi-block spectral adaptation framework that partitions the leading singular directions into contiguous blocks. Its classical implementation, the Multi-Block Spectral Adapter (MBSA), employs Cayley-parameterized orthogonal transformations to adapt these blocks independently. Building on MBSA, we propose the Quantum Spectral Adapter (QSA), which uses paired parameterized quantum circuits to construct compact real-valued spectral blocks through two-sided transformations of frozen singular-value matrices. A shared initialization-compensation mechanism preserves the pretrained mapping at initialization. Experiments using classical simulation show that both methods outperform three classical and four quantum-assisted PEFT baselines on CPsyCoun dialogue-generation text-overlap metrics and on CH-R1-Math strict answer matching. MBSA achieves the lowest perplexity on all three datasets. QSA uses the fewest trainable parameters among all evaluated methods, with a 92.19\\% reduction relative to MBSA at matched spectral coverage, while maintaining perplexity close to the second-best method.",
+   "genre_ids": [
+    "qml"
+   ]
+  },
+  {
+   "arxiv_id": "2612.09815",
+   "title": "Algorithmic error mitigation for Quantum Vector Symbolic Architectures through iterative retraining",
+   "authors": [
+    "Fabio Cumbo",
+    "Varun Puram",
+    "Bryan Raubenolt",
+    "Jayadev Joshi",
+    "Abu Kaisar Mohammad Masum",
+    "Sercan Aygun",
+    "Daniel Blankenberg"
+   ],
+   "published_at": null,
+   "abstract": "Quantum Vector Symbolic Architectures (QHDC) enable exponential state-space compression for neuromorphic computing, but executing Multiply-Add-Permute operations on Noisy Intermediate-Scale Quantum (NISQ) hardware remains challenging. Conventional designs rely on Linear Combination of Unitaries (LCU) for bundling, Quantum Fourier Transforms (QFT) for permutation, and multi-controlled Hadamard tests for similarity, incurring prohibitive circuit depths and ancilla overhead. We redesign QHDC around Symbolic Phase Accumulation (SPA), which shifts bundling from quantum adders to classical unitary synthesis. Compiling M vectors into one diagonal operator makes bundling cost independent of M. Paired with a digital modulo-2N permutation and a control-free compute-uncompute similarity test, SPA uses only 12-14 two-qubit gates and zero ancillas on a 4-qubit register for bundles up to M=128, versus over 36,000 two-qubit gates for an LCU multiplexer at M=16. Sweeping hypervector dimensionality (D) and input resolution maps the NISQ operating envelope: noise-free accuracy peaks at D=32, while noisy performance degrades monotonically with two-qubit gate count. At D=512, 1,020 two-qubit gates collapse accuracy to chance, isolating D=8 to 32 as the NISQ-viable regime. This depth compression enables iterative retraining directly on quantum hardware. Closing the training loop through the noisy channel acts as intrinsic error mitigation, adapting decision boundaries to the device decoherence signature. Unlike ideal retraining, hardware-in-the-loop retraining on an IBM Heron processor recovers roughly half the accuracy lost to noise (+0.112 held-out ROC-AUC; +0.098 overall accuracy), showing quantum neuromorphing models can intrinsically compensate for hardware errors.",
+   "genre_ids": [
+    "nisq",
+    "qml"
+   ]
+  },
+  {
+   "arxiv_id": "2612.08449",
+   "title": "Large scale spectroscopy of quantum matter with quasiparticle neural quantum states",
+   "authors": [
+    "Niccol\\`o Baldelli",
+    "Filippo Vicentini"
+   ],
+   "published_at": null,
+   "abstract": "We introduce a quasiparticle ansatz for Neural Quantum States that gives access to spectral functions of large two dimensional systems, constructed from a ground state expressed as a Vision Transformer with a String Bond State head. We show that by projecting the Hamiltonian onto the tangent space of a single tensor of the head of the ground state, we can compute energies and spectral weights for localized excitations from a linear eigenvalue problem. We validate the method by computing the Dynamical Structure Factor of the square lattice Heisenberg model up to $48\\times48$ sites. We perform the same calculation for the triangular lattice on systems of up to $N=1728$ spins, and argue that the magnon at the $Y_1$ point lies above the continuum edge, suggesting its decay.",
+   "genre_ids": [
+    "sim",
+    "qml"
+   ]
+  },
   {
    "arxiv_id": "2612.07891",
    "title": "Distributionally Robust Quantum Kernel Learning under Finite-Shot Measurements",

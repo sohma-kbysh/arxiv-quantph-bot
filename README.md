@@ -168,14 +168,16 @@ When `classify_with_llm: true` and `GEMINI_API_KEY` is available, the bot sends 
 
 **Free-tier model priorities for this bot (December 8, 2026)**
 
-1. `gemini-3.5-flash-lite` — production primary, verified in the scheduled classification run. [Run](https://github.com/sohma-kbysh/arxiv-quantph-bot/actions/runs/48053173314)
+1. `gemini-3.5-flash-lite` — production primary, verified in the scheduled run and designed for high-volume classification. [Run](https://github.com/sohma-kbysh/arxiv-quantph-bot/actions/runs/48053173314) · [Model card](https://deepmind.google/models/model-cards/gemini-3-5-flash-lite/)
 2. `gemini-3.6-flash` — production fallback, completed the 35-paper audit and recovered from a 503 in a later check. [Audit](https://github.com/sohma-kbysh/arxiv-quantph-bot/actions/runs/47961823082) · [Recheck](https://github.com/sohma-kbysh/arxiv-quantph-bot/actions/runs/48060548733)
-3. `gemini-3.8-flash` — first candidate to reevaluate for the fallback slot when the API responds reliably. Current checks encountered 503s and timeouts. [Audit](https://github.com/sohma-kbysh/arxiv-quantph-bot/actions/runs/48055689894) · [Recheck](https://github.com/sohma-kbysh/arxiv-quantph-bot/actions/runs/48060627621)
-4. `gemini-4-hydrogen` — second reevaluation candidate. It completed the 35-paper audit, but some specialist labels became `other`, and a later check failed. [Audit](https://github.com/sohma-kbysh/arxiv-quantph-bot/actions/runs/47961823066) · [Recheck](https://github.com/sohma-kbysh/arxiv-quantph-bot/actions/runs/48060549228)
 
-Before promoting a candidate, compare genre assignments on the same papers,
-including cross-category papers, and check the project's active request limits.
-[Google AI Studio rate limits](https://aistudio.google.com/rate-limit)
+`gemini-3.8-flash` and `gemini-4-hydrogen` are candidates for reevaluation. The
+3.8 Flash audit hit 503s and timeouts. Hydrogen completed the 35-paper audit
+and failed a later availability check. The audit measured completion and
+differences from past labels. A quality ranking requires reference labels for
+the bot's genres, examples from external categories, and a comparison of both
+models on the same set. Check the project's active request limits before
+promoting a candidate. [3.8 Flash audit](https://github.com/sohma-kbysh/arxiv-quantph-bot/actions/runs/48055689894) · [Hydrogen audit](https://github.com/sohma-kbysh/arxiv-quantph-bot/actions/runs/47961823066) · [Hydrogen recheck](https://github.com/sohma-kbysh/arxiv-quantph-bot/actions/runs/48060549228) · [Google AI Studio rate limits](https://aistudio.google.com/rate-limit)
 
 - Each model has its own circuit breaker. Rate limits and overload stop repeated attempts against that model; unresolved entries proceed to the next model, then the deterministic fallback.
 - Both models have a 7-second minimum interval, with `minimal` / `medium` thinking respectively, a 4096-token output cap, two retry attempts, and an overload give-up threshold of one. These settings limit waits; they do not guarantee free-tier capacity.
@@ -1173,12 +1175,10 @@ quant-ph RSS から取得した論文は、primary category に関係なく通�
 
 **このbotの無料枠モデル優先順位（2026年12月8日）**
 
-1. `gemini-3.5-flash-lite` — 本番の第一候補。定期実行で分類を確認済み。 [実行結果](https://github.com/sohma-kbysh/arxiv-quantph-bot/actions/runs/48053173314)
+1. `gemini-3.5-flash-lite` — 本番の第一候補。大量の分類に向けたモデルで、定期実行で分類を確認済み。 [実行結果](https://github.com/sohma-kbysh/arxiv-quantph-bot/actions/runs/48053173314) · [モデルカード](https://deepmind.google/models/model-cards/gemini-3-5-flash-lite/)
 2. `gemini-3.6-flash` — 本番の第二候補。35件の監査を完了し、後の疎通確認でも503から再試行で復帰した。 [監査](https://github.com/sohma-kbysh/arxiv-quantph-bot/actions/runs/47961823082) · [再試験](https://github.com/sohma-kbysh/arxiv-quantph-bot/actions/runs/48060548733)
-3. `gemini-3.8-flash` — APIの応答が安定した段階で、第二候補への採用を最初に再検証する。現時点の検証では503とタイムアウトが発生した。 [監査](https://github.com/sohma-kbysh/arxiv-quantph-bot/actions/runs/48055689894) · [再試験](https://github.com/sohma-kbysh/arxiv-quantph-bot/actions/runs/48060627621)
-4. `gemini-4-hydrogen` — 次の再検証候補。35件の監査は完了したが、一部の専門ジャンルを `other` に振り分け、後の疎通確認でも失敗した。 [監査](https://github.com/sohma-kbysh/arxiv-quantph-bot/actions/runs/47961823066) · [再試験](https://github.com/sohma-kbysh/arxiv-quantph-bot/actions/runs/48060549228)
 
-採用前に、外部カテゴリを含む同じ論文群でジャンル判定を比較し、プロジェクトの実効リクエスト上限を確認する。 [Google AI Studioの上限](https://aistudio.google.com/rate-limit)
+`gemini-3.8-flash` と `gemini-4-hydrogen` は再検証候補。3.8 Flash の監査では503とタイムアウトが発生した。Hydrogen は35件の監査を完了し、後の疎通確認では失敗した。監査で確認したのは処理の完了と過去の分類との差分。分類精度を比較するには、外部カテゴリを含む同じ論文群に対して正解ラベルを用意し、両モデルに適用する。採用前にプロジェクトの実効リクエスト上限を確認する。 [3.8 Flashの監査](https://github.com/sohma-kbysh/arxiv-quantph-bot/actions/runs/48055689894) · [Hydrogenの監査](https://github.com/sohma-kbysh/arxiv-quantph-bot/actions/runs/47961823066) · [Hydrogenの再試験](https://github.com/sohma-kbysh/arxiv-quantph-bot/actions/runs/48060549228) · [Google AI Studioの上限](https://aistudio.google.com/rate-limit)
 
 - モデルごとに circuit breaker を持ち、レート制限や過負荷時は同じモデルへの繰り返しを止める。未分類分は次のモデル、その後に決定的なフォールバックへ進む。
 - 両モデルの最小間隔は7秒。thinking はそれぞれ `minimal` / `medium`、出力上限4096 token、再試行2回、過負荷の打ち切り閾値1。待ち時間を抑える設定であり、無料枠で処理しきれることは保証しない。

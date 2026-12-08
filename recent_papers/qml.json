@@ -1,6 +1,48 @@
 {
- "generated_at": "2026-12-08T15:19:41Z",
+ "generated_at": "2026-12-08T19:30:03Z",
  "papers": [
+  {
+   "arxiv_id": "2612.10469",
+   "title": "Decoding Clinical Trial Results through High-Order Interactions via Quantum Machine Learning",
+   "authors": [
+    "Arturo Loaiza-Bonilla",
+    "Michael Kubal",
+    "Thomas Lubinski",
+    "Sonika Johri"
+   ],
+   "published_at": null,
+   "abstract": "Clinical trial outcomes depend on complex relationships among patient characteristics, molecular markers, and treatment-related factors. Identifying these relationships can provide important insights into why some patients respond favorably to treatment while others experience adverse reactions. We describe a proof-of-concept study using the Red Cedar quantum machine learning (QML) framework to identify high-order feature interactions in a synthetic clinical trial dataset. We demonstrate that these interactions can be efficiently obtained via applying a clustering procedure to the Fourier spectrum of a trained QML model. These results illustrate that QML can offer insights beyond predicting outcomes by generating data-driven hypotheses about the relationships driving those predictions. They also provide a basis for using QML for retrospective analysis of real clinical trial data, where applying these methods may help identify previously unrecognized relationships among patient characteristics and treatment outcomes, potentially guiding patient selection and clinical trial design.",
+   "genre_ids": [
+    "qml"
+   ]
+  },
+  {
+   "arxiv_id": "2612.09774",
+   "title": "Learning What to Measure: Cost-Aware RL-Guided Readout Selection for Hybrid Quantum Neural Networks",
+   "authors": [
+    "Saim Rehman",
+    "Nouhaila Innan",
+    "Muhammad Shafique"
+   ],
+   "published_at": null,
+   "abstract": "Hybrid quantum neural networks (HQNNs) commonly use fixed Pauli-$Z$ readouts, although the measured observables determine which quantum-state properties are supplied to the classical prediction head. We formulate readout selection as a cost-aware sequential design problem. A reinforcement learning approach based on a deep Q-network constructs a readout through masked addition, removal, and termination actions over single-qubit Pauli observables and ring-neighbor correlations. Candidate models are trained using exact expectation values and ranked by finite-shot validation accuracy penalized by observable count, qubit-wise-commuting measurement settings, and shot executions. Across fixed readouts, test accuracy varies by 49.53 percentage points on Fashion-MNIST and 28.54 points on Ants&Bees, with the eight qubit, depth-three HQNN architecture, training protocol, and shot budget held fixed. Compared with random search, the DQN-selected readouts reduce measurement settings and shot executions by 33.3% and normalized measurement cost by approximately 31.0%, while retaining 97.0% and 96.0% of random-search accuracy on Fashion-MNIST and Ants&Bees, respectively. Evaluation across shot budgets, circuit configurations, and simulated noise further shows that preferred readouts depend on the dataset and operating condition. These results establish measurement readout as an explicit accuracy--cost design variable for HQNNs.",
+   "genre_ids": [
+    "qml"
+   ]
+  },
+  {
+   "arxiv_id": "2612.08366",
+   "title": "Noise-Resilient Entanglement Detection via Adaptive-Purity Mutually Unbiased Measurements and Continuous-Variable Quantum Neural Networks",
+   "authors": [
+    "Mahdi Salehi"
+   ],
+   "published_at": null,
+   "abstract": "Certifying entanglement in high-dimensional quantum systems without full state tomography remains difficult on noisy hardware. Hybrid continuous-variable quantum neural networks (CV-QNNs) can learn nonlinear entanglement classifiers from finite-shot statistics, but prior formulations assume abstract informationally complete (IC) projective readouts and degrade rapidly under photon loss. Here we replace unspecified IC readouts with commuting mutually unbiased measurements (MUMs) of arbitrary purity $\\kappa \\in (1/d, 1]$, using only $\\Delta + 1 \\le d + 1$ correlated settings to model isotropic readout unsharpness in the sub-IC regime. We derive tight contraction bounds showing that for states with identical single-mode marginals, outcome distinguishability scales as $(\\kappa d - 1)/[4(d-1)]$. Non-local CV-QNN preprocessing bypasses this quadratic suppression by activating a linear $O(\\sqrt{\\kappa - 1/d})$ marginal channel, improving finite-shot sample complexity near $\\kappa \\to 1/d^+$. We also co-optimize $\\kappa$ under sharpness-cost, log-barrier, and Fock-leakage regularizers across five seeds at $d=3$ ($N_{\\mathrm{shots}} = 1000$). Against no-QNN multilayer perceptrons trained on identical MUM statistics, coherent preprocessing reaches 99.88% accuracy versus 50.12% on a sub-IC Kernel Trap, and 72.50% versus 53.05% at $\\kappa = 0.38$. Under Kraus photon loss, noise-aware training shifts $\\kappa^*$ from 0.636 to 0.687 and preserves 99.2% Coherence Trap accuracy at 20% loss per layer.",
+   "genre_ids": [
+    "qml",
+    "qit"
+   ]
+  },
   {
    "arxiv_id": "2612.10250",
    "title": "Differentiable Quantum Architecture Search with Quantum Transfer Learning for Brain Foundation Model",

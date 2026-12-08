@@ -1,6 +1,45 @@
 {
- "generated_at": "2026-12-08T15:19:41Z",
+ "generated_at": "2026-12-08T19:30:03Z",
  "papers": [
+  {
+   "arxiv_id": "2612.09245",
+   "title": "AdaptivePQC: Human-centered adaptive cryptographic discovery for trustworthy post-quantum readiness assessment in cyber-physical systems",
+   "authors": [
+    "Tran Viet Xuan Phuong",
+    "Ishmam Solaiman",
+    "Philip Huff"
+   ],
+   "published_at": "2026-12-05T23:36:35Z",
+   "abstract": "Operators of cyber-physical systems must plan migration from quantum-vulnerable public-key cryptography with incomplete inventories and limited visibility into vendor-managed equipment. We present AbstractPQC, a human-centered framework for assessing readiness for post-quantum cryptography. It proposes potentially missing assets and services and asks operators about deployment and use. Operators can answer without identifying cryptographic algorithms. The framework distinguishes reported and observed facts from conditional inferences and records unknown configurations as evidence gaps. Language models support elicitation, extraction, harm analysis, and remediation drafting. Deterministic rules classify cryptographic mechanisms, assess harvest-now-decrypt-later exposure, and combine reviewed estimates of operational impact, migration cost, and configuration-change risk. The consequences of an incorrect claim determine the level of review, and analysts review high-risk readiness profiles in five stages. Source-level tests and a keyless replay of a synthetic electric-utility case verify that unknown deployments remain evidence gaps, hybrid configurations receive warnings, and fixed accepted inputs and rule versions reproduce the same deterministic outputs. We describe a protocol for evaluating inventory coverage, decision correctness, analyst workload, trust calibration, and operational usefulness.",
+   "genre_ids": [
+    "pqc"
+   ]
+  },
+  {
+   "arxiv_id": "2612.09780",
+   "title": "High-Memory Masked Convolutional Codes with Directed-Graph Decryption: A new Framework for Niederreiter-Type Post-Quantum Cryptography",
+   "authors": [
+    "Meir Ariel"
+   ],
+   "published_at": "2026-12-06T14:50:14Z",
+   "abstract": "This paper develops a new approach to Niederreiter-type post-quantum public-key cryptography by combining high-memory convolutional coding, structural obfuscation, and directed-graph decoding. At the core of the proposed architecture is a scalar parity-check representation of a high-memory masked convolutional code, whose underlying structure is concealed through dense stochastic perturbations and nonsingular matrix transformations. These operations produce a public-key matrix with characteristics resembling those of an unstructured random code, substantially complicating attempts to recover its hidden algebraic properties. While the resulting cryptosystem is designed to withstand known structural attacks, its security against generic code-based decryption methods is evaluated using established information-set decoding complexity estimates. Computational attack costs exceed those of McEliece and Niederreiter constructions by factors greater than 2^200. A distinguishing feature of the framework is its graph-based decryption methodology, in which multiple syndrome-dependent trellises are assembled dynamically from predefined decoding components. This architecture enables authorized users to recover encrypted information efficiently despite the complexity introduced by the masking process and provides a natural foundation for parallel processing in both hardware and software. Furthermore, the convolutional structure permits arbitrary message lengths and, message-independent computational complexity per information bit, with decryption effort growing linearly with message length. By integrating cryptographic obfuscation with computationally efficient directed-graph decoding, the proposed framework offers an alternative foundation for scalable, high-security post-quantum encryption.",
+   "genre_ids": [
+    "qec",
+    "pqc"
+   ]
+  },
+  {
+   "arxiv_id": "2612.11354",
+   "title": "Harvest-Now, Forge-Later: Classical Trust Ends at Removal, Not Adoption",
+   "authors": [
+    "Konstantinos Karagiannis"
+   ],
+   "published_at": null,
+   "abstract": "Harvest-Now, Decrypt-Later has an integrity counterpart, Harvest-Now, Forge-Later (HNFL): once a cryptographically relevant quantum computer (CRQC) exists, an adversary forges signatures under classical trust anchors that verifiers still accept. We argue that post-quantum signature migration should be measured by removal of classical anchors, not adoption of new ones, and that the classical anchors most exposed to a first CRQC are boot-level firmware roots, not TLS roots. We test both claims with a pilot census of 30 public trust anchors and signing keys in five classes and published data on past transitions. Adoption is fast: new roots reached every major trust store in about three years, and 91% of signaling DNS resolvers trusted a new root key within two months. Removal is not: a Let's Encrypt cross-sign expired 9.3 years after its successor root was created, 0.5-3.5% of signaling resolvers still report a root key revoked 7.5 years ago, and an out-of-support Surface Laptop we examined trusts its 2023 and expired 2011 boot CAs but lacks the new key-exchange key. Ranked by weight times years of exposure, six Microsoft Secure Boot keys, all RSA-2048 and serving overlapping PC populations, share the highest score. TLS roots draw level only among clients that cannot update and stay in service 13 years or more. A CRQC before late 2029 would find at least 27 of the 30 anchors exposed. Assuming baseline device lives, retained keys and still-shipping devices that never verify post-quantum signatures, all 14 firmware anchors remain exposed at six years (November 2032), and 13 at eight years under a three-year shipment window (7 with none), while all 13 root-store, code-signing and timestamping anchors are uncertain, reflecting the gap between adoption and removal. A signature Mosca gap fails every code-signing and timestamping anchor at six years, even where verifiers retire it in time.",
+   "genre_ids": [
+    "pqc"
+   ]
+  },
   {
    "arxiv_id": "2612.08803",
    "title": "Fault Limits of Key-Bound Masked Publication for ML-DSA-44: Cross-ISA Counterexamples, Key Recovery, and a Hardened Release Decision",

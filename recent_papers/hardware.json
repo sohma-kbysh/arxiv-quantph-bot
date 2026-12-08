@@ -1,6 +1,89 @@
 {
- "generated_at": "2026-12-08T15:19:41Z",
+ "generated_at": "2026-12-08T19:30:03Z",
  "papers": [
+  {
+   "arxiv_id": "2612.10990",
+   "title": "Analysis and control of valley state initialization error in silicon spin qubits",
+   "authors": [
+    "Chanung Park",
+    "Jaemin Park",
+    "Lucas E. A. Stehouwer",
+    "Davide Degli Esposti",
+    "Giordano Scappucci",
+    "Dohun Kim"
+   ],
+   "published_at": null,
+   "abstract": "We study valley state initialization errors in a gate-defined $^{28}\\mathrm{Si}/\\mathrm{SiGe}$ double quantum dot. Silicon quantum dots possess a low-energy valley degree of freedom in addition to spin. During Pauli spin blockade (PSB) initialization, charge separation can populate unintended valley branches. We call this process valley leakage and the resulting unintended population the valley leakage population. Experimentally, frequency-resolved Rabi measurements show that the extracted valley leakage population can increase, decrease, or vary nonmonotonically with ramp time and is generally lower in the gate configuration that places the qubit pair farther from the charge sensor. We describe the initialization dynamics with a five-state singlet charge-valley model that includes coherent evolution, finite-temperature phonon transitions, and sensor-induced fluctuations of the local valley coupling. Within the minimal phase-only tunneling model, the relative valley phase organizes the calculated ramp-time regimes, while sensor-induced perturbations modify the leakage population in a phase- and ramp-dependent manner. The model further predicts that the sensor operating point can affect the initialized valley population. Consistent with this prediction, a sensor-plunger-voltage sweep reveals a nonmonotonic dependence of the extracted leakage population on the sensor operating point. Together, these results highlight the role of both the local valley structure and the sensor environment in valley-sensitive initialization.",
+   "genre_ids": [
+    "hardware"
+   ]
+  },
+  {
+   "arxiv_id": "2612.10262",
+   "title": "Engineering Determinism in Quantum Zeno Photonic Gates",
+   "authors": [
+    "Chitra Madhavi Vadlamani",
+    "Daniel Lopez",
+    "Yuping Huang"
+   ],
+   "published_at": null,
+   "abstract": "Scalable photonic quantum computing requires deterministic logic operations between single photons, because only such operations can be scaled into reliable quantum algorithms without heralding or post-selection. A controlled-phase gate based on quantum Zeno blockade in a $\\chi^{(2)}$ microresonator has been proposed as a promising route, but its operation is highly sensitive to the input photons: depending on their temporal shapes, widths, and relative delay, the same device either switches the signal cleanly or leaves the two photons entangled in their temporal modes, and clean switching occupies only a small region of the parameter space. We call the gate deterministic when it needs no heralding or post-selection and leaves no such temporal entanglement. Here we turn this sensitivity into a design problem. We introduce a design algorithm that takes the parameters of a resonator as input and returns the input pulse profiles that make the gate deterministic. The algorithm trains a machine-learning surrogate on exact two-photon simulations and refines it by active learning, adding simulations where the model predicts high scores or is uncertain. The surrogate then screens the full parameter space in seconds, and every candidate it proposes is verified, ranked, and checked for convergence with the exact simulator. The search needs 23 times fewer exact simulations and 30 times less computation than exhaustive simulation. Applied to a lithium niobate microring, the algorithm finds that, within a library of eleven pulse shapes, an exponentially rising pump matched to the time-reversed cavity decay is the best choice, and that the remaining pulse parameters follow simple rules set by the cavity lifetimes. Because the algorithm needs only the device parameters as input, it can be applied to other resonators and other blockade-based gates by retraining the surrogate.",
+   "genre_ids": [
+    "hardware"
+   ]
+  },
+  {
+   "arxiv_id": "2612.10135",
+   "title": "Quantifying microwave-heating-induced spin-control errors in boron-doped diamond devices",
+   "authors": [
+    "Masato Koga",
+    "Jinhyeok Chang",
+    "Eikichi Kimura",
+    "Eunsang Lee",
+    "Masahiro Ohkuma",
+    "Ryo Matsumoto",
+    "Yoshihiko Takano",
+    "Junghyun Lee",
+    "Keigo Arai"
+   ],
+   "published_at": null,
+   "abstract": "Microwave self-heating in integrated spin-control circuits can shift spin-resonance frequencies and introduce errors in coherent quantum operations. Here, we quantify these errors in a boron-doped diamond (BDD) microwave circuit using a thermal model constrained by experimental data. Published Ramsey data acquired under 25 heating conditions constrain the effective thermal conductance of a one-node model, while new Rabi measurements reveal waiting-time-dependent changes in the driven-spin response after microwave loading. Using microwave powers measured at the antenna input, we calculate the time-dependent nitrogen-vacancy (NV) resonance shifts and the resulting reference-relative average gate infidelity by exact time-ordered spin propagation. The BDD model predicts that an illustrative error target of $10^{-3}$% per operation is met without additional waiting across the evaluated conditions, whereas a target of $10^{-4}$% requires up to approximately 0.1 $\\mu$s of waiting for longer pulses. These predictions extrapolate the published 2-10 $\\mu$s Ramsey calibration to sub-microsecond pulses and require direct experimental validation. The calculated error maps connect microwave-drive conditions and sequence timing to coherent-control errors in integrated diamond devices.",
+   "genre_ids": [
+    "hardware"
+   ]
+  },
+  {
+   "arxiv_id": "2612.08966",
+   "title": "Beyond ideal paraparticles in superconducting circuits",
+   "authors": [
+    "Marco Polini"
+   ],
+   "published_at": null,
+   "abstract": "Paraparticles obey exchange statistics in which permutations act as matrices on internal indices of the many-body wavefunction. Superconducting transmon arrays have been recently used to simulate paraparticles with two internal colors on a one-dimensional chain. Here, we show how this platform can be used to investigate interactions between paraparticles. Starting from a circuit model of the device, we derive an effective many-body Hamiltonian in which the static couplings are treated exactly while those activated by the drives are treated up to third order in perturbation theory. Using experimental parameters, we show that drive-activated virtual processes generate exchange-phase shifts beyond a simple static ZZ interaction between neighboring particles of the same color. We compare our results with the measured exchange phases and with an exact simulation of the driven circuit. We then show that static interactions that are strong compared with the hopping stabilize alternating, color-separated, and droplet phases. In longer, idealized transmon chains, color waves arise only due to virtual processes. They are gapped in the range of experimental parameters explored so far, and become gapless, about thirty times slower than density waves, once the static ZZ coupling is suppressed.",
+   "genre_ids": [
+    "hardware"
+   ]
+  },
+  {
+   "arxiv_id": "2612.08274",
+   "title": "Robust single-shot parity measurement of a bosonic mode",
+   "authors": [
+    "Joseph M. Ryan",
+    "Bahaa Harraz",
+    "Keqin Yan",
+    "Vivian Ni Zhang",
+    "Yichao Yu",
+    "Christopher Monroe",
+    "Alexander Kozhanov",
+    "Crystal Noel"
+   ],
+   "published_at": null,
+   "abstract": "Parity measurements of bosonic modes enable direct sampling of Wigner functions, quantum-enhanced displacement sensing, and measurement-based preparation of nonclassical states. We design a robust single-shot method that maps the parity of an oscillator onto a qubit using phase-modulated resonant sideband pulses, and find its quantum speed limit. Unlike existing trapped-ion parity-readout schemes, which rely on dispersive shifts or an auxiliary motional mode, our protocol drives the resonant first sideband and uses its exact matrix elements, making it possible to create faster, less complex mappings that do not rely on the Lamb-Dicke approximation. We experimentally demonstrate the method on one motional mode of a single trapped ion, where motional heating at the independently measured rate reproduces the measured parity contrast without fitted parameters. These mappings can be used as the basis for an $i\\mathrm{SWAP}^{\\dagger}$ between spins and the parity bit of an oscillator, as well as enabling SNAP gates and multimode joint-parity measurements.",
+   "genre_ids": [
+    "hardware",
+    "sensing"
+   ]
+  },
   {
    "arxiv_id": "2612.11491",
    "title": "Entangling two qubits with unequal couplings to a common cavity",

@@ -1,6 +1,137 @@
 {
- "generated_at": "2026-12-08T15:19:41Z",
+ "generated_at": "2026-12-08T19:30:03Z",
  "papers": [
+  {
+   "arxiv_id": "2612.09780",
+   "title": "High-Memory Masked Convolutional Codes with Directed-Graph Decryption: A new Framework for Niederreiter-Type Post-Quantum Cryptography",
+   "authors": [
+    "Meir Ariel"
+   ],
+   "published_at": "2026-12-06T14:50:14Z",
+   "abstract": "This paper develops a new approach to Niederreiter-type post-quantum public-key cryptography by combining high-memory convolutional coding, structural obfuscation, and directed-graph decoding. At the core of the proposed architecture is a scalar parity-check representation of a high-memory masked convolutional code, whose underlying structure is concealed through dense stochastic perturbations and nonsingular matrix transformations. These operations produce a public-key matrix with characteristics resembling those of an unstructured random code, substantially complicating attempts to recover its hidden algebraic properties. While the resulting cryptosystem is designed to withstand known structural attacks, its security against generic code-based decryption methods is evaluated using established information-set decoding complexity estimates. Computational attack costs exceed those of McEliece and Niederreiter constructions by factors greater than 2^200. A distinguishing feature of the framework is its graph-based decryption methodology, in which multiple syndrome-dependent trellises are assembled dynamically from predefined decoding components. This architecture enables authorized users to recover encrypted information efficiently despite the complexity introduced by the masking process and provides a natural foundation for parallel processing in both hardware and software. Furthermore, the convolutional structure permits arbitrary message lengths and, message-independent computational complexity per information bit, with decryption effort growing linearly with message length. By integrating cryptographic obfuscation with computationally efficient directed-graph decoding, the proposed framework offers an alternative foundation for scalable, high-security post-quantum encryption.",
+   "genre_ids": [
+    "qec",
+    "pqc"
+   ]
+  },
+  {
+   "arxiv_id": "2612.11714",
+   "title": "Low-overhead quantum memories with higher-weight stabilizers",
+   "authors": [
+    "Zijian Liang",
+    "Guangqi Zhao",
+    "Yiqiu Han",
+    "Xiaotong Ni",
+    "Yu-An Chen"
+   ],
+   "published_at": null,
+   "abstract": "Bivariate bicycle codes can encode more logical qubits than the surface code. Allowing each stabilizer check to act on more qubits can improve both the encoding rate and the code distance, but measuring a larger check requires more gates and might create more faults. In this work, we investigate this tradeoff for bivariate bicycle codes with check weights from 6 to 14, combining an algebraic search for codes with exact distance verification that exploits their translation symmetry. At fixed weight $w$, several of our constructions encode more logical qubits $k$ and achieve larger code distances $d$ than previously known codes, while using no more data qubits $n$. For example, the weight-14 $[[360,64,30]]$ code has $kd^2/n=160$, compared with $kd^2/n = 1$ for a surface-code patch. Among the codes we found, $kd^2/n$ grows approximately linearly with $n$ at fixed $w$, and the slope of each line increases approximately linearly with $w$. We simulate seven codes with $120$ data qubits and check weights 6 through 12 under a circuit-level noise model. At a physical error rate of $0.3\\%$, the weight-8 $[[120,18,12]]$ code gives the largest estimated reduction in data-qubit overhead among the seven codes. We estimate that 18 rotated surface-code patches would require about $4{,}000$ to $5{,}000$ data qubits to achieve a comparable normalized logical error rate. Our circuit-level simulations suggest that the increase in block logical error rate mainly arises from the number of two-qubit gates needed to measure higher-weight checks. We also outline a neutral-atom implementation plan and show that the number of collective moves per measurement round is bounded above by a linear function of the check weight. These results support treating check weight as a design resource for quantum memories that balance logical capacity, error suppression, and measurement cost.",
+   "genre_ids": [
+    "qec"
+   ]
+  },
+  {
+   "arxiv_id": "2612.10466",
+   "title": "Removing a Distance Bound of Lifted qLDPC Codes through Homological Torsion",
+   "authors": [
+    "Yuliang Xiong",
+    "Yicheng Guang",
+    "Yueqi Chen",
+    "Xun Gao"
+   ],
+   "published_at": null,
+   "abstract": "A lift enlarges a sparse stabilizer code while preserving its local check pattern, but a short logical operator that can be reproduced at every lift degree bounds the distance of the entire lift family. Existing constructions seldom trace such a bound to a specific short logical operator, or state which permutations of the lift remove it. We develop paired-frame lifts (PFL), a construction in which the qubits shared by any two check points are grouped in pairs, so that the labels that enforce stabilizer commutation also determine when syndrome contributions cancel. For PFL77, a mother structure with 77 qubits, we computed 90 exact distances over all frame assignments and all cyclic lifts at degrees three and five, and found that the distance of the mother code alone does not determine the distance of a lift. We prove that a logical operator of weight 11 survives every cyclic lift whose shifts are reductions of integer-valued labels, which gives $d\\leq11$ for this family at every lift degree. The integral homology of the pairing complex of PFL77 is $\\Z^2\\oplus\\Z_{23}^2$, and its order-23 torsion supplies additional cyclic lifts at degree 23. One such lift yields a $\\code{1771}{759}{d}$ code with check weight 14 and $12\\leq d\\leq16$. For this mother structure, the result turns a distance bound into a criterion for excluding lifts.",
+   "genre_ids": [
+    "qec"
+   ]
+  },
+  {
+   "arxiv_id": "2612.09607",
+   "title": "Increasing the Distance of qLDPC Codes Using Time Vortices",
+   "authors": [
+    "Shoham Jacoby",
+    "Gilad Kishony",
+    "Alex Retzker"
+   ],
+   "published_at": null,
+   "abstract": "Instead of measuring all checks simultaneously, time vortices are space-time defects obtained by staggering the syndrome-extraction schedule of a quantum code. Here, we show that time vortices can increase the distance of qLDPC codes without adding a single qubit or check. We find vortices that increase the distance of several hypergraph product and bivariate bicycle codes, and show that they can lower their logical error rates by up to $8\\times$ under circuit-level noise for error rates of $p=1\\times 10^{-3}$.",
+   "genre_ids": [
+    "qec"
+   ]
+  },
+  {
+   "arxiv_id": "2612.11630",
+   "title": "Certified Training Removes Low-Weight Failures of Neural Quantum Error Correction Decoders",
+   "authors": [
+    "Kazi Mahathir Rahman",
+    "Kazi Yeasir Arafat"
+   ],
+   "published_at": null,
+   "abstract": "A surface code of distance d promises to correct every set of up to t = floor((d-1)/2) faults, which is why its logical error rate falls like p^(t+1). Neural decoders are judged by average error rates, which cannot show whether they keep this promise. We check it exactly: counting a fault as one mechanism of the circuit's detector error model, we enumerate every set of one and two faults. Under circuit-level noise, the graph neural network (GNN) decoders of Lange et al. fail on 27 of 1.4 million fault pairs at d=5 and on 8 of 18.1 million at d=7, and NVIDIA's pre-decoders fail on hundreds of pairs at d=5. In direct stratified simulation, this makes the d=7 GNN worse than matching below p ~ 2.4x10^-4, about four times below the noise of today's hardware, so the requirement is forward-looking. Attacks miss such failures: on the d=5 GNN, the best of seven searches finds 81% of the failing pairs. Certified training is adversarial training whose inner maximisation is exact enumeration and whose stopping rule is the certificate. It removed every pair failure of the GNN in 5 of 5 seeds at d=5 (the full guarantee) and 3 of 3 at d=7 (pairs only; triples are not certified), and of NVIDIA's pre-decoders in 3 of 4 runs (at up to 5.5% more held-out failures). Plain fine-tuning left 30 or more failing pairs in every completed seed. At d=7 the deployable fix is a lookup guard that provably handles every set of up to three faults: with it, the released GNN has 0.50 times matching's logical error rate at p = 2x10^-4 (95% interval 0.45 to 0.55), and pair-certified training lowers this slightly (0.46 to 0.47), significantly for some seeds only. Certified training is the fix when the network must stand alone.",
+   "genre_ids": [
+    "qec",
+    "ft"
+   ]
+  },
+  {
+   "arxiv_id": "2612.11384",
+   "title": "An Arithmetic Characterization of Clifford-Cyclotomic Circuits",
+   "authors": [
+    "Mark Deaconu"
+   ],
+   "published_at": null,
+   "abstract": "Allowing one clean ancilla, we characterize the unitaries exactly implementable by the whole family of prime-power Clifford-cyclotomic circuits in every prime qudit dimension $p$. For any number of input wires, these are precisely the unitaries with entries in $\\mathbb{Z}[1/p,\\zeta_{p^k}]$, where $p^k$ is the order of the non-Clifford phase gate. One ancilla is optimal in the worst case, replacing the previous $k-3$ and $k$ upper bounds for qubit (Dinh and Ross) and qutrit (Glaudell et al.) cyclotomic synthesis, the former being improved only for $k\\ge5$. The proof uses arithmetic generation tools that also give ancilla-free arithmetic characterizations of the circuits on two or more wires. To our knowledge, these characterizations are all new except for qubit Clifford+$T$ (Kliuchnikov, Maslov and Mosca; Giles and Selinger) and qubit Clifford+$\\sqrt{T}$ with one clean ancilla (Dinh and Ross). For qutrit Clifford+$T$, an earlier construction of Kalra et al. used two ancillas.",
+   "genre_ids": [
+    "ft",
+    "qec"
+   ]
+  },
+  {
+   "arxiv_id": "2612.10881",
+   "title": "Confinement-stabilized heralded quantum memory",
+   "authors": [
+    "Shreyas Sadugol",
+    "Daniel Serrano",
+    "Alexander Yosifov",
+    "Aditya Iyer",
+    "Vlatko Vedral",
+    "Jinzhao Sun"
+   ],
+   "published_at": null,
+   "abstract": "Quantum memories in interacting arrays face couplings that stay on during storage and can scramble information even without environmental noise. Code design, however, often assumes an idle Hamiltonian. Here we reverse the design order and build a confinement-stabilized Hamiltonian-aware memory around an always-on long-range Ising interaction, combining its passive dynamical protection with an error-detecting quantum code. We prove that diagonal short-range Hamiltonians cannot supply growing local gaps out of an encoding sector, whereas the long-range interaction can reduce total coherent leakage as more spins are added. In an open chain, the same interaction also confines excitations near the boundaries, without engineered disorder or external fields. We further construct a mirror active-pair code whose checks are conserved by the dynamics, and measure them after storage to flag residual local errors. Code placement becomes a design principle and can change coherent leakage by orders of magnitude even for identical checks and code distances. For a 20-spin chain under local spin-flip and dephasing noise, we reduce undetected logical error by more than 50-fold relative to an unencoded edge qubit, with about 5% of rounds discarded.",
+   "genre_ids": [
+    "qec",
+    "ft"
+   ]
+  },
+  {
+   "arxiv_id": "2612.10263",
+   "title": "Tight Bounds for Magic T-State Preparation",
+   "authors": [
+    "Jianshuo Gao",
+    "Xiao Yuan",
+    "Yuan Yao"
+   ],
+   "published_at": null,
+   "abstract": "Magic-state preparation is a central resource bottleneck in fault-tolerant quantum computation. For the seven-qubit Steane code, however, the number of $T$ gates required for third-order error suppression was known only to lie between 10 and 15, and the least attainable infidelity was unknown. Here, we establish tight resource and accuracy bounds for logical $T$-state preparation by mapping undetected fault triples onto lines of a finite projective geometry. For fixed-order circuits of noisy controlled-NOT and $T$ gates, we prove that first-, second-, and third-order suppression require exactly 1, 14, and 15 $T$ gates, while fourth order is unreachable, and we determine the sharp minimum infidelity coefficient at every gate budget. Beyond fixed circuits, an exhaustive computer-assisted classification shows that any stabilizer protocol, including adaptive ones, needs exactly 15 noisy magic-state inputs or $T$ gates for third order, and that without idle noise the 15-gate infidelity minimum remains optimal. The $T$ count thus fixes both the attainable suppression order and the least infidelity, providing exact benchmarks for fault-tolerant magic-state preparation.",
+   "genre_ids": [
+    "ft",
+    "qec"
+   ]
+  },
+  {
+   "arxiv_id": "2612.08578",
+   "title": "Classical Communication Area Laws and Rate-Exponent Trade-offs in Modular Quantum Error Correction",
+   "authors": [
+    "Vicenzo Scavino Alfaro"
+   ],
+   "published_at": null,
+   "abstract": "A logical measurement returns one bit, but the checks needed to interpret it can be spread over two processors and many rounds. We derive classical communication area laws for recovering a logical sign on a shared surface-code patch. At sufficiently low independent Pauli noise, exponential error suppression costs order $n$ bits across a seam of length $n$. In a modular Clifford circuit with noisy destructive readout it costs order $nT$ bits over $T$ rounds, even for one deferred frame. We certify this law at simultaneous local circuit noise of $0.10\\%$ and arbitrary Pauli noise of $1\\%$ on independent Bell links. Adaptive communication in both directions preserves these lower bounds. On the Bell square with independent bit and phase faults, one bit per boundary site recovers the joint decoder's leading low-noise exponent at fixed interior coverage. On an asymmetric repetition comb, reversing the direction lowers the rate sufficient for the full joint selective exponent. For flagged erasures, $3L+2$ bits recover the exact posterior on a strip of width $L$. We compare boundary messages on 22,966,000 simulated blocks and 885,204 experimental shots from four superconducting and neutral-atom processors.",
+   "genre_ids": [
+    "qec",
+    "ft"
+   ]
+  },
   {
    "arxiv_id": "2612.11662",
    "title": "Absence and Presence of Noise-Robust Quantum Learning Advantage",

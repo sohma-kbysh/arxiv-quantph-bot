@@ -1,6 +1,67 @@
 {
- "generated_at": "2026-12-09T17:46:22Z",
+ "generated_at": "2026-12-09T22:15:01Z",
  "papers": [
+  {
+   "arxiv_id": "2612.13563",
+   "title": "Fast and efficient algorithm for scalable atomic rearrangement using lightweight convolutional neural networks",
+   "authors": [
+    "Jingjie Zhou",
+    "Zihheng Liang",
+    "Bo Song"
+   ],
+   "published_at": null,
+   "abstract": "Atomic rearrangement is crucial for scaling up neutral-atom arrays for quantum computing and simulation. Notably, recently proposed implementations of Shor's algorithm require tens of thousands of reconfigurable qubits. However, path optimization and its computational cost remain challenging in scaling up atom arrays. Here, we develop an atomic rearrangement algorithm based on a convolutional neural network (CNN) initially trained on data generated using breadth-first search (BFS), and benchmark its performance for both acousto-optic deflectors (AODs) and spatial light modulators (SLMs). Our algorithm generates fast rearrangement paths while efficiently reducing computational overhead, with planning times of 20$\\,$ms for AOD transport and 2.5$\\,$ms for SLM transport for a 10,000 atom array with a 90% filling fraction. Furthermore, we demonstrate the generality of our algorithm by applying it to different geometries and filling fractions. Our method paves the way for efficient manipulation of large-scale atom arrays.",
+   "genre_ids": [
+    "hardware"
+   ]
+  },
+  {
+   "arxiv_id": "2612.13470",
+   "title": "Microwave Drive and Flux Bias of Superconducting Qubits with a Single Line per Qubit",
+   "authors": [
+    "Kieran Dalton",
+    "Nessim Dridi",
+    "Vivek Dhande",
+    "Zih-Yang Chen",
+    "Dante Colao Zanuz",
+    "Ilya Besedin",
+    "Andreas Wallraff"
+   ],
+   "published_at": null,
+   "abstract": "Scaling superconducting quantum processors requires advances in device design and fabrication, and in delivering control signals to every qubit. Space and heat load in the cryostat limit the number of control lines, yet flux-tunable transmons usually need two per qubit. A drive line carries microwave pulses and is strongly attenuated to suppress thermal photons. A flux line carries the baseband currents that tune the qubit frequency and is only weakly attenuated, since these currents would otherwise dissipate too much heat. We combine both in one line, which couples to the superconducting quantum interference device (SQUID) of the qubit through a spiral inductor, with a mutual inductance more than ten times larger than in conventional setups, reducing the bias current and heat load. To protect the qubit from decay into this strongly coupled line, we integrate the spiral inductor into an on-chip low-pass filter and drive the qubit in the stop band of the filter. We tune and control the qubit over its full frequency range and achieve single-qubit gate errors of $6\\times10^{-4}$, coherence and flux noise comparable to conventionally wired qubits, and DC flux crosstalk below $3\\times10^{-4}$. The approach reduces the number of control lines per flux-tunable qubit from two to one while suppressing flux crosstalk and thermal noise from room temperature at the qubit frequency, using existing electronics, wiring and fabrication processes.",
+   "genre_ids": [
+    "hardware"
+   ]
+  },
+  {
+   "arxiv_id": "2612.12317",
+   "title": "Calibrated uncertainty for AI agents on a re-implemented qubit system-identification benchmark: a conformal study",
+   "authors": [
+    "Vishwaksena V. Dingari",
+    "Nagendar Gouru",
+    "Sai Praveen Chettupalli",
+    "Narahara Chari Dingari"
+   ],
+   "published_at": null,
+   "abstract": "Agents that fit models to simulated quantum experiments give error bars that miss far more often than claimed, and the standard conformal fix restores the average while hiding large gaps between groups. We show this on QLB-mini, a single-qubit system-identification task in the style of Quantum Lab Bench. It is our own re-implementation, not the original benchmark. An agent sees noisy counts and predicts outcome probabilities, each with a 90% interval, at 12 held-out settings. Its own intervals cover 0.569 of the true values in-distribution and 0.163 on a harder card family. Split conformal calibration brings the average to 0.894, but coverage is 1.000 on one card family and 0.756 on another, and only 0.529 and 0.732 under two of our four shifts. Learned local scales and conformalized quantile regression give narrower intervals, then lose coverage under shift. Among the methods we tested, only labelled data from the shifted condition, used for matched recalibration or adaptive conformal inference, brings coverage back near 0.90, and it costs width. Language-model agents fare worse: with a prompt that does not name the hidden effects, their own intervals cover 0.28 to 0.71, and after calibration the intervals are almost as wide as a constant predictor's. Benchmarks for agents should report coverage by subgroup and under shift.",
+   "genre_ids": [
+    "hardware"
+   ]
+  },
+  {
+   "arxiv_id": "2612.11763",
+   "title": "Line Connectivity Is All You Need to Compile Quantum Conditionals",
+   "authors": [
+    "John Zhuoyang Ye",
+    "Jens Palsberg"
+   ],
+   "published_at": null,
+   "abstract": "Quantum conditionals (multi-controlled X gates) are widely used in quantum algorithms, but restricted qubit connectivity makes their compilation costly. Previously known circuits without helper qubits either require quadratically many CNOTs on a line or achieve a linear CNOT count only with unrestricted connectivity. We overcome this limitation with an exact $N$-qubit conditional using at most $66(N-1)$ CNOTs, all between adjacent qubits on a line, and no helper qubits. It runs on any path of $N$ qubits without routing. It also needs fewer T gates than the state of the art: at most $36(N-1)$ T gates and $4N-1$ rotations, where the linear-size scheme of Huang and Palsberg uses about $100N$ T gates. With one clean helper qubit, we give a line circuit with $10n-12$ CNOTs for $n$ controls. We formalize the correctness and resource bounds of both circuits in Lean 4. Compared with the best quadratic scheme placed on a line by hand, our circuit uses 1.8x fewer CNOTs on geometric mean over 8-33 qubits, reaching 3.0x at 33 qubits. Against the best of four existing schemes after compilation, the geometric-mean reductions are 2.6x on a line, 2.7x on a heavy-hex lattice, and 2.1x on a square grid. These savings extend to Grover's search and quantum walks, and the estimated T count after rotation synthesis is 2.1x below the best existing scheme. We also show that our scheme works better than the baselines on real IBM quantum hardware. On four processors, it achieves a higher fidelity than the scheme of Huang and Palsberg for conditionals on 4 to 6 qubits, Grover's search, a qubitization step, and table lookup, for example 0.45 against 0.09 for Grover's search on five qubits. It is also ahead of the scheme of da Silva and Park on Grover's search, qubitization, and table lookup.",
+   "genre_ids": [
+    "algo",
+    "hardware"
+   ]
+  },
   {
    "arxiv_id": "2612.13636",
    "title": "In situ phase control of nonclassical magnon-pair correlations in a hybrid electromagnonic system",

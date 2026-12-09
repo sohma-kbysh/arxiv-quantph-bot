@@ -1,6 +1,35 @@
 {
- "generated_at": "2026-12-09T17:46:22Z",
+ "generated_at": "2026-12-09T22:15:01Z",
  "papers": [
+  {
+   "arxiv_id": "2612.12947",
+   "title": "Probabilistic imaginary-time evolution as a sampler for sample-based quantum diagonalization: an equal-shot and gate-cost benchmark",
+   "authors": [
+    "Sumit Tapas Chongder (Indian Institute of Technology Jodhpur",
+    "India)"
+   ],
+   "published_at": null,
+   "abstract": "Sample-based quantum diagonalization (SQD) diagonalizes a Hamiltonian in the subspace spanned by sampled electronic configurations, so its cost depends on how the sampled state distributes its weight. We test whether probabilistic imaginary-time evolution (PITE), whose first-order step with ancilla post-selection is a cosine filter of the Hamiltonian, is a better source of samples than a coupled-cluster-initialized local unitary cluster Jastrow (LUCJ) circuit or sample-based Krylov diagonalization (SKQD). Samplers are compared at equal numbers of circuit executions, rejected PITE shots included, on Fermi-Hubbard rings (20 and 28 qubits), N2 and H2O active spaces (24 qubits) and an N2 active space with 32 qubits, with settings chosen on separate sample sets, bootstrap confidence intervals and a decision rule fixed before the main runs. PITE needs fewer executions than LUCJ to reach 1.6 mHa for stretched N2 (ratio 4.25, 95% CI 3.47-5.57) and, marginally, for H2O at equilibrium (1.53, CI 1.32-1.82); in an N2 bond scan the ratio is 0.35 at 1.10 Angstrom and 1.5-11.3 from 1.30 to 2.40 Angstrom. SKQD needs fewer executions than PITE on every system. The number of distinct configurations a sampler finds is predicted to within 1.3% (median) by its string distribution, and LUCJ circuits with large ground-state overlap stall at 15-44 mHa even after $10^6$ executions. Counting two-qubit gates on a heavy-hex device model reverses the comparison with LUCJ: with lower-bound circuits, PITE needs 10-68 times more executions x gates on the molecules. On two IBM Heron processors (12-qubit Hubbard ring) the PITE ancilla accepted about half of the shots but did not flag particle-number errors, and PITE samples gave the largest errors.",
+   "genre_ids": [
+    "nisq",
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.11949",
+   "title": "Gate-Level Permutation-Protected DFS Logical Computation",
+   "authors": [
+    "Richard D. P. East",
+    "Vladyslav Los",
+    "Maciej Koch-Janusz"
+   ],
+   "published_at": null,
+   "abstract": "Passive symmetry-based protection using decoherence free subspaces (DFS) and noiseless subsystems (NS) offers a practical route to improving near-term quantum computations prior to the availability of large-scale error correction. Recently, break-even fidelity on a noisy digital quantum processor has been demonstrated for DFS$_3$-encoded logical qubits, albeit only in a memory setting. The key goal of protecting logical computations using DFS encodings on noisy hardware is obstructed by the lack of noise-resilient representations of universal logical DFS gate sets in terms of the standard physical gate sets of digital quantum processors. Here, we overcome this challenge by exploiting the fact that the logical DFS gates are equivariant operators with respect to the collective symmetry defining the DFS. Using the key example of DFS$_3$, which protects against collective SU(2)-noise via a 3-qubit encoding, we construct shallow physical-gate implementations of a universal DFS$_3$ logical gate set. We combine analytical methods, deriving compact exact representations of logical phase and controlled-phase gates using ZX calculus, with SU(2)-equivariant quantum machine learning to provide shallow approximate representations of logical Hadamard and X gates. We benchmark the obtained logical gate set on the IBM Boston quantum processor, demonstrating break-even performance with respect to the physical gates under gauge postselection in the memory setting and for isolated logical operations, and without postselection in cluster-state memory retention on up to 35 logical qubits (105 encoding qubits).",
+   "genre_ids": [
+    "ft",
+    "nisq"
+   ]
+  },
   {
    "arxiv_id": "2612.11980",
    "title": "Fast and shot-efficient Pauli-basis measurement design for Hamiltonian expectation values",

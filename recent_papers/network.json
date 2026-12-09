@@ -1,6 +1,24 @@
 {
- "generated_at": "2026-12-09T17:46:22Z",
+ "generated_at": "2026-12-09T22:15:01Z",
  "papers": [
+  {
+   "arxiv_id": "2612.12435",
+   "title": "Reinforcement Learning for Online Entanglement Scheduling in Distributed Quantum Computing",
+   "authors": [
+    "Luke Andreesen",
+    "Freya Shah",
+    "Shobhit Gupta",
+    "Yutong Wang",
+    "Dyuman Bhattacharya",
+    "Taylor L. Patti",
+    "Manish Kumar Singh"
+   ],
+   "published_at": null,
+   "abstract": "Distributed quantum computing offers a path to scaling up quantum computers by connecting multiple processors. Remote gates between processors consume Bell pairs generated stochastically over photonic links, and these pairs decohere during storage. Compilation fixes which remote gates a program requires, but not when their Bell pairs are generated. When several gates compete for a link, the scheduler must decide at runtime which request to serve next, a choice that shapes both execution time and fidelity. Here we introduce an actor-critic reinforcement-learning scheduler that refines a pretrained cost model with a transformer that accounts for interactions among competing requests. The policy is fine-tuned with proximal policy optimization and uses only information available at decision time. In discrete-event simulations of eight 100-qubit circuits distributed across two processors, it achieves the lowest mean execution time on seven, outperforming rule-based and planning methods. The learned scheduler reduces mean completion time relative to first-come, first-served dispatch on all eight circuits, with the largest reduction of 15.6% on an Ising-model circuit. At a higher entanglement-generation rate, its advantage over a critical-path priority heuristic persists on five of the eight circuits. In a separate simulation of Ising circuits, a modeled 15% reduction in execution time raises fitted 28-qubit output-state fidelity by 47%, although absolute fidelity remains low. On an 18-qubit Ising circuit, the scheduler roughly halves mean Bell-pair storage time. An illustrative distributed error-correction model projects a lower logical failure probability as a result. These results show that learned scheduling, which requires no changes to hardware or compiled programs, can make better use of entanglement across diverse distributed programs.",
+   "genre_ids": [
+    "network"
+   ]
+  },
   {
    "arxiv_id": "2612.13352",
    "title": "Optimal characterization of graph-diagonal states for quantum networks",

@@ -1,6 +1,49 @@
 {
- "generated_at": "2026-12-09T17:46:22Z",
+ "generated_at": "2026-12-09T22:15:01Z",
  "papers": [
+  {
+   "arxiv_id": "2612.13694",
+   "title": "Quantum attacks on elliptic curve cryptography within the block times of most cryptocurrencies",
+   "authors": [
+    "Tanuj Khattar",
+    "Adam Zalcman",
+    "Martin Eker\\aa{}",
+    "Ryan Babbush",
+    "Craig Gidney"
+   ],
+   "published_at": null,
+   "abstract": "Shor's algorithm for the discrete logarithm problem splits into a pre-key phase, in which the quantum computer is primed given a description and a generator of the group, and a post-key phase that depends on the target public key. In this work, we show how to distribute the recovery of an $m$-bit private key across a sufficiently large network of primed quantum computers to reduce the post-key latency from ${\\sim}\\,m/w$ windowed group operations on a single primed machine down to just one such operation, for a window size of $w$ qubits. Using classical networking alone, this latency may be reached for moderate $m$ via Eker{\\aa}'s multi-run tradeoffs, but this requires a large fleet in which each machine independently executes the pre-key phase, and the lattice-based post-processing limits the scaling in $m$ for fixed $w$. For arbitrary $m$, the fleet size can be reduced by using a quantum network to entangle ${\\sim}\\,m/w$ machines prior to priming. Once this initial entanglement is established, no further quantum communication is needed. The computation reduces to a single-machine run split across the fleet, and the pre-key phase executes almost as quickly as the post-key phase. In both cases, once the machines have been primed, the primed state may be re-used to target many distinct private keys one at a time at the cost of executing only the post-key phase for each target. We estimate that at most 13 quantumly networked machines or at most 37 classically networked machines are sufficient to cut the private-key recovery time down to ${\\sim}\\,21$ seconds on a fast-clock superconducting architecture for the secp256k1 elliptic curve group used by major cryptocurrencies. This increases the success probability of on-spend attacks in Bitcoin from ${\\sim}\\,61\\%$ to ${\\sim}\\,96\\%$ and, for the first time, brings the specter of on-spend attacks to Ethereum.",
+   "genre_ids": [
+    "algo",
+    "crypto"
+   ]
+  },
+  {
+   "arxiv_id": "2612.12728",
+   "title": "Design and Analysis of Quantum Key Distribution Protocols",
+   "authors": [
+    "Rashi Jain"
+   ],
+   "published_at": null,
+   "abstract": "Over the last decade, there has been a significant rise in online transactions, e-commerce activities and digital communication. Along with these, cyber-attacks have also observed a rapid increase. This has questioned the security of sensitive information such as PINs, credit card numbers, etc. being exchanged over the public channel using the methods of classical cryptography, ensuring the security of the key responsible for secure communications. But with the recent development of quantum computers, the classical community has had a shakedown, emphasizing on the urgent need of new cryptographic methods that stand strong against both classical and quantum attackers. The distribution of the secret key which is used for secure communication over a classical channel is the one of the most challenging tasks. The most developed field of quantum information theory today is quantum cryptography, in particular, quantum key distribution (QKD). \\\\ In this thesis, we investigate a few extensions and modifications of existing QKD protocols and analyze their performance under different eavesdropping conditions.",
+   "genre_ids": [
+    "crypto"
+   ]
+  },
+  {
+   "arxiv_id": "2612.11843",
+   "title": "Hidden side-channels in Decoy-State Quantum Key Distribution",
+   "authors": [
+    "Yu Hao Lin",
+    "Wen-Bin Luo",
+    "Hoi-Kwong Lo"
+   ],
+   "published_at": null,
+   "abstract": "The decoy-state method is central to practical quantum key distribution with weak coherent pulses. Here, we show that external intensity modulation can introduce a hidden intra-pulse side-channel even when pulses are independent and identically distributed. Time-varying modulation imprints the intensity setting on the temporal amplitude and phase of the pulse, making signal and decoy states distinguishable at fixed photon number. This violates the indistinguishability assumption underlying standard decoy-state estimation and can substantially reduce the certified secret-key rate. Here, we quantify the photon-number-dependent distinguishability and its strong dependence on the ratio of electrical to optical pulse durations. Our results show that suppressing inter-pulse patterning alone is insufficient to ensure decoy-state security and motivate characterization of the full temporal modes of the emitted pulses.",
+   "genre_ids": [
+    "crypto"
+   ]
+  },
   {
    "arxiv_id": "2612.13354",
    "title": "Maximal Randomness and Perfect Key in the Minimal Bell Scenario: Primal and Dual Geometry",

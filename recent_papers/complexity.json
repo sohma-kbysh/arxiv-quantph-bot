@@ -1,6 +1,35 @@
 {
- "generated_at": "2026-12-09T17:46:22Z",
+ "generated_at": "2026-12-09T22:15:01Z",
  "papers": [
+  {
+   "arxiv_id": "2612.13584",
+   "title": "The Source of the Power and Limitations of QAC$^0$",
+   "authors": [
+    "Lucas Gretta",
+    "Malvika Raj Joshi"
+   ],
+   "published_at": null,
+   "abstract": "OpenAI recently proved that Parity $\\not \\in$ QAC$^0$. Although they left it as an implicit bound, their proof yields a $\\Omega(\\log \\log \\log n)$ lower bound for parity for both QAC$^0$ and QAC$^0[\\mathrm{QRAM}]$ (i.e. with an Indexing oracle) with polynomially many ancillae. We present some new independent results that both strengthen OAI's lower bound and highlight the gaps in the current understanding of QAC$^0$ Our results show: 1. Any $O(1)$-depth QAC circuit can be compressed so that its ancilla count is polynomial in its size (number of multi-qubit gates), while exactly preserving the induced channel on any designated set of target registers. This means that even with arbitrarily large quantum advice, i.e. QAC$^0/\\infty$, any non-negligible correlation with Parity is impossible in $O(1)$ depth using only poly$(n)$ multi-qubit gates. Note, OAI's proof only rules out poly$(n)$-qubit advice. 2. Strong pseudo-randomness is not achievable in QAC$^0$. In fact, both classical PRGs and their quantum analogues, (strong) pseudo-random unitaries, are equivalent to Fanout/Parity. In contrast, weak PRUs, which do not provide security against inverse queries, are known to be in QAC$^0$. 3. For any fixed index state (not necessarily classical), the map implementing coherent indexing on every data input can be performed cleanly in QAC$^0$. This upper-bound adds severe limitations on any separation attempts between QAC$^0$ and QAC$^0[\\mathrm{QRAM}]$ via state-synthesis. We also provide a human explanation of the motivation and insights behind OAI's proof, showing that \"localization\" is simply the Fourier tail bound of the corresponding input-preserving (dirty-computation) circuit. Finally, we rewrite the proof to explicitly show the tail bound and isolate where it loses the crucial structure needed for a sharper bound.",
+   "genre_ids": [
+    "complexity"
+   ]
+  },
+  {
+   "arxiv_id": "2612.12924",
+   "title": "A tight lower bound on exact quantum query complexity for symmetric Boolean functions",
+   "authors": [
+    "Zekun Ye",
+    "Yunqi Huang",
+    "Lvzhou Li",
+    "Shenggen Zheng"
+   ],
+   "published_at": null,
+   "abstract": "A fundamental problem in the query model is to determine the largest separation between deterministic query complexity $D(f)$ and exact quantum query complexity $Q_{\\mathrm{E}}(f)$. We resolve this problem for symmetric total Boolean functions on $n$ bits by proving that every nonconstant function $f$ in this class satisfies $Q_{\\mathrm{E}}(f) \\ge \\lceil n/2 \\rceil$, which is tight for the parity function. Since $D(f)=n$ for every such function, we obtain $D(f)\\le 2 Q_{\\mathrm{E}}(f)$, showing that exact quantum algorithms achieve at most a twofold speedup on this class and answering an open question of Ambainis, Iraids, and Nagaj (SOFSEM 2017). Our proof uses Blekherman's decomposition into sums of squares to establish a tight lower bound for symmetric partial Boolean functions more generally: every such nonconstant function $f$ defined on inputs of $N$ Hamming weights satisfies $Q_{\\mathrm{E}}(f)\\ge \\lfloor {N/2} \\ rfloor$. In particular, $Q_{\\mathrm{E}}(f)=T$ implies $N\\le 2T+1$. Moreover, when $N=2T+1$ and $f(x)=1$ for a single Hamming weight, we show that $Q_{\\mathrm{E}}(f)=T$ if and only if $f$ is a generalized Deutsch--Jozsa function.",
+   "genre_ids": [
+    "complexity",
+    "algo"
+   ]
+  },
   {
    "arxiv_id": "2612.13231",
    "title": "Optimal Round Complexity of Quantum Weak Coin Flipping with Logarithmic Space",

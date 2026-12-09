@@ -1,6 +1,99 @@
 {
- "generated_at": "2026-12-09T17:46:22Z",
+ "generated_at": "2026-12-09T22:15:01Z",
  "papers": [
+  {
+   "arxiv_id": "2612.13429",
+   "title": "Interaction selection rules in two-particle discrete-time quantum walks",
+   "authors": [
+    "Kanad Sengupta",
+    "Anirudh Verma",
+    "Trijeet Chandra",
+    "C. M. Chandrashekar"
+   ],
+   "published_at": null,
+   "abstract": "Interacting quantum walks provide a powerful framework for simulating the dynamics of interacting quantum particles. Experimentally, two-particle discrete-time quantum walks with interactions have been realized using photons and superconducting qubits. Their interactions, however, are usually parametrized for distinguishable walkers, leaving unclear which interaction channels identical particles can actually sense. We decompose the Floquet step into exchange and relative-parity sectors, verify the resulting selection rules by direct propagation, and analyse pair confinement through the Bloch spectra of the relative motion. Exchange symmetry acts as an internal filter: it reduces a general on-site ($U(4)$) collision operation to a ($U(3)$) block on the triplet for bosons and to a single phase on the singlet for fermions, implying that fermions cannot sense the same-spin collision phase or on-site coin flips. Relative-coordinate parity acts as a spatial filter: the initial separation selects either the contact channel or the strictly nearest-neighbour channel. For walkers initialized on opposite sublattices, bosons and fermions exhibit identical position and coin distributions but momentum correlations shifted by $\\pi$. The two filters also distinguish two mechanisms of confinement. The same-spin phase binds only bosonic pairs, and their confinement follows from a rank-two secular equation that agrees with direct propagation to within $10^{-3}$. At the Heisenberg SWAP point, flat bands cage pairs of either statistics, with additional contact binding for bosons. Caging sustains a period-two oscillation of the internal entanglement, whereas binding allows it to relax, so the two mechanisms can be distinguished without spectroscopy. Both filters hold exactly for any number of walkers and provide two null tests, each sensitive to a different kind of experimental imperfection.",
+   "genre_ids": [
+    "algo"
+   ]
+  },
+  {
+   "arxiv_id": "2612.12420",
+   "title": "Conditional disclosure of secrets with polynomial randomness and quantum communication",
+   "authors": [
+    "Alex May"
+   ],
+   "published_at": null,
+   "abstract": "In the conditional disclosure of secrets (CDS) setting, two players, Alice and Bob, jointly control the disclosure of a secret to a third party, the referee, without communicating directly with one another. Instead, the two parties use single messages sent to the referee along with shared correlation. In this article, we give an exposition of a recent AI-driven breakthrough showing that every function can be implemented in the CDS model using polynomial-sized quantum messages and polynomial-size shared classical randomness. This gives a super-polynomial improvement over all known classical strategies, even for worst-case functions. In the closely related setting of $f$-routing, this implies a new $f$-routing protocol with polynomial quantum communication and polynomial entanglement. Via a standard construction, the new CDS protocol also implies the existence of efficient constructions of secret sharing schemes with forbidden-graph access structures, when using quantum shares. This gives the first class of secret sharing schemes where using quantum shares asymptotically reduces share size compared to classical resources, at least compared to all known classical constructions.",
+   "genre_ids": [
+    "algo"
+   ]
+  },
+  {
+   "arxiv_id": "2612.11763",
+   "title": "Line Connectivity Is All You Need to Compile Quantum Conditionals",
+   "authors": [
+    "John Zhuoyang Ye",
+    "Jens Palsberg"
+   ],
+   "published_at": null,
+   "abstract": "Quantum conditionals (multi-controlled X gates) are widely used in quantum algorithms, but restricted qubit connectivity makes their compilation costly. Previously known circuits without helper qubits either require quadratically many CNOTs on a line or achieve a linear CNOT count only with unrestricted connectivity. We overcome this limitation with an exact $N$-qubit conditional using at most $66(N-1)$ CNOTs, all between adjacent qubits on a line, and no helper qubits. It runs on any path of $N$ qubits without routing. It also needs fewer T gates than the state of the art: at most $36(N-1)$ T gates and $4N-1$ rotations, where the linear-size scheme of Huang and Palsberg uses about $100N$ T gates. With one clean helper qubit, we give a line circuit with $10n-12$ CNOTs for $n$ controls. We formalize the correctness and resource bounds of both circuits in Lean 4. Compared with the best quadratic scheme placed on a line by hand, our circuit uses 1.8x fewer CNOTs on geometric mean over 8-33 qubits, reaching 3.0x at 33 qubits. Against the best of four existing schemes after compilation, the geometric-mean reductions are 2.6x on a line, 2.7x on a heavy-hex lattice, and 2.1x on a square grid. These savings extend to Grover's search and quantum walks, and the estimated T count after rotation synthesis is 2.1x below the best existing scheme. We also show that our scheme works better than the baselines on real IBM quantum hardware. On four processors, it achieves a higher fidelity than the scheme of Huang and Palsberg for conditionals on 4 to 6 qubits, Grover's search, a qubitization step, and table lookup, for example 0.45 against 0.09 for Grover's search on five qubits. It is also ahead of the scheme of da Silva and Park on Grover's search, qubitization, and table lookup.",
+   "genre_ids": [
+    "algo",
+    "hardware"
+   ]
+  },
+  {
+   "arxiv_id": "2612.13694",
+   "title": "Quantum attacks on elliptic curve cryptography within the block times of most cryptocurrencies",
+   "authors": [
+    "Tanuj Khattar",
+    "Adam Zalcman",
+    "Martin Eker\\aa{}",
+    "Ryan Babbush",
+    "Craig Gidney"
+   ],
+   "published_at": null,
+   "abstract": "Shor's algorithm for the discrete logarithm problem splits into a pre-key phase, in which the quantum computer is primed given a description and a generator of the group, and a post-key phase that depends on the target public key. In this work, we show how to distribute the recovery of an $m$-bit private key across a sufficiently large network of primed quantum computers to reduce the post-key latency from ${\\sim}\\,m/w$ windowed group operations on a single primed machine down to just one such operation, for a window size of $w$ qubits. Using classical networking alone, this latency may be reached for moderate $m$ via Eker{\\aa}'s multi-run tradeoffs, but this requires a large fleet in which each machine independently executes the pre-key phase, and the lattice-based post-processing limits the scaling in $m$ for fixed $w$. For arbitrary $m$, the fleet size can be reduced by using a quantum network to entangle ${\\sim}\\,m/w$ machines prior to priming. Once this initial entanglement is established, no further quantum communication is needed. The computation reduces to a single-machine run split across the fleet, and the pre-key phase executes almost as quickly as the post-key phase. In both cases, once the machines have been primed, the primed state may be re-used to target many distinct private keys one at a time at the cost of executing only the post-key phase for each target. We estimate that at most 13 quantumly networked machines or at most 37 classically networked machines are sufficient to cut the private-key recovery time down to ${\\sim}\\,21$ seconds on a fast-clock superconducting architecture for the secp256k1 elliptic curve group used by major cryptocurrencies. This increases the success probability of on-spend attacks in Bitcoin from ${\\sim}\\,61\\%$ to ${\\sim}\\,96\\%$ and, for the first time, brings the specter of on-spend attacks to Ethereum.",
+   "genre_ids": [
+    "algo",
+    "crypto"
+   ]
+  },
+  {
+   "arxiv_id": "2612.13391",
+   "title": "The Quantum Maze Optimization Problem: A Discrete-Time Quantum Stochastic Walk Model",
+   "authors": [
+    "Artem Kandaurov",
+    "Aur\\'el G\\'abris",
+    "Igor Jex",
+    "Ludv\\'ik Cigna",
+    "Hsi-Sheng Goan",
+    "Hagen-Henrik Kowalski",
+    "Ali Abedi"
+   ],
+   "published_at": null,
+   "abstract": "We propose a reinforcement learning framework for optimizing discrete time quantum stochastic walks in dynamic quantum maze environments. We use a bipartite lattice structure with unitary quantum walk operators, which give precise control over the evolution of the walker as the agent modifies the maze topology by adding or removing connections. Within a fixed number of actions, the agent learns to reshape the maze to maximize the escape probability to an absorbing sink node. A key feature of the model is a stochastic coin mechanism that enables continuous interpolation between coherent quantum and classical random walk dynamics. Our results show that, without control, transport to the sink is maximal at low but non-zero stochasticity, and that the trained agent improves transport at every stochasticity level.",
+   "genre_ids": [
+    "algo",
+    "qml"
+   ]
+  },
+  {
+   "arxiv_id": "2612.12924",
+   "title": "A tight lower bound on exact quantum query complexity for symmetric Boolean functions",
+   "authors": [
+    "Zekun Ye",
+    "Yunqi Huang",
+    "Lvzhou Li",
+    "Shenggen Zheng"
+   ],
+   "published_at": null,
+   "abstract": "A fundamental problem in the query model is to determine the largest separation between deterministic query complexity $D(f)$ and exact quantum query complexity $Q_{\\mathrm{E}}(f)$. We resolve this problem for symmetric total Boolean functions on $n$ bits by proving that every nonconstant function $f$ in this class satisfies $Q_{\\mathrm{E}}(f) \\ge \\lceil n/2 \\rceil$, which is tight for the parity function. Since $D(f)=n$ for every such function, we obtain $D(f)\\le 2 Q_{\\mathrm{E}}(f)$, showing that exact quantum algorithms achieve at most a twofold speedup on this class and answering an open question of Ambainis, Iraids, and Nagaj (SOFSEM 2017). Our proof uses Blekherman's decomposition into sums of squares to establish a tight lower bound for symmetric partial Boolean functions more generally: every such nonconstant function $f$ defined on inputs of $N$ Hamming weights satisfies $Q_{\\mathrm{E}}(f)\\ge \\lfloor {N/2} \\ rfloor$. In particular, $Q_{\\mathrm{E}}(f)=T$ implies $N\\le 2T+1$. Moreover, when $N=2T+1$ and $f(x)=1$ for a single Hamming weight, we show that $Q_{\\mathrm{E}}(f)=T$ if and only if $f$ is a generalized Deutsch--Jozsa function.",
+   "genre_ids": [
+    "complexity",
+    "algo"
+   ]
+  },
   {
    "arxiv_id": "2612.13595",
    "title": "Experimentally Certifiable Quantum Advantage for Oscillator Model Verification",

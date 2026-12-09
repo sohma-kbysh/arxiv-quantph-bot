@@ -1,6 +1,55 @@
 {
- "generated_at": "2026-12-09T12:47:14Z",
+ "generated_at": "2026-12-09T17:46:22Z",
  "papers": [
+  {
+   "arxiv_id": "2612.11980",
+   "title": "Fast and shot-efficient Pauli-basis measurement design for Hamiltonian expectation values",
+   "authors": [
+    "Bruno Murta",
+    "Abbas Ebadi",
+    "Alexander Gresch",
+    "Martin Kliesch"
+   ],
+   "published_at": null,
+   "abstract": "When estimating expectation values on quantum computers, one often trades shorter circuits for more samples. This is particularly relevant for sparse observables measured in local Pauli bases, as is common on noisy intermediate-scale quantum devices. For this task, ShadowGrouping [Nat. Commun. 16, 689 (2025)] is the most sample-efficient protocol with single-qubit bases for standard molecular benchmarks. We trace its performance back to two effects. Its adaptively generated measurement groups yield lower shot noise than static groupings, and its greedy shot allocation matches a global optimization over these groups at large shot budgets. We then reduce its classical preprocessing time by more than an order of magnitude at comparable precision, from hours to minutes for the largest standard benchmark. This enables benchmarks for molecular Hamiltonians with up to 30 qubits. Extrapolating them, we predict that about $10^9$ samples suffice to reach chemical precision for 40-qubit molecular Hamiltonians in a minimal (STO-3G) basis. At the repetition rates of superconducting qubits, such a quantum computation would take about a day.",
+   "genre_ids": [
+    "nisq",
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.13367",
+   "title": "Dissipative Quantum Fourier Transform",
+   "authors": [
+    "Nadir Samos S\\'aenz de Buruaga",
+    "Kristian Wold",
+    "Julien Br\\'ehier",
+    "Sergey Denisov",
+    "David J. Luitz",
+    "Karol {\\.Z}yczkowski",
+    "Toma\\v{z} Prosen",
+    "Pedro Ribeiro"
+   ],
+   "published_at": null,
+   "abstract": "The Quantum Fourier Transform (QFT) lies at the core of many quantum algorithms. When its gates are executed one after another under a static perturbation acting on the whole register, errors add up coherently and the infidelity grows as the cube of the number of qubits $n$. Prosen and \\v{Z}nidari\\v{c} showed that an equivalent circuit with twice as many gates (here, iQFT) restores the quadratic growth set by the circuit length. We ask when the extra gates pay off in the presence of dissipation. For a static random-matrix perturbation of strength $\\delta$ acting after each gate, as in their model, combined with random Kraus maps of weight $\\kappa$, we show that on average the dissipation acts as a global depolarising channel, whatever its Kraus rank, and we evaluate the coherent contribution exactly to second order. The iQFT is preferable below a dissipation strength $\\kappa_\\star\\propto n\\,\\delta^2$ that grows linearly with $n$; at fixed target fidelity the acceptable window of noise parameters closes as $n^{-4}$ and becomes dominated by the iQFT.",
+   "genre_ids": [
+    "algo",
+    "nisq"
+   ]
+  },
+  {
+   "arxiv_id": "2612.13528",
+   "title": "Connectome-guided qubit layout for a quantum generative model of brain activity",
+   "authors": [
+    "Milan Nemy"
+   ],
+   "published_at": null,
+   "abstract": "Near-term quantum processors couple each qubit to at most four neighbours, and a generative model that runs without routing can therefore represent only a small, fixed set of pairwise interactions. Which variables are placed on neighbouring qubits then becomes the central modelling decision. We show that independent prior knowledge about the data can guide this decision, using the human brain as a test case: white-matter connectivity measured by diffusion MRI determines which brain regions are assigned to coupled qubits in a quantum generative model of their resting-state functional MRI co-activation. Instantaneous quantum polynomial circuits were trained classically on 120 subjects of the Human Connectome Project and sampled on two IBM processors (156-qubit Heron, 120-qubit Nighthawk) with one two-qubit gate per coupler, up to 100 qubits and 300 CZ gates, without error mitigation. In three configurations (34 brain areas on Heron; 34 areas and 100 regions on Nighthawk) the connectome-guided layout reproduced 14.8%, 24.3% and 12.6% of the pairwise co-activation variance of 60 held-out subjects, against a mean of 5.3%, 5.2% and 1.2% for random layouts on the same qubits. A comparison of layout rules at 100 qubits showed that the gain is not merely geometric: layouts guided by streamline counts outperformed layouts guided by streamline length (12.5% against 9.6%), and adding homotopic connections raised the explained share to 15.8%. Hardware results followed classical predictions (correlation of 0.98 to 0.99), and the ordering of layout rules replicated in a second parcellation with 200 regions. We derive three structural properties of these circuits that explain why layout governs their performance. The circuits are classically simulable and no quantum advantage is claimed. The results establish data-informed layout as a design principle for quantum generative models of scientific data.",
+   "genre_ids": [
+    "nisq",
+    "qml"
+   ]
+  },
   {
    "arxiv_id": "2612.13146",
    "title": "NeighborSteer and Sentinel-Q: Targeted Crosstalk Attacks on Quantum Portfolio Optimization in Multi-Tenant Quantum Clouds and a Layered Defense",

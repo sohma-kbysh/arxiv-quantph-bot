@@ -1,6 +1,71 @@
 {
- "generated_at": "2026-12-09T12:47:14Z",
+ "generated_at": "2026-12-09T17:46:22Z",
  "papers": [
+  {
+   "arxiv_id": "2612.12874",
+   "title": "Entangled by Geometry: From Random Quantum Circuits to Random Tensor Networks",
+   "authors": [
+    "Taisei Matsuo",
+    "Masayuki Ohzeki"
+   ],
+   "published_at": null,
+   "abstract": "We investigate how intragate noise and externally supplied entanglement affect the ability of quantum circuits to sustain extensive entanglement. Starting from a brickwork random quantum circuit (RQC), we consider three physical conditions: an ideal circuit, a circuit subject to intragate projective noise, and a circuit supplied with auxiliary entanglement. By replacing the corresponding Haar gate ensembles with Gaussian ensembles, we obtain square, honeycomb, and triangular random tensor networks (RTNs), respectively. We map these RTNs to permutation spin models and estimate their critical bond dimensions in the quenched limit using duality analysis and tensor renormalization. Both approaches predict increasing critical bond dimensions from triangular to square to honeycomb, with a volume law at $D=2$ on the square and triangular lattices but an area law on the honeycomb lattice. At $D=3$, all three are predicted to sustain a volume law. These results suggest that local dimension and network connectivity provide complementary routes to extensive entanglement. In particular, we conjecture that qutrit quantum computers can sustain extensive entanglement under intragate projective noise that destroys the volume law for qubits.",
+   "genre_ids": [
+    "foundations",
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.12097",
+   "title": "Quantum approximation of the hardcore partition function with Rydberg atoms",
+   "authors": [
+    "Tian Xia",
+    "Salil Bedkihal",
+    "James D. Whitfield",
+    "Mattias Fitzpatrick"
+   ],
+   "published_at": null,
+   "abstract": "Quantum computing promises to speed up classically hard combinatorial optimization problems. Recent algorithms on the Rydberg atom hardware platform observed a superlinear speedup over simulated annealing in solving the maximum independent set (MIS) problem on certain unit disk graph instances. Here, instead of using Rydberg atoms to solve the MIS problem exactly or finding maximal independent sets, we encode the hardcore Gibbs distribution with tunable fugacities in the ground state of a stoquastic frustration-free (SFF) parent Hamiltonian whose local terms are single-atom projectors conditioned on the Rydberg blockade. We analyze the algorithmic complexity of preparing SFF ground states on Rydberg-atom platforms using spectral filtering based on Chebyshev polynomial expansions and Jackson kernels, combined with detectability-lemma operators. We also develop complementary classical and quantum protocols for efficient state verification of the hardcore Gibbs distribution. Leveraging quantum samples produced on Rydberg devices, we obtain estimators for the hardcore partition function and generalize the framework to the estimation of the monomer-dimer partition function and the evaluation of the Tutte polynomial. Our approach highlights the interplay between quantum many-body dynamics, statistical mechanics, and graph theory. The proposed protocol improves the spectral-gap dependence of classical Glauber dynamics quadratically, from $1/\\gamma$ to $1/\\sqrt{\\gamma}$.",
+   "genre_ids": [
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.11980",
+   "title": "Fast and shot-efficient Pauli-basis measurement design for Hamiltonian expectation values",
+   "authors": [
+    "Bruno Murta",
+    "Abbas Ebadi",
+    "Alexander Gresch",
+    "Martin Kliesch"
+   ],
+   "published_at": null,
+   "abstract": "When estimating expectation values on quantum computers, one often trades shorter circuits for more samples. This is particularly relevant for sparse observables measured in local Pauli bases, as is common on noisy intermediate-scale quantum devices. For this task, ShadowGrouping [Nat. Commun. 16, 689 (2025)] is the most sample-efficient protocol with single-qubit bases for standard molecular benchmarks. We trace its performance back to two effects. Its adaptively generated measurement groups yield lower shot noise than static groupings, and its greedy shot allocation matches a global optimization over these groups at large shot budgets. We then reduce its classical preprocessing time by more than an order of magnitude at comparable precision, from hours to minutes for the largest standard benchmark. This enables benchmarks for molecular Hamiltonians with up to 30 qubits. Extrapolating them, we predict that about $10^9$ samples suffice to reach chemical precision for 40-qubit molecular Hamiltonians in a minimal (STO-3G) basis. At the repetition rates of superconducting qubits, such a quantum computation would take about a day.",
+   "genre_ids": [
+    "nisq",
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.13693",
+   "title": "Belief Propagation for Tensor Networks: A Free Energy Perspective",
+   "authors": [
+    "Joseph Tindall",
+    "Johnnie Gray",
+    "Siddhant Midha",
+    "Matthew T. Fishman",
+    "Michael P. Zaletel",
+    "Dmitry A. Abanin",
+    "Garnet Kin-Lic Chan",
+    "E. Miles Stoudenmire"
+   ],
+   "published_at": null,
+   "abstract": "Belief propagation (BP), long a workhorse of statistical inference and error correction, has emerged as a powerful tool for contracting and optimizing tensor networks. In this Perspective we present tensor network BP and its extensions from a single viewpoint: the region-based approximation of the free energy $F = -\\log Z$ associated with a tensor network. BP makes the simplest such approximation, the Bethe free energy, stationary. Its stationary point then provides the environments, gauges and gate updates at the heart of many practical tensor network algorithms used for quantum simulation. Building the free energy from larger regions opens up two routes beyond the Bethe approximation. One makes the corresponding enlarged free energy stationary, giving generalized message passing procedures within which algorithms such as CTMRG can be formulated. The other route evaluates the larger-region free energy at the BP messages, giving loop and cluster corrections whose convergence can, under suitable conditions, be rigorously established. We survey applications to quantum dynamics and to the equilibrium physics of challenging quantum models, and close with our outlook on the open problems and opportunities in the fields of many-body physics, quantum computation, error correction and statistical physics.",
+   "genre_ids": [
+    "sim",
+    "qec"
+   ]
+  },
   {
    "arxiv_id": "2612.12829",
    "title": "Norm-Tight Block-Encodings for Quantum Matrix Functions: Unifying Fractional Dynamics and Non-Hermitian Polynomials",

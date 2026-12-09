@@ -1,6 +1,35 @@
 {
- "generated_at": "2026-12-09T12:47:14Z",
+ "generated_at": "2026-12-09T17:46:22Z",
  "papers": [
+  {
+   "arxiv_id": "2612.13462",
+   "title": "Beyond Exact Equivalence: Verifying Approximate Quantum Compilation with Pauli Propagation",
+   "authors": [
+    "Matthew Tremba",
+    "Paul Hovland",
+    "Jan H\\\"uckelheim",
+    "Ji Liu"
+   ],
+   "published_at": null,
+   "abstract": "Trustworthy quantum computing requires verifying that compilation preserves circuit functionality within an acceptable error budget, particularly in the era of AI-proposed and implemented optimizations. Transformations such as Clifford+T synthesis introduce controlled approximations, making exact equivalence an overly restrictive verification criterion. We present a framework for verifying approximate quantum compilation using Pauli propagation. The framework computes lower and upper bounds on process infidelity from propagated Pauli-generator mismatches, accounts for truncation error, and determines whether the compiled circuit satisfies a specified tolerance. Clifford deferral, parallel propagation, and early rejection improve verification efficiency. Our evaluation shows that the framework can accept approximate transformations within tolerance and reject injected errors exceeding that tolerance. It verifies structured Hamiltonian simulation circuits with up to 128 logical qubits on a laptop, a 16$\\times$ increase over the largest instance verified by the evaluated baselines. We also provide two case studies demonstrating the framework's utility for verification-guided FTQC synthesis optimization and for verifying AI-optimized quantum circuits.",
+   "genre_ids": [
+    "ft",
+    "algo"
+   ]
+  },
+  {
+   "arxiv_id": "2612.11944",
+   "title": "Local-unitary equivalence and CSS representatives of stabilizer codes",
+   "authors": [
+    "Mingyuan Wang"
+   ],
+   "published_at": null,
+   "abstract": "Local unitaries can map a single stabilizer state to states in exponentially many distinct local Clifford classes. We prove that any two Calderbank-Shor-Steane (CSS) codes in the same local-unitary orbit are local Clifford equivalent. We give one algorithm that decides local-unitary equivalence between two stabilizer codes and another that finds a CSS representative in a given code's local-unitary orbit or determines that none exists. Both use minimal stabilizer supports to reduce their graph-state searches to binary affine equations. For arbitrary $[[n,k]]$ codes specified by independent generators, each algorithm uses $\\widetilde{O}(n^4)$ bit operations and constructs the local gates whenever a conversion exists. Moreover, we show how the phases of a transversal diagonal layer on a CSS code determine whether the output is a stabilizer code and, if so, which logical gate the layer implements. In our distance-three examples, a single transversal $\\mathsf{T}$ layer maps the entire CSS code space onto a stabilizer code whose local Clifford class contains no CSS code. The switch itself implements a logical $\\mathsf{T}^\\dagger$, taking an encoded $\\lvert+\\rangle$ directly to a magic state in the new encoding.",
+   "genre_ids": [
+    "qec",
+    "ft"
+   ]
+  },
   {
    "arxiv_id": "2612.12161",
    "title": "HINT: Reducing Memory Overheads in a Disaggregated Quantum Memory Hierarchy",

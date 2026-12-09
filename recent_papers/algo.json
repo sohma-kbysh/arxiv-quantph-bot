@@ -1,6 +1,50 @@
 {
- "generated_at": "2026-12-08T19:30:03Z",
+ "generated_at": "2026-12-09T12:47:14Z",
  "papers": [
+  {
+   "arxiv_id": "2612.13489",
+   "title": "Variational Quantum Algorithms for Fluid Dynamic Problems with Unstructured Dense Operators and Efficient Upwind Schemes",
+   "authors": [
+    "Sergio Bengoechea",
+    "Paul Over",
+    "Alexios A. Michailidis",
+    "Martin Kiffner",
+    "Thomas Rung"
+   ],
+   "published_at": null,
+   "abstract": "This article presents variational quantum algorithms for prototypical linear and nonlinear problems of computational fluid dynamics. For the linear case, a Hadamard-test-based protocol is applied to analyze the inviscid flow around an airfoil, modeled by the classical panel method. The framework is further extended to solve the nonlinear Burgers' equation using semi-implicit time integration. Spurious oscillations at high P\\'eclet numbers are suppressed by efficiently incorporating upwind-biased discretization schemes for the convective term into the variational framework. The local flow direction required by these schemes is obtained by combining front-tracking with a measurement strategy that enables selective readouts at specific locations of the quantum register. As a result, neither full state tomography nor classical min/max operations are needed. In the presented methodology, operator learning techniques are used to obtain a shallow gate sequence that represents the resulting dense, non-unitary matrix. Additionally, the block encoding of non-unitary operators employs a single ancilla qubit that avoids post-selection and mid-circuit measurements within the Hadamard test. In both applications, noise-free state-vector simulations agree with the classical reference solutions to relative errors of about $10^{-4}\\,\\%$.",
+   "genre_ids": [
+    "nisq",
+    "algo"
+   ]
+  },
+  {
+   "arxiv_id": "2612.13173",
+   "title": "Containing error propagation across quantum algorithm papers: from rebuilding proofs to formalization",
+   "authors": [
+    "Ming-Yang Tan",
+    "Guo-Ping Guo",
+    "Zhao-Yun Chen"
+   ],
+   "published_at": null,
+   "abstract": "Advances in AI for mathematics and formal proof assistants such as Lean 4 are rapidly transforming how theoretical results are developed and verified. Quantum algorithm research, where core guarantees rest on mathematical proofs, progresses by chaining together earlier theorems and subroutines under the assumption that published results can be reused directly. To test this assumption and trace how mathematical flaws propagate across papers, we formalize and check core quantum algorithm results in Lean 4 and analyze how citing works respond to flawed statements. We find that isolated single-step slips rarely compromise a paper's core algorithmic idea or main claim. By contrast, composition errors from combining components with mismatched assumptions account for three quarters of weakened or refuted main claims and can propagate across later works. Widespread error propagation has been contained not by public corrections, which remain rare, but by later authors rebuilding the required proofs within their own frameworks in nearly 90% of substantive citing uses. However, rebuilding proofs case by case in natural language leaves published flaws unamended and makes direct reuse unreliable for both human researchers and AI agents. Moving from manual proof rebuilding to formalization turns this necessary reconstruction into a rigorous, machine-checked process that exposes hidden assumptions and contains error propagation. Anchoring formalized results in unified mathematical representations, as in our Lean 4 library Qatlib, further allows verified quantum components to be reused directly across papers.",
+   "genre_ids": [
+    "algo"
+   ]
+  },
+  {
+   "arxiv_id": "2612.12199",
+   "title": "Efficient Quantum Hahn Transform",
+   "authors": [
+    "Akul Sethi",
+    "Ning Bao"
+   ],
+   "published_at": null,
+   "abstract": "We present a quantum algorithm for the discrete Hahn transform, $H^{(\\alpha,\\beta)}$, which for fixed $\\alpha,\\beta > -1/2$ scales logarithmically in both the dimension and the inverse of the error parameter. This provides an exponential improvement, in the number of qubits, over the approach of Prakash et al. We achieve this by utilizing a connection between the Hahn and Kravchuk transform at $\\alpha = \\beta = 1/2$ and then leveraging the recent efficient Kravchuk transform. To achieve the transform at other values of $\\alpha,\\beta$ we show that $H^{(\\alpha,\\beta)}(H^{(1/2,1/2)})^{-1}$ can be equated with the time-evolution operator of an efficiently simulateable Hamiltonian and then composing this operator with $H^{(1/2,1/2)}$ gives the desired result. We fast-forward this time-dependent Hamiltonian using standard block-encoding techniques.",
+   "genre_ids": [
+    "algo"
+   ]
+  },
   {
    "arxiv_id": "2612.11583",
    "title": "The worst-case depth of Clifford circuits is asymptotically $4n/\\log_2 n$",

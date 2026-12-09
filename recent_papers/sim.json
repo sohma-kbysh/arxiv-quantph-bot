@@ -1,6 +1,67 @@
 {
- "generated_at": "2026-12-08T19:30:03Z",
+ "generated_at": "2026-12-09T12:47:14Z",
  "papers": [
+  {
+   "arxiv_id": "2612.12829",
+   "title": "Norm-Tight Block-Encodings for Quantum Matrix Functions: Unifying Fractional Dynamics and Non-Hermitian Polynomials",
+   "authors": [
+    "Chao Wang",
+    "Xi-Ning Zhuang",
+    "Menghan Dou",
+    "Zhao-Yun Chen",
+    "Yu-Chun Wu",
+    "Guo-Ping Guo"
+   ],
+   "published_at": null,
+   "abstract": "Unitary block-encodings of matrix functions $f(A)/C$ use $\\mathcal{O}(C\\|u_0\\|/\\|f(A)u_0\\|)$ state-preparation queries, yet structure-blind scales $C$ can exceed the optimal class norm $C_\\star$ exponentially. We introduce norm-tight output block-encodings ($C=\\Theta(C_\\star)$) attaining optimal initial-state queries and unifying QSVT, LCHS, and disk dilation. Using numerical ranges, we give circuits for all-order fractional dynamics ($\\alpha>0$) and degree-$d$ polynomials, yielding exponential amplification gains ($3^d\\to 4$), $\\mathcal{O}(t^\\alpha)$ fast-forwarding, and tight lower bounds.",
+   "genre_ids": [
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.12031",
+   "title": "As low as possible, but no lower: reliable ground-state energies from noisy quantum Krylov subspace diagonalization",
+   "authors": [
+    "Tushar Kumar Jain",
+    "Nicholas J. Mayhall"
+   ],
+   "published_at": null,
+   "abstract": "Quantum Krylov subspace diagonalization (QKSD) is a promising approach to ground-state energy estimation on early fault-tolerant quantum computers: it avoids the variational optimization loop and uses shallower circuits than quantum phase estimation. However, its main challenge is numerical ill-conditioning on the classical side, which amplifies measurement noise and can produce energies far below the ground state. Thresholding removes these false energies by projecting out noise-sensitive near-linear dependencies. While this works in principle, in practice the energy depends strongly on the chosen cutoff. Existing methods set the cutoff from the overlap matrix or from changes in the energy, but none tests the energy against its noise. We present Statistically Tested Adaptive Increase in Rank (STAIR), which tests the energy of each overlap eigenvector, and each drop in the energy as the rank grows, against their own noise, estimated from the same measurements. Compared with the best existing method on over 4,800 molecules, STAIR improves the rate of chemical accuracy from 73% to 88% and reduces the rate of catastrophic errors (above 160 mHa) 165-fold. It reduces the occurrence of false low energies to only 1% of calculations, compared with 25% to 64% for the existing methods. On published data from a 57-qubit IBM quantum processor, the existing methods give errors larger than the spectral width 2.9 to 550 times as often as STAIR, and false low energies in 24% to 79% of cases, against 9% for STAIR. Across molecules, spin and lattice models, and hardware data, STAIR is the only method that keeps large errors rare, with the same settings throughout. STAIR thus largely removes a central obstacle to QKSD, bringing it a step closer to quantum advantage in ground-state energy estimation.",
+   "genre_ids": [
+    "nisq",
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.11975",
+   "title": "Entanglement evolution from bosonic crosscap states",
+   "authors": [
+    "Konstantinos Chalas",
+    "Pasquale Calabrese",
+    "Spyros Sotiriadis"
+   ],
+   "published_at": null,
+   "abstract": "The non-equilibrium dynamics of isolated quantum many-body systems can be characterized through the spreading of entanglement and correlations. For quenches from weakly entangled states in integrable systems, entanglement growth is successfully described by the quasiparticle picture, whereas much less is known about highly entangled initial states. Here we investigate quenches from bosonic crosscap states in the strongly massive harmonic chain. We construct these states as Gaussian squeezed states with long-range antipodal correlations, accounting for the generally nonlocal relation between bosonic ladder operators and the physical canonical variables. They provide a bosonic counterpart of fermionic crosscap states, but their entanglement content, controlled by the squeezing parameter, can become arbitrarily large. We develop an antipodal quasiparticle picture for the dynamics of entanglement entropy, mutual information, and logarithmic negativity, finding excellent agreement with exact covariance-matrix calculations. The evolution depends sensitively on subsystem geometry: correlations between antipodal intervals initially decrease, whereas those between nearby intervals may develop only after a finite delay. At later times, all three measures exhibit oscillations around time-averaged values, for which we derive analytical quasiparticle predictions. These results extend the quasiparticle picture of entanglement entropy dynamics to highly entangled bosonic initial states.",
+   "genre_ids": [
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.13434",
+   "title": "Overlapotron: Zero-Shot Molecular Transfer for Quantum State Preparation",
+   "authors": [
+    "Kouhei Nakaji",
+    "Alex Zook",
+    "J\\'er\\^ome F. Gonthier",
+    "Al\\'an Aspuru-Guzik"
+   ],
+   "published_at": null,
+   "abstract": "Fault-tolerant quantum algorithms for chemistry need an initial state with high overlap with the target state. Current methods build that state for one molecule at a time, from a classical solution of that same molecule or from a per-molecule quantum optimization. In this paper, we propose Overlapotron, a model that predicts the initial-state preparation circuit of an unseen molecule from the molecule alone, with no target state and no per-molecule optimization at test time. An equivariant molecular-orbital encoder feeds heads whose output size follows the molecule while the learned weights stay fixed. We show transfer in two regimes. On exact state-vector targets, the heads emit unitary coupled cluster with singles and doubles (UCCSD) and coupled exchange operator (CEO) circuits. On density matrix renormalization group (DMRG) matrix product state (MPS) targets computed at a fixed bond dimension, we introduce the brickwall family, whose overlap with an MPS contracts as a tensor network, so training scales past the state-vector limit. One brickwall model trained on 25,877 QM7 states of at most 88 qubits transfers to QM9 targets of 90 to 112 qubits. Its predicted circuits exceed the overlap of a target-aware non-variational benchmark that compiles each target state directly, at 84% of its T count and 19% of its T depth. On held-out hydrogen chains of 68 to 100 qubits, the margin over the benchmark averages 5x and grows to 8x on the longest chain. Two new datasets of 30,000 CASCI state vectors and 7,165 DMRG matrix product states, with a 25,877-state geometry sweep, support the training.",
+   "genre_ids": [
+    "sim",
+    "qml"
+   ]
+  },
   {
    "arxiv_id": "2612.11427",
    "title": "Locally Uniform-in-Time Control for the Effective Dynamics of Weakly Interacting Bosons in the Iterated High-Density Thermodynamic Limit",

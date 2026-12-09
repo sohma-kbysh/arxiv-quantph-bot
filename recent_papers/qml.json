@@ -1,6 +1,34 @@
 {
- "generated_at": "2026-12-08T19:30:03Z",
+ "generated_at": "2026-12-09T12:47:14Z",
  "papers": [
+  {
+   "arxiv_id": "2612.13434",
+   "title": "Overlapotron: Zero-Shot Molecular Transfer for Quantum State Preparation",
+   "authors": [
+    "Kouhei Nakaji",
+    "Alex Zook",
+    "J\\'er\\^ome F. Gonthier",
+    "Al\\'an Aspuru-Guzik"
+   ],
+   "published_at": null,
+   "abstract": "Fault-tolerant quantum algorithms for chemistry need an initial state with high overlap with the target state. Current methods build that state for one molecule at a time, from a classical solution of that same molecule or from a per-molecule quantum optimization. In this paper, we propose Overlapotron, a model that predicts the initial-state preparation circuit of an unseen molecule from the molecule alone, with no target state and no per-molecule optimization at test time. An equivariant molecular-orbital encoder feeds heads whose output size follows the molecule while the learned weights stay fixed. We show transfer in two regimes. On exact state-vector targets, the heads emit unitary coupled cluster with singles and doubles (UCCSD) and coupled exchange operator (CEO) circuits. On density matrix renormalization group (DMRG) matrix product state (MPS) targets computed at a fixed bond dimension, we introduce the brickwall family, whose overlap with an MPS contracts as a tensor network, so training scales past the state-vector limit. One brickwall model trained on 25,877 QM7 states of at most 88 qubits transfers to QM9 targets of 90 to 112 qubits. Its predicted circuits exceed the overlap of a target-aware non-variational benchmark that compiles each target state directly, at 84% of its T count and 19% of its T depth. On held-out hydrogen chains of 68 to 100 qubits, the margin over the benchmark averages 5x and grows to 8x on the longest chain. Two new datasets of 30,000 CASCI state vectors and 7,165 DMRG matrix product states, with a 25,877-state geometry sweep, support the training.",
+   "genre_ids": [
+    "sim",
+    "qml"
+   ]
+  },
+  {
+   "arxiv_id": "2612.11867",
+   "title": "Benchmarking Quantum Models for Climate Modeling and Earth Observation: Capacity, Generalization, and Potential Quantum Advantage",
+   "authors": [
+    "Soronzonbold Otgonbaatar"
+   ],
+   "published_at": null,
+   "abstract": "Quantum machine learning (QML) and quantum algorithms are studied for the classification of Earth observation images and for weather and climate models. However, most studies test a QML model on data from the same source as its training data, often without a classical counterpart on the same inputs. Hence, it is unclear whether the reported accuracy carries over to unseen data and whether it stems from the quantum model or its inputs. We implement quantum, quantum-inspired, and conventional models from the peer-reviewed literature. We train 14 models on EuroSAT and test them on a Sentinel-2 scene of Berlin outside the training set, and 13 classifiers on parts of three hyperspectral scenes (Indian Pines, Pavia University, Salinas), tested on held-out blocks. We also train a quantum circuit and conventional models to supply the effect of unresolved variables in the two-scale Lorenz-96 system at one forcing, and run the system at five forcings. Frontier large language models, Claude Fable 5.2 and OpenAI Codex, generated and refined the benchmark code and ran the experiments from the articles we provided. We found that (1) the accuracy on held-out blocks of Pavia University is on average 17 points below that beside the training pixels; (2) the best quantum models are as accurate as the classical model on the same inputs, whereas the entangling kernel is behind; (3) the input features contribute more than the model family; (4) a model with a higher effective dimension is not more accurate; and (5) in the climate model, the quantum circuit is as accurate as a neural network of the same size in its training climate, whereas outside it the circuit loses more accuracy unless its rotation angles are bounded. Hence, the quantum methods work well on these tasks, at the level of their classical counterparts and surprisingly better in some instances. Code: https://github.com/sozoluffy/QC4SI",
+   "genre_ids": [
+    "qml"
+   ]
+  },
   {
    "arxiv_id": "2612.10469",
    "title": "Decoding Clinical Trial Results through High-Order Interactions via Quantum Machine Learning",

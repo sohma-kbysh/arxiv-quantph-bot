@@ -1,6 +1,32 @@
 {
- "generated_at": "2026-12-09T22:15:01Z",
+ "generated_at": "2026-12-10T15:24:35Z",
  "papers": [
+  {
+   "arxiv_id": "2612.15295",
+   "title": "Guided Frontier: Using BP to Guide Dynamic-Programming Decoding of Quantum LDPC Codes",
+   "authors": [
+    "Anthony Leverrier"
+   ],
+   "published_at": null,
+   "abstract": "The Frontier decoder approximates logical-class probabilities in quantum low-density parity-check (qLDPC) memories by sweeping across fault locations, merging partial error patterns with the same unsatisfied checks and logical action, and summing their probabilities. A central open question left by Frontier is how to score partial states during this sweep so that limited memory retains those most likely to complete into valid, probable error patterns. Here we introduce Guided Frontier, which runs belief propagation (BP) to estimate how likely the remaining faults are to satisfy small blocks of checks and uses this score to guide state pruning. Across Gross [[144,12,12]], BB288 [[288,12,18]], and the high-rate Mitten [[300,60,14]] code, a single fixed configuration outperforms published high-budget settings of leading iterative decoders, PriorTilt and Relay-BP, achieving lower logical error rates at comparable or lower single-core CPU time. Together, these results show that Guided Frontier is an out-of-the-box CPU decoder well suited to high-rate qLDPC memories.",
+   "genre_ids": [
+    "qec"
+   ]
+  },
+  {
+   "arxiv_id": "2612.14126",
+   "title": "Distance-preserving surface code lattice surgery with $d$ intermodule Bell pairs",
+   "authors": [
+    "Timo Hillmann",
+    "Trond Hjerpekj{\\o}n Haug"
+   ],
+   "published_at": null,
+   "abstract": "Modular surface-code processors require logical interfaces that tolerate noisy quantum links without demanding an impractical supply of intermodule entanglement. Teleporting every seam-crossing gate of a conventional distance-$d$ lattice-surgery merge preserves distance but consumes $2d-1$ Bell pairs per syndrome round. Bell-measurement surgery lowers this cost to $d$ Bell pairs on a square layout, at the price of shortened logical paths in the detector graph. Here we remove that penalty by embedding the interface in a dynamic surface code with degree-three, hexagonal connectivity. Teleporting the gate on each of them therefore consumes $d$ Bell pairs per syndrome-extraction round, or $d^2$ over a $d$-round merge. The result identifies the spacetime geometry of a modular boundary as a resource for fault-tolerant computation.",
+   "genre_ids": [
+    "ft",
+    "qec"
+   ]
+  },
   {
    "arxiv_id": "2612.12458",
    "title": "Quantum LDPC Code Optimization Through Adversarial Games",
@@ -507,86 +533,6 @@
    "abstract": "Stochastic low-density parity-check (LDPC) decoding has traditionally been developed as a low-complexity approximation of belief propagation (BP). We introduce flat tracking forecast memory (FTFM) for stochastic decoders, reversing that presumed relationship: a stochastic decoder with one-bit messages can substantially outperform BP in decoding quantum low-density parity-check (qLDPC) codes. We show that a tree-based tracking forecast memory (TFM) variable node, in its best arrangement, is equivalent to a single equality check between the current majority and the previous output, and therefore, the forest of trees can be replaced by one shared count. The collapse also enables a factorized forecast memory that learns from the check messages alone, separately from the channel prior, and keeps learning even during conflicts. In circuit-level quantum memory experiments on the rotated Surface, Gross, and Two-Gross codes, the proposed decoder reduces logical error rates relative to BP by up to four orders of magnitude and matches or surpasses Relay-BP. This performance is achieved through stochastic message passing alone, extending node-level parallelism to arbitrarily many independent decoding attempts. These results establish stochastic decoding as a new decoding paradigm for quantum error correction.",
    "genre_ids": [
     "qec"
-   ]
-  },
-  {
-   "arxiv_id": "2612.07634",
-   "title": "Spectral Recovery Learning for Measurement-Free Quantum Error Correction",
-   "authors": [
-    "Chia-Tso Lai",
-    "Andreas Sturm",
-    "Jan Schnabel"
-   ],
-   "published_at": null,
-   "abstract": "We introduce Spectral Recovery Learning (SRL), a framework for measurement-free quantum error correction (QEC) using quantum autoencoders (QAEs). Instead of viewing QEC as a state-recovery problem, SRL reframes it in the Pauli transfer matrix (PTM) representation, where noise attenuates and redistributes information across Pauli modes; recovery then becomes spectral reconstruction -- filtering and mixing noisy modes to restore the noise-free spectrum. This perspective motivates a parameterized-quantum-circuit (PQC)-based QAE architecture for efficient Pauli-mode mixing, together with a spectral loss function that directly targets code-space restoration and logical-information preservation rather than global fidelity. The resulting loss is predominantly local, dominated by stabilizer observables, and requires only three fixed measurement settings for CSS codes, yielding a markedly more favorable optimization landscape than global fidelity objectives. Across repetition, perfect, Steane, and LNCY codes, SRL matches or exceeds conventional QEC under diverse noise models, including correlated dephasing, amplitude damping, and combined noise processes, and generalizes across error rates without retraining. We further derive a closed-form break-even error rate quantifying SRL's advantage under realistic gate noise, and validate the approach on an IBM Heron r3 device, where the offline-trained recovery outperforms a syndrome-based QEC implementation for the longer storage times sampled.",
-   "genre_ids": [
-    "qec",
-    "nisq"
-   ]
-  },
-  {
-   "arxiv_id": "2612.06857",
-   "title": "Agent Is All You Need: An Adaptive Learner for Code Distance Certification at Scale",
-   "authors": [
-    "Hong-Ye Hu",
-    "Shi-Xin Zhang"
-   ],
-   "published_at": null,
-   "abstract": "Code distance quantifies the protection provided by a quantum error-correcting code, yet computing it exactly is NP-hard in general. For large quantum low-density parity-check codes, exact distances often remain unresolved. We introduce a language-model agent that analyzes code structures to design and implement tailored algorithms on the fly, reformulating both search strategies and pruning rules for each code. Across 30 codes with up to 32,768 qubits, including 25 with previously unresolved distances, the agent determines exact distances for 26 codes and improves the best published upper bounds for eight. On five benchmark code distance searches, it requires 4-22 min, whereas an exhaustive solver takes 18 and 30 min on two and reaches a four-hour limit on the remaining three. The pruning rules used in the lower-bound searches are formally verified in Lean 4, providing machine-checked guarantees of their validity. These results suggest a new route to certifiable optimization through adaptive algorithm design guided by problem structure.",
-   "genre_ids": [
-    "qec"
-   ]
-  },
-  {
-   "arxiv_id": "2612.06400",
-   "title": "Cluster Decoders Part I: Near-Optimality on the Surface Code",
-   "authors": [
-    "Nicholas Agia"
-   ],
-   "published_at": null,
-   "abstract": "We introduce a family of decoders for quantum error correction built directly from the statistical mechanics of the decoding problem. Starting from an exact identity, valid for any stabilizer code and any circuit-level noise model described by a detector error model, the partition function of each logical sector is rewritten as a cluster expansion of a hard-core polymer gas whose polymers are connected sets of faults. The resulting structure is a sum over the set partitions of the fired detectors in which each block of a partition is weighted by a syndrome-independent coupling, namely a connected correlation function of the noise. Truncating the couplings at a weight cutoff, and truncating the sum over partitions around its saddle point, produces a hierarchy of decoders: minimum-weight clustering, which generalizes matching from pairs of defects to correlated faults of any size, and the \"cluster-swap\" decoder, which adds to it the gas of fluctuations around the lightest partition. On the rotated surface code under uniform circuit-level noise we find for the cluster-swap decoder a threshold of $p_{\\text{th}} = 0.962(3)$%, against 0.795(1)% for minimum-weight perfect matching and 0.899(1)% for correlated matching, and an error suppression factor of $\\Lambda = 9.5(2)$ at a physical error rate of $p = 0.2$%. Most importantly, the cluster-swap decoder closes between 82% and 99.6% of the gap between the most-likely-error decoder, which is itself commonly described as near-optimal, and the exact maximum-likelihood decoder, at every point examined from $d = 5$ through $d = 15$: it is nearly optimal.",
-   "genre_ids": [
-    "qec"
-   ]
-  },
-  {
-   "arxiv_id": "2612.07093",
-   "title": "Purity and Impurity of Quantum $(r,\\delta)$-LRCs from Nested Matrix-Product Codes",
-   "authors": [
-    "Kun Zhou",
-    "Meng Cao"
-   ],
-   "published_at": null,
-   "abstract": "This paper studies the purity and impurity of quantum $(r,\\delta)$-locally repairable codes (LRCs) that are constructed from optimal $(r,\\delta)$-LRCs arising from nested matrix-product (MP) codes. Unlike previous work, we focus on the pure and impure phenomena arising from the intrinsic structure of nested MP codes. We discover a distinctive purity phenomenon for these codes. Roughly speaking, when the MP code $\\mathcal{C}(A)$ is a Hermitian (resp. Euclidean) dual-containing optimal $(r,\\delta)$-LRC obtained from nested MP codes with minimum distance $d(\\mathcal{C}(A)) = 2\\delta$, it always induces a pure quantum $(r,\\delta)$-LRC. This property does not hold for general optimal $(r,\\delta)$-LRCs. The main technical tool in this paper is a structural theorem for general optimal $(r,\\delta)$-LRCs with $d=\\delta$. Since optimal $(r,\\delta)$-LRCs from nested MP codes always contain constituent codes with $d=\\delta$, our results demonstrate that this structural theorem is the main reason behind our different purity criteria and impurity criteria for nested MP codes.",
-   "genre_ids": [
-    "qec"
-   ]
-  },
-  {
-   "arxiv_id": "2612.06668",
-   "title": "Structural blind spots and certified logical risk in postselected quantum decoding",
-   "authors": [
-    "Vicenzo Scavino Alfaro"
-   ],
-   "published_at": null,
-   "abstract": "A local decoder can assign zero error probability to a wrong logical prediction. At fixed syndrome, the interior class is unique exactly when $\\ker H_U\\subseteq\\ker L_U$. Minimum fault weights determine the low-noise limit of conditional failure. Canonical recomposition gives simultaneous risk bounds for multiple local solvers. In three-round surface memory, $R_5/R_7\\ge 2.90$ at equal acceptance for three rules at p=0.0005. We study standard predictors on 648,109 hardware shots and island decoding on 600,109. On Willow and Kunlun, respectively, zero scores covered 98.3% and 94.4% of accepted shots and 95.6% and 87.7% of accepted failures. At 90% Lee retention, LSD clusters were unanimous on 99.97% and 99.52% of retained shots, including 99.7% of Google-RL errors and 98.2% of BP+OSD-CS-7 errors. On both processors, observed island risk at zero score exceeded the local cutoff. Unanimous failures persisted under matched noise. At half retention on distance-seven Willow, the matching gap reduced Google-RL risk 13.25-fold (95% CI [6.38, 57.94], 53 versus 4 errors) relative to Lee. In simulated BB144 at p=0.0055 and 90% retention, BP+LSD retained 16 errors with selective gap scoring, 18 with full gap scoring and 81 with Lee's score. Scoring only the least confident fifth cut processing time per incoming shot by a factor of 7.13 relative to full scoring.",
-   "genre_ids": [
-    "qec"
-   ]
-  },
-  {
-   "arxiv_id": "2612.07454",
-   "title": "Hardware-Aware Scheduling and Resource Estimates with qLDPC Codes on Neutral-Atom Arrays",
-   "authors": [
-    "Diane Zink",
-    "Louis Vignoli"
-   ],
-   "published_at": null,
-   "abstract": "Resource estimation provides key guidance for the design of efficient fault-tolerant quantum computers. In particular, quantum attack on ECC-256 is a cryptographically-relevant widespread benchmark. Quantum low-density parity-check (qLDPC) codes allow for spatially efficient computing architectures capable of such an application. We investigate how to implement a qLDPC-based architecture through physical operations on a reconfigurable neutral-atom array. To this end, we build a pipeline that compiles logical circuits into Pauli-product measurements and derives the atom configurations needed for syndrome extraction. For a low-qubit ECC-256 algorithm ($1200$ logical qubits, $9\\times10^7$ Toffoli gates) in a $[[510,16,24]]$ GB code architecture, after some space-time tradeoffs made possible by an explicit breakdown, we report an implementation cost of $180$ days and $101{,}900$ physical qubits that we compare against existing literature. Atom movement dominates the runtime, with a syndrome-extraction round of $11.7$~ms. Promising perspectives of neutral atom technology combined with recent progress in quantum error correction and quantum algorithms make these figures conservative estimates of future fault-tolerant quantum processors capabilities.",
-   "genre_ids": [
-    "ft",
-    "qec",
-    "hardware"
    ]
   }
  ]

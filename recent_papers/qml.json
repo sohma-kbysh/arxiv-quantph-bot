@@ -1,6 +1,40 @@
 {
- "generated_at": "2026-12-09T22:15:01Z",
+ "generated_at": "2026-12-10T15:24:35Z",
  "papers": [
+  {
+   "arxiv_id": "2612.15267",
+   "title": "Shaping measurement back-action in online quantum reservoir computing",
+   "authors": [
+    "Laia Domingo",
+    "Olga Tsurkan",
+    "Asel Sagingalieva"
+   ],
+   "published_at": null,
+   "abstract": "Online quantum reservoir computing processes time series by retaining information about previous inputs in an evolving quantum state. However, extracting information through measurements also changes the state carrying the memory, potentially reducing the reservoir's performance. In this work, we introduce a measurement protocol that turns this back-action into a resource for improving memory. By applying an outcome-conditioned rotation, we control the state left after each measurement without changing its immediate outcome probabilities. This connects phase damping and amplitude damping through intermediate configurations that we call tilted resets. We derive the resulting quantum channel and its effect on purity, and introduce a Pauli-spreading measure to understand how measurement back-action redistributes information while limiting population forgetting. Across memory capacity, nonlinear processing, and forecasting tasks, we show that tilted resets improve performance, particularly with finite shot budgets. At $10^4$ shots, the best tilted reset achieves approximately 2.5 times the memory capacity of phase damping, while amplitude damping requires an estimated 4--7 times more shots to match its performance across the tested tasks. We further investigate the role of reservoir dynamics using analog and digital quantum reservoirs, and demonstrate the protocol on a superconducting quantum processor. Our results establish measurement back-action as an additional control for improving quantum reservoir performance, opening a promising direction for hybrid digital-analog architectures that combine native quantum dynamics with simple measurement-conditioned operations.",
+   "genre_ids": [
+    "qml",
+    "foundations"
+   ]
+  },
+  {
+   "arxiv_id": "2612.14286",
+   "title": "Machine-learning-enabled predictive polarization channel stabilization in fiber-optic quantum networks",
+   "authors": [
+    "Edward W. Steele",
+    "Jacob E. Humberd",
+    "Priya Drashni",
+    "Mohmad Junaid Ul Haq",
+    "Ike Deitch",
+    "Donald R. Reising",
+    "Tian Li"
+   ],
+   "published_at": null,
+   "abstract": "Preserving the integrity of photonic quantum states transmitted through dynamically fluctuating optical fibers remains a fundamental challenge in realizing practical and scalable quantum networks. Conventional polarization stabilization schemes predominantly rely on reactive feedback, correcting channel-induced distortions only after they have been detected, often at the expense of additional optical hardware and auxiliary reference signals. Here, we demonstrate machine learning-driven predictive quantum channel stabilization that anticipates and proactively compensates for channel-induced polarization fluctuations. Using photon pairs generated via type-II spontaneous parametric down-conversion at 1570 nm, we characterize the temporal evolution of polarization amplitudes and relative phases at a sampling rate of 1 kHz across four distinct fiber-optic quantum channels, including two deployed metropolitan-scale fiber links. A two-layer long short-term memory (LSTM) network trained on diverse channel dynamics predicts polarization evolution over a 500-ms horizon, with average relative phase prediction errors as low as 0.12% in mean squared error. By integrating the LSTM predictions with an electronically driven polarization controller, we experimentally demonstrate real-time predictive stabilization, achieving an average quantum state fidelity of approximately 0.99 across the four polarization states employed in the BB84 protocol. Accounting for the end-to-end system latency, high state fidelities are maintained over effective control windows ranging from 75 to 224 ms. These results establish the feasibility of shifting quantum channel stabilization from reactive feedback toward proactive, software-driven control, opening a new avenue for intelligent, adaptive, and readily scalable quantum networks.",
+   "genre_ids": [
+    "network",
+    "qml"
+   ]
+  },
   {
    "arxiv_id": "2612.13391",
    "title": "The Quantum Maze Optimization Problem: A Discrete-Time Quantum Stochastic Walk Model",
@@ -266,121 +300,6 @@
    "abstract": "Objective: Quantum machine learning is a promising route to better generalisation from the limited labelled data typical of breast imaging. We compare variational quantum models with matched classical models on clinical breast-imaging tasks and quantify the circuit resources that amplitude encoding of mammograms requires. Approach: Variational quantum and matched classical heads were compared on three tasks, with every quantum model evaluated by exact classical statevector simulation: BI-RADS assessment on CBIS-DDSM (two seeds, exploratory), multimodal malignancy classification on RSNA-2023 (20 paired seeds) and a matched-budget replication on BreastMNIST. Amplitude-encoding circuits were transpiled to a superconducting backend model at five image sizes up to 32x32 pixels, and the fitted depth law was extrapolated to clinical resolutions. Main results: A hybrid quantum head matched a ResNet50 head on quadratic weighted kappa (+0.015) and trailed on macro-AUROC (-0.016); a variational fusion head showed no significant difference from a parameter-matched classical head ($\\Delta$AUROC -0.0063 [-0.0132, +0.0006]); and in a matched-budget replication of a published 57-parameter quantum convolutional network, a 50-parameter classical control was ahead at every training size. Ordinal decoders roughly halved the generalisation gap of both heads. Transpiled depth grew by about 8.3 per pixel, which places mammographic resolutions 136 to 5,655 times beyond an executable depth of $10^4$. Significance: Input encoding is the key design challenge for quantum models in mammography. Encodings of low-dimensional representations, evaluated against matched classical baselines, are a promising direction for clinical quantum machine learning.",
    "genre_ids": [
     "qml"
-   ]
-  },
-  {
-   "arxiv_id": "2612.07788",
-   "title": "Towards Real-World Solutions: QSVM with NSGA-II Feature Map Search for Imbalanced Classification",
-   "authors": [
-    "Jay Patel",
-    "Yaqi Han",
-    "Erin Li",
-    "Jamal Kawach"
-   ],
-   "published_at": null,
-   "abstract": "We assess whether quantum models can be a practical choice for imbalanced datasets where good minority class performance is required. The proposed pipeline uses a multi-objective genetic search (NSGA-II) to discover compact feature maps under fixed qubit and depth budgets and pre-computes Gram matrices on GPU for efficiency. We compare against classical baselines on a financial dataset and measure the effect of decision-threshold selection on F1. Using QSVM as a base model of the pipeline, we obtain an F1 within about one hundredth of strong classical baselines at the default threshold and observe a stable precision--recall trade-off across a broad range of thresholds. Taken together, these results suggest that compact feature-map search and efficient circuit evaluation are key ingredients for deploying competitive quantum models for minority-class classification at this data scale.",
-   "genre_ids": [
-    "qml"
-   ]
-  },
-  {
-   "arxiv_id": "2612.07547",
-   "title": "Predicting when hybrid quantum models fail on hardware: a case study on quantum PDE solvers",
-   "authors": [
-    "Pranav Nagendra Bykampadi",
-    "Shabnam Jabeen"
-   ],
-   "published_at": null,
-   "abstract": "Hybrid quantum machine-learning models pass the measured outputs of a small quantum circuit to a classical network. Such models are almost always developed on noiseless simulators, but real quantum computers return noisy measurements, so a model that does well in simulation can fail on hardware. We show that this failure can be anticipated before any hardware is used, using a single number quickly computable on a laptop: the gain, which measures how strongly the classical readout magnifies errors in the circuit's measurements. A first-order error-propagation argument bounds the error that hardware adds to any such model by the gain times the measurement error, independent of the task. We test this on quantum physics-informed neural networks (QPINNs), which solve differential equations and allow exact error measurement. Across 61 evaluations of 22 trained models on four backends, including the real IonQ Forte and IBM Marrakesh quantum processors, hardware error follows the gain as a power law, err $\\approx 19\\,G^{0.45}$, with $R^2 = 0.86$, while accuracy in noiseless simulation does not: a model with 0.84% simulated error but gain 36 returned 93-97% error on both machines, while one with 1.70% simulated error and gain 3.7 returned 33-38%. Encodings that let the input reach the circuit flexibly produce low-gain models that transfer to hardware. The fitted constants are specific to our protocol, and testing the relation on other hybrid architectures and tasks is the natural next step. We make no claim of quantum advantage. Our claim is narrower but practical: before paying for quantum hardware, measure the gain.",
-   "genre_ids": [
-    "nisq",
-    "qml"
-   ]
-  },
-  {
-   "arxiv_id": "2612.06689",
-   "title": "The Information Cost of Generalization in Quantum Learning of Cyclic Thresholds",
-   "authors": [
-    "Bikram Khanal",
-    "Pablo Rivas"
-   ],
-   "published_at": null,
-   "abstract": "We determine the exact finite-sample information optimum for proper learners of noiseless cyclic thresholds on $2L$ points with uniform inputs, at a prescribed expected population risk. The information cost is the expected relative entropy of the prediction law to a uniform reference. As $m\\to\\infty$ with $L/m^2\\to\\infty$, the expected training--test gap and the excess cost over a predictor that knows the target both decrease as $m^{-2}$ at fixed error, with explicit leading coefficients. If the error budget $\\varepsilon_m$ also vanishes, with $m\\varepsilon_m\\to\\infty$, training and test errors vanish together and the excess cost tends to zero. At fixed error and fixed flip probability below one half, the inverse-square excess cost persists under independent label flips, with a constant no smaller. At fixed error, a calibrated midpoint rule shares the leading coefficients as $L\\to\\infty$, so the exact solution also provides a benchmark for simpler rules. For the discrete-logarithm encoding of Liu, Arunachalam and Temme with $m$ examples, we construct a quantum learner whose expected test error, including decoding failures, is at most a prescribed budget between $8/m$ and $1/4$. Its information cost is within any tolerance $\\zeta$ of the minimax optimum for proper learners, and its expected training--test gap in exponent coordinates is within $\\sqrt{2\\zeta}+\\zeta$ of that of the optimal rule. A classical simulation at $p=131$ resolves the excess cost to about one percent and separates the optimal rule from the midpoint.",
-   "genre_ids": [
-    "qml"
-   ]
-  },
-  {
-   "arxiv_id": "2612.06325",
-   "title": "New Generalization Bounds for Quantum Learning via $f$-Divergences and Maximal Leakage",
-   "authors": [
-    "Zihe Zhou",
-    "Chun Hei Michael Shiu",
-    "Yanxiao Liu"
-   ],
-   "published_at": null,
-   "abstract": "We study single-draw, high-probability generalization guarantees for learning from classical-quantum data, following the framework of Caro et al. and Warsi et al. The analysis naturally separates into two layers: an inner quantum reference-tail bound, which accounts for quantum-state dependence in the loss, and an outer classical change-of-measure step, which accounts for the dependence between the training sample and the learned hypothesis. We refine both layers. For the outer layer, we apply data processing to the indicator of the bad-generalization event, yielding bounds based on general $f$-divergences, including hockey-stick divergence, as well as Sibson-R\\'enyi information and maximal leakage. For the inner layer, we develop a loss-sensitive quantum correction based on quantum hockey-stick divergence to obtain a sharper reference tail. We evaluate the two refinements, separately and jointly, using a Bell-augmented QNN selection example on real data and a multi-tier randomized-reveal channel, both with a nonzero quantum correction. The results demonstrate that improvements to the classical and quantum layers are complementary and can jointly yield tighter high-probability generalization bounds.",
-   "genre_ids": [
-    "qml",
-    "qit"
-   ]
-  },
-  {
-   "arxiv_id": "2612.07737",
-   "title": "Learning capacity of noisy quantum temporal processors",
-   "authors": [
-    "Haochen Jay Li",
-    "Weijie Xiong",
-    "Thiparat Chotibut",
-    "Supanut Thanasilp",
-    "Graeme D. Berk",
-    "Francesco Tacchino",
-    "Jayne Thompson",
-    "Mile Gu",
-    "Yudai Suzuki"
-   ],
-   "published_at": null,
-   "abstract": "Quantum temporal processors offer a promising platform for solving time-series tasks. However, efficiently assessing whether these systems can reliably learn a given task on actual hardware remains a challenge. In particular, hardware noise and finite-shot measurement can impair their computational accuracy. Moreover, existing evaluation approaches often involve computationally expensive procedures such as classical post-processing and model training. In this work, we introduce two computationally efficient, training-free quantities that rigorously bound the learning capacity of noisy quantum temporal processors. The first, target-state alignment, establishes conditions under which a processor can learn a specific target function, in the presence of circuit, measurement and sampling noise. The second, quadratic Holevo quantity, builds on the first to bound the total learning capacity of a processor. Both quantities can be measured efficiently on quantum hardware via destructive SWAP tests, requiring small classical memory and post-processing computations. This framework, grounded in geometric and information-theoretic perspectives, provides an efficient approach to assess learning capacity of noisy quantum temporal processors, with potential applications in pre-screening processors to rule out unsuitable candidates before training.",
-   "genre_ids": [
-    "nisq",
-    "qml"
-   ]
-  },
-  {
-   "arxiv_id": "2612.07285",
-   "title": "Embedding LLM Agents in Computational Chemistry Algorithms--The Case of Agent-ADAPT-VQE",
-   "authors": [
-    "Jianpeng Chen",
-    "Zirui Sheng",
-    "Jinjun Zeng",
-    "Cunxi Gong",
-    "Weitang Li"
-   ],
-   "published_at": null,
-   "abstract": "Large language model (LLM) agents can develop computational chemistry algorithms by revising candidate programs in light of their performance. Here we investigate an agent-in-the-loop design in which the algorithm calls an LLM agent during execution and uses its response to determine the next numerical operation. We apply this design to the adaptive variational quantum eigensolver ADAPT-VQE, where selecting excitations and optimizing their amplitudes require repeated measurements as the circuit grows. In Agent-ADAPT-VQE, the agent uses the current circuit, accumulated measurements, recent operations, and their cost to decide whether to screen excitations, grow the circuit, relax amplitudes, or test convergence. In noiseless simulations at 27 geometries of methane, phosphine, and hypochlorous acid, Agent-ADAPTVQE required 88.5-99.5% fewer equivalent energy evaluations than full-pool single-operator ADAPT-VQE at a common gradient threshold. At each geometry, parameter counts agreed within 6%, and energy errors relative to full configuration interaction differed by at most 0.166 mHa. These findings suggest that embedding LLM agents as a computational resource during execution offers a broader way to improve computational chemistry algorithms.",
-   "genre_ids": [
-    "nisq",
-    "qml"
-   ]
-  },
-  {
-   "arxiv_id": "2612.06634",
-   "title": "Near-optimal learning of observable dynamics in digital quantum simulation",
-   "authors": [
-    "Yiming Lu",
-    "Xinbiao Wang",
-    "Yi-Hsin Lin",
-    "Antao Xiang",
-    "Tao Huang",
-    "Yadong Wu",
-    "Yunlong Xiao",
-    "Yuxuan Du"
-   ],
-   "published_at": null,
-   "abstract": "Digital quantum simulation (DQS) harnesses the power of programmable quantum processors to probe complex quantum many-body dynamics, bringing previously inaccessible physical phenomena within experimental reach. However, systematically exploring these dynamics across broad Hamiltonian parameter spaces remains prohibitively costly for quantum experiments and classical simulations. Here, we address this challenge by developing a classical surrogate, a machine learning model capable of predicting the entire dynamical landscape of both spin and Fermionic systems with provable efficiency from limited data collected through quantum experiments or classical simulations in DQS. In particular, we establish that the proposed surrogate achieves near-optimal sample complexity, scaling polynomially with evolution time and independently of system size for a fixed number of tunable Hamiltonian parameters. We further demonstrate its utility as a computational tool for mapping complex dynamical landscapes in a 50-qubit symmetry-protected topological (SPT) chain and a 64-qubit two-dimensional anisotropic Ising model. Experimental results demonstrate that our surrogate accurately predicts the dynamical landscapes of both systems across broader Hamiltonian parameter spaces than conventional methods can feasibly explore. In particular, these predictions reveal the rich dynamical behaviors associated with prethermal edge protection in the SPT model, an important nonequilibrium phenomenon whose systematic exploration is computationally demanding for conventional methods. These findings indicate the potential of classical learning surrogates to extend the capabilities of conventional classical simulations and quantum experiments in DQS, broadening their scientific reach in probing complex many-body phenomena.",
-   "genre_ids": [
-    "qml",
-    "sim"
    ]
   }
  ]

@@ -1,6 +1,49 @@
 {
- "generated_at": "2026-12-09T22:15:01Z",
+ "generated_at": "2026-12-10T15:24:35Z",
  "papers": [
+  {
+   "arxiv_id": "2612.14825",
+   "title": "Quantum Algorithms for High-Dimensional Covariance Matrix Estimation: Statistical Accuracy and Computational Cost",
+   "authors": [
+    "Ali Habibnia",
+    "Houman Kazemzadeh"
+   ],
+   "published_at": null,
+   "abstract": "We review quantum algorithms for estimating high-dimensional covariance matrices from classical observations. Using principal orthogonal complement thresholding (POET) as a benchmark, we compare quantum and classical costs at numerical tolerances derived from statistical error rates. We derive entrywise error bounds for two ways of using an approximate factor subspace. When the leading eigenvalues dominate, our bound for least-squares regression on the estimated scores allows larger subspace errors than our bound for direct reconstruction. In 100 simulated panels, we rotated the leading subspace towards three variables. Under the default hard threshold, subtracting the directly fitted common covariance yielded six positive-definite estimates. Projecting out the factors or refitting the loadings by least squares yielded 100 each. With few factors, forming all residual covariances can cost more than extracting the factors. Published bounds leave open whether quantum computation reduces the total cost.",
+   "genre_ids": [
+    "algo"
+   ]
+  },
+  {
+   "arxiv_id": "2612.14310",
+   "title": "Quantum circulant operators: a novel tool for sound source localization",
+   "authors": [
+    "Tal Gurfinkel",
+    "Yusen Wu",
+    "Jie Pan",
+    "Jingbo B Wang"
+   ],
+   "published_at": null,
+   "abstract": "We present a novel quantum algorithm for Sound Source Localization (SSL) built on the framework of Quantum Circulant Operators (QCOs). This approach integrates QCOs with Quantum Singular Value Transformation (QSVT)-based regression, forming a powerful computational primitive for detection and pattern-matching tasks. By exploiting the structure of circulant operators, our method provides a significant quantum advantage over classical algorithms for estimating the Time Difference of Arrival (TDOA), the key component in multilateration-based SSL. Specifically, the complexity of computing the TDOA between two signals of length $N$ is reduced to $\\mathcal{O}(\\log N)$, improving upon the classical complexity of $\\mathcal{O}(N\\log N)$. This performance gain is especially impactful when dealing with large number of signal pairs and long sample lengths frequently encountered in practical applications. The algorithm is validated through numerical simulations and tested on real-world acoustic datasets, delivering a high-performance quantum solution to a key signal processing problem, which has broad applications, including environmental monitoring, audio surveillance, and industrial safety.",
+   "genre_ids": [
+    "algo"
+   ]
+  },
+  {
+   "arxiv_id": "2612.13912",
+   "title": "Optimal preparation of W states by fractional revival on symmetric spin junctions",
+   "authors": [
+    "Luc\\'ia Morey",
+    "Rafael I. Nepomechie",
+    "Christino Tamon",
+    "Luc Vinet"
+   ],
+   "published_at": null,
+   "abstract": "We use fractional revival on symmetric spin junctions to prepare W states among distant qubits, starting from any of them. Revival on the ends requires simultaneous periodicity, up to individual phases, of two effective chains. Symmetry and unitarity limit balanced sharing in one period to four ends. Local phase gates between periods overcome this bound without changing the couplings. The least number of periods equals the optimal query count for exact Grover search. Hahn junctions attain it for any number and length of the arms, with phase gates between periods on the launching qubit only.",
+   "genre_ids": [
+    "algo"
+   ]
+  },
   {
    "arxiv_id": "2612.13429",
    "title": "Interaction selection rules in two-particle discrete-time quantum walks",
@@ -417,68 +460,6 @@
    "abstract": "Non-Abelian topological phases give non-Clifford logical gates between stabiliser codes. We study which of them are exact. For the $D(S_3)$ gate set, a Galois symmetry forbids an exact $T$ gate, even with postselection, and a congruence modulo 3 forbids an exact CCZ from uncoupled qutrits with clean ancillas. The same congruence singles out the strange state $|S\\rangle$. With two coupled qutrits, nine gates give an exact CCZ and return $|S\\rangle$. For RSA-2048, at suppression factors 20-30, the related $D_4$ and CCZ gates save up to 11% of qubits against Cain et al.'s factory.",
    "genre_ids": [
     "ft",
-    "algo"
-   ]
-  },
-  {
-   "arxiv_id": "2612.07437",
-   "title": "End-to-End Machine Learning Method of Optimizing Quantum Circuit using ZX-Calculus",
-   "authors": [
-    "Xue Chen",
-    "Tao Zhang",
-    "Yadong Wu",
-    "Xiaodi Li",
-    "Linghui Chen"
-   ],
-   "published_at": null,
-   "abstract": "Quantum circuit optimization is essential for practical implementation of quantum algorithms on physical platforms and ZX-calculus offers a flexible language for circuit simplification through rewriting the diagram sequentially. However, circuit extraction from an arbitrary diagram remains a major obstacle to applying ZX-calculus to circuit optimization. To address this bottleneck, we trained an agent called extractor to extract quantum circuits from ZX-diagrams. By integrating it into the training process of another agent (optimizer), we realize an end-to-end machine learning workflow in the sense that the whole rewriting process is controlled by models without heuristic strategies designed by human. Moreover, we introduce a tunable normalized objective that further enables policies with different priorities among T, two-qubit, and total-gate reduction. Numerical experiments show that the learned optimizer outperforms classical algorithms in PyZX library in mean two-qubit and total-gate reduction on Clifford circuits, while on Clifford+T circuits it maintains competitive T reduction while substantially improving two-qubit and total-gate reduction behavior.",
-   "genre_ids": [
-    "algo"
-   ]
-  },
-  {
-   "arxiv_id": "2612.07700",
-   "title": "Decomposition for Binary Quadratic Problems: Combining Exact and Quantum Methods",
-   "authors": [
-    "Baptiste Deshayes",
-    "Silvia Di Gregorio",
-    "Lucas L\\'etocart"
-   ],
-   "published_at": null,
-   "abstract": "Binary Quadratic Problems (BQP) are a class of combinatorial optimization problems that involve minimizing or maximizing a quadratic objective function with binary variables. BQP are often constrained by additional equalities and inequalities (quadratic or linear). These problems have applications in various fields, including finance, engineering, and computer science. However, solving BQP problems can be computationally challenging due to their NP-hard nature. In this paper, we propose a decomposition method for BQP problems that combines the strengths of both exact and quantum methods. In addition, to avoid the actual limitation of quantum algorithms, we propose a subgraphs decomposition for Max Cut problems that allows to divide the original problem in several subproblems.",
-   "genre_ids": [
-    "algo"
-   ]
-  },
-  {
-   "arxiv_id": "2612.07146",
-   "title": "Qubit-Qumode Quantum Phase Estimation for Cavity Quantum Electrodynamics",
-   "authors": [
-    "Loris Delafosse",
-    "Even Chiari",
-    "Romain Hamard",
-    "Saad Yalouz"
-   ],
-   "published_at": null,
-   "abstract": "In this work, we develop a hybrid qubit--qumode quantum phase estimation algorithm tailored to cavity quantum electrodynamics, with particular emphasis on resolving polaritonic Rabi splittings. In our approach, a single ancillary qumode controls the evolution generated by the Pauli--Fierz Hamiltonian on a hybrid register encoding the molecular electronic structure and the cavity field. The polaritonic energies are then read out from the momentum quadrature of the ancillary qumode. From this protocol, we analyze three measurement strategies for extracting the Rabi splitting, highlighting the interplay between spectral resolution, statistical precision, and initial state preparation. We then introduce an explicit circuit architecture for the controlled Pauli--Fierz evolution using a first-order Trotter product formula. We decompose each Trotter term exactly into elementary gates available on hybrid qubit--qumode platforms either natively or through compilation, yielding a polynomial entangling-gate count. We further show that squeezing the ancillary qumode acts as a dilation of the effective simulation time, improving the spectral resolution at a fixed number of Trotter steps. Finally, we apply our hybrid qubit--qumode circuit and measurement strategies to resolve the polaritonic Rabi splitting in numerical emulations of H$_2$ coupled to an optical cavity. The results illustrate how the pseudo-time parameter and the degree of ancilla squeezing can be tuned to reach a target accuracy. We also demonstrate that starting from a simple light--matter product state, experimentally accessible squeezing levels suffice to resolve the polaritonic doublet at fixed circuit depth, and to recover the Rabi splitting within 0.05~mHa of the QED-FCI reference.",
-   "genre_ids": [
-    "algo",
-    "sim"
-   ]
-  },
-  {
-   "arxiv_id": "2612.07873",
-   "title": "Nonlocal Sampling Games and Classical Verification of Quantum Sampling",
-   "authors": [
-    "Alexander Kulpe",
-    "Giulio Malavolta",
-    "Simon Schmidt",
-    "Michael Walter"
-   ],
-   "published_at": null,
-   "abstract": "We introduce and study nonlocal sampling games, a variant of nonlocal games in which a classical verifier extracts a sample from a target distribution, rather than only an accept/reject bit. We define sampling self-tests, which certify that every sufficiently successful strategy induces an output distribution close in total variation distance to a prescribed target distribution. Our main result is a universal sampling self-test for all efficiently samplable quantum distributions: Every sampling problem in SampBQP admits a nonlocal sampling game such that strategies whose winning probability is at least a prescribed threshold produce samples close to the desired distribution. Our framework captures both (information-theoretic) quantum strategies and (computational) single-prover strategies, allowing a unified analysis for both settings. As a result, we obtain new classical verification protocols for SampBQP from potentially weaker computational assumptions than previously known. As a contribution of independent interest, we provide a Gowers--Hatami theorem for approximate group representations with a simple direct proof that is fully effective: If an approximate group representation arises from an efficient strategy and the uniform superposition over the group can be prepared efficiently, we construct an efficient isometry under which the approximate representation is close to an exact representation of the same group.",
-   "genre_ids": [
-    "complexity",
     "algo"
    ]
   }

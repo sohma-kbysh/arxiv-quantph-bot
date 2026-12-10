@@ -1,6 +1,66 @@
 {
- "generated_at": "2026-12-10T15:24:35Z",
+ "generated_at": "2026-12-10T19:23:41Z",
  "papers": [
+  {
+   "arxiv_id": "2612.14493",
+   "title": "Logical IQP circuits with in-place entangling gates on a neutral atom quantum processor",
+   "authors": [
+    "Daniel C. Cole",
+    "Ely Novakoski",
+    "Rich Rines",
+    "Bharath Thotakura",
+    "Anuj Apte",
+    "Kevin Kuper",
+    "Kevin Loeffler",
+    "David Mason",
+    "Peter Mitchell",
+    "Teague Tomesh",
+    "Ilya Vinogradov",
+    "Cameron Barker",
+    "Caitlin Carnahan",
+    "Junxin Chen",
+    "David Curie",
+    "Ryan Jones",
+    "Ben Hall",
+    "Stephanie Lee",
+    "Nate Mackintosh",
+    "Sivaprasad Omanakuttan",
+    "Michael A. Perlin",
+    "Alexander G. Radnaev",
+    "Mark Saffman",
+    "Abraham Scott",
+    "Matthew Steinberg",
+    "Joseph Sullivan",
+    "Behnam Tonekaboni",
+    "Atithi Acharya",
+    "Yue Sun",
+    "Rudy Raymond",
+    "Supakorn Mudchanatongsuk",
+    "Shaodong Jiang",
+    "Ravi Shankar Vemuri",
+    "Ruslan Shaydulin",
+    "Pranav Gokhale"
+   ],
+   "published_at": null,
+   "abstract": "Reconfigurable neutral atom arrays offer a path to universal quantum computation with modest physical-qubit overhead. Useful implementations must control the cost of entangling gates, qubit transport, and, where error detection and postselection are included, rejected measurements. We report on instantaneous quantum polynomial-time (IQP) circuit sampling experiments on Infleqtion's Sqale neutral atom processor that use 30 logical qubits encoded in 80 physical qubits. In the first demonstration we execute a circuit that targets a 30 logical-qubit entangled hypergraph state with hyperedges involving up to three qubits (i.e. logical CCZ). This experiment leverages the processor's in-place entangling gates, to develop a hardware-efficient realization of the circuit containing only one array reconfiguration moment. By postselecting away detected errors, the proportion of accepted shots that lie in the circuit's uniform ideal support is increased 2,262x, at the cost of a commensurate increase in shot overhead. We characterize the full processor results with an estimate of 20.5% normalized linear cross-entropy benchmark fidelity. In the second demonstration, we train an IQP circuit ansatz to optimize a a QUBO objective applicable to pooling residential mortgages into low-risk securities, which we then sample on the quantum processor. Again leveraging in-place entangling gates, we sample a solution achieving 89.7% of the maximum payoff on a synthetic nine-mortgage problem. Both experiments extract a signal that overcomes postselection costs of atom loss and stabilizer verification compounded over ten code blocks. We further explore the value of combining atom loss detection with stabilizer information to correct loss events. Our results illustrate the value of deep co-design between quantum applications, logical circuit constructions, and optimized compilation to underlying physical hardware.",
+   "genre_ids": [
+    "ft",
+    "hardware"
+   ]
+  },
+  {
+   "arxiv_id": "2612.13839",
+   "title": "Cheaper Clifford+$T$ rotation synthesis with improved catalysts",
+   "authors": [
+    "Danial Motlagh",
+    "Utkarsh Azad"
+   ],
+   "published_at": null,
+   "abstract": "Single-qubit rotations are a fundamental building block of quantum algorithms, making their efficient fault-tolerant implementation a central task in quantum compilation. The previous state-of-the-art algorithm for Clifford+$T$ rotation synthesis achieves an empirical mean cost of $0.53\\log_2(1/\\epsilon)+4.86$ $T$ gates using mixed fallback, where $\\epsilon$ is the target error. With three catalyst qubits, we reduce this cost to approximately $0.290\\log_2(1/\\epsilon)+0.28$, roughly halving the expected $T$-count. A single-catalyst alternative achieves $0.327\\log_2(1/\\epsilon)+0.05$. The construction combines an exact two-$T$ implementation of a $\\pi/3$ rotation with inexpensive irrational-angle rotations and cancellations between repeated uses, together with optimized classical branching in the fallback compiler. We prove that the two-$T$ primitive is optimal even with an arbitrary finite pure catalyst bank. We also improve the leading coefficient of the catalyst-free worst-case expected-$T$ lower bound from $1/6$ to $1/[2\\log_2(1+\\sqrt2)]\\simeq0.39322$.",
+   "genre_ids": [
+    "ft"
+   ]
+  },
   {
    "arxiv_id": "2612.14674",
    "title": "FTCertQOS - A verified operating system for fault-tolerant quantum computers",

@@ -1,6 +1,38 @@
 {
- "generated_at": "2026-12-10T15:24:35Z",
+ "generated_at": "2026-12-10T19:23:41Z",
  "papers": [
+  {
+   "arxiv_id": "2612.15362",
+   "title": "Quantum Reservoir Computing as a Denoiser for Diffusion-Based Quantum-State Reconstruction and Image Generation",
+   "authors": [
+    "Giovanni S. Franco",
+    "Felipe Mahlow",
+    "Rafael Sim\\~oes do Carmo",
+    "Pedro M. Prado",
+    "Renato Dias de Souza",
+    "Felipe Fernandes Fanchini"
+   ],
+   "published_at": null,
+   "abstract": "Diffusion models have emerged as an alternative for generating quantum-state ensembles and synthetic images. They rely on progressively corrupting the data and training a neural-network denoiser to guide the reverse process. We propose a denoiser based on quantum reservoir computing, in which a fixed reservoir extracts features from the noisy input and the diffusion time step, and a trained classical ridge readout estimates the clean representation. To assess this approach, we consider annealing-based reservoirs, using simulated quantum annealing and a D-Wave quantum processor, and simulated digital reservoirs. The benchmarks cover direct reconstruction of pure and thermal mixed quantum states from corrupted Pauli representations and iterative latent-space generation of Fashion-MNIST and BloodMNIST images. The results demonstrate the feasibility of quantum reservoir computing as a denoiser for quantum-state reconstruction and image generation, with training confined to a classical linear readout. A simulated digital reservoir with multi-basis encoding and a full Pauli readout improves on the classical ridge baseline in every benchmark. Experiments on a D-Wave processor further show that both tasks can be performed on current quantum annealing hardware, with hardware-derived features improving the mean reconstruction fidelity over the classical baseline for most quantum-state families.",
+   "genre_ids": [
+    "qml"
+   ]
+  },
+  {
+   "arxiv_id": "2612.14451",
+   "title": "QuMUSE: Generative Pretraining from Local Measurements for Characterizing Quantum Many-Body Ground States",
+   "authors": [
+    "Manwen Liao",
+    "Weitian Zhang",
+    "Yuxiang Yang"
+   ],
+   "published_at": null,
+   "abstract": "Characterizing quantum many-body ground states is fundamental to understanding quantum matter and advancing quantum technologies. However, most existing learning methods remain specialized to a particular Hamiltonian family, system size, or tasks, limiting knowledge reuse across physical systems. We introduce QuMUSE, a local measurement-native generative foundation model that learns unified, reusable representations of many-body ground states from local observables, targeting Hamiltonian families of variable scales and lattice geometries. QuMUSE consists of a variational autoencoder that compresses variable-dimensional measurement data into a fixed-size, physical system-aware latent state representation that decodes local observables, and a conditional latent flow model that generates state representations from physical specifications alone. Therefore, one unified representation supports both characterization from measurements and prediction without target-state measurements. Jointly pretrained on five 1D and 2D Hamiltonian families with up to 100 qubits, QuMUSE achieves the best overall observable-reconstruction and conditional-generation performance among baselines. Despite training only on local observables, the representations support predicting nonlinear and global properties, data-efficient adaptation to unseen Hamiltonian families, and unsupervised phase boundary witnessing. These results demonstrate the potential of measurement-native generative pretraining to reuse physical information across quantum systems and learning tasks.",
+   "genre_ids": [
+    "qml",
+    "sim"
+   ]
+  },
   {
    "arxiv_id": "2612.15267",
    "title": "Shaping measurement back-action in online quantum reservoir computing",

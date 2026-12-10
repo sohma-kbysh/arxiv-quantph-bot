@@ -1,6 +1,85 @@
 {
- "generated_at": "2026-12-10T15:24:35Z",
+ "generated_at": "2026-12-10T19:23:41Z",
  "papers": [
+  {
+   "arxiv_id": "2612.15457",
+   "title": "Listen to the vacuum: quantum fluids as laboratories for quantum field entanglement",
+   "authors": [
+    "Adri\\`a Delhom",
+    "\\'Alvaro Parra-L\\'opez",
+    "Patricia Ribes-Metidieri",
+    "Ivan Agullo"
+   ],
+   "published_at": null,
+   "abstract": "Quantum field theory predicts that any two disjoint spatial regions are entangled in the vacuum, regardless of their separation. This structure has not been tested experimentally. We propose a protocol to measure entanglement between local field modes in atomic Bose--Einstein condensates (BECs) and quantum fluids of light, whose long-wavelength acoustic excitations realize a quantum field. The protocol combines existing Gaussian tomography techniques that reconstruct the state of this acoustic field with recent theoretical results on which localized modes are entangled. We assess it on the platforms used in three recent experiments, accounting for thermal noise and finite measurement precision. In the one- and two-dimensional atomic BECs, we find that temperature---rather than measurement precision---is the limiting factor. Subsystems made of many localized modes remain entangled up to 5.4 and 6.8 nK, respectively, and, using a Gaussian error model, we find that their entanglement can be detected at three standard deviations up to 4.8 and 5.6 nK, a factor of two to three below the operating temperatures. Both threshold temperatures are of the order of $\\hbar c_s/k_B R$, with $R$ the size of the modes and $c_s$ the speed of sound, so smaller modes raise the signal. In one dimension, an imaging resolution of about 1$\\mu$m would bring the detection threshold to 12 nK, close to the 14 nK at which the experiment operates. In a driven-dissipative polariton fluid, whose steady state is not thermal, the requirement is on precision instead. Neglecting the excitonic reservoir and the lattice phonons, and within the same error model, entanglement can be detected at three standard deviations for relative errors in the reconstructed second moments below 13\\%. Our analysis thus provides a quantitative roadmap toward the first direct observation of vacuum entanglement in quantum field simulators.",
+   "genre_ids": [
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.15363",
+   "title": "Quantum Simulation of Wave Propagation in Heterogeneous Media: Logarithmic Gate Counts per Time-step on General Hardware Topology",
+   "authors": [
+    "Ahmed Shokry",
+    "Hsuan-Cheng Wu",
+    "Abhishek Shringi",
+    "Xiantao Li",
+    "Mahmut Taylan Kandemir"
+   ],
+   "published_at": null,
+   "abstract": "Solving partial differential equations is a leading scientific application envisioned for quantum computing. For problems modeled by wave equations, waves often propagate in heterogeneous media, where variations in wave speed prevents the quantum Fourier transform from diagonalizing the wave operator. A finite-difference discretization gives a sparse Hamiltonian in the position basis, but its expansion in Pauli strings is usually not sparse. We construct circuits for the variable-speed wave equation on uniform grids by exploiting the finite-difference stencil directly. A controlled shift brings the two amplitudes coupled across each grid edge to the same spatial address, so a single position-dependent rotation implements the entire weighted-shift factor. This identity is exact for arbitrary edge weights. For a varying speed in $C^2$, we compile the rotation using a piecewise-linear approximation on $K$ intervals. At fixed $K$, one Strang time step on a one-dimensional grid of $N$ points uses $O(\\log N)$ two-qubit gates and has $O(\\log N)$ depth, including routing with only nearest-neighbor interactions on a line. The same $O(\\log N)$ gate count and depth hold, up to a constant factor, on any hardware topology that contains a path of $2\\log (N)$ qubits, a minimal topology requirement. We prove that the displacement error due to the coefficient interpolation grows at most linearly in time and is $O(K^{-2})$, independently of the grid resolution. Results from simulation and from transpilation to the native gates and topologies of the IBM Miami, IBM Torino, and IBM Brisbane confirm that the proposed algorithm has $O(\\log N)$ depth per time-step on every machine tested. Finally, we extend the construction to higher-dimensional grids.",
+   "genre_ids": [
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.15209",
+   "title": "Compact-Address SELECT Circuits on Lattices via Coordinate Factorization",
+   "authors": [
+    "Yumin Zhu",
+    "Wei Zi",
+    "Shuai Yang"
+   ],
+   "published_at": null,
+   "abstract": "Qubitized simulation of lattice Hamiltonians uses block encodings built from local Pauli terms. A SELECT oracle coherently applies the Pauli term specified by a quantum address. On nearest-neighbor hardware, the selected term may act far from the address register, and distributing the full address to every cell duplicates both storage and comparison work. Our circuit decodes each lattice coordinate separately and uses measurement-assisted fanout to share the resulting flags. Each cell combines its coordinate flags with a term-type flag to control the local Pauli operation. For bounded-range, spatially indexed Pauli families with a fixed number of term types on balanced lattices of fixed dimension $d\\geq 2$, the exact nearest-neighbor dynamic Clifford+$T$ construction has circuit depth $O(\\log\\log N)$ and reserves $O(N)$ ancillary sites for $N$ coordinate-type slots. With arbitrary exact single-qubit gates, the circuit depth is $O(1)$. These bounds show how coordinate sharing can limit the depth overhead of repeated SELECT oracle calls in qubitized walks while keeping the ancillary-site budget linear.",
+   "genre_ids": [
+    "sim",
+    "hardware"
+   ]
+  },
+  {
+   "arxiv_id": "2612.13846",
+   "title": "Quantum Nature Import",
+   "authors": [
+    "Shunji Matsuura",
+    "Yoji Kawamura",
+    "Joseph Salfi",
+    "Franco Nori",
+    "Elo\\\"ise Baril",
+    "Satoshi Iso"
+   ],
+   "published_at": null,
+   "abstract": "Importing quantum states directly from nature into quantum computers would open new possibilities for the natural sciences. Yet the microscopic degrees of freedom of natural systems are generally inaccessible to direct control and measurement. We introduce Quantum Nature Import (QNI), a framework for coherently transferring unknown quantum states from natural systems to quantum processors using only probe access, and show that such a transfer is possible. The key is the combination of probe-based Hamiltonian learning with a recovery protocol that needs no gates or measurements on the natural system, so that the learned dynamics suffices to transfer the state. As a realization, we combine a new Hamiltonian-learning method, infinite-temperature autocorrelation matching (iTAM), with Hayden--Preskill--Yoshida--Kitaev (HPYK) recovery. For a fixed pure input state, we derive exact expressions for the acceptance probability and conditional fidelity in terms of the reduced natural-system dynamics, which reduce to the known trade-off under strong scrambling and reveal limits set by symmetries and incomplete scrambling. Amplification acts as a spectral filter of the Choi state of the reduced dynamics and can raise acceptance without generally preserving fidelity or overcoming symmetry-imposed ceilings. We prove stability bounds linear in the Hamiltonian fitting error, with explicit dependence on the number of amplification rounds and, for fidelity, the acceptance probability. Benchmarks on the Dicke model and two others show that learned decoders match exact-Hamiltonian decoders for noiseless data, leaving the natural dynamics as the dominant limitation in the tested regimes, and we quantify robustness against measurement noise.",
+   "genre_ids": [
+    "sim",
+    "hardware"
+   ]
+  },
+  {
+   "arxiv_id": "2612.14451",
+   "title": "QuMUSE: Generative Pretraining from Local Measurements for Characterizing Quantum Many-Body Ground States",
+   "authors": [
+    "Manwen Liao",
+    "Weitian Zhang",
+    "Yuxiang Yang"
+   ],
+   "published_at": null,
+   "abstract": "Characterizing quantum many-body ground states is fundamental to understanding quantum matter and advancing quantum technologies. However, most existing learning methods remain specialized to a particular Hamiltonian family, system size, or tasks, limiting knowledge reuse across physical systems. We introduce QuMUSE, a local measurement-native generative foundation model that learns unified, reusable representations of many-body ground states from local observables, targeting Hamiltonian families of variable scales and lattice geometries. QuMUSE consists of a variational autoencoder that compresses variable-dimensional measurement data into a fixed-size, physical system-aware latent state representation that decodes local observables, and a conditional latent flow model that generates state representations from physical specifications alone. Therefore, one unified representation supports both characterization from measurements and prediction without target-state measurements. Jointly pretrained on five 1D and 2D Hamiltonian families with up to 100 qubits, QuMUSE achieves the best overall observable-reconstruction and conditional-generation performance among baselines. Despite training only on local observables, the representations support predicting nonlinear and global properties, data-efficient adaptation to unseen Hamiltonian families, and unsupervised phase boundary witnessing. These results demonstrate the potential of measurement-native generative pretraining to reuse physical information across quantum systems and learning tasks.",
+   "genre_ids": [
+    "qml",
+    "sim"
+   ]
+  },
   {
    "arxiv_id": "2612.15446",
    "title": "Classical algorithms for quantum many-body systems in equilibrium",

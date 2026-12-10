@@ -1,6 +1,141 @@
 {
- "generated_at": "2026-12-10T15:24:35Z",
+ "generated_at": "2026-12-10T19:23:41Z",
  "papers": [
+  {
+   "arxiv_id": "2612.15365",
+   "title": "Modeling fast three-dimensional tweezer transport of neutral atoms with Hagedorn wave packets",
+   "authors": [
+    "Jackson C. Turner"
+   ],
+   "published_at": null,
+   "abstract": "Neutral-atom processors reconfigure their qubits by moving atoms with optical tweezers. In a recent logical-qubit experiment, transport is estimated to account for two thirds of the logical error rate of a circuit, almost all of it atom loss. Slower moves lose fewer atoms but lengthen the circuit, so processors need moves that are fast and that neither lose nor heat the atom. Designing them requires a model that captures how a fast move pushes the atom onto the anharmonic flanks of the traps and how the transfers between traps and acousto-optic lensing excite its motion in all three dimensions. Harmonic and one-dimensional models miss these effects, and grid simulations resolve them only at great cost. We solve the full time-dependent Schr\\\"odinger equation in a basis of Hagedorn wave packets, which come from semiclassical dynamics and to our knowledge have not been used for neutral-atom transport. As long as the wave packet is narrow compared with the tweezer and does not split or radiate, about two hundred basis functions that move and breathe with the atom resolve infidelities below $10^{-4}$. We confirm the model's convergence against a split-step solution of the same equation in the frame of the variational Gaussian, made feasible by a Lie point transformation, and estimate that a simulated move takes four orders of magnitude less compute time than on a laboratory-frame grid. On a published handoff benchmark, designs optimized in this model reach an infidelity below $10^{-4}$ in moves 8.6 to 12.9 times shorter than the harmonic shortcut to adiabaticity needs to stay below it.",
+   "genre_ids": [
+    "hardware"
+   ]
+  },
+  {
+   "arxiv_id": "2612.14775",
+   "title": "Parity-Filtered Many-Body Ising Network Synthesis by Digital-Analog Quantum Control",
+   "authors": [
+    "Yao Song",
+    "Hao-Jie Zhang",
+    "Xiu-Hao Deng"
+   ],
+   "published_at": null,
+   "abstract": "Programmable higher-order interactions are essential for simulating exotic quantum matter, yet standard digital synthesis requires deep entangling-gate ladders scaling linearly with interaction order. To overcome this bottleneck, we propose a digital-analog protocol for spin-cluster arrays to synthesize structured many-body Ising networks. Exploiting the nuclear-configuration-dependent electron Zeeman splitting, we employ dual-pulse electron-spin-resonance (ESR) control to imprint programmable geometric phases onto target configurations. By leveraging antipodal configuration pairs, we introduce a Walsh-Hadamard parity-filtering mechanism to synthesize intra-cluster Ising networks with specific even or odd parity. For long-range order, we design a pulse-folded phase kickback sequence that transfers entangled electron phases to nuclear projectors, generating all-toall inter-cluster interactions. Simultaneous addressing of antipodal configuration pairs restricts the inter-cluster interactions to an even-even backbone, while local geometric phases preserve selective control over intra-cluster parity sectors. Crucially, each collective kickback block has O(1) execution time with respect to the Z-string body order, bypassing the sequential depth bounds of standard digital compilation. Finally, we validate this framework via lab-frame simulations on a 3 + 4 spincluster system, showing that the parity-filtered structure and local compensation persist in the presence of ESR crosstalk and AC-Stark shifts. By providing a direct route to dense, parity-filtered Ising networks, this architecture offers a structured platform for parity-filtered Floquet hypergraph models and related non-equilibrium quantum matter.",
+   "genre_ids": [
+    "hardware"
+   ]
+  },
+  {
+   "arxiv_id": "2612.14171",
+   "title": "A Runtime Multiprogramming Approach for Neutral Atom Quantum Computers",
+   "authors": [
+    "Hongzheng Zhu",
+    "Mihir Mahesh",
+    "Runzhou Tao"
+   ],
+   "published_at": null,
+   "abstract": "Neutral Atom Quantum Processing Units (QPUs) offer a promising path to reliable quantum advantage by dynamically transporting qubits to share information. Because computation relies on this physical movement, qubit placement and routing schedules heavily dictate a program's latency. Existing offline toolchains attempt to optimize these configurations at compile time. However, these static approaches require incoming cloud programs to wait until the current batch finishes and force programs to be static. To bridge this gap, we introduce an operating system that performs placement and routing at run time. As programs arrive, it dynamically parallelizes their computations and optimizes placement with a fast dynamic programming powered heuristic. When measurement results become available, it resolves conditional branches to execute the correct logic. On a continuous stream of workloads, our system reduces makespan by 1.5-2.1 times, and turnaround by 1.6-1.9 times relative to previous work. It also reduces total classical processing time by 3.6-9.2 times compared to existing offline compilation frameworks.",
+   "genre_ids": [
+    "hardware"
+   ]
+  },
+  {
+   "arxiv_id": "2612.13920",
+   "title": "Programmable multiports from fractional revival on spin junctions",
+   "authors": [
+    "Luc\\'ia Morey",
+    "Rafael I. Nepomechie",
+    "Christino Tamon",
+    "Luc Vinet"
+   ],
+   "published_at": null,
+   "abstract": "Permanently coupled spin networks offer a natural means of processing quantum information across distant qubits through their free evolution. We study junctions formed by connecting $m$ identical XX chains to a common hub. An excitation initially localized at any end revives on the ends if and only if two effective chains, corresponding to an arm and its extension by the hub, exhibit simultaneous periodicity, up to individual phases. We solve the associated inverse spectral problem in closed form using Hahn polynomials. At each revival, the junction implements a permutation-invariant quantum multiport. Interleaving revivals with local phase gates makes this multiport fully programmable: for $m\\geq3$, any unitary transformation in the single-excitation subspace of the ends can be implemented, provided the revival operator is not proportional to the identity. A single revival can generate a balanced W state only for $m\\leq4$. This limitation transcends the junction architecture, following from symmetry and unitarity in any network whose symmetry group acts two-transitively on the target sites. Local phase gates overcome this bound, enabling the generation of balanced W states from any end in the minimum number of revival periods, as well as perfect routing between arbitrary ends, a beam splitter of adjustable ratio between any two ends of a four-arm junction, and first-order cancellation of timing errors. For a junction with three arms of two sites each, we predict a W-state preparation time of 50 ns with a maximum coupling strength of $2\\pi\\times10$ MHz, and obtain numerically a mean fidelity of 0.977 under 5% static disorder.",
+   "genre_ids": [
+    "hardware"
+   ]
+  },
+  {
+   "arxiv_id": "2612.15209",
+   "title": "Compact-Address SELECT Circuits on Lattices via Coordinate Factorization",
+   "authors": [
+    "Yumin Zhu",
+    "Wei Zi",
+    "Shuai Yang"
+   ],
+   "published_at": null,
+   "abstract": "Qubitized simulation of lattice Hamiltonians uses block encodings built from local Pauli terms. A SELECT oracle coherently applies the Pauli term specified by a quantum address. On nearest-neighbor hardware, the selected term may act far from the address register, and distributing the full address to every cell duplicates both storage and comparison work. Our circuit decodes each lattice coordinate separately and uses measurement-assisted fanout to share the resulting flags. Each cell combines its coordinate flags with a term-type flag to control the local Pauli operation. For bounded-range, spatially indexed Pauli families with a fixed number of term types on balanced lattices of fixed dimension $d\\geq 2$, the exact nearest-neighbor dynamic Clifford+$T$ construction has circuit depth $O(\\log\\log N)$ and reserves $O(N)$ ancillary sites for $N$ coordinate-type slots. With arbitrary exact single-qubit gates, the circuit depth is $O(1)$. These bounds show how coordinate sharing can limit the depth overhead of repeated SELECT oracle calls in qubitized walks while keeping the ancillary-site budget linear.",
+   "genre_ids": [
+    "sim",
+    "hardware"
+   ]
+  },
+  {
+   "arxiv_id": "2612.13846",
+   "title": "Quantum Nature Import",
+   "authors": [
+    "Shunji Matsuura",
+    "Yoji Kawamura",
+    "Joseph Salfi",
+    "Franco Nori",
+    "Elo\\\"ise Baril",
+    "Satoshi Iso"
+   ],
+   "published_at": null,
+   "abstract": "Importing quantum states directly from nature into quantum computers would open new possibilities for the natural sciences. Yet the microscopic degrees of freedom of natural systems are generally inaccessible to direct control and measurement. We introduce Quantum Nature Import (QNI), a framework for coherently transferring unknown quantum states from natural systems to quantum processors using only probe access, and show that such a transfer is possible. The key is the combination of probe-based Hamiltonian learning with a recovery protocol that needs no gates or measurements on the natural system, so that the learned dynamics suffices to transfer the state. As a realization, we combine a new Hamiltonian-learning method, infinite-temperature autocorrelation matching (iTAM), with Hayden--Preskill--Yoshida--Kitaev (HPYK) recovery. For a fixed pure input state, we derive exact expressions for the acceptance probability and conditional fidelity in terms of the reduced natural-system dynamics, which reduce to the known trade-off under strong scrambling and reveal limits set by symmetries and incomplete scrambling. Amplification acts as a spectral filter of the Choi state of the reduced dynamics and can raise acceptance without generally preserving fidelity or overcoming symmetry-imposed ceilings. We prove stability bounds linear in the Hamiltonian fitting error, with explicit dependence on the number of amplification rounds and, for fidelity, the acceptance probability. Benchmarks on the Dicke model and two others show that learned decoders match exact-Hamiltonian decoders for noiseless data, leaving the natural dynamics as the dominant limitation in the tested regimes, and we quantify robustness against measurement noise.",
+   "genre_ids": [
+    "sim",
+    "hardware"
+   ]
+  },
+  {
+   "arxiv_id": "2612.14493",
+   "title": "Logical IQP circuits with in-place entangling gates on a neutral atom quantum processor",
+   "authors": [
+    "Daniel C. Cole",
+    "Ely Novakoski",
+    "Rich Rines",
+    "Bharath Thotakura",
+    "Anuj Apte",
+    "Kevin Kuper",
+    "Kevin Loeffler",
+    "David Mason",
+    "Peter Mitchell",
+    "Teague Tomesh",
+    "Ilya Vinogradov",
+    "Cameron Barker",
+    "Caitlin Carnahan",
+    "Junxin Chen",
+    "David Curie",
+    "Ryan Jones",
+    "Ben Hall",
+    "Stephanie Lee",
+    "Nate Mackintosh",
+    "Sivaprasad Omanakuttan",
+    "Michael A. Perlin",
+    "Alexander G. Radnaev",
+    "Mark Saffman",
+    "Abraham Scott",
+    "Matthew Steinberg",
+    "Joseph Sullivan",
+    "Behnam Tonekaboni",
+    "Atithi Acharya",
+    "Yue Sun",
+    "Rudy Raymond",
+    "Supakorn Mudchanatongsuk",
+    "Shaodong Jiang",
+    "Ravi Shankar Vemuri",
+    "Ruslan Shaydulin",
+    "Pranav Gokhale"
+   ],
+   "published_at": null,
+   "abstract": "Reconfigurable neutral atom arrays offer a path to universal quantum computation with modest physical-qubit overhead. Useful implementations must control the cost of entangling gates, qubit transport, and, where error detection and postselection are included, rejected measurements. We report on instantaneous quantum polynomial-time (IQP) circuit sampling experiments on Infleqtion's Sqale neutral atom processor that use 30 logical qubits encoded in 80 physical qubits. In the first demonstration we execute a circuit that targets a 30 logical-qubit entangled hypergraph state with hyperedges involving up to three qubits (i.e. logical CCZ). This experiment leverages the processor's in-place entangling gates, to develop a hardware-efficient realization of the circuit containing only one array reconfiguration moment. By postselecting away detected errors, the proportion of accepted shots that lie in the circuit's uniform ideal support is increased 2,262x, at the cost of a commensurate increase in shot overhead. We characterize the full processor results with an estimate of 20.5% normalized linear cross-entropy benchmark fidelity. In the second demonstration, we train an IQP circuit ansatz to optimize a a QUBO objective applicable to pooling residential mortgages into low-risk securities, which we then sample on the quantum processor. Again leveraging in-place entangling gates, we sample a solution achieving 89.7% of the maximum payoff on a synthetic nine-mortgage problem. Both experiments extract a signal that overcomes postselection costs of atom loss and stabilizer verification compounded over ten code blocks. We further explore the value of combining atom loss detection with stabilizer information to correct loss events. Our results illustrate the value of deep co-design between quantum applications, logical circuit constructions, and optimized compilation to underlying physical hardware.",
+   "genre_ids": [
+    "ft",
+    "hardware"
+   ]
+  },
   {
    "arxiv_id": "2612.15429",
    "title": "Nonlinear sources of single photons at near-visible wavelengths using small cross-section silicon nitride waveguides",

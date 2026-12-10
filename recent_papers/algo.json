@@ -1,6 +1,48 @@
 {
- "generated_at": "2026-12-10T19:23:41Z",
+ "generated_at": "2026-12-10T23:55:16Z",
  "papers": [
+  {
+   "arxiv_id": "2612.14749",
+   "title": "Quantum Image Denoising: Operator Correspondence,Cost Accounting, and the Limits of Implementability",
+   "authors": [
+    "Tongfu L\\\"u",
+    "Junde Wu"
+   ],
+   "published_at": null,
+   "abstract": "Image denoising is a canonical ill-posed inverse problem whose computational cost grows with the number of pixels $N$, and it has become the bottleneck in hyperspectral imaging, video processing and medical imaging. Quantum computing carries an $N$-dimensional datum in $\\log N$ qubits, opening a new complexity path for neighbourhood statistics, transform-domain filtering and linear-system inversion. FRQI, NEQR and their variants are compared in qubit count, preparation cost and lossless recoverability, and \\emph{state preparation}, not the algorithm, is identified as the real cost centre. The three classical mathematical routes of denoising---neighbourhood order statistics, sparse transforms and regularised linear systems---are mapped onto quantum median filtering, quantum wavelet thresholding, HHL-type solvers and quantum subspace methods, with learning-based schemes such as quantum autoencoders treated alongside them.",
+   "genre_ids": [
+    "algo"
+   ]
+  },
+  {
+   "arxiv_id": "2612.14274",
+   "title": "Quantum computation of monoenergetic neoclassical transport in stellarators",
+   "authors": [
+    "Jaemin Seo"
+   ],
+   "published_at": null,
+   "abstract": "Stellarator development for low-carbon fusion power requires repeated kinetic transport calculations whose response space grows rapidly with resolution. Quantum linear-system algorithms offer a compact route from that response to a small set of transport observables. We apply this approach to monoenergetic neoclassical transport on a prescribed nonaxisymmetric magnetic surface. A Fourier--Legendre discretization converts the drift-kinetic equation into a constrained linear system. A Harrow--Hassidim--Lloyd quantum circuit encodes its inverse, and an interference measurement estimates the radial transport coefficient. Ideal quantum estimates reproduce the transport coefficient calculated by a classical solver, DKES, within 0.54%. A phase-precision scan separates inverse error from physical discretization, while repeated Born-rule sampling verifies the $S^{-1/2}$ decrease of statistical uncertainty with shot count $S$. A resolution study suggests potentially favorable quantum computational cost scaling, provided the evolution operators can be implemented efficiently. These results provide a proof of concept for compact plasma-transport calculations on future quantum processors and identify the operator and measurement costs that determine their scalability.",
+   "genre_ids": [
+    "algo",
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.14542",
+   "title": "The Cost of Nonlinearity in Fault-Tolerant Quantum Neural Networks",
+   "authors": [
+    "Mejbah Ahammad",
+    "Tashin Islam",
+    "Md. Saef Ullah Miah",
+    "M. Mostafizur Rahman"
+   ],
+   "published_at": null,
+   "abstract": "Running a neural network coherently, for example as the oracle of Grover search or amplitude estimation, requires every activation to be a reversible Clifford+T circuit. We give a precision-adaptive compiler that returns the cheapest such circuit for a target error, built around two dyadic piecewise-linear families (adder-free DPWL-0 and slope-multiplexed DPWL-SM), and a symbolic simulator that proves every circuit correct for all inputs and all mid-circuit measurement outcomes. At 16-bit input, a sigmoid costs 19-27 Toffolis at loose tolerances and 47-113 at moderate ones, 4.5-14x fewer than a measurement-cleaned SELECT-SWAP table, and it matches the T-depth of earlier table circuits with about 880x fewer qubits. On 20 benchmark datasets with cross-validation, every smooth-activation circuit is equivalent to floating point within +/-0.25 percentage points. Compiled activations take a median 1.5% of all Toffolis in multilayer perceptrons and about 1% in convolutional networks, where tables would take 16-75% and compilation saves up to 4x on the whole network; in a sigmoid-attention transformer they take 0.25%, and products of quantum registers set the cost. Softmax attention, built from the same compiler, takes 3% of all Toffolis and matches an exact softmax to within 0.06 points. In a CNN trained on CIFAR-10 (53,760 activations, 78.6% accuracy), DPWL-0 activations take 0.31% of all Toffolis against 42% for unary tables, at 77.5% exact fixed-point accuracy, and quantisation-aware fine-tuning gains nothing over equally long training in floating point.",
+   "genre_ids": [
+    "algo",
+    "ft"
+   ]
+  },
   {
    "arxiv_id": "2612.14505",
    "title": "Grover's Algorithm at Thirty: From Oracle Queries to Verified Answers",
@@ -434,63 +476,6 @@
    "abstract": "Out-of-time-ordered correlators (OTOCs) quantify the quantum butterfly effect, the sensitivity of many-body dynamics to a local perturbation, and are leading candidates for a verifiable quantum advantage. In circuits without conservation laws, however, the butterfly signal decays with depth and falls below $10^{-2}$ by the time classical simulation becomes intractable. Here we show that a $U(1)$ conservation law removes this trade-off. For charge-conserving random circuits we obtain the late-time second- and fourth-order OTOC of every charge sector in closed form from a sector-wise Haar average, and find values of order one away from half filling, with the fourth-order correlator separating into a classical random walk of the charge and a coherent remainder that nearly cancel above half filling. The larger signal makes the protocol about a 1000 times more shot-efficient than without a conservation law, and thereby feasible on trapped-ion processors. We implement it on Helios, Quantinuum's 98-qubit trapped-ion quantum computer, and measure the fourth-order OTOC of a single circuit as a function of the initial charge $q$. This circuit is exactly solvable in its dilute and nearly full sectors, which calibrate a one-parameter error mitigation, and classically challenging in between, where the processor measures the butterfly signal to an accuracy that is beyond the reach of state-of-the-art classical methods, including Pauli-path and tensor-network simulation. Our results identify OTOCs of charge-conserving circuits as a viable path to shot-efficient practical quantum advantage.",
    "genre_ids": [
     "nisq",
-    "algo"
-   ]
-  },
-  {
-   "arxiv_id": "2612.07502",
-   "title": "Beyond classical diffusion: Do quantum walks improve the characterization of option prices?",
-   "authors": [
-    "Stijn De Backer",
-    "Jan Ryckebusch",
-    "Koen Schoors"
-   ],
-   "published_at": null,
-   "abstract": "Accurate long-term option pricing is crucial for the reliable valuation and risk management of options with extended times to expiration spanning several months or years. It is commonly assumed that option prices can be modeled using classical Gaussian dynamics for the temporal evolution of the underlying asset price. In a detailed data analysis, we explore whether discrete-time quantum walks can improve the modeling of option pricing curves. To this end, the quantum walk model is fitted to 612 option pricing curves across 49 assets, with times to expiration ranging from 1 to 920 days. For times to expiration exceeding 200 days, the quantum walk model outperforms its classical counterpart in 67.72% of the analyzed cases. At shorter times to expiration, quantum walks do not provide a substantially improved framework over their classical counterpart. The increasing entropy of entanglement at longer times to expiration further suggests that the improved performance may be associated with stronger correlations between the modeled price dynamics and the internal coin dynamics. These results indicate that discrete-time quantum walks provide a promising framework for long-term option pricing and motivate further investigation of their use in financial modeling.",
-   "genre_ids": [
-    "algo"
-   ]
-  },
-  {
-   "arxiv_id": "2612.06404",
-   "title": "Classical Local Algorithms Beat QAOA on the Ring of Disagrees",
-   "authors": [
-    "V Vijendran",
-    "Dax Enshan Koh",
-    "Syed M Assad"
-   ],
-   "published_at": null,
-   "abstract": "The ring of disagrees, or MaxCut on a cycle, is a minimal setting for studying optimisation with limited local information. The optimal expected cut fraction of the quantum approximate optimisation algorithm (QAOA) at level $p$ was recently shown to be $(2p+1)/(2p+2)$ on cycles of length $n\\ge2p+2$. Can a classical local algorithm, in which every vertex applies the same rule to independent random seeds within radius $p$, exceed this value? For independent uniform seeds in $[-1,1]$, we prove that the answer is no if the rule is spin-flip odd, meaning that its output reverses almost surely when all input seeds are negated. The optimum among such rules is exactly the QAOA value, attained both by a cosine-weighted linear rule and by a nonlinear rule using the seed of largest magnitude. Relaxing oddness permits better cuts at every radius. At radius one, a four-symbol rule achieves $97/128>3/4$. For every $p\\ge2$, a translation-equivariant, reflection-invariant rule based on the positions of the three largest seeds cuts a larger expected fraction of edges than QAOA, by $\\Theta(p^{-2})$ as $p$ grows. Consulting further ranks of the window raises the expected cut fraction for $p\\ge3$, and a correction based on the signs of the seeds adds a further $1/(4^p((p+1)!)^2)$ for every $p\\ge2$. These rules are explicit and require no parameter optimisation. Moreover, a finite-label version of the top-three rule beats QAOA using $O(\\log p)$ independent fair bits per vertex. A universal upper bound of $(2p+2)/(2p+3)$ places the top-three rule within $O(p^{-4})$ of the optimum over all measurable local rules in this model. Consequently, this optimum exceeds the level-$p$ QAOA value by $1/(4p^2)-5/(8p^3)+O(p^{-4})$ as $p\\to\\infty$.",
-   "genre_ids": [
-    "algo",
-    "nisq"
-   ]
-  },
-  {
-   "arxiv_id": "2612.07470",
-   "title": "Classical checkpoints in quantum reasoning: tight bounds on restart cost and reliability",
-   "authors": [
-    "Andrea Gasparini",
-    "Diego Iacopetta"
-   ],
-   "published_at": null,
-   "abstract": "Reasoning in several steps depends on the ability to reuse an intermediate conclusion. A lemma, once proved, serves as a premise in later deductions without its proof being repeated. Reasoning systems designed to run on quantum hardware need the same ability. Such systems are of interest because interference among computational paths allows a quantum device to establish some conclusions with exponentially fewer queries than any classical algorithm needs. A key challenge is to reuse conclusions on a quantum device, where each step can fail, without repeating earlier steps after a failure. Here we propose to use the classical outcome of a measurement as a checkpoint whenever it suffices to prepare the next step. The qubits can then be measured and reset after every step, and a failed step can be repeated on its own. Such a classical checkpoint can be imperfect even if every reported conclusion passes verification: a device that detects one valid conclusion less often than another passes the corresponding premise to later steps less often. We prove tight bounds on the expected number of attempts and on the resulting change in the distribution of complete inference histories, in terms of the error in the observable outcome of a single attempt. From these bounds we derive how to allocate precision across steps for a prescribed final reliability. Finally, we construct a chain of welded-tree searches that retains an exponential quantum-classical query separation although every search ends with a checkpoint. There, exact verification preserves every accepted premise despite errors in the quantum walk, and the chain inherits the oracle-relative classical query hardness of a single tree. Our results identify the resources that such reasoning requires on a quantum device: the qubits and the coherence time of the most demanding step, and an accuracy that can be measured on single attempts.",
-   "genre_ids": [
-    "algo",
-    "complexity"
-   ]
-  },
-  {
-   "arxiv_id": "2612.07095",
-   "title": "Exact non-Clifford gates from non-Abelian topological order",
-   "authors": [
-    "Jakub Mare\\v{c}ek",
-    "Rufus Lawrence"
-   ],
-   "published_at": null,
-   "abstract": "Non-Abelian topological phases give non-Clifford logical gates between stabiliser codes. We study which of them are exact. For the $D(S_3)$ gate set, a Galois symmetry forbids an exact $T$ gate, even with postselection, and a congruence modulo 3 forbids an exact CCZ from uncoupled qutrits with clean ancillas. The same congruence singles out the strange state $|S\\rangle$. With two coupled qutrits, nine gates give an exact CCZ and return $|S\\rangle$. For RSA-2048, at suppression factors 20-30, the related $D_4$ and CCZ gates save up to 11% of qubits against Cain et al.'s factory.",
-   "genre_ids": [
-    "ft",
     "algo"
    ]
   }

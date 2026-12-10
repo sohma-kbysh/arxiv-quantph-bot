@@ -1,6 +1,35 @@
 {
- "generated_at": "2026-12-10T19:23:41Z",
+ "generated_at": "2026-12-10T23:55:16Z",
  "papers": [
+  {
+   "arxiv_id": "2612.14414",
+   "title": "Rank-two scalar compressions and the dimension threshold for a correctable qubit",
+   "authors": [
+    "Bowei Liu"
+   ],
+   "published_at": null,
+   "abstract": "How many independent noise constraints can an $n$-level quantum system support while still guaranteeing a perfectly correctable qubit? We prove that any $m$ Hermitian matrices of size $n$ have a common two-dimensional subspace on which their compressions are scalar whenever $n\\ge m+2$. This is sharp. For a quantum channel, the relevant dimension counts the independent pairwise products of its Kraus operators. If their span has dimension at most $n-1$, an encoded qubit can be recovered exactly. Complete dephasing shows that dimension $n$ can already destroy every such code. The theorem determines the lower quantum Tur\\'{a}n number for rank-two anticliques and gives a positive answer for three Hermitian matrices of size five. The proof uses the Pauli matrices to find four variations of a candidate code whose combined curvature rules out a positive minimum. The compression theorem and its Tur\\'{a}n consequence are verified in Lean.",
+   "genre_ids": [
+    "qec"
+   ]
+  },
+  {
+   "arxiv_id": "2612.14103",
+   "title": "Logical Compiler for Pauli-based Computation with QLDPC Codes",
+   "authors": [
+    "Pratyush Anand",
+    "Dhruv Devulapalli",
+    "Brendan Pankovich",
+    "Dirk R. Englund",
+    "Johannes Borregaard"
+   ],
+   "published_at": null,
+   "abstract": "A fault-tolerant quantum compiler translates a high-level quantum algorithm into a logical instruction set architecture (ISA) suited to the underlying error-correcting code and system architecture. For quantum low-density parity-check (QLDPC) codes, Pauli-based computation (PBC) is a natural logical ISA because multi-qubit Pauli product measurements (PPMs) can be executed natively via generalized code surgery. PBC decomposes a circuit into Clifford and non-Clifford operations, with the non-Clifford operations requiring external magic states supplied by dedicated, throughput-limited factories. In this work, we design a logical compiler for QLDPC codes that maximizes the parallel execution of commuting non-Clifford operations in PBC, reducing circuit depth while scheduling execution under magic-state factory supply constraints. Our compiler uses graph-based scheduling to group commuting operations into minimum-depth batches, then exploits the idle time between magic-state deliveries to lower their Pauli weights - shuffling measurement generators and selectively reintroducing Clifford gates to reduce QLDPC code-surgery space overhead with minimal change in total runtime. Our approach hence co-optimizes both the schedule and representation degrees of freedom of the circuit. Benchmarked across 63 QASMBench circuits and 11 FTCircuitBench Hamiltonian-simulation circuits, our compiler achieves average logical-depth reductions of 30-70% over a greedy parallelizer and further reduces space overhead by 18.6-25.0% through canonicalization for a representative factory and code configuration. Finally, to establish rigorous correctness guarantees for the core compiler stages, we formally verify key transformations of our pipeline in Lean 4.",
+   "genre_ids": [
+    "ft",
+    "qec"
+   ]
+  },
   {
    "arxiv_id": "2612.14056",
    "title": "Quantum Tanner Codes from Cube Complexes and Quaternionic Lattices",
@@ -501,51 +530,6 @@
    "genre_ids": [
     "qec",
     "ft"
-   ]
-  },
-  {
-   "arxiv_id": "2612.07655",
-   "title": "Algebraic Methods for Constructing Sparse Quantum CSS Codes: Polynomial Supports, Prescribed Roots, and Covers",
-   "authors": [
-    "Roxana Smarandache",
-    "Vahid Nourozi",
-    "David G.M Mitchell"
-   ],
-   "published_at": null,
-   "abstract": "We develop algebraically guided methods for constructing sparse binary quantum CSS codes. We present three complementary construction routes: root-controlled lifted-product and generalized bicycle checks, permutation-block lifts, and sparse parity-check polynomials for prescribed cyclic ideals. In the determinant-guided family, we obtain exact $[[882,24,32]]$, a certified distance improvement over the $[[882,24,24]]$ B1 code at the same length and dimension; exact $[[1134,24,32]]$; and $[[2550,32,d_Q]]$ with $32\\le d_Q\\le56$. At length $1270$, a determinant-guided modification of the published B3 code also gives $[[1270,28,d_Q]]$ with $30\\le d_Q\\le64$, illustrating that the approach remains competitive in another polynomial-block architecture. At length $126$, two-circulant root-controlled constructions give exact $[[126,28,10]]$, $[[126,28,11]]$, and $[[126,28,12]]$ codes, compared with the published A2 code $[[126,28,8]]$. All three have check-row weight $11$ instead of $10$; their Tanner four-cycle counts are $189$, $315$, and $441$, respectively, and the last attains the restricted optimum in a computer-assisted classification of the five-plus-six-term family. A B2-derived construction gives exact $[[882,48,24]]$ at unchanged row weight eight and with no four-cycles, while an A1-derived code has exact $[[254,28,24]]$ at unchanged row weight ten. The length-$2550$ example links determinant factors and constituent cyclic codes to quotient-code distance screening and mixed-component logical operators. For hypergraph-product constructions, a permutation-block lift of a sparse cyclic constituent gives $[[14112,338,30]]$. We also exhibit distinct sparse parity-check representations of the same cyclic code with different Tanner graphs; for example, a length-$63$ constituent yields $[[7938,242,26]]$ with a four-cycle-free representation.",
-   "genre_ids": [
-    "qec"
-   ]
-  },
-  {
-   "arxiv_id": "2612.07034",
-   "title": "SynQBench: Hardware-Grounded Synthetic Benchmarks for Neural Quantum Error Correction Decoders",
-   "authors": [
-    "Adrian Liu",
-    "Yifei Cui",
-    "Boyu Jin",
-    "Wan-Hsuan Lin",
-    "Hanyu Wang",
-    "Jason Cong"
-   ],
-   "published_at": null,
-   "abstract": "Neural decoders for quantum error correction (QEC) rely heavily on synthetic data for both training and evaluation. However, the field currently lacks standardized, hardware-grounded benchmarks. Consequently, existing studies commonly depend on custom datasets with simplified noise assumptions, compromising the data quality and limiting the hardware relevance of resulting conclusions. In this work, we introduce SynQBench, a hardware-grounded synthetic benchmark for neural QEC decoders. SynQBench integrates device-dependent physical profiles and empirical calibrations into a circuit-aware noise model, enabling the scalable generation of faithful, labeled syndrome data. We validate the statistical fidelity of SynQBench against Google's Willow processor measurements, achieving an $8.2\\times$ reduction in the mean absolute error of detector-event rates relative to the widely used SI1000 model, alongside closer agreement with hardware spatial and temporal correlations that persists even after enhancing baselines with calibration. Furthermore, we demonstrate dual downstream value of SynQBench across the decoder development lifecycle: training on SynQBench reduces hardware logical error rates by $30.6$ to $52.5\\%$ relative to conventional baselines, and by $12.6$ to $18.7\\%$ relative to their calibrated versions, across four decoder architectures, while evaluating on SynQBench narrows the sim-to-real gap in logical error rate by more than $16\\times$ across 24 trained decoders and ranks them nearly as the hardware does. Together, these results position SynQBench as a standardized, hardware-grounded foundation for reproducible neural QEC decoder development and assessment.",
-   "genre_ids": [
-    "qec"
-   ]
-  },
-  {
-   "arxiv_id": "2612.06457",
-   "title": "Stochastic Decoding of Quantum LDPC Codes",
-   "authors": [
-    "Zhengyu Cai",
-    "Marvin R\\\"ubenacke",
-    "Warren J. Gross"
-   ],
-   "published_at": null,
-   "abstract": "Stochastic low-density parity-check (LDPC) decoding has traditionally been developed as a low-complexity approximation of belief propagation (BP). We introduce flat tracking forecast memory (FTFM) for stochastic decoders, reversing that presumed relationship: a stochastic decoder with one-bit messages can substantially outperform BP in decoding quantum low-density parity-check (qLDPC) codes. We show that a tree-based tracking forecast memory (TFM) variable node, in its best arrangement, is equivalent to a single equality check between the current majority and the previous output, and therefore, the forest of trees can be replaced by one shared count. The collapse also enables a factorized forecast memory that learns from the check messages alone, separately from the channel prior, and keeps learning even during conflicts. In circuit-level quantum memory experiments on the rotated Surface, Gross, and Two-Gross codes, the proposed decoder reduces logical error rates relative to BP by up to four orders of magnitude and matches or surpasses Relay-BP. This performance is achieved through stochastic message passing alone, extending node-level parallelism to arbitrarily many independent decoding attempts. These results establish stochastic decoding as a new decoding paradigm for quantum error correction.",
-   "genre_ids": [
-    "qec"
    ]
   }
  ]

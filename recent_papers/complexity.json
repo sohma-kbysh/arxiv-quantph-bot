@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T19:23:41Z",
+ "generated_at": "2026-12-10T23:55:16Z",
  "papers": [
   {
    "arxiv_id": "2612.15452",
@@ -138,20 +138,6 @@
    "published_at": null,
    "abstract": "Parity and AND both depend on all $n$ input bits, yet their exact quantum query complexities are $\\lceil n/2\\rceil$ and $n$, respectively. We study how tightly a classical algorithm can bound the exact quantum query complexity $Q_E(f)$ of a function $f$ from its description. For an arbitrary explicit table of labelled binary strings, a deterministic polynomial-time algorithm returns an interval containing $Q_E(f)$. For a nonempty table, this interval has width at most $t+1$, where $t$ is the maximum, over label classes, of the degree needed to interpolate arbitrary real values by polynomials in the input bits. If the largest class has $m$ strings, then $t\\le\\lfloor\\log_2m\\rfloor$. For string identification, the interval contains at most two consecutive integers. For every symmetric partial Boolean function on $n$ bits, $Q_E(f)=\\Theta(d)$, where the bounded exact degree $d$ is the least degree of a real polynomial that matches the promised labels and lies in $[0,1]$ at every integer weight from $0$ to $n$. This improves the previously known quadratic upper bound in $d$ to a linear bound. From a list of labelled weights we compute $d$ in time polynomial in the number of entries, $d$, and $\\log(n+1)$. Among all nonconstant symmetric total Boolean functions $f$ on $n\\ge 1$ bits, the minimum of $Q_E(f)$ is $\\lceil n/2\\rceil$ and the maximum is $n$. Fix $0<\\varepsilon<1/2$. Given a weight circuit specifying such a function and the binary encoding of $n$, it is $\\mathrm{NP}$-hard to return an integer interval $[L,U]$ containing $Q_E(f)$ with $U-L\\le(1/2-\\varepsilon)n$. A deterministic estimator that achieved this guarantee on every such input in time polynomial in the description length would yield a polynomial-time algorithm for circuit satisfiability and hence imply $\\mathrm P=\\mathrm{NP}$.",
    "genre_ids": [
-    "complexity"
-   ]
-  },
-  {
-   "arxiv_id": "2612.07470",
-   "title": "Classical checkpoints in quantum reasoning: tight bounds on restart cost and reliability",
-   "authors": [
-    "Andrea Gasparini",
-    "Diego Iacopetta"
-   ],
-   "published_at": null,
-   "abstract": "Reasoning in several steps depends on the ability to reuse an intermediate conclusion. A lemma, once proved, serves as a premise in later deductions without its proof being repeated. Reasoning systems designed to run on quantum hardware need the same ability. Such systems are of interest because interference among computational paths allows a quantum device to establish some conclusions with exponentially fewer queries than any classical algorithm needs. A key challenge is to reuse conclusions on a quantum device, where each step can fail, without repeating earlier steps after a failure. Here we propose to use the classical outcome of a measurement as a checkpoint whenever it suffices to prepare the next step. The qubits can then be measured and reset after every step, and a failed step can be repeated on its own. Such a classical checkpoint can be imperfect even if every reported conclusion passes verification: a device that detects one valid conclusion less often than another passes the corresponding premise to later steps less often. We prove tight bounds on the expected number of attempts and on the resulting change in the distribution of complete inference histories, in terms of the error in the observable outcome of a single attempt. From these bounds we derive how to allocate precision across steps for a prescribed final reliability. Finally, we construct a chain of welded-tree searches that retains an exponential quantum-classical query separation although every search ends with a checkpoint. There, exact verification preserves every accepted premise despite errors in the quantum walk, and the chain inherits the oracle-relative classical query hardness of a single tree. Our results identify the resources that such reasoning requires on a quantum device: the qubits and the coherence time of the most demanding step, and an accuracy that can be measured on single attempts.",
-   "genre_ids": [
-    "algo",
     "complexity"
    ]
   }

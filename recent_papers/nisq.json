@@ -1,6 +1,20 @@
 {
- "generated_at": "2026-12-10T19:23:41Z",
+ "generated_at": "2026-12-10T23:55:16Z",
  "papers": [
+  {
+   "arxiv_id": "2612.14600",
+   "title": "Tensor-network noise learning of untwirled CZ layers on an IBM heavy-hex processor",
+   "authors": [
+    "Unai P\\'erez Uribe",
+    "Aitor Moreno Fdz de Leceta"
+   ],
+   "published_at": null,
+   "abstract": "Noise models for quantum error mitigation are usually Pauli channels, which describe a device only after Pauli twirling has converted its coherent errors into stochastic noise. Which kinds of noise actually matter for circuits executed without twirling can only be answered by learning the full channel, which requires a model that scales with the number of qubits and a way to validate it on real data. Here we learn the noise of three layers of CZ gates on 16 qubits of an IBM Heron processor from untwirled tomographic data, with a locally purified density operator (LPDO) whose network follows the heavy-hex connectivity of the device. We select its bond and Kraus dimensions through paired tests on held-out data, calibrate the resolution of the extracted quantities on synthetic data, and compare it on the same data with eight models restricted to specific kinds of noise. Single-qubit coherent errors account for most of the predictable structure, although they make up a minority of the infidelity of most gates. Without being told how the layer factorizes, the LPDO finds the correlations confined to the qubits connected by each gate, and its cost, which grows linearly with the number of qubits, already makes it more economical than general channels for groups of three qubits. Most of these correlations are local errors that the gates propagate: a model with local errors before the gates and at initialization recovers more than 90% of the improvement of the LPDO over the ideal circuit. Readout errors must be calibrated in the same session, and even then the calibration attributes to the measurement an error at initialization, which the CZ gates make distinguishable.",
+   "genre_ids": [
+    "nisq",
+    "hardware"
+   ]
+  },
   {
    "arxiv_id": "2612.14086",
    "title": "Nearest-Neighbor-Like Behavior of the Equivariant Quantum Circuit",
@@ -265,70 +279,6 @@
    "genre_ids": [
     "nisq",
     "qml"
-   ]
-  },
-  {
-   "arxiv_id": "2612.07835",
-   "title": "A Large-Scale Study of Encoding, Embedding, and Annealing Strategies for Aircraft Container Loading on D-Wave Systems",
-   "authors": [
-    "David Headley",
-    "Manav Babel",
-    "Konstantinos Georgopoulos",
-    "Thomas Gro{\\ss}",
-    "Alan Mott",
-    "Salvatore Sinno",
-    "Nicholas Chancellor"
-   ],
-   "published_at": null,
-   "abstract": "Passenger airlines supplement ticket sales through transiting air cargo. Selecting which cargo should be taken aboard, and how best to arrange cargo on an aircraft can form NP-hard optimisation problems amenable to approximate solution by D-Wave quantum annealers. We focus on a simplified two-phase aircraft container loading problem and carry out a large-scale study of the performance of D-Wave quantum annealers relative to classical solvers. We compare methods for encoding problems, embedding on hardware, setting penalty strengths, and mode of operation using warm-starts. The main findings of the study are domain wall encodings providing improved performance, returning feasible solutions at greater rate and quality. We find advantages to the use of clique embedding in the probability of obtaining a valid embedding at large sizes, providing qualitatively different embeddings with lower average chain lengths. Classical solvers remain stronger overall with annealers improving on a greedy solver baseline for smaller problems. We present an openly available dataset of 842,900 problem-instance records collected on two D-Wave quantum processing units. This work analyses the 427,700 records associated with the Advantage_system6 device, 111,800 in phase 1 and 315,900 in phase 2, collected with 1000 reads per annealing call for varying solver configurations across the two problem phases, demonstrating best practices and expected improvements in performance for varying implementation decisions.",
-   "genre_ids": [
-    "nisq"
-   ]
-  },
-  {
-   "arxiv_id": "2612.06471",
-   "title": "Efficient estimation and verification of quantum properties by stopping early",
-   "authors": [
-    "Oliver Hart",
-    "Cristina C\\^irstoiu"
-   ],
-   "published_at": null,
-   "abstract": "Accurately estimating properties of complex quantum systems with minimal resources is essential for quantum computing. In applications that require a prescribed accuracy and failure probability, preallocating a fixed number of shots based on universal concentration bounds can lead to excess sampling. Using recent statistical techniques for confidence sequences, which generalize confidence intervals to be valid uniformly over time, we introduce adaptive stopping rules to estimate ground-state energies, state and channel fidelities, and observables under dynamical time evolution. These stopping rules sequentially process shots as they are generated by a quantum computer, decide when to terminate the experiment and return estimates with rigorous statistical accuracy guarantees. We compare early stopping rules based on empirical-Bernstein plugin methods, betting, and union-bound strategies, and introduce accuracy-dependent plugins that achieve the largest measurement reductions. Compared to preallocation via universal bounds, early stopping consistently leads to an order-of-magnitude reduction in the number of measurements required to obtain chemical accuracy statistically for molecular ground-state energies, 2-5$\\times$ reductions to estimate dynamical observables, and enables relative-accuracy fidelity estimation with samples scaling inversely with infidelity for stabilizer states or channels. We also show that early stopping can offset quasiprobabilistic gate synthesis overhead given by universal sampling bounds.",
-   "genre_ids": [
-    "nisq"
-   ]
-  },
-  {
-   "arxiv_id": "2612.07481",
-   "title": "Gate-based Majorana braiding: Quantum simulation and top-transmon proposal",
-   "authors": [
-    "Stefan Schmitz",
-    "Kevin Lively",
-    "Maike Drieb-Sch\\\"on",
-    "Tim Bode",
-    "Benedikt Fauseweh",
-    "Dmitry Bagrets"
-   ],
-   "published_at": null,
-   "abstract": "The search for elusive Majorana zero modes in solid-state devices has occupied the scientific community for more than a decade. Their unambiguous detection is expected to rely on a braiding protocol that can verify their non-Abelian statistics. We use Trotterization to emulate a variant of a T-junction coupling-based protocol in quantum digital simulations on the ibm_fez quantum processor. Remarkably, only a few Trotter steps suffice to reproduce a Majorana braid in the absence of decoherence and noise. In experiments on ibm_fez, this ideal limit cannot be reached because virtual Majorana states lack topological protection. However, we show that error-mitigation techniques can restore the experimental fidelity to values close to the theoretical prediction. Our gate-based braiding protocol provides a new non-adiabatic alternative to existing adiabatic or measurement-based frameworks. We further discuss how our findings can be realized on topological Majorana-transmon architectures that use flux-controlled couplings between Majorana zero modes. To this end, we adapt the architecture's layout to recent advances in candidate topological nanowires and in operational transmons in strong magnetic fields. Our estimates indicate that observing Majorana braiding statistics with this protocol is feasible under realistic conditions.",
-   "genre_ids": [
-    "nisq",
-    "sim"
-   ]
-  },
-  {
-   "arxiv_id": "2612.06404",
-   "title": "Classical Local Algorithms Beat QAOA on the Ring of Disagrees",
-   "authors": [
-    "V Vijendran",
-    "Dax Enshan Koh",
-    "Syed M Assad"
-   ],
-   "published_at": null,
-   "abstract": "The ring of disagrees, or MaxCut on a cycle, is a minimal setting for studying optimisation with limited local information. The optimal expected cut fraction of the quantum approximate optimisation algorithm (QAOA) at level $p$ was recently shown to be $(2p+1)/(2p+2)$ on cycles of length $n\\ge2p+2$. Can a classical local algorithm, in which every vertex applies the same rule to independent random seeds within radius $p$, exceed this value? For independent uniform seeds in $[-1,1]$, we prove that the answer is no if the rule is spin-flip odd, meaning that its output reverses almost surely when all input seeds are negated. The optimum among such rules is exactly the QAOA value, attained both by a cosine-weighted linear rule and by a nonlinear rule using the seed of largest magnitude. Relaxing oddness permits better cuts at every radius. At radius one, a four-symbol rule achieves $97/128>3/4$. For every $p\\ge2$, a translation-equivariant, reflection-invariant rule based on the positions of the three largest seeds cuts a larger expected fraction of edges than QAOA, by $\\Theta(p^{-2})$ as $p$ grows. Consulting further ranks of the window raises the expected cut fraction for $p\\ge3$, and a correction based on the signs of the seeds adds a further $1/(4^p((p+1)!)^2)$ for every $p\\ge2$. These rules are explicit and require no parameter optimisation. Moreover, a finite-label version of the top-three rule beats QAOA using $O(\\log p)$ independent fair bits per vertex. A universal upper bound of $(2p+2)/(2p+3)$ places the top-three rule within $O(p^{-4})$ of the optimum over all measurable local rules in this model. Consequently, this optimum exceeds the level-$p$ QAOA value by $1/(4p^2)-5/(8p^3)+O(p^{-4})$ as $p\\to\\infty$.",
-   "genre_ids": [
-    "algo",
-    "nisq"
    ]
   }
  ]

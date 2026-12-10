@@ -1,6 +1,36 @@
 {
- "generated_at": "2026-12-10T19:23:41Z",
+ "generated_at": "2026-12-10T23:55:16Z",
  "papers": [
+  {
+   "arxiv_id": "2612.15380",
+   "title": "Tight error tolerance thresholds for quantum key distribution",
+   "authors": [
+    "Zhenghang Shi",
+    "Xiao Ling",
+    "Quan Gu",
+    "Zhenyu Du",
+    "Xiongfeng Ma"
+   ],
+   "published_at": null,
+   "abstract": "The security of quantum key distribution rests on the principle that information gain entails disturbance. How much disturbance can Alice and Bob tolerate and still extract a secret key? For equal error rates in the tested bases, we prove that the BB84 threshold under general classical postprocessing of the prescribed $X/Z$ measurement outcomes is exactly $1/5$, resolving a question open for more than two decades. The same proof gives the six-state threshold of $(5-\\sqrt5)/10 \\approx 27.64\\%$. Below each threshold, advantage distillation generates secret key against arbitrary attacks. At and above it, a compatible Pauli attack rules out a positive net key rate. Quantum operations at one end leave both thresholds unchanged. Remarkably, local operations on just two qubits per party, implemented as bilateral parity checks, already suffice to distill a secret key from any entangled two-qubit state, attaining the ultimate error tolerance of unrestricted local operations and classical communication.",
+   "genre_ids": [
+    "crypto"
+   ]
+  },
+  {
+   "arxiv_id": "2612.14154",
+   "title": "Quantum Cryptography without Entanglement",
+   "authors": [
+    "Minki Hhan",
+    "Tomoyuki Morimae",
+    "Keita Xagawa"
+   ],
+   "published_at": null,
+   "abstract": "One-way functions (OWFs) constitute the minimal assumption in classical cryptography, whereas this is not necessarily the case in quantum cryptography. Pseudorandom unitaries (PRUs) and pseudorandom function-like state generators (PRFSGs) could exist even if OWFs do not, yet enable many applications including IND-CPA SKE, EUF-CMA MACs, non-interactive bit commitments, and multiparty computations. However, Haar random states are highly-entangled, and these quantum cryptographic applications require the manipulation of highly-entangled states, which poses experimental challenges. This raises a natural question: Can we realize quantum cryptography without OWFs and without entanglement? In this paper, we answer the question in the affirmative. - We introduce new cryptographic primitives, which we call product pseudorandom unitary functions ($\\otimes$PRUFs) and unitaries ($\\otimes$PRUs). $\\otimes$PRUs are a ``tensor-product version'' of PRUs: A $\\otimes$PRU is a family of tensor products of single-qubit unitaries such that they are computationally indistinguishable from a tensor product of single-qubit Haar random unitaries. $\\otimes$PRUFs are a ``function version'' of $\\otimes$PRUs. - We show that if quantum-computable PRGs exist, then $\\otimes$PRUFs exist. On the other hand, we show a unitary oracle relative to which $\\otimes$PRUFs exist but quantum-computable PRGs even allowing negligible errors do not. - We show that if $\\otimes$PRUFs exist, then quantum-accessible PRFSGs exist. - From $\\otimes$PRUFs or $\\otimes$PRUs, we construct several applications including IND-CPA SKE, one-time SKE, and EUF-CMA MACs. There, quantum ciphertexts and quantum tags are products of single-qubit states, and therefore they are entanglement-free. - Finally, we present several candidate constructions and cryptanalysis for $\\otimes$PRUs, $\\otimes$PRUFs, and $\\otimes$PRUEs.",
+   "genre_ids": [
+    "crypto"
+   ]
+  },
   {
    "arxiv_id": "2612.14882",
    "title": "Security of Key Distribution Systems Cloaked by Quantum Noise",
@@ -266,22 +296,6 @@
    "abstract": "We characterize the existence of i.o.-EFI pairs by the infinitely-often weak hardness of a meta-complexity problem over uniformly samplable distributions. This partially solves an open question of [Cavalar, Chen, Coladangelo, Gray, Hu, Ji, and Li, ECCC TR25-221], who obtained a characterization with strong hardness holding only over non-uniformly samplable distributions. Along the way, we also introduce a new state complexity measure (shadow complexity) that measures the typical mutual algorithmic information between a quantum state and its classical shadows. This may be of independent interest.",
    "genre_ids": [
     "complexity",
-    "crypto"
-   ]
-  },
-  {
-   "arxiv_id": "2612.07326",
-   "title": "Device-Independent Conference Key Agreement via Tripartite Routed Bell Tests",
-   "authors": [
-    "Xin Kuang",
-    "Xingyuan Bu",
-    "Yuqian Zhou",
-    "Yi-Zheng Zhen",
-    "Yunguang Han"
-   ],
-   "published_at": null,
-   "abstract": "Channel loss hinders device-independent conference key agreement, where secrecy relies on joint correlations while each receiver decodes independently. We study tripartite routed Bell tests with Alice at a fixed station and an independent common switch directing Bob's and Charlie's systems to nearby or lossy, erasure-retaining remote stations. Under asymptotic i.i.d. collective attacks and fixed-record one-way post-processing from Alice, ideal Greenberger--Horne--Zeilinger correlations and maximal nearby Bell violation fix the exact key rate of phase and hybrid protocols. The resulting symmetric threshold near $61.8\\%$ reflects the differing loss scaling of joint phase detection and independent decoding. Under source noise and imperfect nearby detection, an explicit attack reproduces the hybrid protocol's complete Bell-nonlocal remote data yet rules out positive remote-only key. Adding nearby data certifies positive key via verified dual bounds, with this separation also holding over a distinct continuous nonideal region. Short-range quantum strategies simulating either receiver preclude positive key.",
-   "genre_ids": [
     "crypto"
    ]
   }

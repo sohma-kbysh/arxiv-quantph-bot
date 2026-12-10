@@ -1,6 +1,85 @@
 {
- "generated_at": "2026-12-10T19:23:41Z",
+ "generated_at": "2026-12-10T23:55:16Z",
  "papers": [
+  {
+   "arxiv_id": "2612.15371",
+   "title": "Thermalisation and vibrationally assisted electron transfer on a digital quantum computer",
+   "authors": [
+    "Lewis. W. Anderson",
+    "Kate V. Marshall",
+    "David Galvin",
+    "Dilhan Manawadu",
+    "Massimilliano Esposito",
+    "Christopher Willby",
+    "Ivan Rungger",
+    "Jason Crain",
+    "Lachlan P. Lindoy"
+   ],
+   "published_at": null,
+   "abstract": "Electron transfer in structured environments combines coherent tunnelling, dissipation, and vibrations. Memory effects and large Hilbert spaces make simulation challenging. We present an exact method to map baths between tree geometries, introducing additional excitation pathways that reduce truncation error. We simulate a 60-mode thermal bath on a superconducting processor, varying spectral density to separate broadband thermalisation from resonant transfer and frequency renormalisation. Our method applies to any Gaussian bath, offering a route to scalable quantum simulation of open systems.",
+   "genre_ids": [
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.15253",
+   "title": "Simulating Quantum Dynamics with GPU-Accelerated Pauli Propagation Beyond Trotter",
+   "authors": [
+    "Matthew Hagan"
+   ],
+   "published_at": null,
+   "abstract": "We develop a Pauli propagation method that replaces Trotter-based algorithms with a Jacobi-Anger approximation to the solution of Liouville's equation $O(t) = e^{i \\mathcal{L} t} \\circ O$, where $\\mathcal{L} \\circ O = [H, O]$. We compare our implementation on one H100 GPU against the leading CPU and GPU Trotter implementations, Monoprop on a 64-core node and cuPauliProp on the same H100, and find three main benefits. First, the Liouvillian is more efficient on Hamiltonians that do not exhibit clear commutator structure. At $\\chi = 10^{-6}$ it is up to 16 times faster over Lithium Hydride (cc-pVDZ) and Methane (STO-6G) at comparable or lower error, and on the Sachdev-Ye-Kitaev (SYK) model with $n = 20$ modes it reaches errors 33 to 70 times lower in at most 2.7 times the runtime. Second, whereas Trotter must balance step size against truncation, provable $\\log(1/\\varepsilon)$ error scaling leaves the truncation cutoff $\\chi$ as the Liouvillian's only parameter to tune. On the one-dimensional Heisenberg model at $t = 6$, where Trotter is expected to perform well, the untuned Liouvillian at the smallest cutoff completed has 2.2 to 6.3 times lower error than second order Trotter at three of the five step sizes we ran; at the other two, Trotter has at most 2.6 times lower error. Third, we demonstrate GPU acceleration of commutator kernels. The runtimes of our method are 12.8 to 18.5 times faster on an H100 compared to 64 CPU threads and in terms of the number of Pauli strings processed per second per Trotter step or commutator we observe a 1.5 to 6.2 times improvement of the Liouvillian compared to state-of-the-art Trotter based propagations.",
+   "genre_ids": [
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.14303",
+   "title": "Quantum Simulation of Non-Markovian Open Quantum Dynamics",
+   "authors": [
+    "Runyu Ye",
+    "Tianyi Li",
+    "Long Xiong",
+    "Guo Yu",
+    "Xiao Yuan",
+    "Yan Zhou",
+    "Dapeng Yu"
+   ],
+   "published_at": null,
+   "abstract": "Quantum simulation offers a promising route to study non-Markovian open quantum systems, but its practical accuracy depends on both the representation of the environment and the implementation of its dynamics on quantum hardware. Here, we develop a gate-based quantum simulation framework that combines coupled-Lindblad pseudomodes with a collision-model embedding, enabling ancilla qubits to be reset and reused at every time step without increasing the qubit overhead with simulation time. We validate the complete simulation pipeline for spin-boson models with up to six pseudomodes and establish a quantitative framework for identifying its dominant sources of error. In particular, we demonstrate that an exact representation of the bath correlation function does not guarantee an accurate qubit simulation: the finite-dimensional encoding of bosonic modes introduces an independent truncation error that can exceed the algorithmic error of the quantum circuit. Increasing the encoding from one to two qubits per mode reduces this error by several orders of magnitude, bringing it below \\(10^{-4}\\) in the converged regimes studied. By independently resolving the errors associated with the collision-model embedding and Trotterization, we further show that Trotter errors remain bounded in amplitude during long-time evolution, while their cumulative effect continues to grow. These results establish a quantitative accuracy framework for gate-based simulation of non-Markovian dynamics.",
+   "genre_ids": [
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.14274",
+   "title": "Quantum computation of monoenergetic neoclassical transport in stellarators",
+   "authors": [
+    "Jaemin Seo"
+   ],
+   "published_at": null,
+   "abstract": "Stellarator development for low-carbon fusion power requires repeated kinetic transport calculations whose response space grows rapidly with resolution. Quantum linear-system algorithms offer a compact route from that response to a small set of transport observables. We apply this approach to monoenergetic neoclassical transport on a prescribed nonaxisymmetric magnetic surface. A Fourier--Legendre discretization converts the drift-kinetic equation into a constrained linear system. A Harrow--Hassidim--Lloyd quantum circuit encodes its inverse, and an interference measurement estimates the radial transport coefficient. Ideal quantum estimates reproduce the transport coefficient calculated by a classical solver, DKES, within 0.54%. A phase-precision scan separates inverse error from physical discretization, while repeated Born-rule sampling verifies the $S^{-1/2}$ decrease of statistical uncertainty with shot count $S$. A resolution study suggests potentially favorable quantum computational cost scaling, provided the evolution operators can be implemented efficiently. These results provide a proof of concept for compact plasma-transport calculations on future quantum processors and identify the operator and measurement costs that determine their scalability.",
+   "genre_ids": [
+    "algo",
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.15105",
+   "title": "Fidelity susceptibility across the long-range Ising phase diagram from Foundation Neural Quantum States",
+   "authors": [
+    "Ahmedeo Shokry",
+    "Alessandro Santini",
+    "Guido Giachetti",
+    "Filippo Vicentini"
+   ],
+   "published_at": null,
+   "abstract": "We compute the fidelity susceptibility of the long-range transverse-field Ising chain with respect to both the transverse field $h$ and the interaction exponent $\\alpha$, using Foundation Neural Quantum States, which are differentiable in the Hamiltonian parameters. The $h$-susceptibility follows the known finite-size scaling in the mean-field, long-range and short-range regimes. The $\\alpha$-susceptibility is largest inside the long-range regime. We show that it is inherited from the $h$-response through the slope of the critical line: for $\\alpha\\gtrsim3/2$ the quantum geometric tensor approaches a rank-one structure with increasing system size. As a consequence, the critical sensitivity of the ground state depends only on the distance from the critical line.",
+   "genre_ids": [
+    "sim",
+    "qml"
+   ]
+  },
   {
    "arxiv_id": "2612.15457",
    "title": "Listen to the vacuum: quantum fluids as laboratories for quantum field entanglement",
@@ -606,24 +685,6 @@
    "genre_ids": [
     "sim",
     "ft"
-   ]
-  },
-  {
-   "arxiv_id": "2612.07481",
-   "title": "Gate-based Majorana braiding: Quantum simulation and top-transmon proposal",
-   "authors": [
-    "Stefan Schmitz",
-    "Kevin Lively",
-    "Maike Drieb-Sch\\\"on",
-    "Tim Bode",
-    "Benedikt Fauseweh",
-    "Dmitry Bagrets"
-   ],
-   "published_at": null,
-   "abstract": "The search for elusive Majorana zero modes in solid-state devices has occupied the scientific community for more than a decade. Their unambiguous detection is expected to rely on a braiding protocol that can verify their non-Abelian statistics. We use Trotterization to emulate a variant of a T-junction coupling-based protocol in quantum digital simulations on the ibm_fez quantum processor. Remarkably, only a few Trotter steps suffice to reproduce a Majorana braid in the absence of decoherence and noise. In experiments on ibm_fez, this ideal limit cannot be reached because virtual Majorana states lack topological protection. However, we show that error-mitigation techniques can restore the experimental fidelity to values close to the theoretical prediction. Our gate-based braiding protocol provides a new non-adiabatic alternative to existing adiabatic or measurement-based frameworks. We further discuss how our findings can be realized on topological Majorana-transmon architectures that use flux-controlled couplings between Majorana zero modes. To this end, we adapt the architecture's layout to recent advances in candidate topological nanowires and in operational transmons in strong magnetic fields. Our estimates indicate that observing Majorana braiding statistics with this protocol is feasible under realistic conditions.",
-   "genre_ids": [
-    "nisq",
-    "sim"
    ]
   }
  ]

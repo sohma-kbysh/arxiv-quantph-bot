@@ -1,6 +1,36 @@
 {
- "generated_at": "2026-12-11T16:31:57Z",
+ "generated_at": "2026-12-11T20:36:03Z",
  "papers": [
+  {
+   "arxiv_id": "2612.16714",
+   "title": "Benchmarking of Quantum Linear System Algorithms for Computational Fluid Dynamics in Aerospace Engineering",
+   "authors": [
+    "Mohammad Alhawwary",
+    "Andrew Gallo",
+    "Ishan Gore",
+    "Chao Lu",
+    "Kalyana Chakaravarthi Gottiparthi",
+    "Muralikrishnan Gopalakrishnan Meena"
+   ],
+   "published_at": null,
+   "abstract": "Quantum computing for computational fluid dynamics (CFD) has become an active research topic due to its potential to accelerate CFD simulations, especially of high-Reynolds-number (Re) turbulent flows that remain intractable classically. In particular, quantum linear system algorithms (QLSAs) have been projected to offer an exponential speed-up in comparison to linear or polynomial scaling for classical solvers. In this work, we benchmark QLSAs within a hybrid quantum classical CFD workflow in which the linear system arising from the implicit discretization of the Euler equations is solved at every iteration of a nonlinear (Newton) loop, with the goal of establishing a credible and reproducible benchmark of industrial utility. Two algorithms are considered: the canonical Harrow Hassidim Lloyd (HHL) algorithm and LuGo, an optimized quantum phase estimation (QPE) implementation that reduces the cost of constructing the QPE block of HHL. The benchmark is the supersonic flow in a 1D divergent nozzle, solved on ideal statevector and finite-shot simulators. HHL reproduces the classical solution, but about 100k shots are needed to reach 2% relative error, and the matrix condition number, which grows with the CFL number, governs circuit cost, accuracy, and trial-to-trial variability. LuGo delivers 28-56x end-to-end speed-ups over baseline HHL with no loss of accuracy or fidelity, and a structured rewrite of its QPE circuit reduces the depth by about another order of magnitude, yet the resulting circuits remain too deep for current quantum hardware. We also discuss how the evolving quantum software stack affects benchmark reproducibility and identify key improvements required before QLSAs can accelerate industrial CFD in the noisy intermediate-scale quantum (NISQ) era.",
+   "genre_ids": [
+    "algo"
+   ]
+  },
+  {
+   "arxiv_id": "2612.16258",
+   "title": "A superlinear quantum query lower bound for four-cycle detection",
+   "authors": [
+    "Troy Lee"
+   ],
+   "published_at": null,
+   "abstract": "We investigate how many quantum queries are needed to determine if a graph has a four-cycle in the adjacency-matrix model. In this model, one query reveals whether two vertices of the unknown $N$-vertex graph are adjacent. Childs and Kothari gave an algorithm with $\\tilde{O}(N^{5/4})$ queries. The best lower bound was the $\\Omega(N)$ bound from unstructured search. We prove that every bounded-error algorithm needs $\\Omega(N^{19/18})$ queries, even when the graph is bipartite with a known bipartition and contains at most one four-cycle. We also show that $O(N^{5/4})$ queries suffice, without logarithmic factors; more generally, $O(N\\sqrt{D})$ queries suffice when $D \\ge 1$ and every input without a four-cycle has root-mean-square degree at most $D$. For the lower bound we follow the method that Cornelissen, Gilani, and Zhou developed for triangle finding. We compare a random bipartite graph conditioned to have no four-cycle with one containing a single planted four-cycle, through a map on inputs that almost commutes with every query. The upper bound is a single dual adversary solution whose weights grow with the number of neighbors found so far. Both theorems are formalized in Lean 4.",
+   "genre_ids": [
+    "complexity",
+    "algo"
+   ]
+  },
   {
    "arxiv_id": "2612.17325",
    "title": "An efficient quantum Fourier transform over the symmetric group",
@@ -342,46 +372,6 @@
    ],
    "published_at": null,
    "abstract": "We present a quantum algorithm for the discrete Hahn transform, $H^{(\\alpha,\\beta)}$, which for fixed $\\alpha,\\beta > -1/2$ scales logarithmically in both the dimension and the inverse of the error parameter. This provides an exponential improvement, in the number of qubits, over the approach of Prakash et al. We achieve this by utilizing a connection between the Hahn and Kravchuk transform at $\\alpha = \\beta = 1/2$ and then leveraging the recent efficient Kravchuk transform. To achieve the transform at other values of $\\alpha,\\beta$ we show that $H^{(\\alpha,\\beta)}(H^{(1/2,1/2)})^{-1}$ can be equated with the time-evolution operator of an efficiently simulateable Hamiltonian and then composing this operator with $H^{(1/2,1/2)}$ gives the desired result. We fast-forward this time-dependent Hamiltonian using standard block-encoding techniques.",
-   "genre_ids": [
-    "algo"
-   ]
-  },
-  {
-   "arxiv_id": "2612.11583",
-   "title": "The worst-case depth of Clifford circuits is asymptotically $4n/\\log_2 n$",
-   "authors": [
-    "Shiro Tamiya"
-   ],
-   "published_at": null,
-   "abstract": "Clifford circuits are ubiquitous in quantum information science, making the synthesis of Clifford operators into shallow circuits an important task. With all-to-all connectivity and without auxiliary qubits, the worst-case depth of $n$-qubit Clifford circuits, counted in CNOT-gate layers, is known to grow as $\\Theta(n/\\log n)$, but the leading constant has not been determined. Here we prove that every $n$-qubit Clifford operator can be synthesized in depth $(4+o(1))n/\\log_2 n$, which matches a known lower bound and thus determines the leading constant. To achieve this depth, we reduce the synthesis of Clifford circuits to register additions, which add parities of one half of the qubits to the other half, and we develop an asymptotically depth-optimal synthesis of register additions. Beyond the asymptotic bound, we provide a heuristic variant of our synthesis algorithm and obtain shallower circuits than the construction of Maslov and Zindorf [IEEE Trans.\\ Quantum Eng.\\ 3, 1 (2022)] for uniformly sampled Clifford operators on $16$ to $4096$ qubits. At $4096$ qubits, our heuristic algorithm reduces the average depth by $64\\%$.",
-   "genre_ids": [
-    "algo"
-   ]
-  },
-  {
-   "arxiv_id": "2612.10800",
-   "title": "Sampling the Excess: Faster Quantum Algorithms for Pigeonhole Equal Subset Sum",
-   "authors": [
-    "Markus Baumann",
-    "Claudia Linnhoff-Popien"
-   ],
-   "published_at": null,
-   "abstract": "Given positive integers $a_1,\\dots,a_n$ with $a_1+\\dots+a_n<2^n-1$, two distinct subsets must share a sum. The Pigeonhole Equal Subset Sum problem (PESS) asks to find them. The best known classical algorithm takes time $O^*(2^{n/3})$. We introduce excess sampling for sums of independent parts with more inputs than possible values. Subtracting one from each count removes the values attained exactly once and changes only the constant coefficient of the Fourier transform. Every other coefficient is a product with one factor per part. A quantum sampler uses this factorisation to draw a multiply attained value with constant probability, and classical tables recover two inputs with that value. We solve PESS in time $O^*(2^{0.281n})$ using ordinary classical memory and polynomially many qubits, and in time $O^*(2^{0.22n})$ with quantum random-access classical memory. The method also improves the bounds for modular PESS and gives algorithms using polynomial space or short quantum runs.",
-   "genre_ids": [
-    "algo"
-   ]
-  },
-  {
-   "arxiv_id": "2612.09000",
-   "title": "A Quadratic Bogolyubov Theorem and Quantum Worst-Case to Average-Case Reductions",
-   "authors": [
-    "Davi Castro-Silva",
-    "Alexander Golovnev",
-    "Tom Gur",
-    "Julia Wolf"
-   ],
-   "published_at": null,
-   "abstract": "We prove a quadratic analogue of Bogolyubov's lemma, showing that if $A \\subseteq \\mathbb{F}_2^n$ has density $\\alpha > 0$, then $A+A+A$ contains a quadratic variety $W$ of complexity $\\mathrm{poly}(1/\\alpha)$ such that for every $x \\in W$, there exist $a_1,\\ldots,a_7 \\in A$ satisfying $x = \\sum_{i=1}^7 a_i$ and $q(x) = \\sum_{i=1}^7 q(a_i)$ simultaneously for every quadratic polynomial $q : \\mathbb{F}_2^n \\to \\mathbb{F}_2$. Moreover, for fixed $\\alpha > 0$, we show a subcubic-time quantum algorithm that constructs an implicit representation of $W$ and finds the correction points using $\\mathrm{polylog}(n)$ queries to $A$. As an application, we obtain uniform quantum worst-case to average-case reductions for any quadratic map $Q : \\mathbb{F}_2^n \\to \\mathbb{F}_2^n$. Namely, we show that any uniform $T$-time quantum average-case algorithm computing $Q$ with probability $\\alpha$ can be transformed into a uniform $\\widetilde{O}_{\\alpha}(T+n^{5/2})$-time quantum algorithm that succeeds with high probability on every input.",
    "genre_ids": [
     "algo"
    ]

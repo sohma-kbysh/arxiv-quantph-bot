@@ -1,6 +1,77 @@
 {
- "generated_at": "2026-12-11T16:31:57Z",
+ "generated_at": "2026-12-11T20:36:03Z",
  "papers": [
+  {
+   "arxiv_id": "2612.17178",
+   "title": "Joint Optimization of Shallow Clifford Measurements for Molecular Energy Estimation",
+   "authors": [
+    "Luyu Lu",
+    "Wen-Yuan Liu",
+    "Huangjun Zhu"
+   ],
+   "published_at": null,
+   "abstract": "Estimating molecular energies on quantum computers requires coordinating circuit selection with shot allocation. From a state-independent confidence bound, we derive marginal gains that guide both tasks and concentrate shots on a compact circuit library. Optimal continuous shot fractions are independent of the total budget and can be rounded once to construct a repeatable batch. At depth two and beyond, sequential gate fixing can obscure interlayer dependencies induced by overlapping light cones and favor identity gates in the deepest two-qubit layer. We instead optimize a smooth product ensemble of Clifford circuits jointly across layers using exact tensor-network gradients. Conditional projection then yields a deterministic circuit without decreasing the expected score. Across seven molecules with $8$--$20$ qubits, our method reduces the estimated shot count for chemical accuracy relative to product-basis ShadowGrouping by a median of $55\\%$ at depth two and $64\\%$ at depth three (up to a factor of $8.1$), while cutting the number of distinct circuits on HCl by over two orders of magnitude.",
+   "genre_ids": [
+    "nisq"
+   ]
+  },
+  {
+   "arxiv_id": "2612.16391",
+   "title": "Risk-Adaptive Higher-Order Correction for Finite-Shot Zero-Noise Extrapolation",
+   "authors": [
+    "Huilong Li"
+   ],
+   "published_at": null,
+   "abstract": "Under finite-shot conditions, zero-noise extrapolation (ZNE) may introduce model bias from omitted higher-order terms or amplify statistical variance at higher extrapolation orders. To balance model bias against statistical variance, we propose a region-adaptive higher-order correction method that adjusts a common weight for newly introduced terms using measurement data to improve intercept estimation. The bounded correction (Bounded) restricts the curvature correction weight to the unit interval, whereas Free correction allows any nonnegative weight. We use curvature correction from linear to quadratic extrapolation as the principal example and extend the risk formulation to higher-order fits. Under a Gaussian model with an exactly quadratic response and known covariance, the intercept mean squared error decomposes into a baseline variance and a scaled standardized curvature risk. We minimize maximum regret relative to class-specific oracle risks over a design interval of the squared curvature signal-to-noise ratio $\\Gamma$. For prespecified intervals, we derive sufficient conditions for strict risk dominance of Free over Bounded. Without independent range information, we construct the design interval by inverting an equal-tailed noncentral chi-squared test using current measurements. Gaussian risk calculations and finite-shot Pauli simulations show that the mean standardized risk of region-adaptive correction is comparable to or lower than that of optimal fixed ridge regression (Ridge) over the weak-curvature fixed design intervals examined. In the Gaussian model, Free reduces this mean risk relative to Ridge by 72.38% and 89.44% over two stronger-curvature design intervals. Using 75% confidence intervals for region selection, the excess standardized risk of Free over quadratic extrapolation decreases from about 8.7% to 0.5% as $\\Gamma$ increases from 10 to 20.",
+   "genre_ids": [
+    "nisq"
+   ]
+  },
+  {
+   "arxiv_id": "2612.15906",
+   "title": "Phantom-Vertex QAOA",
+   "authors": [
+    "Jose Falla",
+    "Elijah Pelofske",
+    "Reuben Tate",
+    "Ilya Safro"
+   ],
+   "published_at": null,
+   "abstract": "We introduce Phantom-Vertex QAOA (PV-QAOA), a QAOA variant that augments the phase separator with one auxiliary vertex and weighted couplings to an original problem instance while evaluating solutions using only the original objective. This separation preserves the optimization problem while expanding the state-preparation ansatz. At QAOA depth 1 for MaxCut, we derive a closed-form edge expectation and establish a constant approximation ratio separation on star graphs. After finding no empirical evidence of an improvement for general families of graphs from real, uniform phantom-edge weights, we optimize layer-independent, nonuniform phantom-edge weights in noiseless statevector simulations of 20 connected 12-node Erd\\H{o}s--R\\'enyi graphs. At depth 1, learned-weight PV-QAOA numerically attains an approximation ratio of 1 on all tested instances. Rather than a quantum advantage, we attribute these results to the effective encoding of optimal solutions in the learned couplings between the phantom vertex and the original graph vertices.",
+   "genre_ids": [
+    "nisq"
+   ]
+  },
+  {
+   "arxiv_id": "2612.16842",
+   "title": "EnsembleCut: A Hierarchical Execution Framework for Resource-Constrained Heterogeneous Quantum Ensembles",
+   "authors": [
+    "Alberto Marchisio",
+    "Muhammad Kashif",
+    "Muhammad Shafique"
+   ],
+   "published_at": null,
+   "abstract": "Near-term noisy intermediate-scale quantum (NISQ) processors are constrained by limited qubit capacity, connectivity, and coherence, preventing the execution of large quantum neural networks (QNNs) on a single device. Meanwhile, chiplet-based quantum architectures are becoming practical, as exemplified by Rigetti's modular multi-chip quantum processors. This work presents EnsembleCut, a hierarchical execution framework for heterogeneous multi-chiplet quantum systems that combines ensemble learning, intra-model circuit cutting, and pipelined execution to scale QNN inference beyond the resource limits of individual quantum processors. The proposed framework maps each ensemble model to a dedicated quantum chiplet, partitions each model into resource-compliant subcircuits, and executes them through a pipelined workflow that improves throughput while preserving prediction accuracy. Experimental evaluation on the MNIST, Fashion-MNIST, and Digits (typical benchmarks for QNNs) using ideal simulation, hardware-calibrated IBM noisy backends, and real IBM Quantum hardware demonstrates that EnsembleCut executes larger logical QNNs under strict qubit constraints, achieves up to 8% higher classification accuracy, and achieves up to 8.9x speedup improvement over conventional sequential execution under our hardware-calibrated analytical timing model. These results demonstrate the feasibility and competitive performance of combining heterogeneous quantum resources, intra-model circuit cutting, and ensemble execution, motivating future system design research on distributed quantum system execution and resource partitioning.",
+   "genre_ids": [
+    "nisq",
+    "qml"
+   ]
+  },
+  {
+   "arxiv_id": "2612.15679",
+   "title": "Speed limits for coherent quantum learning",
+   "authors": [
+    "Adam Weso{\\l}wski",
+    "Jens Eisert",
+    "Lirand\\\"e Pira"
+   ],
+   "published_at": null,
+   "abstract": "Coherent quantum learning trains a parameterized quantum model by letting a register of parameters evolve under a Hamiltonian whose potential encodes the loss. We ask how fast such a register can learn. The answer is governed by the loss action, the time integral of the strength of the loss potential, which counts coherent model evaluations and is invariant under any reparametrization of time. We prove that a barren plateau pins the register to its free evolution until the loss action reaches the inverse standard deviation of the loss, so coherent training inherits the exponential cost of hybrid training. On unrestricted black-box landscapes the gain over a classical optimization loop is at most quadratic, and coherent phase learning obeys the Heisenberg limit. We also derive speed limits for the process of learning. Locating a low-loss region that carries $k$ bits of information about an unstructured landscape requires a loss action exponential in $k/2$. Any larger advantage must therefore come from structure in the landscape. For a constant change in output probability and at fixed confidence, the inverse-standard-deviation action bound is the square root of the minimax shot complexity for resolving a Bernoulli loss at the same scale, making the coherent-sampling tradeoff explicit.",
+   "genre_ids": [
+    "nisq",
+    "qml"
+   ]
+  },
   {
    "arxiv_id": "2612.16668",
    "title": "Learning Target-Equivalent Noise Channels with Applications in Hamiltonian Simulation",
@@ -211,25 +282,6 @@
    "genre_ids": [
     "nisq",
     "algo"
-   ]
-  },
-  {
-   "arxiv_id": "2612.08381",
-   "title": "Long-time variational quantum simulation",
-   "authors": [
-    "Andr\\'e J. Ferreira-Martins",
-    "Thiago O. Maciel",
-    "Renato M. S. Farias",
-    "Giancarlo Camilo",
-    "Allan Tosta",
-    "Tobias Haug",
-    "Leandro Aolita"
-   ],
-   "published_at": null,
-   "abstract": "Several interesting phenomena in many-body quantum systems occur on long time scales, and designing quantum and classical algorithms that accurately capture them remains a challenge. In this work, we present a variational, real-time simulation algorithm using a fully expressive state-preparation circuit as ansatz. We exploit its closed-form, diagonal metric on the hypersphere of state amplitudes to use McLachlan's principle and build time-evolution equations for the amplitude vectors. In contrast to other variational methods, our approach does not require measuring the metric tensor on quantum hardware, leaving only the Hamiltonian-dependent driving vector to be estimated, which we do from energies of auxiliary states, without ancilla qubits. The analytical geodesics associated to our ansatz also provide a short energy correction along a great circle when energy drift is detected, providing a finer control of the evolution. For ideal expectation values, our method reproduces the collapse and revival of self-trapped oscillations in the two-mode Bose--Hubbard model with $255$ bosons on 8 qubits and post-quench spin and double-occupancy dynamics of eight fermions on a $2 \\times 4$ Fermi--Hubbard lattice on $16$ qubits. Our simulations show that the time when the fidelity with the exact state first falls to $1/2$ exceeds that of the longest-lived of three tested baseline implementations by factors of ${\\sim}10^{4}$ for bosons and ${\\sim}10^{2}$ for fermions. These results highlight the potential of an ansatz with analytical geometric properties for extending variational simulations to long times, while reducing quantum hardware costs.",
-   "genre_ids": [
-    "nisq",
-    "sim"
    ]
   }
  ]

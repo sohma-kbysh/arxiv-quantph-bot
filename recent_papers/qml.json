@@ -1,6 +1,50 @@
 {
- "generated_at": "2026-12-11T16:31:57Z",
+ "generated_at": "2026-12-11T20:36:03Z",
  "papers": [
+  {
+   "arxiv_id": "2612.16842",
+   "title": "EnsembleCut: A Hierarchical Execution Framework for Resource-Constrained Heterogeneous Quantum Ensembles",
+   "authors": [
+    "Alberto Marchisio",
+    "Muhammad Kashif",
+    "Muhammad Shafique"
+   ],
+   "published_at": null,
+   "abstract": "Near-term noisy intermediate-scale quantum (NISQ) processors are constrained by limited qubit capacity, connectivity, and coherence, preventing the execution of large quantum neural networks (QNNs) on a single device. Meanwhile, chiplet-based quantum architectures are becoming practical, as exemplified by Rigetti's modular multi-chip quantum processors. This work presents EnsembleCut, a hierarchical execution framework for heterogeneous multi-chiplet quantum systems that combines ensemble learning, intra-model circuit cutting, and pipelined execution to scale QNN inference beyond the resource limits of individual quantum processors. The proposed framework maps each ensemble model to a dedicated quantum chiplet, partitions each model into resource-compliant subcircuits, and executes them through a pipelined workflow that improves throughput while preserving prediction accuracy. Experimental evaluation on the MNIST, Fashion-MNIST, and Digits (typical benchmarks for QNNs) using ideal simulation, hardware-calibrated IBM noisy backends, and real IBM Quantum hardware demonstrates that EnsembleCut executes larger logical QNNs under strict qubit constraints, achieves up to 8% higher classification accuracy, and achieves up to 8.9x speedup improvement over conventional sequential execution under our hardware-calibrated analytical timing model. These results demonstrate the feasibility and competitive performance of combining heterogeneous quantum resources, intra-model circuit cutting, and ensemble execution, motivating future system design research on distributed quantum system execution and resource partitioning.",
+   "genre_ids": [
+    "nisq",
+    "qml"
+   ]
+  },
+  {
+   "arxiv_id": "2612.16542",
+   "title": "What can a reservoir compute? Revealing computational structure from quantum dynamics",
+   "authors": [
+    "Maxime Jeanfavre",
+    "Danijela Markovi\\'c",
+    "G\\'eraldine Haack"
+   ],
+   "published_at": null,
+   "abstract": "Quantum reservoir computing harnesses the dynamics of quantum systems to process temporal information. Beyond task-specific benchmarks, information processing capacities offer a principled characterization of what a reservoir can compute. Yet, their evaluation generally relies on statistical estimates from long trajectories, limiting our understanding of how computational capabilities arise from physical dynamics. Here we develop a framework for deriving the computational capabilities of reservoirs directly and exactly from their dynamics. We introduce gradings, partitions of the space of functions of the input sequence into orthogonal sectors sharing a chosen property. Gradings probe, for instance, how far into the past a reservoir reaches, how many input times it combines, and how nonlinear it is. For state-affine systems driven by independent inputs, a class encompassing finite-dimensional quantum reservoirs with classical inputs, we show that capacities and their graded profiles are determined by covariance matrices satisfying Lyapunov equations, to all orders in the input and at all delays, without generating trajectories. Applied to dissipative quantum reservoirs, our framework distinguishes computational regimes invisible to the total capacity, reveals symmetry-imposed limits, and quantifies the impact of restricted observables and shot noise. These results establish a conceptual and mathematical foundation for understanding the intrinsic computational structure of physical reservoirs. They open a route towards elucidating how the laws of physics shape the computational capabilities of dynamical systems and how these capabilities can be engineered from first principles.",
+   "genre_ids": [
+    "qml"
+   ]
+  },
+  {
+   "arxiv_id": "2612.15679",
+   "title": "Speed limits for coherent quantum learning",
+   "authors": [
+    "Adam Weso{\\l}wski",
+    "Jens Eisert",
+    "Lirand\\\"e Pira"
+   ],
+   "published_at": null,
+   "abstract": "Coherent quantum learning trains a parameterized quantum model by letting a register of parameters evolve under a Hamiltonian whose potential encodes the loss. We ask how fast such a register can learn. The answer is governed by the loss action, the time integral of the strength of the loss potential, which counts coherent model evaluations and is invariant under any reparametrization of time. We prove that a barren plateau pins the register to its free evolution until the loss action reaches the inverse standard deviation of the loss, so coherent training inherits the exponential cost of hybrid training. On unrestricted black-box landscapes the gain over a classical optimization loop is at most quadratic, and coherent phase learning obeys the Heisenberg limit. We also derive speed limits for the process of learning. Locating a low-loss region that carries $k$ bits of information about an unstructured landscape requires a loss action exponential in $k/2$. Any larger advantage must therefore come from structure in the landscape. For a constant change in output probability and at fixed confidence, the inverse-standard-deviation action bound is the square root of the minimax shot complexity for resolving a Bernoulli loss at the same scale, making the coherent-sampling tradeoff explicit.",
+   "genre_ids": [
+    "nisq",
+    "qml"
+   ]
+  },
   {
    "arxiv_id": "2612.16784",
    "title": "Efficient classical training of bosonic Born machines beyond binary outputs",
@@ -214,48 +258,6 @@
    "abstract": "Quantum machine learning (QML) and quantum algorithms are studied for the classification of Earth observation images and for weather and climate models. However, most studies test a QML model on data from the same source as its training data, often without a classical counterpart on the same inputs. Hence, it is unclear whether the reported accuracy carries over to unseen data and whether it stems from the quantum model or its inputs. We implement quantum, quantum-inspired, and conventional models from the peer-reviewed literature. We train 14 models on EuroSAT and test them on a Sentinel-2 scene of Berlin outside the training set, and 13 classifiers on parts of three hyperspectral scenes (Indian Pines, Pavia University, Salinas), tested on held-out blocks. We also train a quantum circuit and conventional models to supply the effect of unresolved variables in the two-scale Lorenz-96 system at one forcing, and run the system at five forcings. Frontier large language models, Claude Fable 5.2 and OpenAI Codex, generated and refined the benchmark code and ran the experiments from the articles we provided. We found that (1) the accuracy on held-out blocks of Pavia University is on average 17 points below that beside the training pixels; (2) the best quantum models are as accurate as the classical model on the same inputs, whereas the entangling kernel is behind; (3) the input features contribute more than the model family; (4) a model with a higher effective dimension is not more accurate; and (5) in the climate model, the quantum circuit is as accurate as a neural network of the same size in its training climate, whereas outside it the circuit loses more accuracy unless its rotation angles are bounded. Hence, the quantum methods work well on these tasks, at the level of their classical counterparts and surprisingly better in some instances. Code: https://github.com/sozoluffy/QC4SI",
    "genre_ids": [
     "qml"
-   ]
-  },
-  {
-   "arxiv_id": "2612.10469",
-   "title": "Decoding Clinical Trial Results through High-Order Interactions via Quantum Machine Learning",
-   "authors": [
-    "Arturo Loaiza-Bonilla",
-    "Michael Kubal",
-    "Thomas Lubinski",
-    "Sonika Johri"
-   ],
-   "published_at": null,
-   "abstract": "Clinical trial outcomes depend on complex relationships among patient characteristics, molecular markers, and treatment-related factors. Identifying these relationships can provide important insights into why some patients respond favorably to treatment while others experience adverse reactions. We describe a proof-of-concept study using the Red Cedar quantum machine learning (QML) framework to identify high-order feature interactions in a synthetic clinical trial dataset. We demonstrate that these interactions can be efficiently obtained via applying a clustering procedure to the Fourier spectrum of a trained QML model. These results illustrate that QML can offer insights beyond predicting outcomes by generating data-driven hypotheses about the relationships driving those predictions. They also provide a basis for using QML for retrospective analysis of real clinical trial data, where applying these methods may help identify previously unrecognized relationships among patient characteristics and treatment outcomes, potentially guiding patient selection and clinical trial design.",
-   "genre_ids": [
-    "qml"
-   ]
-  },
-  {
-   "arxiv_id": "2612.09774",
-   "title": "Learning What to Measure: Cost-Aware RL-Guided Readout Selection for Hybrid Quantum Neural Networks",
-   "authors": [
-    "Saim Rehman",
-    "Nouhaila Innan",
-    "Muhammad Shafique"
-   ],
-   "published_at": null,
-   "abstract": "Hybrid quantum neural networks (HQNNs) commonly use fixed Pauli-$Z$ readouts, although the measured observables determine which quantum-state properties are supplied to the classical prediction head. We formulate readout selection as a cost-aware sequential design problem. A reinforcement learning approach based on a deep Q-network constructs a readout through masked addition, removal, and termination actions over single-qubit Pauli observables and ring-neighbor correlations. Candidate models are trained using exact expectation values and ranked by finite-shot validation accuracy penalized by observable count, qubit-wise-commuting measurement settings, and shot executions. Across fixed readouts, test accuracy varies by 49.53 percentage points on Fashion-MNIST and 28.54 points on Ants&Bees, with the eight qubit, depth-three HQNN architecture, training protocol, and shot budget held fixed. Compared with random search, the DQN-selected readouts reduce measurement settings and shot executions by 33.3% and normalized measurement cost by approximately 31.0%, while retaining 97.0% and 96.0% of random-search accuracy on Fashion-MNIST and Ants&Bees, respectively. Evaluation across shot budgets, circuit configurations, and simulated noise further shows that preferred readouts depend on the dataset and operating condition. These results establish measurement readout as an explicit accuracy--cost design variable for HQNNs.",
-   "genre_ids": [
-    "qml"
-   ]
-  },
-  {
-   "arxiv_id": "2612.08366",
-   "title": "Noise-Resilient Entanglement Detection via Adaptive-Purity Mutually Unbiased Measurements and Continuous-Variable Quantum Neural Networks",
-   "authors": [
-    "Mahdi Salehi"
-   ],
-   "published_at": null,
-   "abstract": "Certifying entanglement in high-dimensional quantum systems without full state tomography remains difficult on noisy hardware. Hybrid continuous-variable quantum neural networks (CV-QNNs) can learn nonlinear entanglement classifiers from finite-shot statistics, but prior formulations assume abstract informationally complete (IC) projective readouts and degrade rapidly under photon loss. Here we replace unspecified IC readouts with commuting mutually unbiased measurements (MUMs) of arbitrary purity $\\kappa \\in (1/d, 1]$, using only $\\Delta + 1 \\le d + 1$ correlated settings to model isotropic readout unsharpness in the sub-IC regime. We derive tight contraction bounds showing that for states with identical single-mode marginals, outcome distinguishability scales as $(\\kappa d - 1)/[4(d-1)]$. Non-local CV-QNN preprocessing bypasses this quadratic suppression by activating a linear $O(\\sqrt{\\kappa - 1/d})$ marginal channel, improving finite-shot sample complexity near $\\kappa \\to 1/d^+$. We also co-optimize $\\kappa$ under sharpness-cost, log-barrier, and Fock-leakage regularizers across five seeds at $d=3$ ($N_{\\mathrm{shots}} = 1000$). Against no-QNN multilayer perceptrons trained on identical MUM statistics, coherent preprocessing reaches 99.88% accuracy versus 50.12% on a sub-IC Kernel Trap, and 72.50% versus 53.05% at $\\kappa = 0.38$. Under Kraus photon loss, noise-aware training shifts $\\kappa^*$ from 0.636 to 0.687 and preserves 99.2% Coherence Trap accuracy at 20% loss per layer.",
-   "genre_ids": [
-    "qml",
-    "qit"
    ]
   }
  ]

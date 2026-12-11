@@ -1,6 +1,88 @@
 {
- "generated_at": "2026-12-11T16:31:57Z",
+ "generated_at": "2026-12-11T20:36:03Z",
  "papers": [
+  {
+   "arxiv_id": "2612.17243",
+   "title": "Parallel embedding for efficient magic in high-rate qLDPC codes",
+   "authors": [
+    "Friederike Butt",
+    "Kaavya Sahay",
+    "Gefen Baranes",
+    "Rohan Mehta",
+    "Mikhail D. Lukin"
+   ],
+   "published_at": null,
+   "abstract": "High-rate quantum low-density parity-check (qLDPC) codes have the potential to significantly reduce the overhead required to protect quantum information by storing many logical qubits within a single block of physical qubits. However, performing universal operations on selected logical qubits in these qLDPC codes without losing their encoding advantage is challenging. We introduce a new framework for efficient addressable non-Clifford magic operations on high-rate codes. Our approach is based on embedding small codes into larger qLDPC code blocks. By first reliably preparing small codes in specific resource states using magic-state cultivation, we can, under certain conditions, assign the qubits of the cultivated small codes to positions in a larger host code, enabling postselected code switching while preserving logical information. Selected logical gates on an identical data qLDPC code can then be implemented by transversal entanglement of the host code followed by its measurement. We use our approach to design high-fidelity addressable $\\mathrm{T}$, $\\sqrt{\\mathrm{T}}$, $\\mathrm{CS}$ and $\\mathrm{CC}Z$ gates on a range of code families including bicycle, tricycle, and ultra-high-rate codes, demonstrating savings of up to a factor of 8 in spacetime volume and up to a factor of 40 in logical error rate compared to state-of-the-art protocols. Further, these components can be integrated into arithmetic and quantum-simulation circuits, resulting in significant reductions in algorithmic spacetime overhead and accumulated logical error. Our results establish a new route towards spacetime efficient fault-tolerant quantum computation with high-rate qLDPC codes.",
+   "genre_ids": [
+    "qec",
+    "ft"
+   ]
+  },
+  {
+   "arxiv_id": "2612.16840",
+   "title": "Glutathione Reactivity of Covalent Warheads: Laying the Groundwork for Fault-Tolerant Quantum Computing in Drug Discovery",
+   "authors": [
+    "Borna Zandkarimi",
+    "Christopher Malbon",
+    "Abhishek Mitra",
+    "Buu Pham",
+    "Cristian Cortes",
+    "Paola Bisignano",
+    "Arpan Kundu"
+   ],
+   "published_at": null,
+   "abstract": "Fault-tolerant quantum computing (FTQC) could improve molecular electronic-structure predictions, but its near-term value for drug discovery requires experimentally grounded targets. We develop a quantum-classical workflow for predicting glutathione (GSH) reactivity of covalent warheads and benchmark activation free energies against measurements for 50 compounds. Density functional theory (DFT) gives a mean absolute error (MAE) of 6.0 kcal/mol and systematically underestimates reaction barriers. Coupled-cluster singles and doubles with complete-basis-set correction (CCSD/CBS) lowers the MAE to 1.9 kcal/mol and gives a Spearman rank correlation of 0.70. For four diverse warheads, density matrix renormalization group (DMRG) calculations extrapolated to infinite bond dimension reveal coupled-cluster correlation-energy errors of up to 7 kcal/mol. Nevertheless, reactant and transition-state errors largely cancel, keeping barrier errors at or below 0.6 kcal/mol across these cases. Thus, accurate barriers alone do not establish that coupled-cluster correlation energies are accurate, and the extent of cancellation cannot be known in advance. We use these results to define an Additive-Subtractive Composite Reaction-Energy (A-SCORE) workflow that combines full-system coupled-cluster energies, complete-basis-set corrections, active-space corrections, and DFT thermal and entropic contributions. The active-space correction maps to quantum phase estimation. Resource estimates for four transition states span 247-1224 logical qubits, depending on the space-time tradeoff; even the largest active space (84 electrons in 59 orbitals) requires 426 logical qubits at maximum batching, suggesting that all targets may fall within the logical-qubit budgets projected for near-term FTQC hardware. These results establish GSH reactivity as an experimentally validated benchmark for FTQC in drug discovery.",
+   "genre_ids": [
+    "ft",
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.16538",
+   "title": "Banana codes: High-Rate Planar Quantum Error Correction",
+   "authors": [
+    "Yosi Atia",
+    "Dorit Aharonov",
+    "Zvika Brakerski",
+    "Maor Shutman",
+    "Oded Kenneth",
+    "Netanel Lindner",
+    "Omri Golan"
+   ],
+   "published_at": null,
+   "abstract": "We introduce Banana codes, a family of non-CSS $[[5\\ell,2\\ell,3]]$ ($\\ell\\geq 3$) quantum error-correcting codes, exhibiting favorable qubit overhead and connectivity requirements for near-term implementations. The codes admit a highly local block-like structure, where a pair of logical qubits is supported around each of $\\ell$ five-qubit banana-shaped unit cells of a heavy-hexagonal lattice. Accordingly, the codes have a local distance 3: any number of sufficiently separated errors can be corrected with a local decoder, and the marginal probability for a logical error on any specified logical qubit is independent of the code size $\\ell$. With weight-5 stabilizers, the $40\\%$ encoding rate of Banana codes nearly saturates an asymptotic upper bound of $\\approx42.9\\%$, and exceeds the $1/3$ upper bound on weight-5, distance-3 CSS codes. Globally, the codes are defined on tori (or 1-dimensional strips or M\\\"obius strips), which can be cut to obtain a planar code with asymptotically unchanged rate. We construct two fault-tolerant syndrome extraction circuits that preserve the high rate and locality of the codes. The first circuit has a net rate $2/11$, including syndrome and flag qubits, and a (bulk) planar connectivity graph with maximal degree four, suited for existing super-conducting qubit platforms. The second circuit uses mutual-flagging to achieve a higher net rate $1/4$, at the cost of a thickness-2 connectivity graph with maximal degree six. This circuit is suited for trapped ion and neutral atom platforms, as well as upcoming super-conducting qubit devices with top and bottom couplers. Both circuits are benchmarked in memory simulations at physical error rate $p=10^{-3}$ and different idle error rates, showing logical error rates per logical qubit per round close to those of the distance-3 surface code, while maintaining $3.1\\times$ and $4.3\\times$ improvements in net rate.",
+   "genre_ids": [
+    "qec",
+    "ft"
+   ]
+  },
+  {
+   "arxiv_id": "2612.16341",
+   "title": "Structure theorem and angle bound for transversal gates of quantum codes",
+   "authors": [
+    "Koki Ehara",
+    "Junichi Haruna"
+   ],
+   "published_at": null,
+   "abstract": "For every quantum code on a finite-dimensional Hilbert space, we show that the group of logical actions of the transversal diagonal gates is the Pontryagin dual of a quotient of two integer lattices determined by the code projector. The logical actions of all transversal gates form a finite group exactly when every sum of single-qudit Hermitian operators preserving the code is detectable, which strengthens the Eastin-Knill theorem. We derive a tight lower bound on the total rotation angle of a transversal diagonal gate in terms of its logical phase difference and the diagonal distance.",
+   "genre_ids": [
+    "qec",
+    "ft"
+   ]
+  },
+  {
+   "arxiv_id": "2612.16049",
+   "title": "Practical Streaming Decoding of Surface Codes on a Single CPU",
+   "authors": [
+    "Riling Li"
+   ],
+   "published_at": null,
+   "abstract": "When a gate depends on a logical measurement, the controller must wait for the decoded outcome. We study this delay for two streaming decoders built on the Beyond Blossom matching engine. Exact fusion can revise earlier matches to recover a global minimum-weight correction. A sliding window commits corrections after one block of lookahead. On a single CPU, we decode $X$- and $Z$-check syndromes from rotated surface-code $X$-memory circuits at distances 13, 15 and 17. At a circuit noise rate of $p$ = 0.1%, both decoders averaged less than 1 $\\mu$s per round on one core at all three distances, fast enough to keep pace with a 1 MHz syndrome stream. With two decoder cores at distance 15, the mean delay from the scheduled final round to result delivery was below 8 $\\mu$s for both methods. Across 100 million 10,000-round trajectories at $p$ = 0.1% circuit noise, both decoders and a full-graph reference using the same engine agreed on every logical bit and matching weight.",
+   "genre_ids": [
+    "qec",
+    "ft"
+   ]
+  },
   {
    "arxiv_id": "2612.17296",
    "title": "High-rate Quantum LDPC codes on a near-term shuttling spin-qubit processor under correlated noise",
@@ -308,91 +390,6 @@
    ],
    "published_at": null,
    "abstract": "Layer codes built from good CSS low-density parity-check codes of length $N$ saturate the three-dimensional Bravyi-Poulin-Terhal bound $kd=O(n)$, with $n=\\Theta(N^3)$, $k=\\Theta(N)$ and $d=\\Theta(N^2)$. We prove a threshold theorem for universal fault-tolerant computation on layer codes using only nearest-neighbor operations, for local-stochastic circuit noise below a constant threshold. Logical measurements preserve the static distance $d$ of the encoded data, which retain circuit-level fault distance $\\Omega(d)$; errors that resource states acquire in transit are suppressed by distillation. Gauging-based measurements derive their distance from ancilla-graph expansion, which large nearest-neighbor graphs in three dimensions lack. We instead exploit geometry: in an explicit layer-code realization, pure-$X$ and pure-$Z$ logical classes have representatives on single flat layers at every position, so a nearest-neighbor grid of $O(n)$ ancillas filling the block has relative expansion at least one with respect to them and measures them at full distance. For blocks side by side this volume is necessary: a thin interface lowers the joint-measurement distance to $O(N)$, and every nearest-neighbor gauging grid keeping distance $\\Omega(d)$ needs $\\Omega(N^3)$ ancillas. A depth-$T$ circuit on $W$ logical sites in a bounded-aspect box uses $O(Wf+f^{3/2})$ qubits at fault distance $f=O(\\log(WT/\\varepsilon))$ for target error $\\varepsilon$, which is $\\Theta(f)$ qubits per logical qubit for $W=\\Omega(\\sqrt{f})$, compared with $\\Theta(f^2)$ for surface codes. At physical error rate $10^{-3}$, however, distillation makes the space-time cost 4.8 to 6.3 orders of magnitude larger than for surface-code layouts. Simulations of layer-code blocks and small repetition-code experiments on superconducting processors corroborate the measurement mechanisms.",
-   "genre_ids": [
-    "qec",
-    "ft"
-   ]
-  },
-  {
-   "arxiv_id": "2612.11630",
-   "title": "Certified Training Removes Low-Weight Failures of Neural Quantum Error Correction Decoders",
-   "authors": [
-    "Kazi Mahathir Rahman",
-    "Kazi Yeasir Arafat"
-   ],
-   "published_at": null,
-   "abstract": "A surface code of distance d promises to correct every set of up to t = floor((d-1)/2) faults, which is why its logical error rate falls like p^(t+1). Neural decoders are judged by average error rates, which cannot show whether they keep this promise. We check it exactly: counting a fault as one mechanism of the circuit's detector error model, we enumerate every set of one and two faults. Under circuit-level noise, the graph neural network (GNN) decoders of Lange et al. fail on 27 of 1.4 million fault pairs at d=5 and on 8 of 18.1 million at d=7, and NVIDIA's pre-decoders fail on hundreds of pairs at d=5. In direct stratified simulation, this makes the d=7 GNN worse than matching below p ~ 2.4x10^-4, about four times below the noise of today's hardware, so the requirement is forward-looking. Attacks miss such failures: on the d=5 GNN, the best of seven searches finds 81% of the failing pairs. Certified training is adversarial training whose inner maximisation is exact enumeration and whose stopping rule is the certificate. It removed every pair failure of the GNN in 5 of 5 seeds at d=5 (the full guarantee) and 3 of 3 at d=7 (pairs only; triples are not certified), and of NVIDIA's pre-decoders in 3 of 4 runs (at up to 5.5% more held-out failures). Plain fine-tuning left 30 or more failing pairs in every completed seed. At d=7 the deployable fix is a lookup guard that provably handles every set of up to three faults: with it, the released GNN has 0.50 times matching's logical error rate at p = 2x10^-4 (95% interval 0.45 to 0.55), and pair-certified training lowers this slightly (0.46 to 0.47), significantly for some seeds only. Certified training is the fix when the network must stand alone.",
-   "genre_ids": [
-    "qec",
-    "ft"
-   ]
-  },
-  {
-   "arxiv_id": "2612.11384",
-   "title": "An Arithmetic Characterization of Clifford-Cyclotomic Circuits",
-   "authors": [
-    "Mark Deaconu"
-   ],
-   "published_at": null,
-   "abstract": "Allowing one clean ancilla, we characterize the unitaries exactly implementable by the whole family of prime-power Clifford-cyclotomic circuits in every prime qudit dimension $p$. For any number of input wires, these are precisely the unitaries with entries in $\\mathbb{Z}[1/p,\\zeta_{p^k}]$, where $p^k$ is the order of the non-Clifford phase gate. One ancilla is optimal in the worst case, replacing the previous $k-3$ and $k$ upper bounds for qubit (Dinh and Ross) and qutrit (Glaudell et al.) cyclotomic synthesis, the former being improved only for $k\\ge5$. The proof uses arithmetic generation tools that also give ancilla-free arithmetic characterizations of the circuits on two or more wires. To our knowledge, these characterizations are all new except for qubit Clifford+$T$ (Kliuchnikov, Maslov and Mosca; Giles and Selinger) and qubit Clifford+$\\sqrt{T}$ with one clean ancilla (Dinh and Ross). For qutrit Clifford+$T$, an earlier construction of Kalra et al. used two ancillas.",
-   "genre_ids": [
-    "ft",
-    "qec"
-   ]
-  },
-  {
-   "arxiv_id": "2612.10881",
-   "title": "Confinement-stabilized heralded quantum memory",
-   "authors": [
-    "Shreyas Sadugol",
-    "Daniel Serrano",
-    "Alexander Yosifov",
-    "Aditya Iyer",
-    "Vlatko Vedral",
-    "Jinzhao Sun"
-   ],
-   "published_at": null,
-   "abstract": "Quantum memories in interacting arrays face couplings that stay on during storage and can scramble information even without environmental noise. Code design, however, often assumes an idle Hamiltonian. Here we reverse the design order and build a confinement-stabilized Hamiltonian-aware memory around an always-on long-range Ising interaction, combining its passive dynamical protection with an error-detecting quantum code. We prove that diagonal short-range Hamiltonians cannot supply growing local gaps out of an encoding sector, whereas the long-range interaction can reduce total coherent leakage as more spins are added. In an open chain, the same interaction also confines excitations near the boundaries, without engineered disorder or external fields. We further construct a mirror active-pair code whose checks are conserved by the dynamics, and measure them after storage to flag residual local errors. Code placement becomes a design principle and can change coherent leakage by orders of magnitude even for identical checks and code distances. For a 20-spin chain under local spin-flip and dephasing noise, we reduce undetected logical error by more than 50-fold relative to an unencoded edge qubit, with about 5% of rounds discarded.",
-   "genre_ids": [
-    "qec",
-    "ft"
-   ]
-  },
-  {
-   "arxiv_id": "2612.10263",
-   "title": "Tight Bounds for Magic T-State Preparation",
-   "authors": [
-    "Jianshuo Gao",
-    "Xiao Yuan",
-    "Yuan Yao"
-   ],
-   "published_at": null,
-   "abstract": "Magic-state preparation is a central resource bottleneck in fault-tolerant quantum computation. For the seven-qubit Steane code, however, the number of $T$ gates required for third-order error suppression was known only to lie between 10 and 15, and the least attainable infidelity was unknown. Here, we establish tight resource and accuracy bounds for logical $T$-state preparation by mapping undetected fault triples onto lines of a finite projective geometry. For fixed-order circuits of noisy controlled-NOT and $T$ gates, we prove that first-, second-, and third-order suppression require exactly 1, 14, and 15 $T$ gates, while fourth order is unreachable, and we determine the sharp minimum infidelity coefficient at every gate budget. Beyond fixed circuits, an exhaustive computer-assisted classification shows that any stabilizer protocol, including adaptive ones, needs exactly 15 noisy magic-state inputs or $T$ gates for third order, and that without idle noise the 15-gate infidelity minimum remains optimal. The $T$ count thus fixes both the attainable suppression order and the least infidelity, providing exact benchmarks for fault-tolerant magic-state preparation.",
-   "genre_ids": [
-    "ft",
-    "qec"
-   ]
-  },
-  {
-   "arxiv_id": "2612.09396",
-   "title": "Minimum Presentations of Dyadic CNOT-Dihedral Operators",
-   "authors": [
-    "Justin Makary"
-   ],
-   "published_at": null,
-   "abstract": "We give minimum presentations for two families of quantum operators: CNOT with the dyadic phase rotation $R_k=\\operatorname{diag}(1,e^{2\\pi i/2^k})$, and its extension by $X$ and an exact scalar generator. For every $k\\ge2$, the minimum numbers of equations are $k+4$ and $k+8$, respectively, with structural wire permutations and no ancillas. Each presentation is sound and complete on every number of wires. We construct explicit phase-reduction equations and a uniform circuit normal form: phases on at most $k$ selected bits precede a canonical linear circuit and, when present, a final column of bit flips. We derive the commutation, exponent-reduction and cutoff equations from the minimum lists and prove existence and uniqueness of normal forms. Matching lower bounds use phase winding and independent binary and ternary invariants. At $k=3$, the minima are seven for CNOT+$T$ and eleven for CNOT-dihedral circuits.",
-   "genre_ids": [
-    "ft"
-   ]
-  },
-  {
-   "arxiv_id": "2612.08578",
-   "title": "Classical Communication Area Laws and Rate-Exponent Trade-offs in Modular Quantum Error Correction",
-   "authors": [
-    "Vicenzo Scavino Alfaro"
-   ],
-   "published_at": null,
-   "abstract": "A logical measurement returns one bit, but the checks needed to interpret it can be spread over two processors and many rounds. We derive classical communication area laws for recovering a logical sign on a shared surface-code patch. At sufficiently low independent Pauli noise, exponential error suppression costs order $n$ bits across a seam of length $n$. In a modular Clifford circuit with noisy destructive readout it costs order $nT$ bits over $T$ rounds, even for one deferred frame. We certify this law at simultaneous local circuit noise of $0.10\\%$ and arbitrary Pauli noise of $1\\%$ on independent Bell links. Adaptive communication in both directions preserves these lower bounds. On the Bell square with independent bit and phase faults, one bit per boundary site recovers the joint decoder's leading low-noise exponent at fixed interior coverage. On an asymmetric repetition comb, reversing the direction lowers the rate sufficient for the full joint selective exponent. For flagged erasures, $3L+2$ bits recover the exact posterior on a strip of width $L$. We compare boundary messages on 22,966,000 simulated blocks and 885,204 experimental shots from four superconducting and neutral-atom processors.",
    "genre_ids": [
     "qec",
     "ft"

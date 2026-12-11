@@ -1,6 +1,73 @@
 {
- "generated_at": "2026-12-11T16:31:57Z",
+ "generated_at": "2026-12-11T20:36:03Z",
  "papers": [
+  {
+   "arxiv_id": "2612.16808",
+   "title": "QuHash: A Hash-Based Incremental Set Commitment",
+   "authors": [
+    "Ori Newman",
+    "Michael Sutton",
+    "Freshair"
+   ],
+   "published_at": "2026-12-10T14:09:47Z",
+   "abstract": "We present QuHash, an incremental set commitment based on a post-quantum collision-resistant hash function. QuHash records insertions and deletions in an authenticated queue. Each deletion discards obsolete entries at the head and rotates surviving entries to the tail, inspecting at most six entries. We prove that the queue holds at most \\(2n\\) entries for a current set of size \\(n\\), even under repeated deletion and reinsertion. Each update takes a constant number of hash evaluations in the worst case. We apply the construction to cryptocurrency node synchronization.",
+   "genre_ids": [
+    "pqc"
+   ]
+  },
+  {
+   "arxiv_id": "2612.11465",
+   "title": "One Round or Two? Stateful Threshold Hash-Based Signatures from Symmetric Primitives",
+   "authors": [
+    "Anis Bkakria"
+   ],
+   "published_at": "2026-12-07T16:52:34Z",
+   "abstract": "We study the cost of one-round stateful threshold hash-based signing with native verification. In a classical black-box model with repeatable public combination, suppose the randomizer is fixed at setup and locally unpredictable. With polynomial online query budgets and negligible errors, one round requires preprocessing to cover almost all prescribed digest inputs in expectation. This rules out polynomial preprocessing for exponentially large message domains. Our two schemes use symmetric primitives. SC-HBS achieves one-round signing with a public randomizer. To isolate incomplete responses across digests, we prove a distance-amplified joint-rank theorem for context-dependent masked shares. Authenticated selective encoding lets trustees derive openings from short personal seeds. SC-HBS-R2 uses a hidden prescribed randomizer and gates a second phase on a same-message certificate. In the ideal authorization model, we determine the exact maximum number of messages still certifiable across alternative continuations at first randomizer exposure. This yields a quadratic-query canonical-output bound for fixed capacity and exposure-list size. SC-HBS-R2 attains restricted two-round optimality with polynomial preprocessing. Each scheme uses a shared leaf pool and provides quorum-independent, publicly verifiable contributions. We prove adaptive canonical-output unforgeability in the addressed quantum random-oracle model under finite trusted preprocessing, durable authorization and high-threshold corruption restrictions. Our LMS implementations use a 32-byte personal seed per trustee, plus authorization and provisioning state. For 30-of-40 signing (1,024 leaves), median local signing with resident trustees takes less than 100 ms in both schemes. Native signature size is unchanged; both schemes require substantial public preprocessing and more communication than some baselines.",
+   "genre_ids": [
+    "pqc"
+   ]
+  },
+  {
+   "arxiv_id": "2612.09172",
+   "title": "Estimating Incremental Data Center Power Demand from Cryptographic Transitions",
+   "authors": [
+    "Michael J. Bommarito II"
+   ],
+   "published_at": "2026-12-05T20:48:58Z",
+   "abstract": "Artificial intelligence is accelerating cryptographic transitions faster than data centers replace hardware, yet national electricity forecasts omit the power cost of cryptographic changes. Most encrypted traffic today relies on built-in hardware circuits, most notably for the bulk-encryption standard AES, inside CPUs, network cards, firewalls, and switches. Retiring a hardware-accelerated algorithm before equipment refreshes pushes that work onto slower, power-hungry software. To size this risk across both connection handshakes and bulk encryption, we build an open before-and-after fleet power model calibrated with vendor hardware specifications and reproducible benchmarks across thirteen x86 and ARM devices. As of December 2026, post-quantum and web-certificate updates target handshakes and signatures while leaving bulk AES intact. In our illustrative scenarios, they raise facility power use by a median of 0.09% for server signing, or 0.15% in a separate case where they disrupt hardware acceleration. At 500 terawatt-hours of U.S. data center electricity use and $70 per megawatt-hour, those medians translate to roughly 0.05 to 0.09 gigawatts, or $30 to $55 million per year. By contrast, we estimate that a future bulk-encryption shock could cause a 1% to 5% increase in aggregate U.S. data center electricity demand, equating to roughly 0.6 to 2.9 gigawatts of continuous demand and $350 million to $1.75 billion per year.",
+   "genre_ids": [
+    "pqc"
+   ]
+  },
+  {
+   "arxiv_id": "2612.06716",
+   "title": "Beyond Signature Speed:Post-Quantum Attestation for Large-Scale PLC Deployments",
+   "authors": [
+    "Rishabh Das",
+    "Gerald Agendia",
+    "Jibriel Adjei"
+   ],
+   "published_at": "2026-12-04T02:19:10Z",
+   "abstract": "Programmable logic controllers (PLCs) often remain in service for decades, which complicates the migration from quantum-vulnerable signatures. We present a controller-mediated post-quantum attestation system for OpenPLC and evaluate how protocol security, signature performance, state management, and concurrency affect multi-PLC deployments. The system uses a canonical length-prefixed report, per-PLC identity binding, freshness checks, and a strict decoder. The protocol rejects replay, rollback, cross-device, downgrade, and malformed-input attacks, and its decoder processes 4.54 billion inputs during a six-hour sanitizer-guided fuzzing campaign without an observed crash or sanitizer violation. We benchmark ML-DSA, SLH-DSA, LMS/HSS, XMSS, and Ed25519 in process on identical hardware setups. In the multi-PLC scalability study, ML-DSA sustains at least 3,630 attestations/s at 4,000 PLCs, while SLH-DSA-128f saturates at 87 attestations/s. Stateful signatures scale across independent per-PLC keys, after which synchronous state persistence becomes a limiting factor. A separate co-location experiment observes no 10 ms deadline miss across 700,000 control cycles. The results show that post-quantum PLC attestation depends on cryptographic cost, per-PLC key concurrency, persistent-state management, and network conditions.",
+   "genre_ids": [
+    "pqc"
+   ]
+  },
+  {
+   "arxiv_id": "2612.06368",
+   "title": "Succinct Post-Quantum Zero-Knowledge Proofs of Floating-Point Language-Model Inference",
+   "authors": [
+    "Hassan Khodaiemehr",
+    "Khadijeh Bagheri",
+    "Chen Feng"
+   ],
+   "published_at": "2026-12-02T03:16:18Z",
+   "abstract": "Large language models are usually served through interfaces that keep their weights secret, and a user cannot check that an answer was really computed by the advertised model and not by a cheaper substitute. The provider can settle this with a zero-knowledge proof: it commits to the weights and proves that the committed model produced the answer, while the proof reveals nothing else about the weights. To be useful, the proof should cover the floating-point arithmetic actually used to serve the model, be small and fast to check, and stay sound against quantum computers. We build such a proof for bf16 inference in which every dot product is computed exactly and rounded once. Its core is a new hash-based commitment that stores thousands of tables as rows of one Reed-Solomon code and checks all their claims, and the validity of every row, with a single folding proof. We prove it sound and hiding and bound the error of every verifier challenge by 2^-128, giving nominal 128-bit classical and 64-bit quantum security; zero knowledge of the complete proof holds under an explicit masking condition. On two cores, proving GPT-2 small takes 53 minutes and 5.1 GiB of memory; the proof is 51.6 MiB and is verified in 5.7 seconds, against 846 MiB (16 times larger) and 27.9 seconds with a standard commitment whose proof grows with the square root of the data. All 897 tampering and cheating attacks we tried were rejected.",
+   "genre_ids": [
+    "pqc",
+    "qec"
+   ]
+  },
   {
    "arxiv_id": "2612.16739",
    "title": "QEdgeChainDB: Efficient Post-Quantum Edge Ledgers for Resilient IoT Telemetry Through Signed Batching and Asynchronous Finalization",
@@ -55,45 +122,6 @@
    ],
    "published_at": "2026-12-08T12:54:37Z",
    "abstract": "The advancement of post-quantum cryptography and the release of NIST-approved post-quantum digital signature algorithms are supporting the post-quantum migration. Blockchain technology currently relies on classical signature algorithms for transaction signing and validation, which makes blockchain technology vulnerable to post-quantum attacks. In this research, all variants of NIST-approved algorithms such as ML-DSA, FN-DSA and SLH-DSA are integrated into the Polkadot Substrate blockchain and investigated for their suitability. These variants are integrated into Polkadot-SDK as well as the Solochain template. The Subxt library was also modified to include signers based on all variants. A burst of 1000 transactions was submitted to the running modified Solochain using a custom Subxt client. Various performance parameters were recorded for the running Solochain node in two modes: instant seal and the standard consensus mechanism. The result analysis shows that FN-DSA-512 performed best under NIST security category 1 variants, ML-DSA-65 among NIST security category 3 variants and FN-DSA-1024 among NIST security category 5 variants.",
-   "genre_ids": [
-    "pqc"
-   ]
-  },
-  {
-   "arxiv_id": "2612.09245",
-   "title": "AdaptivePQC: Human-centered adaptive cryptographic discovery for trustworthy post-quantum readiness assessment in cyber-physical systems",
-   "authors": [
-    "Tran Viet Xuan Phuong",
-    "Ishmam Solaiman",
-    "Philip Huff"
-   ],
-   "published_at": "2026-12-05T23:36:35Z",
-   "abstract": "Operators of cyber-physical systems must plan migration from quantum-vulnerable public-key cryptography with incomplete inventories and limited visibility into vendor-managed equipment. We present AbstractPQC, a human-centered framework for assessing readiness for post-quantum cryptography. It proposes potentially missing assets and services and asks operators about deployment and use. Operators can answer without identifying cryptographic algorithms. The framework distinguishes reported and observed facts from conditional inferences and records unknown configurations as evidence gaps. Language models support elicitation, extraction, harm analysis, and remediation drafting. Deterministic rules classify cryptographic mechanisms, assess harvest-now-decrypt-later exposure, and combine reviewed estimates of operational impact, migration cost, and configuration-change risk. The consequences of an incorrect claim determine the level of review, and analysts review high-risk readiness profiles in five stages. Source-level tests and a keyless replay of a synthetic electric-utility case verify that unknown deployments remain evidence gaps, hybrid configurations receive warnings, and fixed accepted inputs and rule versions reproduce the same deterministic outputs. We describe a protocol for evaluating inventory coverage, decision correctness, analyst workload, trust calibration, and operational usefulness.",
-   "genre_ids": [
-    "pqc"
-   ]
-  },
-  {
-   "arxiv_id": "2612.09780",
-   "title": "High-Memory Masked Convolutional Codes with Directed-Graph Decryption: A new Framework for Niederreiter-Type Post-Quantum Cryptography",
-   "authors": [
-    "Meir Ariel"
-   ],
-   "published_at": "2026-12-06T14:50:14Z",
-   "abstract": "This paper develops a new approach to Niederreiter-type post-quantum public-key cryptography by combining high-memory convolutional coding, structural obfuscation, and directed-graph decoding. At the core of the proposed architecture is a scalar parity-check representation of a high-memory masked convolutional code, whose underlying structure is concealed through dense stochastic perturbations and nonsingular matrix transformations. These operations produce a public-key matrix with characteristics resembling those of an unstructured random code, substantially complicating attempts to recover its hidden algebraic properties. While the resulting cryptosystem is designed to withstand known structural attacks, its security against generic code-based decryption methods is evaluated using established information-set decoding complexity estimates. Computational attack costs exceed those of McEliece and Niederreiter constructions by factors greater than 2^200. A distinguishing feature of the framework is its graph-based decryption methodology, in which multiple syndrome-dependent trellises are assembled dynamically from predefined decoding components. This architecture enables authorized users to recover encrypted information efficiently despite the complexity introduced by the masking process and provides a natural foundation for parallel processing in both hardware and software. Furthermore, the convolutional structure permits arbitrary message lengths and, message-independent computational complexity per information bit, with decryption effort growing linearly with message length. By integrating cryptographic obfuscation with computationally efficient directed-graph decoding, the proposed framework offers an alternative foundation for scalable, high-security post-quantum encryption.",
-   "genre_ids": [
-    "qec",
-    "pqc"
-   ]
-  },
-  {
-   "arxiv_id": "2612.11354",
-   "title": "Harvest-Now, Forge-Later: Classical Trust Ends at Removal, Not Adoption",
-   "authors": [
-    "Konstantinos Karagiannis"
-   ],
-   "published_at": null,
-   "abstract": "Harvest-Now, Decrypt-Later has an integrity counterpart, Harvest-Now, Forge-Later (HNFL): once a cryptographically relevant quantum computer (CRQC) exists, an adversary forges signatures under classical trust anchors that verifiers still accept. We argue that post-quantum signature migration should be measured by removal of classical anchors, not adoption of new ones, and that the classical anchors most exposed to a first CRQC are boot-level firmware roots, not TLS roots. We test both claims with a pilot census of 30 public trust anchors and signing keys in five classes and published data on past transitions. Adoption is fast: new roots reached every major trust store in about three years, and 91% of signaling DNS resolvers trusted a new root key within two months. Removal is not: a Let's Encrypt cross-sign expired 9.3 years after its successor root was created, 0.5-3.5% of signaling resolvers still report a root key revoked 7.5 years ago, and an out-of-support Surface Laptop we examined trusts its 2023 and expired 2011 boot CAs but lacks the new key-exchange key. Ranked by weight times years of exposure, six Microsoft Secure Boot keys, all RSA-2048 and serving overlapping PC populations, share the highest score. TLS roots draw level only among clients that cannot update and stay in service 13 years or more. A CRQC before late 2029 would find at least 27 of the 30 anchors exposed. Assuming baseline device lives, retained keys and still-shipping devices that never verify post-quantum signatures, all 14 firmware anchors remain exposed at six years (November 2032), and 13 at eight years under a three-year shipment window (7 with none), while all 13 root-store, code-signing and timestamping anchors are uncertain, reflecting the gap between adoption and removal. A signature Mosca gap fails every code-signing and timestamping anchor at six years, even where verifiers retire it in time.",
    "genre_ids": [
     "pqc"
    ]

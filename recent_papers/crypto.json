@@ -1,6 +1,33 @@
 {
- "generated_at": "2026-12-11T16:31:57Z",
+ "generated_at": "2026-12-11T20:36:03Z",
  "papers": [
+  {
+   "arxiv_id": "2612.16811",
+   "title": "High-rate quantum access network with discrete modulation",
+   "authors": [
+    "Yan Pan",
+    "Jiale Mi",
+    "Yiming Bian",
+    "Heng Wang",
+    "Xuesong Xu",
+    "Lu Fan",
+    "Yang Li",
+    "Jie Yang",
+    "Lin Jiang",
+    "Yun Shao",
+    "Wei Huang",
+    "Song Yu",
+    "Lianshan Yan",
+    "Yichen Zhang",
+    "Bingjie Xu"
+   ],
+   "published_at": null,
+   "abstract": "Quantum key distribution (QKD) generates information-theoretic secure keys and is emerging as a leading solution for long-term secure communications. As QKD advances toward ultra-high-speed, largescale networks, discrete modulation has become an attractive approach for quantum access networks owing to its hardware compatibility. However, existing discrete-modulated protocols rely on semidefinite programming (SDP) for security analysis, whose computational complexity grows rapidly with both constellation order and the number of network nodes, hindering the efficient evaluation of higher-order modulation formats and the practical deployment of high-rate quantum access networks. Here, based on a passive optical network architecture, we propose and experimentally demonstrate a discrete-modulated continuous-variable quantum access network protocol, which supports high-order modulation while enabling parallel and independent secret-key generation for all users in high-speed systems. We establish an efficient security framework that avoids complex SDP-based optimization and relies solely on the uncertainty principle constraint to derive a tight lower bound on the secret key rate. Moreover, this framework decouples the computational complexity from the constellation cardinality, enabling tight security analysis of arbitrary higher-order constellations and achieving performance approaching that of Gaussian-modulated protocols. Experimentally, we increase the system signal repetition rate to 1.5 GBaud and employ probabilistically shaped 256-QAM modulation, achieving a 16-node quantum access network over 11 km single mode fiber with an average per-user key rate of 2.872 Mbps. The results demonstrate a practical route toward scalable high-rate quantum access networks by enabling higher-order constellations through efficient security analysis, addressing the \"last mile\" challenge in QKD deployment.",
+   "genre_ids": [
+    "crypto",
+    "network"
+   ]
+  },
   {
    "arxiv_id": "2612.16702",
    "title": "Decoupling physical and key dimensions in quantum key distribution",
@@ -182,35 +209,6 @@
    ],
    "published_at": null,
    "abstract": "We introduce the Information-Reconciled Khot--Vishnoi Quantum Computational Timelock protocol, which encodes an $n$-ary raw-key symbol in m identically prepared photons across $n$ optical modes. The model delays Eve's access to the measurement coset and restricts her effective quantum storage. We apply Boolean hypercontractivity directly to the likelihoods of arbitrary pre-disclosure joint measurements on the $m$ photons. This bounds Eve's guessing probability and conditional mutual information once she learns the coset. Within this model, we prove composable finite-key secrecy against coherent attacks that act jointly on all emitted rounds before any coset is disclosed. The key length accounts for adversarial round selection and public transcript leakage. With non-binary Slepian--Wolf reconciliation, we derive asymptotic key-rate bounds for independent and identically distributed attacks across rounds in the ideal reference model, allowing joint measurements within a round. At 50~km with ideal readout and independent erasures, single-photon blocks in 128 and 1024 modes give lower bounds of 0.327 and 0.585 secret bits per emitted block, respectively. A second photon in 1024 modes raises the bound to 0.641, a gain of 9.5 %. With observation-dependent acceptance, the single-photon bound in 1024 modes is 0.065 bits per emitted block at acceptance probability 0.09 and achievable reconciliation leakage of 0.731 bits per accepted symbol.",
-   "genre_ids": [
-    "crypto"
-   ]
-  },
-  {
-   "arxiv_id": "2612.10861",
-   "title": "Performance and Security Analysis of Noise-Aware Sequential Quantum Secret Sharing Using Single-Qudit Systems",
-   "authors": [
-    "Kartick Sutradhar"
-   ],
-   "published_at": null,
-   "abstract": "Sequential quantum secret sharing (QSS) with a single $d$-level quantum system offers a scalable alternative to multipartite-entanglement-based constructions. This paper presents a reproducible simulation study of a noise-aware performance model for the single-qudit sequential protocol. We model the accumulated effect of independent depolarizing errors over the sequential quantum operations and evaluate the resulting quantum bit (dit) error rate as a function of qudit dimension, participant count, and per-operation noise. We also simulate a simplified intercept-resend disturbance model based on mutually unbiased bases (MUBs). The experiments use Monte Carlo sampling with a fixed random seed and 200,000 trials per operating point. The results quantify the trade-off between increasing the number of participants and accumulated noise, and show how the dimension affects the modeled disturbance and valid-round probability. The study is an engineering-level performance evaluation, not a composable security proof.",
-   "genre_ids": [
-    "crypto"
-   ]
-  },
-  {
-   "arxiv_id": "2612.09679",
-   "title": "Twin-Field Quantum Key Distribution using Gaussian-Modulated Coherent States",
-   "authors": [
-    "Mingze Wu",
-    "Jiale Mi",
-    "Junhui Li",
-    "Song Yu",
-    "Bingjie Xu",
-    "Yichen Zhang"
-   ],
-   "published_at": null,
-   "abstract": "Twin-field quantum key distribution replaces the linear loss scaling of direct transmission with a square-root law by interfering two phase-coherent signals at an untrusted relay, but all demonstrations so far have encoded the key in discrete variables. We show that this advantage persists with Gaussian-modulated coherent states: both users send independent Gaussian-modulated coherent states to an untrusted relay, which announces the click pattern; only single clicks are retained, and a public shift merges the two users' phase sectors into one key string. Asymptotic and composable security against collective attacks is established from measured moments via entanglement-based equivalence, dimension reduction, and semidefinite programming. Simulations show that secret-key rates exceed the repeaterless bound at distances beyond 300 km. These results demonstrate that the twin-field advantage extends to continuous-variable quantum cryptography.",
    "genre_ids": [
     "crypto"
    ]

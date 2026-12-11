@@ -49,3 +49,24 @@ class GeminiDecisionTests(TestCase):
                     ["a paper"], self.cfg, self.genres, self.spec), [[]])
         self.assertTrue(bot.classifier_dead(self.spec))
         post.assert_called_once()
+
+    def test_minute_quota_retries_once_using_the_api_wait(self):
+        answers = {"p1_qec": {"noul": 0.9}, "p1_ft": {"noul": 0.1}}
+        with (patch.object(bot, "http_post_json", side_effect=[
+                (429, b'{"error":{"message":"Input tokens per minute. Please retry in 11s."}}'),
+                (200, json.dumps({"answers": answers}).encode()),
+              ]) as post,
+              patch.object(bot.time, "sleep") as sleep):
+            self.assertEqual(bot.classify_llm_batch(
+                ["a paper"], self.cfg, self.genres, self.spec), [["qec"]])
+        self.assertEqual(post.call_count, 2)
+        sleep.assert_called_once_with(11)
+
+    def test_external_order_uses_the_same_models_with_a_different_priority(self):
+        cfg = {"gemini_model_primary": "flash-lite", "gemini_model_secondary": "flash",
+               "llm_classification_fallbacks": [self.spec],
+               "external_classifier_model_order": ["gemini-decision-1", "unknown"]}
+        self.assertEqual([spec["model"] for spec in bot.classifier_model_specs(cfg)],
+                         ["flash-lite", "flash", "gemini-decision-1"])
+        self.assertEqual([spec["model"] for spec in bot.classifier_model_specs(cfg, external=True)],
+                         ["gemini-decision-1", "flash-lite", "flash"])

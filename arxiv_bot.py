@@ -1663,7 +1663,7 @@ def _openai_compat_request(prompt: str, cfg: dict, spec: dict) -> str | None:
     return None
 
 
-def classifier_model_specs(cfg: dict) -> list[dict]:
+def classifier_model_specs(cfg: dict, *, external: bool = False) -> list[dict]:
     primary = cfg.get("gemini_model_primary") or cfg.get(
         "gemini_model", "gemini-3.5-flash-lite")
     secondary = cfg.get("gemini_model_secondary") or primary
@@ -1684,6 +1684,10 @@ def classifier_model_specs(cfg: dict) -> list[dict]:
         if model and key not in seen:
             result.append(spec)
             seen.add(key)
+    if external:
+        order = {name: rank for rank, name in enumerate(
+            cfg.get("external_classifier_model_order", []))}
+        result.sort(key=lambda spec: order.get(str(spec["model"]), len(order)))
     return result
 
 
@@ -1718,6 +1722,8 @@ def classification_policy_fingerprint(cfg: dict) -> str:
     )
     policy = {key: cfg.get(key) for key in keys}
     policy.update(version=2, models=classifier_model_specs(cfg))
+    if cfg.get("external_classifier_model_order"):
+        policy["external_models"] = classifier_model_specs(cfg, external=True)
     return hashlib.sha256(json.dumps(
         policy, sort_keys=True, ensure_ascii=False).encode("utf-8")).hexdigest()[:20]
 
@@ -2026,7 +2032,10 @@ def classify_gemini_decision_batch(
         retry = re.search(r"retry in (\d+)s", message, re.IGNORECASE)
         if not retry or "per minute" not in message or int(retry[1]) > 60:
             break
-        time.sleep(max(1, int(retry[1])))
+        delay = max(1, int(retry[1]))
+        print(f"[warn] Gemini {model} minute quota reached; retry in {delay}s",
+              file=sys.stderr)
+        time.sleep(delay)
     if status != 200:
         print(f"[warn] Gemini {model} HTTP {status}; using the next classifier",
               file=sys.stderr)
@@ -2232,7 +2241,8 @@ def review_external_candidates(
         "_pending_papers": {},
     }
     model_counts: Counter = Counter()
-    specs = classifier_model_specs(cfg) if model_specs is None else model_specs
+    specs = (classifier_model_specs(cfg, external=True)
+             if model_specs is None else model_specs)
     batch_size = max(1, int(cfg.get("translate_batch_size", 5)))
     text_limit = int(cfg.get("max_translate_chars", 2000))
     skip_consensus = max(2, int(cfg.get("external_skip_consensus", 2)))

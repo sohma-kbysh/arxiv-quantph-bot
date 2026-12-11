@@ -2,7 +2,7 @@
 
 This bot fetches the official arXiv RSS feed (`rss.arxiv.org/rss/quant-ph`) three times a day (Monday-Saturday), reconciles it against arXiv's OAI-PMH announcement records so an empty or stale RSS snapshot cannot drop a day, classifies each paper into one or more of 15 genres, and posts it to every corresponding Discord channel through webhooks with a translated title and abstract. The embed footer of each post lists **all** genres assigned to the paper, so a multi-genre paper shows its full classification in every channel it appears in.
 
-In the current standard setup, Gemini is used for **classification only**, while translation is attempted through DeepL -> Azure Translator -> Google Cloud Translation (capped inside its free tier) -> Apps Script (when configured) -> Gemini (capped daily request budget). Normal quant-ph papers first use `gemini-3.5-flash-lite`; unresolved papers fall through to `gemini-3.6-flash`, then the deterministic TF-IDF/keyword fallback. Both models are paced at 7 seconds between requests. The bot uses **only the Python standard library**; `pip install` is not required.
+In the current standard setup, Gemini is used for **classification only**, while translation is attempted through DeepL -> Azure Translator -> Google Cloud Translation (capped inside its free tier) -> Apps Script (when configured) -> Gemini (capped daily request budget). Normal quant-ph classification tries `gemini-3.5-flash-lite`, `gemini-3.6-flash`, `gemini-4-hydrogen`, and `gemini-decision-1` in that order, then the deterministic TF-IDF/keyword fallback. External review tries Decision 1 first. The bot uses **only the Python standard library**; `pip install` is not required.
 
 The November 2026 update adds daily quant-ph API backfill, classification decision traces, route-aware read-only audits, and re-evaluation of fallback classifications that have not reached any channel. The configured final translation backend is [Apps Script](docs/FREE_TRANSLATION.md), which is skipped until an operator deploys the web app and sets its two secrets. Since 2026-11-12, Google Cloud Translation is back in the chain behind a bot-enforced cap below its monthly free credit, and Gemini translates as a last resort within a daily request budget (see "5. Translation fallback chain"). The new model setup has offline regression coverage, but its live account quotas and classification accuracy still need operational evaluation.
 
@@ -164,23 +164,32 @@ Every paper obtained from the quant-ph RSS feed uses the normal AI classificatio
 
 **Primary path: Gemini classification with a fixed fallback order**
 
-When `classify_with_llm: true` and `GEMINI_API_KEY` is available, the bot sends titles and abstracts in batches of `translate_batch_size` entries (default 5). Every batch tries `gemini_model_primary` (`gemini-3.5-flash-lite`) first, then `gemini_model_secondary` (`gemini-3.6-flash`) for entries still unresolved. TF-IDF no longer routes papers between models.
+When `classify_with_llm: true` and `GEMINI_API_KEY` is available, the bot sends titles and abstracts in batches of `translate_batch_size` entries (default 5). Each batch tries `gemini_model_primary`, `gemini_model_secondary`, and then `llm_classification_fallbacks` for unresolved entries.
 
-**Free-tier model priorities for this bot (December 8, 2026)**
+**Free-tier classifier benchmark (December 11, 2026)**
 
-1. `gemini-3.5-flash-lite` — production primary, verified in the scheduled run and designed for high-volume classification. [Run](https://github.com/sohma-kbysh/arxiv-quantph-bot/actions/runs/48053173314) · [Model card](https://deepmind.google/models/model-cards/gemini-3-5-flash-lite/)
-2. `gemini-3.6-flash` — production fallback, completed the 35-paper audit and recovered from a 503 in a later check. [Audit](https://github.com/sohma-kbysh/arxiv-quantph-bot/actions/runs/47961823082) · [Recheck](https://github.com/sohma-kbysh/arxiv-quantph-bot/actions/runs/48060548733)
+| Model | Normal cases passed / 25 | External cases passed / 6 |
+| --- | ---: | ---: |
+| [Gemini 3.5 Flash-Lite](https://github.com/sohma-kbysh/arxiv-quantph-bot/actions/runs/48712812882) | 24 | 4 |
+| [Gemini 3.6 Flash](https://github.com/sohma-kbysh/arxiv-quantph-bot/actions/runs/48713147548) | 24 | 4 |
+| [Gemini 4 Hydrogen](https://github.com/sohma-kbysh/arxiv-quantph-bot/actions/runs/48712812446) | 24 | 4 |
+| [Gemini Decision 1](https://github.com/sohma-kbysh/arxiv-quantph-bot/actions/runs/48713033276) | 22 | 6 |
+| [Gemini 3.8 Flash](https://github.com/sohma-kbysh/arxiv-quantph-bot/actions/runs/48712812418) | 13 | 0 |
 
-`gemini-3.8-flash` and `gemini-4-hydrogen` are candidates for reevaluation. The
-3.8 Flash audit hit 503s and timeouts. Hydrogen completed the 35-paper audit
-and failed a later availability check. The audit measured completion and
-differences from past labels. A quality ranking requires reference labels for
-the bot's genres, examples from external categories, and a comparison of both
-models on the same set. Check the project's active request limits before
-promoting a candidate. [3.8 Flash audit](https://github.com/sohma-kbysh/arxiv-quantph-bot/actions/runs/48055689894) · [Hydrogen audit](https://github.com/sohma-kbysh/arxiv-quantph-bot/actions/runs/47961823066) · [Hydrogen recheck](https://github.com/sohma-kbysh/arxiv-quantph-bot/actions/runs/48060549228) · [Google AI Studio rate limits](https://aistudio.google.com/rate-limit)
+For normal classification, the three models with 24 passing cases are
+ordered by completion time on the successful benchmark runs. For external
+categories, `external_classifier_model_order` puts Decision 1 first and uses
+the same order among the three models tied at four passing cases.
+External rejection still requires agreement by two models. The benchmark
+compares 31 editorial cases, counts unresolved API responses as failures,
+and scores each model's external skip vote independently. Re-run it via the
+Classification audit workflow using `benchmark: true` and a single model ID.
+The Decision API returned a Free Tier minute limit of 50,000 input tokens.
+Shared genre criteria reduce input, and the client waits once when the API
+reports a short minute-limit reset. [Google API limits](https://aistudio.google.com/docs/rate-limits#gemini-decision)
 
 - Each model has its own circuit breaker. Rate limits and overload stop repeated attempts against that model; unresolved entries proceed to the next model, then the deterministic fallback.
-- Both models have a 7-second minimum interval, with `minimal` / `medium` thinking respectively, a 4096-token output cap, two retry attempts, and an overload give-up threshold of one. These settings limit waits; they do not guarantee free-tier capacity.
+- Requests have a 7-second minimum interval per model. Text-generation models use a 4096-token output cap and bounded retries. Decision 1 returns probabilities with no generated output tokens.
 - The prompt includes each genre's natural-language `description` and asks for genre IDs only. Output uses `<<<k>>> id1,id2`.
 - Multi-label classification and the existing broad QEC policy remain. All papers acquired through quant-ph use normal classification regardless of primary category.
 - With `reclassify_pending_fallback: true`, the next discovery run retries a queued `tfidf` classification only if no destination has a delivery receipt. Already delivered classifications remain stable.
@@ -278,7 +287,7 @@ Delivery is verified per channel:
 }
 ```
 
-`classifier` records the selected model (`gemini-3.5-flash-lite`, `gemini-3.6-flash`) or `tfidf`. New queue/log entries also carry `classification`: the policy fingerprint, base and final genre IDs, and post-processing rules with matched terms and added/removed genres. Older history remains unchanged.
+`classifier` records the selected model (for example `gemini-3.5-flash-lite` or `gemini-decision-1`) or `tfidf`. New queue/log entries also carry `classification`: the policy fingerprint, base and final genre IDs, and post-processing rules with matched terms and added/removed genres. Older history remains unchanged.
 
 `title_translated`, `abstract_translated`, and `translation_language` are the language-neutral fields. `title_ja` and `abstract_ja` are still written for backward compatibility with older logs and the existing Japanese workflow.
 
@@ -298,7 +307,7 @@ After posting, the bot sends one summary embed (in Japanese) to `DISCORD_WEBHOOK
 
 - Number of papers fetched from the feed and number of new post candidates
 - Number of papers posted successfully (and number of Discord messages), deferred for translation, and failed
-- Classification stats: per-model paper counts, e.g. `🏷 分類: gemini-3.5-flash-lite: 13件 / gemini-3.6-flash: 21件 / TF-IDF: 2件`
+- Classification stats: per-model paper counts, e.g. `🏷 分類: gemini-3.5-flash-lite: 13件 / gemini-decision-1: 21件 / TF-IDF: 2件`
 - Translation stats: successful translations per backend (DeepL / Azure / Apps Script; optional Google), and any backend disabled by the circuit breaker during the run
 - **The list of posted papers with the channels each one was sent to**, plus separate lists of deferred and failed papers
 
@@ -338,7 +347,7 @@ To send a test message without running the notifier, run the `notify.yml` workfl
 
 `.github/workflows/classification_audit.yml` (manual trigger only) re-runs Gemini classification for papers already recorded in `posted_log.json` and prints only the entries whose new classification differs from what was posted. Use it to spot-check a day's classifications after changing genre descriptions or prompts.
 
-Per batch, the script tries `gemini_model_primary` and falls through to `gemini_model_secondary` on failure, same as the main bot's classification chain. Pass `--model <id>` (repeatable) to override this chain with a custom list of models, tried in order.
+The script uses the same normal and external classifier ordering as production. Pass `--model <id>` (repeatable) to override this chain with a custom list of models, tried in order.
 
 Inputs:
 
@@ -779,7 +788,7 @@ Per-source keys inside `external_arxiv_queries`:
 The run log prints LLM usage. Example:
 
 ```text
-[info] Gemini usage: mode=classify-only, model=gemini-3.5-flash-lite+gemini-3.6-flash, requests=17, classified=82/82, tfidf_fallback=0, disabled_models=None
+[info] Gemini usage: mode=classify-only, model=gemini-3.5-flash-lite+gemini-3.6-flash+gemini-4-hydrogen+gemini-decision-1, requests=17, classified=82/82, tfidf_fallback=0, disabled_models=None
 ```
 
 ### arXiv category hints
@@ -1009,7 +1018,7 @@ Note: users with `Administrator` bypass channel permission overwrites. Webhooks 
 
 arXiv の公式 RSS フィード (`rss.arxiv.org/rss/quant-ph`) を月〜土の1日3回取得し、arXiv OAI-PMH のアナウンス記録と突き合わせて(RSSが空・古い日でも取りこぼさない)、論文を15ジャンルのうち1つ以上に分類して、翻訳済みタイトル・abstract 訳とともに対応する Discord の各チャンネルへ Webhook で投稿する。各投稿の embed footer には、投稿先チャンネルのジャンルだけでなく**その論文に割り当てられた全ジャンル名**が表示されるため、複数ジャンルの論文はどのチャンネルで見ても分類の全体が分かる。
 
-現在の標準運用では、Gemini は**分類のみ**に使い、翻訳は DeepL → Azure Translator → Google Cloud Translation（無料枠内の上限付き） → Apps Script（設定済みの場合） → Gemini（日次リクエスト上限付き） の順に試行する。通常のquant-ph論文をまず `gemini-3.5-flash-lite` に送り、未分類分を `gemini-3.6-flash`、続いて決定的な TF-IDF・キーワード分類へ回す。両モデルともリクエスト間隔は7秒。**標準ライブラリのみで動作し、`pip install` は不要。**
+現在の標準運用では、Gemini は**分類のみ**に使い、翻訳は DeepL → Azure Translator → Google Cloud Translation（無料枠内の上限付き） → Apps Script（設定済みの場合） → Gemini（日次リクエスト上限付き） の順に試行する。通常のquant-ph分類は `gemini-3.5-flash-lite` → `gemini-3.6-flash` → `gemini-4-hydrogen` → `gemini-decision-1` → TF-IDF・キーワード分類の順に試す。外部カテゴリ審査はDecision 1を先に使う。**標準ライブラリのみで動作し、`pip install` は不要。**
 
 2026年11月の更新で、quant-ph APIによる日次の取りこぼし回収、分類判断の履歴、取得経路を再現する読み取り専用監査、未配信のフォールバック分類の再評価を追加した。翻訳チェーンの最終段を[Apps Script](docs/FREE_TRANSLATION.md)に変更したが、運用者がWebアプリをデプロイして2つのSecretを設定するまではスキップする。2026-11-12からは、Google Cloud Translationを月間無料控除より低いbot側の上限付きでチェーンに戻し、Geminiも日次リクエスト上限内で最後の予備として翻訳に使う(「5. 翻訳フォールバックチェーン」参照)。新モデル構成はオフライン回帰試験で確認しており、実アカウントの利用枠と分類精度は今後の運用評価が必要。
 
@@ -1171,17 +1180,22 @@ quant-ph RSS から取得した論文は、primary category に関係なく通�
 
 **主経路: Gemini 分類を固定順に試行**
 
-`classify_with_llm: true` かつ `GEMINI_API_KEY` がある場合、タイトルと abstract を `translate_batch_size` 件ずつ（既定5件）送る。全バッチで `gemini_model_primary`（`gemini-3.5-flash-lite`）を先に使い、未分類分だけを `gemini_model_secondary`（`gemini-3.6-flash`）へ回す。TF-IDF によるモデル振り分けは行わない。
+`classify_with_llm: true` かつ `GEMINI_API_KEY` がある場合、タイトルと abstract を `translate_batch_size` 件ずつ（既定5件）送る。各バッチで `gemini_model_primary`、`gemini_model_secondary`、`llm_classification_fallbacks` の順に未分類分を処理する。
 
-**このbotの無料枠モデル優先順位（2026年12月8日）**
+**無料枠の分類比較（2026年12月11日）**
 
-1. `gemini-3.5-flash-lite` — 本番の第一候補。大量の分類に向けたモデルで、定期実行で分類を確認済み。 [実行結果](https://github.com/sohma-kbysh/arxiv-quantph-bot/actions/runs/48053173314) · [モデルカード](https://deepmind.google/models/model-cards/gemini-3-5-flash-lite/)
-2. `gemini-3.6-flash` — 本番の第二候補。35件の監査を完了し、後の疎通確認でも503から再試行で復帰した。 [監査](https://github.com/sohma-kbysh/arxiv-quantph-bot/actions/runs/47961823082) · [再試験](https://github.com/sohma-kbysh/arxiv-quantph-bot/actions/runs/48060548733)
+| モデル | 通常分類の合格 / 25件 | 外部審査の合格 / 6件 |
+| --- | ---: | ---: |
+| [Gemini 3.5 Flash-Lite](https://github.com/sohma-kbysh/arxiv-quantph-bot/actions/runs/48712812882) | 24 | 4 |
+| [Gemini 3.6 Flash](https://github.com/sohma-kbysh/arxiv-quantph-bot/actions/runs/48713147548) | 24 | 4 |
+| [Gemini 4 Hydrogen](https://github.com/sohma-kbysh/arxiv-quantph-bot/actions/runs/48712812446) | 24 | 4 |
+| [Gemini Decision 1](https://github.com/sohma-kbysh/arxiv-quantph-bot/actions/runs/48713033276) | 22 | 6 |
+| [Gemini 3.8 Flash](https://github.com/sohma-kbysh/arxiv-quantph-bot/actions/runs/48712812418) | 13 | 0 |
 
-`gemini-3.8-flash` と `gemini-4-hydrogen` は再検証候補。3.8 Flash の監査では503とタイムアウトが発生した。Hydrogen は35件の監査を完了し、後の疎通確認では失敗した。監査で確認したのは処理の完了と過去の分類との差分。分類精度を比較するには、外部カテゴリを含む同じ論文群に対して正解ラベルを用意し、両モデルに適用する。採用前にプロジェクトの実効リクエスト上限を確認する。 [3.8 Flashの監査](https://github.com/sohma-kbysh/arxiv-quantph-bot/actions/runs/48055689894) · [Hydrogenの監査](https://github.com/sohma-kbysh/arxiv-quantph-bot/actions/runs/47961823066) · [Hydrogenの再試験](https://github.com/sohma-kbysh/arxiv-quantph-bot/actions/runs/48060549228) · [Google AI Studioの上限](https://aistudio.google.com/rate-limit)
+通常分類で24件だった3モデルは、完走した試行の所要時間が短い順にする。外部カテゴリは `external_classifier_model_order` でDecision 1を優先し、4件で同点だった3モデルは通常分類と同じ順で使う。見送りには2モデルの一致を求める。比較の対象はラベル付きの31事例で、API未応答は不合格とし、外部の見送り票はモデルごとに採点した。分類監査ワークフローで `benchmark: true` とモデルIDを指定すると再実行できる。Decisions APIではFree Tierの毎分5万入力トークン上限を確認済み。ジャンル説明を共有し、短い待機時間が返った分間上限エラーは一度再試行する。 [Google APIの上限](https://aistudio.google.com/docs/rate-limits#gemini-decision)
 
 - モデルごとに circuit breaker を持ち、レート制限や過負荷時は同じモデルへの繰り返しを止める。未分類分は次のモデル、その後に決定的なフォールバックへ進む。
-- 両モデルの最小間隔は7秒。thinking はそれぞれ `minimal` / `medium`、出力上限4096 token、再試行2回、過負荷の打ち切り閾値1。待ち時間を抑える設定であり、無料枠で処理しきれることは保証しない。
+- 各モデルのリクエスト間隔は最低7秒。テキスト生成モデルは出力上限4096トークンと再試行上限を使う。Decision 1は生成出力トークンなしで確率を返す。
 - プロンプトにはジャンルの `description` を渡し、`<<<k>>> id1,id2` 形式のジャンルIDだけを返させる。
 - マルチラベルと広義QEC方針は維持する。quant-phから取得した論文はprimaryに関係なく通常分類する。
 - `reclassify_pending_fallback: true` では、次の発見フェーズでキュー内の `tfidf` 分類を再評価する。ただし配信receiptが1件もない論文だけを対象とし、配信済みの分類は変更しない。
@@ -1279,7 +1293,7 @@ Google・Geminiの翻訳は、bot stateから予算を読み込んだプロセ�
 }
 ```
 
-`classifier` は分類したモデル（`gemini-3.5-flash-lite`、`gemini-3.6-flash`）または `tfidf` を記録する。新規のキュー・投稿ログには `classification` も保存し、方針のfingerprint、補正前後のジャンル、発火ルール・一致語・追加/削除ジャンルを区別する。古い履歴は書き換えない。
+`classifier` は分類したモデル（例として `gemini-3.5-flash-lite` や `gemini-decision-1`）または `tfidf` を記録する。新規のキュー・投稿ログには `classification` も保存し、方針のfingerprint、補正前後のジャンル、発火ルール・一致語・追加/削除ジャンルを区別する。古い履歴は書き換えない。
 
 `title_translated`, `abstract_translated`, `translation_language` は多言語対応用の汎用フィールド。`title_ja` と `abstract_ja` は、既存の日本語ログや従来運用との互換性のために引き続き保存される。
 
@@ -1300,7 +1314,7 @@ Google・Geminiの翻訳は、bot stateから予算を読み込んだプロセ�
 
 - フィードから取得した論文数と、新規投稿対象の論文数
 - 投稿に成功した論文数(と Discord メッセージ数)、翻訳持ち越し数、投稿失敗数
-- 分類の内訳: モデル別の投稿論文数(例: `🏷 分類: gemini-3.5-flash-lite: 13件 / gemini-3.6-flash: 21件 / TF-IDF: 2件`)
+- 分類の内訳: モデル別の投稿論文数(例: `🏷 分類: gemini-3.5-flash-lite: 13件 / gemini-decision-1: 21件 / TF-IDF: 2件`)
 - 翻訳の内訳: バックエンド別(DeepL / Azure / Apps Script、任意のGoogle)の成功数と、実行中に circuit breaker で停止したバックエンド
 - **投稿した論文の一覧と、それぞれの送信先チャンネル**。翻訳持ち越し・投稿失敗の論文一覧も別掲
 
@@ -1340,7 +1354,7 @@ embed の色は、全成功なら緑、持ち越しありなら橙、Discord 投
 
 `.github/workflows/classification_audit.yml`(手動実行のみ)は、`posted_log.json` に記録済みの論文に対して Gemini 分類を再実行し、投稿時と分類が変わったエントリだけを表示する。ジャンルの `description` やプロンプトを変更した後に、特定の日の分類をスポットチェックする用途。
 
-バッチごとに、本体の分類チェーンと同様、まず `gemini_model_primary` を試し、失敗すると `gemini_model_secondary` にフォールスルーする。`--model <id>` を(繰り返し指定可能で)渡すと、このチェーンを任意のモデル列に上書きできる。
+通常分類と外部審査で、それぞれ本体と同じ順にモデルを試す。`--model <id>` を(繰り返し指定可能で)渡すと、このチェーンを任意のモデル列に上書きできる。
 
 入力:
 
@@ -1690,7 +1704,7 @@ python3 arxiv_bot.py
 実行ログには LLM の利用状況が出力される。例:
 
 ```text
-[info] Gemini usage: mode=classify-only, model=gemini-3.5-flash-lite+gemini-3.6-flash, requests=17, classified=82/82, tfidf_fallback=0, disabled_models=None
+[info] Gemini usage: mode=classify-only, model=gemini-3.5-flash-lite+gemini-3.6-flash+gemini-4-hydrogen+gemini-decision-1, requests=17, classified=82/82, tfidf_fallback=0, disabled_models=None
 ```
 
 ### arXiv カテゴリヒント

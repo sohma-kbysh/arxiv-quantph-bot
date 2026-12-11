@@ -62,9 +62,11 @@ class GeminiReliabilityTests(unittest.TestCase):
             item.start()
             self.addCleanup(item.stop)
 
-    def test_generation_settings_for_each_configured_model(self):
+    def test_generation_settings_for_each_configured_text_model(self):
         cfg = arxiv_bot.load_json(arxiv_bot.CONFIG_PATH, {})
         for spec in arxiv_bot.classifier_model_specs(cfg):
+            if spec["model"] == "gemini-decision-1":
+                continue
             with self.subTest(model=spec["model"]), patch.object(
                     arxiv_bot, "http_post_json", return_value=response()) as post:
                 self.assertEqual(arxiv_bot._gemini_request("classify", cfg,

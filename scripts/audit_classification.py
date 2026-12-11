@@ -59,7 +59,8 @@ def paper_from_log(row: dict) -> dict:
 
 
 def audit_rows(rows: list[dict], cfg: dict, genres: list[dict],
-               chain: list[dict], batch_size: int) -> list[dict | None]:
+               chain: list[dict], batch_size: int, *,
+               external_chain: list[dict] | None = None) -> list[dict | None]:
     """Run the matching production prompt/policy; never load or save state."""
     papers = [paper_from_log(row) for row in rows]
     results: list[dict | None] = [None] * len(rows)
@@ -109,7 +110,8 @@ def audit_rows(rows: list[dict], cfg: dict, genres: list[dict],
     if external:
         review_cfg = dict(cfg, translate_batch_size=batch_size)
         _, reviews, _ = arxiv_bot.review_external_candidates(
-            external, review_cfg, genres, {}, model_specs=chain)
+            external, review_cfg, genres, {},
+            model_specs=chain if external_chain is None else external_chain)
         for category, indices in external_indices.items():
             for i in indices:
                 review = reviews.get(f"{category}:{papers[i]['id']}")
@@ -192,7 +194,10 @@ def main() -> int:
 
     diffs: list[tuple[dict, list[str], list[str]]] = []
     unclassified: list[dict] = []
-    results = audit_rows(rows, cfg, genres, chain, batch_size)
+    external_chain = (chain if args.model else
+                      arxiv_bot.classifier_model_specs(cfg, external=True))
+    results = audit_rows(rows, cfg, genres, chain, batch_size,
+                         external_chain=external_chain)
     if len(results) != len(rows):
         print("[audit] INCOMPLETE: result count does not match selected papers.",
               file=sys.stderr)

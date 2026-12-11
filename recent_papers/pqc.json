@@ -1,6 +1,51 @@
 {
- "generated_at": "2026-12-10T23:55:16Z",
+ "generated_at": "2026-12-11T16:31:57Z",
  "papers": [
+  {
+   "arxiv_id": "2612.16739",
+   "title": "QEdgeChainDB: Efficient Post-Quantum Edge Ledgers for Resilient IoT Telemetry Through Signed Batching and Asynchronous Finalization",
+   "authors": [
+    "Kabeh Mohsenzadegan",
+    "Vahid Tavakkoli",
+    "Kyandoghere Kyamakya"
+   ],
+   "published_at": "2026-12-10T13:17:42Z",
+   "abstract": "Long-lived Internet of Things (IoT) telemetry requires verifiable retention and recovery despite intermittent connectivity. Post-quantum signatures increase ledger overhead, while synchronous quorum finalization can delay recovery. QEdgeChainDB extends a continuity-aware edge ledger with standardized ML-DSA-65 signatures, SHA-384 commitments, single-device signed record envelopes, authenticated encryption, and decoupled laboratory quorum finalization. On a commodity 16-logical-CPU host, 180 concurrent HTTP trials finalized 187,200 logical records. For 20 devices with encrypted storage, 32-record envelopes increased median paired throughput by 17.37 times relative to individual signing and reduced signature bytes per record by 95.83%. On the same host and screening design as the classical predecessor (180/180 passes), the initial post-quantum Docker campaign passed 179/180 runs; all three targeted repetitions of the timed-out configuration passed after reliability changes. A separate 48-run campaign with verified IPv4 kernel drop rules at configured probabilities up to 10% finalized all 48,000 events. These findings support signature amortization and durable acceptance as complementary mechanisms for resilient post-quantum telemetry. The evaluated quorum authorities are co-located; distributed Byzantine fault tolerance, realized packet-loss rates, and independent security assurance remain outside the established claims.",
+   "genre_ids": [
+    "pqc"
+   ]
+  },
+  {
+   "arxiv_id": "2612.10400",
+   "title": "PQC Migration: End-to-End Performance Profiling of Quantum Cryptographic Algorithms in QUIC",
+   "authors": [
+    "Rahul",
+    "Manjesh K. Hanawal",
+    "Sameer G. Kulkarni",
+    "K Tirumaleswar Reddy"
+   ],
+   "published_at": "2026-12-07T06:01:07Z",
+   "abstract": "Post-quantum signatures make the TLS 1.3 handshake several times larger, and QUIC limits what a server may send to an unvalidated client to three times the bytes it has received. We measure how this limit interacts with the ClientHello and with the certificate. We implement in aioquic, on the final FIPS 203 and FIPS 204 algorithms, three ClientHello key-share strategies, the four certificate-size reductions named in the IETF guidance for post-quantum TLS (cached information, compression, abridged certificates and Trust Anchor IDs), and landmark-relative and standalone Merkle Tree Certificates with an issuance log, two cosigners and trust anchor negotiation. Over 672 configurations, four emulated networks and 1.19 million verified handshakes, the round-trip count follows from flight size against budget in every cell, and the key share sets the budget. A three-certificate ML-DSA-44 chain takes two round trips (126 ms on LTE against 65 ms for ECDSA); abridging and Trust Anchor IDs halve the flight but still overflow. A landmark-relative Merkle Tree Certificate restores one round trip (65 ms), but only behind a post-quantum ClientHello, whose second datagram doubles the budget; after an X25519 ClientHello the same certificate stalls. A standalone Merkle Tree Certificate stalls even with an ECDSA key, and HelloRetryRequest adds a round trip in our measurement without ever saving one.",
+   "genre_ids": [
+    "pqc"
+   ]
+  },
+  {
+   "arxiv_id": "2612.06526",
+   "title": "Aggregate Hash-Based Signatures via Deterministic QUASI",
+   "authors": [
+    "Maksym Ioffe",
+    "Dahlia Malkhi",
+    "Benjamin Marsh",
+    "Alejandro Ranchal-Pedrosa"
+   ],
+   "published_at": "2026-12-03T20:51:54Z",
+   "abstract": "We present deterministic constructions of QUASI, a hash-based, post-quantum aggregate signature primitive over pre-validated statements. Surprisingly, each party can authenticate as few as one byte while a group attests to the whole input statement. Combining error-correcting codes with deterministic coordinate assignments, we obtain a range of tradeoffs between the number of participants, contribution size, and computational effort. For a $32$-byte statement, our constructions require only two authenticated bytes per party with $70$ parties, or one byte with $94$ parties or more. A complementary construction reduces codeword length and encoding cost at the expense of larger per-party contributions. All constructions use independent keys and require no trusted setup or interactive preprocessing.",
+   "genre_ids": [
+    "pqc",
+    "qec"
+   ]
+  },
   {
    "arxiv_id": "2612.13109",
    "title": "Towards Post-Quantum Blockchain Migration: Benchmarking ML-DSA, FN-DSA, and SLH-DSA in Polkadot Substrate",
@@ -51,33 +96,6 @@
    "abstract": "Harvest-Now, Decrypt-Later has an integrity counterpart, Harvest-Now, Forge-Later (HNFL): once a cryptographically relevant quantum computer (CRQC) exists, an adversary forges signatures under classical trust anchors that verifiers still accept. We argue that post-quantum signature migration should be measured by removal of classical anchors, not adoption of new ones, and that the classical anchors most exposed to a first CRQC are boot-level firmware roots, not TLS roots. We test both claims with a pilot census of 30 public trust anchors and signing keys in five classes and published data on past transitions. Adoption is fast: new roots reached every major trust store in about three years, and 91% of signaling DNS resolvers trusted a new root key within two months. Removal is not: a Let's Encrypt cross-sign expired 9.3 years after its successor root was created, 0.5-3.5% of signaling resolvers still report a root key revoked 7.5 years ago, and an out-of-support Surface Laptop we examined trusts its 2023 and expired 2011 boot CAs but lacks the new key-exchange key. Ranked by weight times years of exposure, six Microsoft Secure Boot keys, all RSA-2048 and serving overlapping PC populations, share the highest score. TLS roots draw level only among clients that cannot update and stay in service 13 years or more. A CRQC before late 2029 would find at least 27 of the 30 anchors exposed. Assuming baseline device lives, retained keys and still-shipping devices that never verify post-quantum signatures, all 14 firmware anchors remain exposed at six years (November 2032), and 13 at eight years under a three-year shipment window (7 with none), while all 13 root-store, code-signing and timestamping anchors are uncertain, reflecting the gap between adoption and removal. A signature Mosca gap fails every code-signing and timestamping anchor at six years, even where verifiers retire it in time.",
    "genre_ids": [
     "pqc"
-   ]
-  },
-  {
-   "arxiv_id": "2612.08803",
-   "title": "Fault Limits of Key-Bound Masked Publication for ML-DSA-44: Cross-ISA Counterexamples, Key Recovery, and a Hardened Release Decision",
-   "authors": [
-    "Georgios Feretzakis",
-    "Alexandros Papaspyridis"
-   ],
-   "published_at": "2026-12-05T11:35:14Z",
-   "abstract": "ML-DSA-44 implementations can write a candidate signature to a caller-visible buffer before local verification finishes. We compare direct publication, private staging and key-bound masked publication on emulated RV32IMC and Cortex-M3 binaries. A signature can pass public verification while its response is inconsistent with the signer's mask. Under predictable-seed faults in hedged signing, full recovery of the secret vector $s_1$ occurred in 800/800 trials across direct publication and private staging, and in 0/400 trials with key-bound masking. Separate tests nevertheless exposed complete candidates on all four tested binaries. We then evaluated two release decisions using private staging, a signer-side mask check and two fixed faulty candidates. With a single release comparison, 524,485 enumerated post-sign trials yielded 154 complete disclosures of the publicly valid, mask-inconsistent candidate and 10 of the invalid candidate. With a hardened release decision, none of 528,861 enumerated trials exposed a complete candidate, met the partial-exposure threshold or returned success. The hardening added 0.04-0.07 percentage points of guest-instruction overhead. Other buffer writes, corrupted lengths and halts still occurred. Lean 4 proofs cover stated arithmetic properties and a hand-transcribed model of the release decision. The experimental findings apply to the tested binaries under emulation.",
-   "genre_ids": [
-    "pqc"
-   ]
-  },
-  {
-   "arxiv_id": "2612.09036",
-   "title": "Quantum Pseudorandomness of Concatenation-Keyed Permutation-based Functions",
-   "authors": [
-    "Min Liang",
-    "Fengmei Liu"
-   ],
-   "published_at": "2026-12-05T17:00:42Z",
-   "abstract": "Permutation-based design has become the dominant paradigm for modern symmetric primitives, including the NIST standard SHA-3, Ascon, and ChaCha20. We study the quantum pseudorandomness of permutation-based functions in the quantum ideal permutation model with fully quantum access to all oracles. In quantum ideal permutation model, we prove the quantum pseudorandomness of three permutation-based functions---namely $E^{I}_k(x)=P(k\\parallel x)\\oplus(k\\parallel 0^m)$, $E^{II}_k(x)=P(k\\parallel x)\\oplus(k\\parallel x)$, and $E^{III}_k(x)=\\mathrm{trunc}_r(P(k\\parallel x))$. These three constructions are, in order, a variant of Even-Mansour cipher, the underlying structure of Salsa/ChaCha20, and the single-round keyed sponge. All these constructions use \\emph{concatenation} rather than \\emph{XOR} while absorbing the key. In order to achieve the quantum security proof, we propose a decoupling lemma which is useful for proving quantum security of concatenation-keyed constructions. Finally, we settle two minimality questions: $E^{I}_k$ is a minimal QPRP with only one permutation call, and the truncated construction $E^{III}_k(x)$ is the minimal QPRF obtainable from a single permutation call.",
-   "genre_ids": [
-    "pqc",
-    "crypto"
    ]
   }
  ]

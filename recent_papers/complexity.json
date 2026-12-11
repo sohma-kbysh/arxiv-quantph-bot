@@ -1,6 +1,37 @@
 {
- "generated_at": "2026-12-10T23:55:16Z",
+ "generated_at": "2026-12-11T16:31:57Z",
  "papers": [
+  {
+   "arxiv_id": "2611.37771",
+   "title": "Constant-Query PCPs of length O(n log n) for Circuit-SAT via Code-to-PCP Holography",
+   "authors": [
+    "William Gay",
+    "Fernando Granha Jeronimo"
+   ],
+   "published_at": "2026-11-27T17:11:20Z",
+   "abstract": "We construct constant-query PCPs for Circuit-SAT of length $O(n\\log n)$ bits, where $n$ is the number of gates and wires of the circuit, reducing the previously known polylogarithmic overhead to a single logarithmic factor. Our PCPs have perfect completeness, constant soundness error, and logarithmic randomness (and linear number of bits in the binary encoding of the input circuit). At the heart of our construction is a new family of codes that reconciles two fundamental paradigms in coding theory: the rich algebraic structure of polynomial codes and the strong combinatorial guarantees of asymptotically good locally testable codes. These codes simultaneously possess constant rate, constant relative distance, constant-query local testability, a multiplication property, and a large nonabelian group of symmetries. Remarkably, they admit systematic encoding on an entire group orbit. We uncover this structure in the geometry of arithmetic cubical complexes used in recent constructions of quantum locally testable codes. We introduce a general framework, which we call code-to-PCP holography, that transforms codes with these properties into short PCPs. A key insight is that the group algebra underlying the codes enables constant-query certification of identities on an entire message orbit, even when an identity fails at a single coordinate. By combining this phenomenon with a space--time encoding of circuit wiring, we obtain a locally verifiable representation of an arbitrary computation with constant encoding overhead. The sole logarithmic factor in our proof length arises from the depth of the routing network. Our results reveal a new connection between locally testable codes, probabilistically checkable proofs, and high-dimensional expansion via the code-to-PCP local-to-global holography.",
+   "genre_ids": [
+    "complexity",
+    "qec"
+   ]
+  },
+  {
+   "arxiv_id": "2612.16042",
+   "title": "A magic-based black hole decoder",
+   "authors": [
+    "Lana Bozanic",
+    "Kenneth Higginbotham",
+    "Alex May",
+    "Chris Waddell"
+   ],
+   "published_at": null,
+   "abstract": "The complexity of quantum states and transformations has been raised several times in the context of understanding deep puzzles surrounding gravity and black holes. A natural object sitting at the interface of state and unitary complexity is the Choi problem, which asks about the relative complexity of an isometry $V$ and its Choi state $| \\Psi^V \\rangle = \\mathcal{I}\\otimes V | \\Psi^+ \\rangle$. This problem has also appeared under the name of ``restricted vs unrestricted complexity'' in the context of the python's lunch conjecture, where applying the inverse $V^{\\dagger}$ corresponds to decoding information stored within a lunch geometry. As well, for highly scrambled black holes, black hole decoding can also be reduced to the Choi problem. In this work, we give a new relationship between the complexity of preparing a Choi state $|\\Psi^{V} \\rangle$, and the complexity of applying the corresponding Choi isometry $V$. We show that if an $n$ qubit Choi state $|\\Psi^V \\rangle$ can be prepared using a Clifford+$T$ circuit with $T$-count $\\nu$, then the unitary $V$ has complexity at most $O(n^2/\\log n)+O(\\nu4^{\\nu})$. This shows that low magic Choi states correspond to simple isometries. This shows highly scrambled black hole states with low magic, and python's lunch states with low magic, are easy to decode.We also revisit a Choi decoding algorithm given earlier in the context of the python's lunch problem, and comment on the decoding complexity upper bounds that it gives from the perspective of the Choi problem and state preparation circuits.",
+   "genre_ids": [
+    "ft",
+    "complexity",
+    "qec"
+   ]
+  },
   {
    "arxiv_id": "2612.15452",
    "title": "Unconditional quantum advantage at the Razborov-Smolensky frontier",
@@ -80,63 +111,6 @@
    ],
    "published_at": null,
    "abstract": "Talagrand's convex distance inequality gives sharp concentration on the Boolean hypercube in terms of local Euclidean certificates. We prove a generalization in terms of averaged certificates, which applies when a function is sensitive to a coordinate at a few points but not on average. Our proof extends Marton's optimal transport approach to Talagrand's inequality, which works with couplings of probability distributions. We construct a new coupling that satisfies a global constraint using a quantitative analogue of Reimer's Butterfly lemma that was recently discovered by an LLM-based research system (arXiv:2611.09773). As an application, bounded functions with fractional certificate complexity $K$ can be $\\varepsilon$-approximated by decision trees of depth $\\mathrm{poly}(K, 1/\\varepsilon, \\log(1/\\delta))$ on all but a $\\delta$ fraction of the inputs. This proves a strong form of a conjecture of Aaronson and Ambainis, with consequences for quantum speedups and BPP vs. BQP.",
-   "genre_ids": [
-    "complexity"
-   ]
-  },
-  {
-   "arxiv_id": "2612.11454",
-   "title": "Classical Eavesdroppers Break Public-Key Encryption from Quantum Random Oracles",
-   "authors": [
-    "Alexandru Cojocaru"
-   ],
-   "published_at": null,
-   "abstract": "We study key agreement in which Alice and Bob query a random oracle in superposition but communicate classically, and quantum public-key encryption with classical keys, both with imperfect completeness. The oracle is either a random function or a random permutation with forward queries only. We show that every two-message protocol in which Alice keeps classical memory between her two rounds is broken by an eavesdropper who, for every $\\delta>0$, makes polynomially many classical queries and guesses Bob's key with error at most $\\varepsilon+\\delta$, where $\\varepsilon$ is the probability that the honest keys disagree. Consequently, public-key encryption with classical keys is impossible in both models, with an attacker whose number of queries does not depend on the length of the keys. For quantum ciphertexts, the attacker also needs to make $O(T)$ quantum queries, where $T$ is the number of honest queries. We extend the attack to quantum memory that is close to a state that can be prepared with polynomially many queries from a classical description of polynomial length. This includes memory whose state has a non-negligible component that is a mixture of product states, registers of logarithmically many qubits with arbitrary entanglement, and states preparable from Alice's message by a polynomial-size quantum circuit that queries the oracle. Our main tool is a classical simulation of quantum queries, based on the Aaronson-Ambainis theorem recently proved by Turturean, that works even when the oracle is conditioned on a transcript. Equipped with this tool, we show that polynomially many classical queries can make the oracle look uniform outside the queried points to every quantum algorithm with polynomially many queries, even when given Alice's message and memory as input. This in turn lets us carry over the attacks on classical protocols.",
-   "genre_ids": [
-    "complexity"
-   ]
-  },
-  {
-   "arxiv_id": "2612.10212",
-   "title": "Identifying Diagonal Clifford-Hierarchy Levels from Stabilizer R\\'{e}nyi Entropy",
-   "authors": [
-    "Hsueh-Hao Lu",
-    "En-Jui Kuo"
-   ],
-   "published_at": null,
-   "abstract": "Can stabilizer R\\'{e}nyi entropy reveal the Clifford-hierarchy level of an unknown diagonal gate? We study this question using known stabilizer probes, with one application of the gate per output state and exact access to the resulting entropy. For every fixed stabilizer probe on at least four qubits, we show that diagonal gates at different hierarchy levels can produce outputs with identical global Pauli moments of every integer order. Varying the probe changes the answer: the second stabilizer R\\'{e}nyi entropies of uniform superpositions over affine lines, planes, and cubes, recorded together with their supports, determine every non-Clifford hierarchy level exactly. Levels at most two remain indistinguishable. These probes also determine all stabilizer-input second-entropy responses for arbitrary diagonal unitaries, and support dimension three is necessary in general. We further give an adaptive randomized identification algorithm that requires no prior bound on the hierarchy level. Its query complexity is linear in the number of qubits at fixed level and error tolerance, with a doubly exponential dependence on the level. Finally, in a richer observation model that retains individual Pauli expectation values, we express higher Gowers norms through signed Pauli correlations and obtain two-sided hierarchy criteria for full-support stabilizer probes. The identification guarantees concern exact responses; efficient classical decoding and finite-shot guarantees without an additional precision bound remain open.",
-   "genre_ids": [
-    "algo",
-    "complexity"
-   ]
-  },
-  {
-   "arxiv_id": "2612.11168",
-   "title": "The complexity of classical shadows and minimal quantum cryptography",
-   "authors": [
-    "Bruno Cavalar",
-    "Boyang Chen",
-    "Matthew Gray",
-    "Zhengfeng Ji"
-   ],
-   "published_at": null,
-   "abstract": "We characterize the existence of i.o.-EFI pairs by the infinitely-often weak hardness of a meta-complexity problem over uniformly samplable distributions. This partially solves an open question of [Cavalar, Chen, Coladangelo, Gray, Hu, Ji, and Li, ECCC TR25-221], who obtained a characterization with strong hardness holding only over non-uniformly samplable distributions. Along the way, we also introduce a new state complexity measure (shadow complexity) that measures the typical mutual algorithmic information between a quantum state and its classical shadows. This may be of independent interest.",
-   "genre_ids": [
-    "complexity",
-    "crypto"
-   ]
-  },
-  {
-   "arxiv_id": "2612.09507",
-   "title": "Estimating Exact Quantum Query Complexity: Bounds and NP-Hardness",
-   "authors": [
-    "Guoliang Xu",
-    "Songyao Xue",
-    "Haoran Zhang",
-    "Mengfan Wu"
-   ],
-   "published_at": null,
-   "abstract": "Parity and AND both depend on all $n$ input bits, yet their exact quantum query complexities are $\\lceil n/2\\rceil$ and $n$, respectively. We study how tightly a classical algorithm can bound the exact quantum query complexity $Q_E(f)$ of a function $f$ from its description. For an arbitrary explicit table of labelled binary strings, a deterministic polynomial-time algorithm returns an interval containing $Q_E(f)$. For a nonempty table, this interval has width at most $t+1$, where $t$ is the maximum, over label classes, of the degree needed to interpolate arbitrary real values by polynomials in the input bits. If the largest class has $m$ strings, then $t\\le\\lfloor\\log_2m\\rfloor$. For string identification, the interval contains at most two consecutive integers. For every symmetric partial Boolean function on $n$ bits, $Q_E(f)=\\Theta(d)$, where the bounded exact degree $d$ is the least degree of a real polynomial that matches the promised labels and lies in $[0,1]$ at every integer weight from $0$ to $n$. This improves the previously known quadratic upper bound in $d$ to a linear bound. From a list of labelled weights we compute $d$ in time polynomial in the number of entries, $d$, and $\\log(n+1)$. Among all nonconstant symmetric total Boolean functions $f$ on $n\\ge 1$ bits, the minimum of $Q_E(f)$ is $\\lceil n/2\\rceil$ and the maximum is $n$. Fix $0<\\varepsilon<1/2$. Given a weight circuit specifying such a function and the binary encoding of $n$, it is $\\mathrm{NP}$-hard to return an integer interval $[L,U]$ containing $Q_E(f)$ with $U-L\\le(1/2-\\varepsilon)n$. A deterministic estimator that achieved this guarantee on every such input in time polynomial in the description length would yield a polynomial-time algorithm for circuit satisfiability and hence imply $\\mathrm P=\\mathrm{NP}$.",
    "genre_ids": [
     "complexity"
    ]

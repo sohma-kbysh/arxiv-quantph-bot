@@ -1,6 +1,101 @@
 {
- "generated_at": "2026-12-10T23:55:16Z",
+ "generated_at": "2026-12-11T16:31:57Z",
  "papers": [
+  {
+   "arxiv_id": "2612.17283",
+   "title": "Coherent-core simulation of out-of-time-order correlators",
+   "authors": [
+    "Pablo Bermejo",
+    "M. Cerezo"
+   ],
+   "published_at": null,
+   "abstract": "Here we use our recently introduced coherent-core simulation (CCS) framework to calculate first- and second-order out-of-time-order correlators (OTOCs) for the two-dimensional quantum circuits implemented on Google's Willow quantum processor [Nature 646, 825 (2025)]. Our approach is based on retaining quantum coherence within a subset of qubits selected according to their relevance to the correlator, while accounting for the influence of the remaining qubits through correlated stochastic fields. For the $40$-qubit first-order OTOCs, we achieve a signal-to-noise ratio (SNR) of $13.93$, outperforming Willow and previously reported classical simulations while reducing the reported classical runtime by a factor of $3000$ using only four CPU threads and $1.33$ GiB of memory. For the off-diagonal second-order OTOCs, we achieve an SNR of $8.20$, compared to $1.1$ and $3.9$ for the reported classical simulations and Willow, respectively. Furthermore, we reproduce the fluctuations of the $65$-qubit off-diagonal second-order OTOCs with an SNR of $2.24$ against the experimental data, in a regime for which a practical quantum advantage was claimed, despite the limitations of the original benchmarking protocol relying on finite Pauli averages. For the $95$-qubit Pauli-averaged first-order OTOCs, CCS achieves an SNR of $11.16$ against conventional Monte Carlo, compared with the reported experimental one of $3.5$, and $20.62$ against a statistically more precise reference. Our results challenge previous estimates of the computational cost of simulating higher-order OTOCs and motivate a reassessment of their use in establishing quantum advantage.",
+   "genre_ids": [
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.16547",
+   "title": "A few digital gates exponentially improve analog quantum computation",
+   "authors": [
+    "Hao Zhang",
+    "Fuqiang Guo",
+    "Miao Cai",
+    "Yanliang Guo",
+    "Zheng Yan"
+   ],
+   "published_at": null,
+   "abstract": "Local conservation laws divide the configurations of frustrated magnets, gauge theories and constrained optimization problems into topological sectors that no local move connects, and quantum annealing is trapped when the optimum lies in a sector that quantum fluctuations disfavor. We insert the logical operators of the constraint, strings that wind around the system, into the sweep as gate layers, and they enlarge the minimum gap by a factor exponential in the distance around the system. At every size studied, about $10^3$ entangling gates per run reach success probabilities comparable to or higher than those of the quantum approximate optimization algorithm, whose full run takes over $10^{12}$ gates, and annealing alone would likewise need a sweep orders of magnitude longer to match them. The method applies wherever a local constraint separates the optimum from the states that quantum fluctuations favor, as verified in seven combinatorial optimization problems and in simulated Rydberg-atom arrays on a torus and with open boundaries. Taken together, these results reveal that a few digital gates can exponentially improve analog quantum computation.",
+   "genre_ids": [
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.15940",
+   "title": "Quantum computation of $NN$ scattering in 1+1D \\`a la RESOs",
+   "authors": [
+    "Ivan M. Burbano",
+    "Anthony N. Ciavarella",
+    "Thomas R. Richardson",
+    "Ermal Rrapaj",
+    "Ra\\'ul A. Brice\\~no",
+    "Andr\\'{e} Walker-Loud"
+   ],
+   "published_at": null,
+   "abstract": "We present a detailed account of the first implementation of real-time estimators for scattering observables (RESOs) on quantum hardware, whose results were previously presented in Ref. arXiv:2609.31889. We study a one-dimensional analog of the pionless effective field theory of nucleons, tuned to introduce a bound deuteron state. The theory is placed in a discretized periodic finite volume, allowing for an efficient representation of the Hamiltonian that is amenable to simulating real-time evolution in terms of a circuit acting on qubits. After Trotterizing the time-evolution operator, we evaluate real-time correlators of this theory using IBM's quantum computer. The calculation is performed for a range of volumes requiring up to 109 qubits. After Fourier transforming the spacetime correlators and averaging over three total momenta, we obtain physical scattering amplitudes from the ratio of the real and imaginary parts of the correlator. The results are benchmarked with analytic and classical computing determinations of these correlation functions using the same regulators. The quantum hardware results agree with the continuum results in the kinematic region where discretization and Trotterization errors are expected to be within 25%.",
+   "genre_ids": [
+    "sim",
+    "other"
+   ]
+  },
+  {
+   "arxiv_id": "2612.15889",
+   "title": "Quantum simulation of the $\\mathbb{Z}_3$ chiral clock model with globally driven Rydberg atom arrays",
+   "authors": [
+    "Denis V. Kurlov",
+    "Anatoliy I. Lotkov",
+    "Valerii K. Kozin",
+    "Chayma Bouazza",
+    "Jelena Klinovaja",
+    "Daniel Loss"
+   ],
+   "published_at": null,
+   "abstract": "The $\\mathbb{Z}_3$ chiral clock model is the minimal lattice model that hosts parafermion edge modes, the interacting $\\mathbb{Z}_n$ generalization of Majorana modes. We show how a globally driven Rydberg atom array realizes this model in its low-energy sector. A logical qutrit is encoded in the single-excitation manifold of a triangular three-atom cell. The global Rabi drive generates the transverse field and a common rotation of the unit cells makes the effective qutrit-qutrit interaction chiral. The $\\mathbb{Z}_3$ symmetry broken by the bond geometry is restored by two Rabi-dressed ancilla atoms per bond, whose adiabatic response cancels the two-body $\\mathbb{Z}_3$-breaking terms, and by per-vertex detuning offsets that absorb the one-body $\\mathbb{Z}_3$-breaking remainder. We use a realistic parameter regime achievable in present-day experiments. The exact diagonalization of the full microscopic Rydberg Hamiltonian demonstrates excellent agreement between its low-energy spectrum and the full spectrum of the chiral clock model. In noiseless simulations, a global anneal prepares the low-energy ordered manifold. Time-programmable per-atom detunings prepare clock configurations whose subsequent quench dynamics closely follow the target model. Both demonstrated preparation protocols exceed the platform's quoted total programmed-duration limit.",
+   "genre_ids": [
+    "sim",
+    "hardware"
+   ]
+  },
+  {
+   "arxiv_id": "2612.16784",
+   "title": "Efficient classical training of bosonic Born machines beyond binary outputs",
+   "authors": [
+    "Juan Pablo Rubio P\\'erez",
+    "Zolt\\'an Kolarovszki",
+    "Bence Bak\\'o",
+    "Zolt\\'an Zimbor\\'as",
+    "Micha{\\l} Oszmaniec"
+   ],
+   "published_at": null,
+   "abstract": "Born machines are quantum generative models that learn to produce samples resembling a given dataset. Their appeal stems from near-term protocols, such as Boson Sampling and its variants, which generate samples believed to be hard to produce classically. Training Born machines on realistic quantum hardware, however, requires costly measurements to estimate the loss function and its gradients. For certain models and loss functions, training can instead be performed entirely on a classical computer, reserving quantum hardware for sampling from the trained model. Existing approaches have largely focused on binary outcomes or collision-free output regimes. In this work, we overcome these restrictions by exploiting the spectral representation of the maximum mean discrepancy, which expresses the loss in terms of the characteristic functions of the target and model distributions. This formulation accommodates integer-valued data and allows both the kernel and the underlying group structure to be chosen according to the properties of the data. For bosonic models with photon-number-resolving measurements, these characteristic functions correspond to expectation values of phase-shifter operators, which admit efficient classical estimation for Boson Sampling and displaced Gaussian Boson Sampling, even with output collisions. We demonstrate our framework on synthetic and real-world datasets using models with up to 1,024 modes and 6,297,600 parameters. Our results suggest that retaining non-binary outcomes can reduce the required number of modes without compromising training performance.",
+   "genre_ids": [
+    "qml",
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.05679",
+   "title": "Neural Quantum States for Strongly Correlated Systems",
+   "authors": [
+    "Annabelle Bohrdt"
+   ],
+   "published_at": null,
+   "abstract": "These lecture notes provide an introduction to neural quantum states, in particular as variational representations of strongly correlated quantum systems. We develop intuition for their ability to represent quantum many-body states and discuss common neural-network architectures. We explain the basic principles of training neural quantum states and provide a brief overview of optimization methods. We also motivate fermionic constructions based on determinants and pairing wavefunctions. The emphasis is on physical intuition, illustrative examples, and the interplay between expressivity, sampling, and optimization. These notes are intended as an introduction for newcomers to the field rather than an exhaustive review of the literature.",
+   "genre_ids": [
+    "qml",
+    "sim"
+   ]
+  },
   {
    "arxiv_id": "2612.15371",
    "title": "Thermalisation and vibrationally assisted electron transfer on a digital quantum computer",
@@ -474,217 +569,6 @@
    "genre_ids": [
     "nisq",
     "sim"
-   ]
-  },
-  {
-   "arxiv_id": "2612.11329",
-   "title": "Learning from the classical part of quantum echoes",
-   "authors": [
-    "Namit Anand",
-    "Ahmed A. Akhtar",
-    "Gaurav Gyawali",
-    "Masoud Mohseni"
-   ],
-   "published_at": null,
-   "abstract": "Quantum experiments with access to time-reversal can efficiently measure properties such as out-of-time-ordered correlators (OTOCs) and operator space entanglement, even when ordinary correlators have decayed to zero. This has motivated recent quantum advantage proposals to employ instance-wise higher-order OTOCs as a viable path for practical tasks such as Hamiltonian learning. However, it remains unclear whether one cannot already learn useful Hamiltonian properties from quantum echoes that are efficiently simulable classically. Here, we show that averaged four-point OTOCs in locally-scrambled quantum circuits, which are known to be efficiently simulable, suffice for the specific gate-learning task demonstrated in recent state-of-the-art quantum echo experiments. We generalize this approach to approximate higher-order quantum echoes leading to full learning of two-qubit gate invariants, that are otherwise inaccessible to averaged four-point echoes. Specifically, we simulate the dynamics of locally-scrambled higher-order OTOCs in a subspace where the operators diffuse classically. Our algorithm is exact for averaged four-point echoes in any dimension and geometry. It is also exact on the lightcone edge for eight-point echoes of any circuit composed of two-qubit locally-scrambled gates and to all orders for dual-unitary circuits. As our framework goes beyond Haar-random circuits, it could enable novel verification and validation protocols within quantum-HPC testbeds by simulating useful aspects of information scrambling at scale.",
-   "genre_ids": [
-    "sim"
-   ]
-  },
-  {
-   "arxiv_id": "2612.10596",
-   "title": "Direct spatiotemporal observation of spinons on a Rydberg quantum simulator",
-   "authors": [
-    "Tsz-Chun Tsui",
-    "Feng Chen",
-    "Xiaoyu Jiang",
-    "Wei Xu",
-    "Yuanjiang Tang",
-    "Kunhong Shen",
-    "Kunlun Dai",
-    "Zhaodong Huo",
-    "Zhigao Li",
-    "Xinhui Liang",
-    "Yangyang Liu",
-    "An Luo",
-    "Yanxing Luo",
-    "Haoran Qin",
-    "Jifa Sun",
-    "Zhiyong Tan",
-    "Wenping Wang",
-    "Xiaoling Wu",
-    "Guitian You",
-    "Xingyu Zhao",
-    "Entong Zhao",
-    "Yang Zou",
-    "Xiaobin Ma",
-    "Bing Yang",
-    "Chang-Yan Wang",
-    "Xue-Feng Zhang",
-    "Dongyang Cao",
-    "Qi-Kun Xue"
-   ],
-   "published_at": null,
-   "abstract": "Fractionalization underpins quantum spin liquids and their emergent gauge fields, deconfined quantum criticality and high-temperature superconductivity [Ann. Phys. 321, 2 (2006); Rep. Prog. Phys. 80, 016502 (2017); Science 303, 1490 (2004); Science 235, 1196 (1987); Rev. Mod. Phys. 78, 17 (2006)]. Ensemble-averaged spectroscopies average over many events, whereas a shot-by-shot view exposes the single-event dynamics essential to the interactions among multiple spinons, the fractionalized carriers of spin, and their strings. Here, we create spinons with controlled gauge charges and observe their spinon--string dynamics in real space and time, on a Kagome Rydberg atom array realizing an effective (2+1)D U(1) lattice gauge theory. A single spinon propagates within a cone imposed by the directional geometry of its gauge string. When multiple spinons interact, their strings bend, branch and reconnect, revealing dynamics that are intrinsically two-dimensional. As in a cloud chamber, we resolve each single-shot outcome into a distinct event class. Oppositely charged spinons annihilate, or one collides with its partner's string and forms a three-pronged junction. A gauge constraint forbids the strings of same-charge spinons from crossing, driving correlated motion. For oppositely charged spinons, the relative weights of the encounter outcomes show no measurable dependence on cone overlap within the explored range, consistent with control by local gauge-string couplings. These observations open a microscopic window onto strongly correlated systems governed by emergent gauge fields.",
-   "genre_ids": [
-    "sim"
-   ]
-  },
-  {
-   "arxiv_id": "2612.09796",
-   "title": "Two-particle collisions reveal a driven site invisible to single particles",
-   "authors": [
-    "J. W. Liu",
-    "S. Y. Li",
-    "Y. M. Zhang",
-    "J. Zhou",
-    "F. X. Di",
-    "R. Wang",
-    "X. Z. Zhang"
-   ],
-   "published_at": null,
-   "abstract": "When a single energy-lowering harmonic drives a site and one drive quantum exceeds the single-particle bandwidth, a lone particle crosses it with the same transmission amplitude and phase as on a clean chain. Two unbound bosons can reveal the invisible site by losing one quantum between them in a collision. If the outgoing pair lies in the two-particle continuum, the exact loss amplitude is the drive strength times a matrix element of the density operator at the site. Reversing one outgoing momentum leaves both particle energies unchanged, but it can change how fast the particles separate. The reversal can shift the interaction peak because the optimal repulsion is $(\\hbar/a)$ times the geometric mean of the incoming and outgoing relative speeds, with $a$ the lattice spacing. The same matrix element can vanish at finite momentum transfer. The contributions from the incoming and outgoing scattering waves cancel when the pair preserves its center-of-mass velocity, even if both individual group velocities change. For opposite incident momenta this zero meets the one required by particle-number conservation. Near the merged zero at finite nonzero repulsion, the monochromatic intensity vanishes as the fourth power of the outgoing total momentum along the energy shell. With finite wave packets, reversing one detector shifts the interaction peak, while scanning along a single energy shell resolves a dip within one detector arm.",
-   "genre_ids": [
-    "sim",
-    "other"
-   ]
-  },
-  {
-   "arxiv_id": "2612.09319",
-   "title": "Coherent Floquet Sorting of Fock States",
-   "authors": [
-    "Borhan Ahmadi",
-    "Lei Du",
-    "Shabir Barzanjeh"
-   ],
-   "published_at": null,
-   "abstract": "Strongly interacting bosons on a site tunnel as bound clusters whose intersite energy change scales with particle number. Since a periodic drive exchanges only integer quanta, fractional resonances give different particle-number sectors distinct effective transport networks. Here we show that this mechanism coherently converts photon number into position in a driven ring of Kerr resonators. Offsetting two bonds by half a drive quantum makes them resonant for bound pairs but not for single photons or triplets. Starting from one site, single photons move to a second site, bound pairs are steered to a third by a tunable synthetic flux, and triplets remain localized. All three reach their targets with probabilities above 0.95, versus at most 0.131 for a single-input passive linear network. Without dissipation, any superposition of up to three photons is mapped with fidelity above 0.95, and the average fidelity reaches 0.88 under typical superconducting-circuit dissipation. Once sorted, each Fock component can be addressed locally without an ancilla, enabling single-shot readout of zero to three photons, approximate number-selective phase gates via local phase shifts and reverse transfer, and entanglement between separate sites. This mechanism applies broadly to driven Bose-Hubbard systems, including superconducting circuits and ultracold atoms.",
-   "genre_ids": [
-    "hardware",
-    "sim"
-   ]
-  },
-  {
-   "arxiv_id": "2612.10206",
-   "title": "Dictionary-based block-encoding for block-sparse matrices",
-   "authors": [
-    "Yuhao Song",
-    "Chunlin Yang",
-    "Hongmei Yao",
-    "Zhaobing Fan"
-   ],
-   "published_at": null,
-   "abstract": "Most existing block-encoding protocols are element-wise and do not exploit the block structure of the matrix. Recently, a method has been proposed that can transform a classical differential equation into a Schr\\\"odinger-like equation whose Hamiltonian, under a suitable partition, has only diagonal non-zero blocks. Inspired by such Hamiltonians, we develop two dictionary-based block-encoding protocols that exploit this structure, classifying its non-zero blocks either by the encodings of the blocks or by their subnormalizations. For diagonal blocks both protocols reach a subnormalization given by the sum over keys, where each key contributes the common spectral norm of the blocks it collects. We prove this subnormalization bound and verify the encodings numerically for the wave equation for acoustic pressure and for Laplace's tidal equation, the first protocol giving the lower subnormalization and the second the lower complexity. Both block-encodings thus yield a compact input model for the Hamiltonians with diagonal non-zero blocks that arise from discretized PDEs.",
-   "genre_ids": [
-    "sim",
-    "algo"
-   ]
-  },
-  {
-   "arxiv_id": "2612.11020",
-   "title": "Fault-tolerant quantum simulation of diatomic molecule--surface reactive scattering on fitted potential energy surfaces",
-   "authors": [
-    "Yingjian Liu",
-    "C\\'esar Feniou",
-    "Emiel Koridon",
-    "Jordi Tura",
-    "Stefano Polla"
-   ],
-   "published_at": null,
-   "abstract": "We present an end-to-end quantum algorithm with explicit fault-tolerant resource estimates for simulating the full six-dimensional nuclear dynamics of a diatomic molecule scattering from a metal surface on a classically fitted potential energy surface. Its central component is a quantum circuit that coherently evaluates the corrugation-reducing procedure (CRP) interpolant, an established representation of molecule--surface potentials, with a Toffoli count that scales polynomially with the number of qubits per spatial dimension. The first-quantized encoding thus retains its exponential compression, with a qubit count logarithmic in the grid size. For the benchmark H$_2$/Cu(111) system, exact gate-level simulation shows that the compiled circuit reproduces the floating-point evaluation of the tabulated CRP surface within the 43 meV chemical-accuracy scale at all tested configurations, and the circuit requires fewer than 2,000 peak logical qubits, $1.8 \\times 10^5$ Toffoli gates per time step, and about $1.1 \\times 10^9$ Toffoli gates per propagation shot. Our work opens the possibility of simulating nuclear quantum dynamics on realistic fitted potentials in higher-dimensional regimes inaccessible to conventional wave-packet methods, extending fault-tolerant quantum simulation of chemistry beyond electronic structure.",
-   "genre_ids": [
-    "sim",
-    "ft"
-   ]
-  },
-  {
-   "arxiv_id": "2612.10993",
-   "title": "Phase-Stable OAM-Spectrum Detector",
-   "authors": [
-    "Nilakshi Senapati",
-    "Radhika Prasad",
-    "Anand K Jha"
-   ],
-   "published_at": null,
-   "abstract": "The existing methods for measuring the orbital angular momentum(OAM) spectrum require strict interferometric stability, which makes them unsuitable for field deployment. In this work, we present a Sagnac-interferometer-based OAM Schmidt-mode detector that enables accurate and intrinsically stable measurement of the OAM Schmidt spectrum of entangled photons. In contrast to existing interferometric implementations, the common-path architecture provides exceptional phase stability, making the technique robust and long-term stable without realignment, which is suitable for the practical quantum photonic applications.",
-   "genre_ids": [
-    "sensing",
-    "sim"
-   ]
-  },
-  {
-   "arxiv_id": "2612.10116",
-   "title": "Infrared-visible quantum control scheme for identifying multimode vibronic effects",
-   "authors": [
-    "James Lim",
-    "Seung Hun Choi",
-    "Nicola Lorenzoni",
-    "Namgee Cho",
-    "Dario Tamascelli",
-    "Young Min Rhee",
-    "Susana F. Huelga",
-    "Martin B. Plenio"
-   ],
-   "published_at": null,
-   "abstract": "Excitonic states in molecular systems couple to highly structured vibrational environments beyond the weak-coupling regime. Nonperturbative simulations of electronic-vibrational (vibronic) dynamics have revealed that excitonic transitions are influenced not only by resonant vibrational modes but also by the full vibrational environment including off-resonant modes. These multimode vibronic effects influence the interpretation of spectroscopic data and give rise to long-lived excitonic coherences at ambient conditions, not captured by conventional perturbative theories. However, methods for direct experimental verification of such effects are currently lacking. Here we propose a quantum control scheme using a sequence of infrared (IR) and visible pulses to unambiguously demonstrate the existence of multimode vibronic effects.",
-   "genre_ids": [
-    "sim"
-   ]
-  },
-  {
-   "arxiv_id": "2612.09592",
-   "title": "Polynomial and almost-linear light cones in lattice $\\phi^4$ systems",
-   "authors": [
-    "Cheng Shang",
-    "Donghoon Kim",
-    "Tomotaka Kuwahara"
-   ],
-   "published_at": null,
-   "abstract": "In this work, we investigate how fast local perturbations propagate in lattice $\\phi^4$ systems. Both the onsite energy and the intersite coupling $\\phi_i\\phi_j$ are unbounded, so the standard Lieb-Robinson argument does not apply. Unlike in Bose-Hubbard-type models, the boson number cannot be used instead, because the quartic onsite term changes the harmonic occupation even of an isolated oscillator. We focus on initial states in which a large onsite energy is unlikely: the $s$th moment of every onsite energy is at most $(Bs^\\kappa)^s$ for all integers $s\\ge1$, with fixed $B$ and $\\kappa$. Under this condition, we prove that a time-evolved local displacement operator is approximated by its evolution under the Hamiltonian restricted to a region of radius $O(t^3)$ at a fixed error. For stationary states with $\\kappa=4$, including ground states without any assumption of a uniform spectral gap, the radius improves to the almost-linear form $O(t\\log^2(t/\\epsilon))$ at an error $\\epsilon$. To prove these results, we track the onsite energy instead of the boson number. The energy current through a bond contains one momentum and one neighboring field, which scale as the $1/2$ and $1/4$ powers of the onsite energy, and these exponents add up to less than one. We keep this counting at every moment order by commuting the field and the momentum through powers of the onsite energy one at a time. As an application, we give a digital quantum simulation algorithm whose gate count is quasilinear in the system size and polylogarithmic in the inverse precision, for a supplied encoded initial state. The results extend to real onsite polynomials of arbitrary fixed even degree $2M\\ge4$ with a uniformly positive leading coefficient.",
-   "genre_ids": [
-    "sim"
-   ]
-  },
-  {
-   "arxiv_id": "2612.08627",
-   "title": "TensorMC: a Python library for tensor network calculations with Monte Carlo methods",
-   "authors": [
-    "Yantao Wu"
-   ],
-   "published_at": null,
-   "abstract": "TensorMC is a JAX-based Python library for the numerical simulation of ground states and time evolution of strongly correlated lattice models. It uses tensor network states, particularly projected entangled-pair states, as the wavefunction ansatz to perform variational Monte Carlo (VMC) calculations. The sampling is done using multiple Markov chains in parallel with batched tensors, designed to be run on GPUs. Bosonic, fermionic, and gauge-invariant ans\\\"atze share a common VMC driver. The library ships with a suite of paper-reproduction projects, each cross-checked against an independent exact benchmark, which provide the learning material and context for AI agents.",
-   "genre_ids": [
-    "sim"
-   ]
-  },
-  {
-   "arxiv_id": "2612.08449",
-   "title": "Large scale spectroscopy of quantum matter with quasiparticle neural quantum states",
-   "authors": [
-    "Niccol\\`o Baldelli",
-    "Filippo Vicentini"
-   ],
-   "published_at": null,
-   "abstract": "We introduce a quasiparticle ansatz for Neural Quantum States that gives access to spectral functions of large two dimensional systems, constructed from a ground state expressed as a Vision Transformer with a String Bond State head. We show that by projecting the Hamiltonian onto the tangent space of a single tensor of the head of the ground state, we can compute energies and spectral weights for localized excitations from a linear eigenvalue problem. We validate the method by computing the Dynamical Structure Factor of the square lattice Heisenberg model up to $48\\times48$ sites. We perform the same calculation for the triangular lattice on systems of up to $N=1728$ spins, and argue that the magnon at the $Y_1$ point lies above the continuum edge, suggesting its decay.",
-   "genre_ids": [
-    "sim",
-    "qml"
-   ]
-  },
-  {
-   "arxiv_id": "2612.09114",
-   "title": "Concolic End-to-end Error Budgeting for Fault-Tolerant Quantum Hamiltonian Simulation",
-   "authors": [
-    "Zirui Li",
-    "Chenxuan Li",
-    "Eddy Z. Zhang",
-    "Costin Iancu"
-   ],
-   "published_at": null,
-   "abstract": "Hamiltonian time evolution simulation is a leading application of fault-tolerant quantum computers, but the executed program is several approximations away from the domain physics. Existing compiler workflows typically assign a static unitary approximation error budget per compilation layer. This paper proposes a novel, dynamic end-to-end error budgeting approach spanning sampling, Trotterization, Clifford+$T$ synthesis and the fault-tolerant configuration (code distance and magic-state factories). We introduce three techniques: 1) bounding unitary together with observable error; 2) concolic error budgeting; 3) compiler techniques to satisfy concolic budgets. Domain science is concerned with the precision of the program observable rather than the unitary approximation error: tracking them together, with the Trotter error budgeted directly at the observable for the task's own initial state, allows for coarser approximation budgets. {\\it Concolic} budgeting introduces a mix of {\\it conc}rete and symb{\\it olic} error tracking: adding a step of concrete process error evaluation can tighten overall compiler error estimation, so that the same accuracy target is met by a cheaper program. Compared with the existing per-stage static error allocation, we observe more than $70\\times$ lower total execution cost (space-time volume times number of shots) on each of nine types of Hamiltonians.",
-   "genre_ids": [
-    "sim",
-    "ft"
    ]
   }
  ]

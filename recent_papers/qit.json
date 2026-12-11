@@ -1,6 +1,50 @@
 {
- "generated_at": "2026-12-10T23:55:16Z",
+ "generated_at": "2026-12-11T16:31:57Z",
  "papers": [
+  {
+   "arxiv_id": "2612.17315",
+   "title": "Optimal Verification of Graph States with Minimal Measurement Settings",
+   "authors": [
+    "Chaoxu Li",
+    "Yiwen Wu",
+    "Zihao Li",
+    "Huangjun Zhu"
+   ],
+   "published_at": null,
+   "abstract": "Efficient verification of graph states is crucial for quantum computation and networks. Two key figures of merit in verification are the number of copies and the number of measurement settings. The former scales inversely with the spectral gap, which cannot exceed $2/3$ for entangled graph states under separable measurements. We show that nonadaptive Pauli measurements attain this bound for every entangled graph state, and the bound $1/2$ with only $X$ and $Z$ measurements. This resolves two conjectures. At the maximum gap $2/3$, the minimum number of Pauli settings for entangled $n$-qubit graph states ranges from three to \\mbox{$2^{n-1}+1$}. Up to local Clifford transformations, the extremes are attained precisely by self-dual Calderbank--Shor--Steane states on the nonisolated qubits and Greenberger--Horne--Zeilinger states. For typical graph states, the minimum scales as $\\sqrt n$ with a sharp coefficient. Sacrificing a small fixed amount of gap, however, reduces the worst-case setting cost from exponential to linear. We also give polynomial-time algorithms for constructing linear-setting protocols, attaining the maximum gap for typical graph states and gap at least $1/3$ for all graph states.",
+   "genre_ids": [
+    "qit"
+   ]
+  },
+  {
+   "arxiv_id": "2612.17074",
+   "title": "All the linear entropies of three quantum systems",
+   "authors": [
+    "Simon Morelli",
+    "Felix Huber"
+   ],
+   "published_at": null,
+   "abstract": "Given a multipartite quantum systems, what are the allowed quantum entropies of its marginals? This question has a long history, in particular for the von Neumann entropy in form of the entropy cone. For three-party systems, we characterize the polytope formed by the (convex hull of) linear entropies by deriving a complete set of inequalities. In the process we also establish new operator inequalities for positive-semidefinite matrices.",
+   "genre_ids": [
+    "qit"
+   ]
+  },
+  {
+   "arxiv_id": "2612.16013",
+   "title": "Complementarity relations and nonlocal advantages of Kirkwood-Dirac nonclassicality in high-dimensional systems",
+   "authors": [
+    "Ying-Hui Yang",
+    "Bo-Han Xue",
+    "Xiao-Li Wang",
+    "Ming-Liang Hu",
+    "Shao-Ming Fei"
+   ],
+   "published_at": null,
+   "abstract": "The Kirkwood-Dirac (KD) nonclassicality of quantum states serves as a valuable resource in quantum information processing. We first establish a state-dependent complementarity bound for the $\\ell_1$-norm measure of KD nonclassicality in terms of the $\\ell_1$-norm of quantum coherence, valid for arbitrary states and any set of mutually unbiased bases (MUBs) in any dimension. Then two state-independent complementarity relations for the \\(\\ell_1\\)-norm and trace-norm measures of KD nonclassicality are established for any complete set of MUBs in prime-power dimensions. For any bipartite state $\\rho^{AB}$ with the subsystem $B$ of prime-power dimension, we study the average KD nonclassicality of the conditional state ensembles on $B$ induced by local measurements on $A$, by introducing associated functionals to characterize the nonlocal advantages of KD nonclassicality (NAKDNC). We show that if a $\\rho^{AB}$ has NAKDNC, then it is necessarily steerable from $A$ to $B$.",
+   "genre_ids": [
+    "qit"
+   ]
+  },
   {
    "arxiv_id": "2612.15078",
    "title": "Private-Capacity Superactivation with Fully Separable Discordant Inputs",
@@ -307,158 +351,6 @@
    "abstract": "Certifying entanglement in high-dimensional quantum systems without full state tomography remains difficult on noisy hardware. Hybrid continuous-variable quantum neural networks (CV-QNNs) can learn nonlinear entanglement classifiers from finite-shot statistics, but prior formulations assume abstract informationally complete (IC) projective readouts and degrade rapidly under photon loss. Here we replace unspecified IC readouts with commuting mutually unbiased measurements (MUMs) of arbitrary purity $\\kappa \\in (1/d, 1]$, using only $\\Delta + 1 \\le d + 1$ correlated settings to model isotropic readout unsharpness in the sub-IC regime. We derive tight contraction bounds showing that for states with identical single-mode marginals, outcome distinguishability scales as $(\\kappa d - 1)/[4(d-1)]$. Non-local CV-QNN preprocessing bypasses this quadratic suppression by activating a linear $O(\\sqrt{\\kappa - 1/d})$ marginal channel, improving finite-shot sample complexity near $\\kappa \\to 1/d^+$. We also co-optimize $\\kappa$ under sharpness-cost, log-barrier, and Fock-leakage regularizers across five seeds at $d=3$ ($N_{\\mathrm{shots}} = 1000$). Against no-QNN multilayer perceptrons trained on identical MUM statistics, coherent preprocessing reaches 99.88% accuracy versus 50.12% on a sub-IC Kernel Trap, and 72.50% versus 53.05% at $\\kappa = 0.38$. Under Kraus photon loss, noise-aware training shifts $\\kappa^*$ from 0.636 to 0.687 and preserves 99.2% Coherence Trap accuracy at 20% loss per layer.",
    "genre_ids": [
     "qml",
-    "qit"
-   ]
-  },
-  {
-   "arxiv_id": "2612.11432",
-   "title": "Witnessing particle entanglement through continuous variable mode correlations",
-   "authors": [
-    "Tan Viet Nguyen",
-    "Giacomo Boschi",
-    "Eloi Descamps",
-    "Arne Keller",
-    "P\\'erola Milman"
-   ],
-   "published_at": null,
-   "abstract": "The identification and operational significance of entanglement in systems of identical particles remain fundamental questions in quantum physics. For bosons, two physically distinct notions coexist: mode entanglement and particle entanglement. Their relationship remains incompletely understood, especially within the continuous-variable framework, where entanglement is conventionally characterized through mode correlations. Here, by explicitly incorporating the quantum phase reference within a superselection-rule-compliant framework, we demonstrate that distinct particle and mode separability inequalities converge to identical entanglement criteria in the continuous variable limit. We derive necessary and sufficient conditions for the convergence of the underlying moments and show that the resulting asymptotic equivalence extends beyond second-order criteria. Crucially, particle entanglement can thus be directly certified through conventional quadrature measurements, even in systems with indefinite photon number, without resorting to extraction protocols or postselection. By revealing how the quantum phase reference connects distinct notions of entanglement, our work brings particle entanglement within the operational framework of continuous-variables, opening new avenues for its use as a quantum resource.",
-   "genre_ids": [
-    "qit",
-    "foundations"
-   ]
-  },
-  {
-   "arxiv_id": "2612.10216",
-   "title": "Quantum State Texture Distillation",
-   "authors": [
-    "Yiding Wang",
-    "Shengyan Ma",
-    "Tinggui Zhang"
-   ],
-   "published_at": null,
-   "abstract": "Quantum state texture is a recently introduced resource that quantifies the uniformity of a quantum state's density matrix in a fixed basis. In this work we establish a complete theory of deterministic quantum state texture distillation under strictly texture-preserving operations. We first prove a necessary and sufficient condition for the deterministic conversion of an arbitrary mixed state into a pure maximal-textured state: such a conversion is possible if and only if the state has no overlap with the unique texture-free state. When this condition is not met, we develop a probabilistic multiple-copy cooperative parallel distillation protocol and derive the expected number of maximally textured states that can be produced from non-ideal inputs. Based on the same necessary and sufficient condition, we then propose a strictly texture-preserving operation based distillation protocol for tensor-product inputs, which deterministically distills one maximally textured target state from each subsystem whose density matrix satisfies that the expectation value on the first basis vector of the texture-free state is zero. Finally, we derive an upper bound on the number of deterministically distillable copies for a finitely textured target state using the resource measure. This bound can be smaller than the number of subsystems and vanishes when the total resource is insufficient to produce even a single copy. Our results provide a full resource-theoretic treatment of quantum state texture distillation, covering both deterministic and probabilistic regimes, and significantly advance the quantum state texture resource theory.",
-   "genre_ids": [
-    "qit"
-   ]
-  },
-  {
-   "arxiv_id": "2612.09628",
-   "title": "Error Minimizing Measurements and Maximum Acceptance in Asymmetric Postselected Discrimination between Two Quantum States",
-   "authors": [
-    "Saurabh Kumar Gupta",
-    "Abhishek K. Gupta"
-   ],
-   "published_at": null,
-   "abstract": "In hypothesis testing for discriminating between two quantum states, a measurement is performed to determine the state of a quantum object that can be in one of the two possible states. In postselected hypothesis testing, a third outcome is added, corresponding to rejecting the test. In the postselected scenario, the minimum error conditioned on observing one of the selected outcomes in one-shot asymmetric hypothesis testing has been characterized in the literature. For such a discrimination problem, we obtain the set of all measurements that achieve the minimum error. We have given an arbitrary error-minimizing measurement in a parametric form. We further characterize state-wise acceptance, defined as the probability of obtaining one of the selected (or accepted) outcomes, for an arbitrary error-minimizing measurement in terms of error-minimizing measurement parameters. Over the set of measurements that achieve the minimum error, we have maximized acceptance, and given an example that achieves the maximum acceptance, thus providing one of the best measurements in terms of acceptance. While obtaining the results, we have also discussed comparisons with symmetric testing and unambiguous state discrimination (USD), thereby completing the acceptance characterization for one-shot cases.",
-   "genre_ids": [
-    "qit"
-   ]
-  },
-  {
-   "arxiv_id": "2612.08764",
-   "title": "Wielding Quantum Circuits",
-   "authors": [
-    "No\\'e Delorme"
-   ],
-   "published_at": null,
-   "abstract": "From algorithm design to compilation, quantum circuits play a central role throughout quantum computing, offering a natural and universal language for describing how information is processed through elementary gates. This thesis builds on a recently introduced complete axiomatization of quantum circuits, that is, a set of axioms from which every valid equivalence between quantum circuits can be derived. We improve and extend this result in several ways. In particular, we provide a minimal axiomatization consisting of only ten axioms, each with a meaningful interpretation. We show that each of these axioms is necessary for completeness, and establish an impossibility result: any complete axiomatization must contain axioms involving arbitrarily many qubits. Furthermore, we extend completeness to more expressive fragments of quantum circuits that include new primitives such as qubit initialization, release, and discard. We show that two of these extensions circumvent the impossibility result by allowing auxiliary qubits to be used as temporary workspace. Additionally, we introduce controlled PROPs, a new formalism that treats control as a constructor. This versatile formalism strengthens our previous completeness results, yielding an even more compact axiomatization consisting of only five axioms. Finally, we tackle the problem of formally verifying quantum circuit equivalences by developing term rewriting systems for a restricted class of equivalences, paving the way for automated certification techniques. Together, these contributions provide a stronger foundation for wielding quantum circuits.",
-   "genre_ids": [
-    "qit"
-   ]
-  },
-  {
-   "arxiv_id": "2612.08212",
-   "title": "Interaction-protected entanglement",
-   "authors": [
-    "Stanis\\l aw Sieniawski",
-    "Andrea Tononi",
-    "Maciej Lewenstein",
-    "Guillem M\\\"uller-Rigat"
-   ],
-   "published_at": null,
-   "abstract": "We investigate the detection of entanglement when subsystems interact and are subject to nonlocal dynamics during the measurement process. In particular, we introduce the concept of interaction-protected entanglement, showing that quantum correlations in the initial state can still be certified even in the presence of unknown dynamics between measurement events. This framework relaxes a central assumption in entanglement detection, namely, that subsystems remain decoupled throughout the experiment. For bipartite systems, we develop a protocol in which Alice and Bob perform sequential measurements in Haar-random conjugate bases or projective 3-designs to witness interaction-protected entanglement. The protocol applies to quantum states of arbitrary dimensions and is particularly suited to maximally entangled states. Remarkably, it can also detect interaction-protected entanglement in a broad class of states, including entangled states of Schmidt rank two. Finally, we extend our framework to multipartite systems and demonstrate its use to low-energy states of the Heisenberg spin chain.",
-   "genre_ids": [
-    "qit"
-   ]
-  },
-  {
-   "arxiv_id": "2612.09431",
-   "title": "Physics-Guided Machine Learning of PPT/NPT Structure in Graph-Derived Two-Qutrit States",
-   "authors": [
-    "Aryan Garg",
-    "Rohit Kumar",
-    "Deshraj Meena",
-    "Anurag Chauhan"
-   ],
-   "published_at": null,
-   "abstract": "Quantum states constructed from graphs have recently emerged as a useful tool in quantum information theory. In this study, we explore the $A_{\\alpha}$-graph construction, which assigns a one-parameter family of states to every weighted/unweighted graph, and ask whether its structure allows us to classify PPT/NPT character from a reduced number of observables. Because the states in this family are real by construction, only 44 of the 80 Gell-Mann observables are nonzero, and because each graph has a single threshold in $\\alpha$ separating PPT from NPT states, exact labels are easy to generate. A neural network trained on $1.5 \\times 10^{6}$ states separates PPT from NPT with 95.7\\% accuracy on graphs it has not seen during training. We use mutual information (MI) and SHAP analysis to investigate the individual contribution of each observable and construct reduced feature sets of 36 and 32 observables, finding that they retain 94.9\\% and 93.4\\% accuracy, respectively. We then test the models on PPT-entangled states that were completely absent from the training along with a set of separable states constructed from two separability conditions we derive. Almost all of the PPT-entangled states are classified as NPT while most of the matched separable states are classified as PPT. We present this as an observation rather than as evidence that such classifiers learn entanglement in general.",
-   "genre_ids": [
-    "qml",
-    "qit"
-   ]
-  },
-  {
-   "arxiv_id": "2612.11228",
-   "title": "Every two-ququart PPT state has Schmidt number at most three",
-   "authors": [
-    "Soojoon Lee"
-   ],
-   "published_at": null,
-   "abstract": "Every state of two four-level systems with positive partial transpose (PPT) has Schmidt number at most three. We prove that one can project either subsystem onto a two-dimensional subspace with nonzero probability so that the conditional state is separable. When the kernel contains a product vector, the PPT condition supplies the local directions for this projection. When the kernel contains no product vector, we obtain them from a theorem of Kiem, Kye, and Na. In both cases an off-diagonal block of the resulting $2\\otimes4$ operator and its adjoint share a kernel vector. Subtracting at most two positive product operators then reduces separability to the qubit--qutrit case. As a consequence, every three-positive linear map from $M_4(\\C)$ to $M_4(\\C)$ is decomposable.",
-   "genre_ids": [
-    "qit"
-   ]
-  },
-  {
-   "arxiv_id": "2612.10176",
-   "title": "Negativity is not monogamous on mixed states",
-   "authors": [
-    "Yu Guo"
-   ],
-   "published_at": null,
-   "abstract": "Whether the negativity itself is monogamous on mixed tripartite states has remained an open question, even though its convex-roof extension is monogamous [Y. Guo and G. Gour, Phys. Rev. A 99, 042305 (2019)] and the squared-negativity obeys a monogamy inequality for all pure states [L.\\ Lyu, arXiv:2611.40361 (2026)]. We answer this question in the negative. We construct mixed states that violate the disentangling condition and thereby rule out any power of the negativity as a monogamous measure in fixed finite dimensions. We further show that the monogamy inequality for the squared-negativity can be violated for certain tripartite mixed states, even though these states satisfy the disentangling condition. Both failures require a positive convexity gap between the negativity and its convex roof, but such a gap is not by itself sufficient; this yields a conditional monogamy criterion. Since monogamy is generally regarded as an intrinsic feature of quantum entanglement, these violations indicate that the negativity, despite being computationally tractable, is not a satisfactory entanglement measure from the standpoint of monogamy.",
-   "genre_ids": [
-    "qit"
-   ]
-  },
-  {
-   "arxiv_id": "2612.09574",
-   "title": "Maximally entangled states are non-displaceable in prime-power local dimensions",
-   "authors": [
-    "Adam Sawicki",
-    "Aleksandra Bor\\'owka",
-    "Karol \\.Zyczkowski"
-   ],
-   "published_at": null,
-   "abstract": "Let d be a power of a prime p. We prove that for every unitary operator on a d-by-d bipartite system, there is a pure state that is maximally entangled both before and after the operator is applied. This settles the mutually entangled state conjecture in every prime-power local dimension. More generally, we prove that the manifold of maximally entangled pure states intersects its image under every Hamiltonian diffeomorphism of the ambient complex projective space. Since this space has vanishing first real cohomology, the conclusion holds for every symplectomorphism in the identity component. The proof identifies the manifold of maximally entangled states with the projective special unitary group PSU(d), embedded as a monotone Lagrangian submanifold, and uses the nonvanishing of its self-Floer cohomology in characteristic p. We also give a direct proof of the unitary statement for two qubits using the KAK decomposition and describe Bell-diagonal examples in arbitrary local dimension.",
-   "genre_ids": [
-    "qit"
-   ]
-  },
-  {
-   "arxiv_id": "2612.08605",
-   "title": "Sequential sharing of Bell nonlocality in continuous-variable systems",
-   "authors": [
-    "Sudip Chakrabarty",
-    "A. S. Majumdar"
-   ],
-   "published_at": null,
-   "abstract": "Sequential sharing allows several independent observers, measuring one half of an entangled pair one after another, to each violate a Bell inequality with a single distant partner. It is well understood in finite dimensions but not for the continuous-variable (CV) states of quantum optics. In this work, we formulate sequential sharing of Bell nonlocality for CV states using photon-number pseudospin observables, for which we show that the problem is governed by a transverse pseudospin correlation and a local pseudospin polarization. With unsharp measurements, any nonzero transverse correlation supports arbitrarily long chains of violations for the two-mode squeezed vacuum (TMSV), photon-subtracted squeezed states, and entangled coherent states. With projective measurements assisted by local randomness and the measurement directions we use, the TMSV supports $N$ violations exactly when its mean photon number exceeds $2^{N-1}-1$, whereas photon subtraction, despite enhancing entanglement, never yields more than two, and a vanishing local polarization limits any state to two. Photon loss shortens all chains, more strongly for stronger squeezing, at a rate set by the photon statistics of the transmitted mode. We further show that heralded truncation to finitely many photon-number doublets leaves the conditional TMSV correlations unchanged. Finally, building on the isomorphic correspondence between photon-number pseudospin and the transverse spatial parity of single photons, we outline how every resource studied here can be emulated with linear optics, and identify two sequential observers with unsharp measurements as an experimentally accessible first test. These results identify the parity-sector structure of a state, rather than its non-Gaussianity or dimension, as what controls the recycling of Bell nonlocality in CV systems.",
-   "genre_ids": [
-    "foundations",
-    "qit"
-   ]
-  },
-  {
-   "arxiv_id": "2612.10065",
-   "title": "Finite-mode approximation of the regional quantum Fisher information in the Rindler wedge",
-   "authors": [
-    "Leonardo A. M. Souza"
-   ],
-   "published_at": null,
-   "abstract": "How many field modes does an observer confined to a spacetime region need in order to reach the ultimate precision allowed by quantum field theory? Precision limits in relativistic quantum metrology are usually computed for one or a few modes, while the relevant benchmark is the regional quantum Fisher information, recently defined on the local algebra of the region, which is of type III and is not generated by any finite set of modes. We answer this question for a local squeezing of the vacuum of the free massive scalar field in the Rindler wedge. We show that the regional quantum Fisher information and that of every finite-mode subalgebra of the wedge containing the excitation are given by the same explicit functional, evaluated on a continuous and on a discrete probability measure, respectively. For modes built from bands of boost frequency the information loss becomes a Jensen gap, and bands adapted to the purity of the modes yield nested hierarchies with $N$ modes whose error decreases as $1/N^{2}$, an order that cannot be improved for this construction. A single mode already recovers more than $8/9$ of the regional value, and the better of homodyne and heterodyne detection of this mode, which is its optimal general-dyne measurement, recovers more than $1/(2\\sqrt{2} - 1)\\approx0.55$, both constants being sharp. For a uniformly accelerated observer, all errors are controlled by the Unruh temperature.",
-   "genre_ids": [
-    "sensing",
     "qit"
    ]
   }

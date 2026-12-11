@@ -1,6 +1,32 @@
 {
- "generated_at": "2026-12-10T23:55:16Z",
+ "generated_at": "2026-12-11T16:31:57Z",
  "papers": [
+  {
+   "arxiv_id": "2612.17325",
+   "title": "An efficient quantum Fourier transform over the symmetric group",
+   "authors": [
+    "Joel Rajakumar",
+    "Dikshant Rathore",
+    "Leo Zhou"
+   ],
+   "published_at": null,
+   "abstract": "We construct an explicit circuit implementation of the quantum Fourier transform (QFT) over the symmetric group $S_n$ using $\\widetilde{O}(n^{5/2})$ one- and two-qubit gates and $\\widetilde{O}(n)$ qubits. This improves upon the prior state of the art using $\\widetilde{O}(n^{3})$ gates by Bruinsma, Grinko, and Ozols (2026) via the inductive construction of Beals (STOC 1997). Our reduction in gate complexity is achieved via replacing the $O(n)$-step inner loop in the Beals-type construction that uncomputes an ancilla register by an $O(n^{1/2})$-step oblivious amplitude amplification protocol. To facilitate future implementation and improvement, we compute logical resource estimates for the QFT over $S_n$ at arbitrary $n$ in an open-source repository, and we identify the dominant constant factor costs.",
+   "genre_ids": [
+    "algo"
+   ]
+  },
+  {
+   "arxiv_id": "2612.16272",
+   "title": "Quantum Algorithms for Matrix Multiplication Verification under Sparsity Assumptions",
+   "authors": [
+    "Lihao Xu"
+   ],
+   "published_at": null,
+   "abstract": "We study quantum algorithms for matrix multiplication verification in two input models. In the first model, $A,B,C$ are $n\\times n$ integer matrices with binary-string entries, and each query reads one bit of an entry. We verify $AB=C$ when every row of $A$ or every column of $B$ has at most a constant number of nonzero entries. The nonzero positions are not supplied. Let $d$ be the maximum magnitude bit length in $A,B$, with $\\log n=O(d)$. For $AB\\ne C$, our quantum walk algorithm has expected running time and bit query complexity $\\widetilde O(n\\sqrt d+nd/\\sqrt{h(W)})$, where $|W|$ counts incorrect entries of $C$ and $h(W)=\\min\\{|W|,n\\}$. Worst-case bounds are $\\widetilde O(nd)$. The algorithm has one-sided error. Every reported mismatch identifies an erroneous bit and the correct product entry. For $1\\le t_C\\le n^2d$ erroneous output bits, a sparse family requires $\\Omega(n\\sqrt{d/\\lceil t_C/(nd)\\rceil})$ bit queries. For every $d\\le w\\le n$, the worst expected cost at $|W|=w$ is $\\widetilde\\Theta(n\\sqrt d)$. In the second model, we verify the unitary matrix product $U_1(t)U_2(t)=U(t)$ for all $t\\ge0$ using forward time evolution queries. The unknown traceless Hamiltonians $H_1,H_2,H$ each have at most $M$ nonzero coefficients in the Pauli basis, all bounded in absolute value by a known $\\Lambda$. When $H_1$ and $H_2$ commute, verification reduces to checking $H_1+H_2=H$. We assume either this equality holds or the maximum coefficient magnitude of $H_1+H_2-H$ is at least $\\Delta>0$. Learning the coefficients takes expected total evolution time $\\widetilde O(M/\\Delta)$. After storage preparation, Grover search verifies the coefficient relation in $\\widetilde O(\\sqrt M)$ time.",
+   "genre_ids": [
+    "algo"
+   ]
+  },
   {
    "arxiv_id": "2612.14749",
    "title": "Quantum Image Denoising: Operator Correspondence,Cost Accounting, and the Limits of Implementability",
@@ -357,125 +383,6 @@
    "published_at": null,
    "abstract": "We prove a quadratic analogue of Bogolyubov's lemma, showing that if $A \\subseteq \\mathbb{F}_2^n$ has density $\\alpha > 0$, then $A+A+A$ contains a quadratic variety $W$ of complexity $\\mathrm{poly}(1/\\alpha)$ such that for every $x \\in W$, there exist $a_1,\\ldots,a_7 \\in A$ satisfying $x = \\sum_{i=1}^7 a_i$ and $q(x) = \\sum_{i=1}^7 q(a_i)$ simultaneously for every quadratic polynomial $q : \\mathbb{F}_2^n \\to \\mathbb{F}_2$. Moreover, for fixed $\\alpha > 0$, we show a subcubic-time quantum algorithm that constructs an implicit representation of $W$ and finds the correction points using $\\mathrm{polylog}(n)$ queries to $A$. As an application, we obtain uniform quantum worst-case to average-case reductions for any quadratic map $Q : \\mathbb{F}_2^n \\to \\mathbb{F}_2^n$. Namely, we show that any uniform $T$-time quantum average-case algorithm computing $Q$ with probability $\\alpha$ can be transformed into a uniform $\\widetilde{O}_{\\alpha}(T+n^{5/2})$-time quantum algorithm that succeeds with high probability on every input.",
    "genre_ids": [
-    "algo"
-   ]
-  },
-  {
-   "arxiv_id": "2612.11699",
-   "title": "Coherent covariance-scaled quantum random walks on an adaptive mesh",
-   "authors": [
-    "Amelia Fargason",
-    "Rasmit Devkota"
-   ],
-   "published_at": null,
-   "abstract": "A summary of the methods proposed in this work for generating covariance-scaled quantum random walks. (Left) For each step of the random walk, we pair sample parameter vectors $\\bm\\xi^{(a)}$ and $\\bm\\xi^{(b)}$ from the full history $X_N$, compute their differences, and multiply by a random sign. For our pair sum method, we sum over all pair differences; for our single random pair method, we only use a single random pair. After renormalization, this gives a single substep $\\bm\\Delta$, which may not necessarily have the desired distribution. Over many such steps $\\bm\\Delta$, however, the accumulated step distribution approaches the desired Gaussian with covariance proportional to that of the history plus a regularizer, $\\nu I_d + \\gamma^2 \\widehat\\Sigma_N$. On a quantum computer, this corresponds to modular addition of parameter values encoded in multi-qubit states. (Right) Before each step of the walk, we choose for each group of histories the finest mesh spacing on which every history and every point the next step can reach still fit. The mesh keeps the same number of points and stays centered on the initial parameter vector $\\bm\\xi^{(0)}$, so the resolution increases around it without adding qubits to label regions which are anyway not explored. This method comes with its own overhead: a small counter register and repeated additions controlled on it.",
-   "genre_ids": [
-    "algo"
-   ]
-  },
-  {
-   "arxiv_id": "2612.11332",
-   "title": "State preparation by Grover-type amplification in dimension-reducing Hilbert spaces",
-   "authors": [
-    "Fengyu Xu"
-   ],
-   "published_at": null,
-   "abstract": "We study a sequential method for preparing n-qubit states of the form \"a few prescribed amplitudes on |0>,...,|K-1> followed by a uniform tail\". Starting from the uniform superposition, the method amplifies the basis states |0>,|1>,... one after another with Grover-type iterations that live in the subspace of the states not yet processed, so the amplitudes already fixed are left untouched. The iterations require the reflection about the uniform superposition over the suffix {k,...,N-1}, N = 2^n, not a Hadamard sandwich. We give an explicit, ancilla-free circuit for this reflection with O(n^2) elementary gates per iteration, built from a uniform-range state preparation and a global bit flip, and we make each step land exactly on its target amplitude by replacing only the last Grover iteration with a phase-matched one. Each step amplifies its basis state only to the prescribed amplitude, not to unit amplitude, so it costs far fewer than sqrt(N) iterations when the target is comparable to the uniform amplitude. We prove that the total number of iterations is at most K + (pi/4) N sqrt(ln(1/w)), where w is the weight of the uniform tail, so the total gate count is O(n^2 (K + N sqrt(ln(1/w)))). This is tight up to constants (Theta(N^(3/2)) for exponentially decaying targets) and is O~(N) for polynomial dynamic range; for K amplitudes boosted by at most a factor r over the uniform background the iteration count is O(K(1+r)), independent of N. The circuit is deterministic, uses two parametrised modules (an oracle and a diffuser) in classically controlled loops, and every prefix of the chain is itself a valid state of the same family. Gate-level simulations up to n = 10 reproduce the prescribed states with errors below 3e-12. We do not claim an asymptotic advantage over optimal generic state-preparation circuits; we discuss where the construction is competitive and what remains open.",
-   "genre_ids": [
-    "algo"
-   ]
-  },
-  {
-   "arxiv_id": "2612.10206",
-   "title": "Dictionary-based block-encoding for block-sparse matrices",
-   "authors": [
-    "Yuhao Song",
-    "Chunlin Yang",
-    "Hongmei Yao",
-    "Zhaobing Fan"
-   ],
-   "published_at": null,
-   "abstract": "Most existing block-encoding protocols are element-wise and do not exploit the block structure of the matrix. Recently, a method has been proposed that can transform a classical differential equation into a Schr\\\"odinger-like equation whose Hamiltonian, under a suitable partition, has only diagonal non-zero blocks. Inspired by such Hamiltonians, we develop two dictionary-based block-encoding protocols that exploit this structure, classifying its non-zero blocks either by the encodings of the blocks or by their subnormalizations. For diagonal blocks both protocols reach a subnormalization given by the sum over keys, where each key contributes the common spectral norm of the blocks it collects. We prove this subnormalization bound and verify the encodings numerically for the wave equation for acoustic pressure and for Laplace's tidal equation, the first protocol giving the lower subnormalization and the second the lower complexity. Both block-encodings thus yield a compact input model for the Hamiltonians with diagonal non-zero blocks that arise from discretized PDEs.",
-   "genre_ids": [
-    "sim",
-    "algo"
-   ]
-  },
-  {
-   "arxiv_id": "2612.08813",
-   "title": "Instance hardness and hardware readiness for quantum optimization in breast-cancer screening: a pre-specified benchmark at operations and per-exam scale",
-   "authors": [
-    "Achraf Toufah",
-    "Rana Saad",
-    "Moulay Youssef El Hafidi"
-   ],
-   "published_at": null,
-   "abstract": "Quantum optimization is a promising direction for healthcare operations, and identifying the instances that are hard for state-of-the-art classical solvers is the first step towards targeting it. We present a pre-specified benchmark of quantum-optimization candidates at the two scales of a breast-cancer screening service: national screening operations and the per-exam imaging pipeline. Twelve operations candidates were enumerated; five were benchmarked on seeded synthetic instances calibrated to published Saudi screening statistics, and seven were assessed analytically. A pre-specified rule classified a candidate as classically certified when a classical solver proved an optimality gap of at most 1.0% within the operational time limit on every realistic instance. CP-SAT proved optimality at national scale for radiologist rostering (3,864 binary variables, 0.28-0.41 s), double-reading assignment and matched-cohort selection, and reached a worst proven gap of 0.16% for screening-site location, so four of five candidates were classically certified. Mobile-unit routing remains open: LKH-3 and OR-Tools routes agree to within about 2%, but the best valid lower bounds leave gaps of 72.7-96.8% at cluster and national scale. National instances exceed the larger current annealer clique-embedding ceiling by factors of 21.5 to 20,881. At the per-exam scale, cross-view lesion correspondence posed as a QUBO went beyond a linear assignment in 7 of 200 patient-sides (6 of 151 on a held-out cohort), three solvers returned identical matches, and the highest-confidence pairing had the highest dual-view ground-truth overlap in both analysis runs. We release the generators, formulations and embedding measurements as a readiness benchmark for future hardware and for tighter routing bounds.",
-   "genre_ids": [
-    "nisq",
-    "algo"
-   ]
-  },
-  {
-   "arxiv_id": "2612.10212",
-   "title": "Identifying Diagonal Clifford-Hierarchy Levels from Stabilizer R\\'{e}nyi Entropy",
-   "authors": [
-    "Hsueh-Hao Lu",
-    "En-Jui Kuo"
-   ],
-   "published_at": null,
-   "abstract": "Can stabilizer R\\'{e}nyi entropy reveal the Clifford-hierarchy level of an unknown diagonal gate? We study this question using known stabilizer probes, with one application of the gate per output state and exact access to the resulting entropy. For every fixed stabilizer probe on at least four qubits, we show that diagonal gates at different hierarchy levels can produce outputs with identical global Pauli moments of every integer order. Varying the probe changes the answer: the second stabilizer R\\'{e}nyi entropies of uniform superpositions over affine lines, planes, and cubes, recorded together with their supports, determine every non-Clifford hierarchy level exactly. Levels at most two remain indistinguishable. These probes also determine all stabilizer-input second-entropy responses for arbitrary diagonal unitaries, and support dimension three is necessary in general. We further give an adaptive randomized identification algorithm that requires no prior bound on the hierarchy level. Its query complexity is linear in the number of qubits at fixed level and error tolerance, with a doubly exponential dependence on the level. Finally, in a richer observation model that retains individual Pauli expectation values, we express higher Gowers norms through signed Pauli correlations and obtain two-sided hierarchy criteria for full-support stabilizer probes. The identification guarantees concern exact responses; efficient classical decoding and finite-shot guarantees without an additional precision bound remain open.",
-   "genre_ids": [
-    "algo",
-    "complexity"
-   ]
-  },
-  {
-   "arxiv_id": "2612.11694",
-   "title": "Batched Grover Search for Problems in Computational Geometry",
-   "authors": [
-    "Khaled Elbassioni",
-    "Saurabh Ray"
-   ],
-   "published_at": null,
-   "abstract": "Many output-sensitive geometric algorithms maintain disjoint coordinate intervals and, in every round, need a random or an extreme input point from each interval. For $n$ input points in arbitrary order, the points of different intervals interleave, and separate Grover searches for $k$ intervals cost $\\Theta(k\\sqrt n)$ quantum queries. We introduce \\emph{batched Grover search}, a quantum algorithm which returns for each of $k$ intervals a uniformly random point, or a point maximizing an objective, among the points that satisfy a predicate associated with that interval. It uses $O(\\sqrt{nk}\\log(n/\\delta))$ input queries for failure probability $\\delta$ and no quantum random-access memory beyond the input oracle. Our second contribution is a transfer lemma, which turns every randomized classical algorithm that accesses its input through such batches into a quantum algorithm; for algorithms expressible through batched queries, designing a quantum algorithm reduces to designing and analyzing a classical one. As applications, we compute the maxima and the convex hull of $n$ planar points in arbitrary order with $O(\\sqrt{nh}\\log^2(n/\\delta))$ and $O(\\sqrt{nh}\\log^4(n/\\delta))$ input queries, respectively, where $h$ is the output size. This improves on the work of Fukuzawa, Goodrich, and Irani (SoCG 2025), whose $\\widetilde O(\\sqrt{nh})$ bounds require lexicographically sorted input, and is optimal up to polylogarithmic factors. With the same query bound and for input in arbitrary order, the approach also yields upper envelopes of lines, half-plane intersections, farthest-point Voronoi diagrams, and, with the query bound for maxima, upper envelopes of horizontal unit-length segments.",
-   "genre_ids": [
-    "algo"
-   ]
-  },
-  {
-   "arxiv_id": "2612.11096",
-   "title": "Quantum Memory Advantage for Nonadaptive Unitary Tomography",
-   "authors": [
-    "Congcong Zheng",
-    "Kun Wang",
-    "Xutao Yu",
-    "Zaichen Zhang"
-   ],
-   "published_at": null,
-   "abstract": "There are two known ways to learn a $d$-dimensional unitary channel to diamond distance $\\varepsilon$ with optimal query complexity $\\Theta(d^2/\\varepsilon)$. One makes coherent queries sequentially with adaptive feedback [Haah, Kothari, O'Donnell, and Tang, FOCS 2023, arXiv:2302.14066], while the other makes them in parallel with substantial quantum memory [He, Li, and Yang, arXiv:2609.38145]. Can longer sequences of coherent queries attain the same optimum with limited quantum memory and no feedback? We show that at high precision, a dimension-dependent query overhead persists even with unrestricted coherent query depth. We construct a nonadaptive algorithm that uses $O(\\min\\{d^2/\\varepsilon^2,d^{5/2}/\\varepsilon\\})$ queries without ancillary memory. For $\\varepsilon=O(d^{-1/2})$, it achieves Heisenberg scaling with an $O(d^{1/2})$ query overhead relative to the optimum. Our lower bound shows that this overhead is unavoidable up to logarithmic factors in $d$, even when the ancillary dimension is polynomial in $d$. In this regime, attaining the optimum without feedback requires ancillary dimension at least $\\exp[\\Omega(d)]$. We show that sufficient memory restores the optimum by compressing the parallel algorithm into a nonadaptive sequential implementation. Our results show that in nonadaptive unitary tomography, coherent queries can recover Heisenberg scaling, while additional quantum memory yields a query advantage that grows with the system dimension.",
-   "genre_ids": [
-    "algo"
-   ]
-  },
-  {
-   "arxiv_id": "2612.10163",
-   "title": "Heuristic Quantum Advantage from the Butterfly Effect: OTOCs of Charge-Conserving Circuits on a Trapped-Ion Processor",
-   "authors": [
-    "Hrant Gharibyan",
-    "Siddharth Hariprakash",
-    "Nicholas E. Sherman",
-    "Cheng-Ju Lin",
-    "Hovnatan Karapetyan",
-    "Mohammed Zuhair Mullath",
-    "Lukas Broers",
-    "Seiji Yunoki",
-    "Hayk Tepanyan"
-   ],
-   "published_at": null,
-   "abstract": "Out-of-time-ordered correlators (OTOCs) quantify the quantum butterfly effect, the sensitivity of many-body dynamics to a local perturbation, and are leading candidates for a verifiable quantum advantage. In circuits without conservation laws, however, the butterfly signal decays with depth and falls below $10^{-2}$ by the time classical simulation becomes intractable. Here we show that a $U(1)$ conservation law removes this trade-off. For charge-conserving random circuits we obtain the late-time second- and fourth-order OTOC of every charge sector in closed form from a sector-wise Haar average, and find values of order one away from half filling, with the fourth-order correlator separating into a classical random walk of the charge and a coherent remainder that nearly cancel above half filling. The larger signal makes the protocol about a 1000 times more shot-efficient than without a conservation law, and thereby feasible on trapped-ion processors. We implement it on Helios, Quantinuum's 98-qubit trapped-ion quantum computer, and measure the fourth-order OTOC of a single circuit as a function of the initial charge $q$. This circuit is exactly solvable in its dilute and nearly full sectors, which calibrate a one-parameter error mitigation, and classically challenging in between, where the processor measures the butterfly signal to an accuracy that is beyond the reach of state-of-the-art classical methods, including Pauli-path and tensor-network simulation. Our results identify OTOCs of charge-conserving circuits as a viable path to shot-efficient practical quantum advantage.",
-   "genre_ids": [
-    "nisq",
     "algo"
    ]
   }

@@ -1,6 +1,150 @@
 {
- "generated_at": "2026-12-10T23:55:16Z",
+ "generated_at": "2026-12-11T16:31:57Z",
  "papers": [
+  {
+   "arxiv_id": "2612.06526",
+   "title": "Aggregate Hash-Based Signatures via Deterministic QUASI",
+   "authors": [
+    "Maksym Ioffe",
+    "Dahlia Malkhi",
+    "Benjamin Marsh",
+    "Alejandro Ranchal-Pedrosa"
+   ],
+   "published_at": "2026-12-03T20:51:54Z",
+   "abstract": "We present deterministic constructions of QUASI, a hash-based, post-quantum aggregate signature primitive over pre-validated statements. Surprisingly, each party can authenticate as few as one byte while a group attests to the whole input statement. Combining error-correcting codes with deterministic coordinate assignments, we obtain a range of tradeoffs between the number of participants, contribution size, and computational effort. For a $32$-byte statement, our constructions require only two authenticated bytes per party with $70$ parties, or one byte with $94$ parties or more. A complementary construction reduces codeword length and encoding cost at the expense of larger per-party contributions. All constructions use independent keys and require no trusted setup or interactive preprocessing.",
+   "genre_ids": [
+    "pqc",
+    "qec"
+   ]
+  },
+  {
+   "arxiv_id": "2611.37771",
+   "title": "Constant-Query PCPs of length O(n log n) for Circuit-SAT via Code-to-PCP Holography",
+   "authors": [
+    "William Gay",
+    "Fernando Granha Jeronimo"
+   ],
+   "published_at": "2026-11-27T17:11:20Z",
+   "abstract": "We construct constant-query PCPs for Circuit-SAT of length $O(n\\log n)$ bits, where $n$ is the number of gates and wires of the circuit, reducing the previously known polylogarithmic overhead to a single logarithmic factor. Our PCPs have perfect completeness, constant soundness error, and logarithmic randomness (and linear number of bits in the binary encoding of the input circuit). At the heart of our construction is a new family of codes that reconciles two fundamental paradigms in coding theory: the rich algebraic structure of polynomial codes and the strong combinatorial guarantees of asymptotically good locally testable codes. These codes simultaneously possess constant rate, constant relative distance, constant-query local testability, a multiplication property, and a large nonabelian group of symmetries. Remarkably, they admit systematic encoding on an entire group orbit. We uncover this structure in the geometry of arithmetic cubical complexes used in recent constructions of quantum locally testable codes. We introduce a general framework, which we call code-to-PCP holography, that transforms codes with these properties into short PCPs. A key insight is that the group algebra underlying the codes enables constant-query certification of identities on an entire message orbit, even when an identity fails at a single coordinate. By combining this phenomenon with a space--time encoding of circuit wiring, we obtain a locally verifiable representation of an arbitrary computation with constant encoding overhead. The sole logarithmic factor in our proof length arises from the depth of the routing network. Our results reveal a new connection between locally testable codes, probabilistically checkable proofs, and high-dimensional expansion via the code-to-PCP local-to-global holography.",
+   "genre_ids": [
+    "complexity",
+    "qec"
+   ]
+  },
+  {
+   "arxiv_id": "2612.17305",
+   "title": "Universal local decoders for confined quantum LDPC codes",
+   "authors": [
+    "Siddhant Midha",
+    "Sarang Gopalakrishnan",
+    "Dmitry A. Abanin"
+   ],
+   "published_at": null,
+   "abstract": "The landscape of qLDPC decoding suffers from a gap between the empirical success of code-generic algorithms and the largely code-specific nature of existing theoretical guarantees. To address this, we develop a universal \\emph{local inference} decoder, inspired by the statistical mechanics of cooling, whose computational efficiency follows directly from the energy landscape of the code. The universality is as follows: given any CSS qLDPC code family with linear confinement, local inference provides a non-zero threshold against local stochastic errors with average decoding time $\\mathbb{E}[t_{\\mathrm{dec}}] = O(n)$. In addition, the algorithm is ``single-shot,'' and is robust to measurement errors. By introducing the concept of \\emph{bounded local descent}, we establish a hierarchy on energy landscapes of qLDPC codes governing decoding complexity, obtaining worst-case $O(n)$ decoding with both adversarial and threshold guarantees. The local inference framework unifies the decoding of several families of good qLDPC codes. Beyond asymptotic guarantees, we demonstrate the flexibility of local inference via an efficient numerical implementation, achieving improved thresholds over small-set-flip on quantum expander codes. See github.com/siddhant-midha/universal-local-inference for finite-size numerical experiments on various code families, including Bivariate Bicycle and Mitten codes.",
+   "genre_ids": [
+    "qec"
+   ]
+  },
+  {
+   "arxiv_id": "2612.17064",
+   "title": "Robust thermal topological order in sound quantum codes",
+   "authors": [
+    "Wojciech De Roeck",
+    "Andrew Lucas",
+    "Nathan Vandenbosch"
+   ],
+   "published_at": null,
+   "abstract": "We prove that thermal topological order is robust to perturbations in quantum codes obeying a suitable soundness condition at sufficiently low temperature. Higher homological product codes, including the four-dimensional toric code, are natural applications of the general result. The dressed logical symmetry algebra of the unperturbed code is an emergent higher-form symmetry of the perturbed code, implying that quantum information is robustly stored in the perturbed system without requiring a new perturbation-dependent decoder. Our proof uses a generalized spacetime cluster expansion of the thermal partition function, applicable to perturbations around commuting but non-classical Hamiltonians.",
+   "genre_ids": [
+    "qec"
+   ]
+  },
+  {
+   "arxiv_id": "2612.17296",
+   "title": "High-rate Quantum LDPC codes on a near-term shuttling spin-qubit processor under correlated noise",
+   "authors": [
+    "Xinru Tang",
+    "Omprakash Chandra",
+    "Abhikbrata Sarkar",
+    "Ji Zou",
+    "Jelena Klinovaja",
+    "Gavin K. Brennen",
+    "Daniel Loss"
+   ],
+   "published_at": null,
+   "abstract": "High-rate quantum low-density parity-check (qLDPC) codes can reduce the spacetime overhead of large-scale fault-tolerant quantum computing compared with surface codes, but their nonlocal checks are difficult to realize in planar spin-qubit arrays. We develop an optimization protocol to map stabilizer codes onto $2\\times N$ and $3\\times N$ quantum dot arrays equipped with conveyor mode shuttling. In order to take into account realistic device disorder, we develop a device-specific circuit-level noise model, which captures the coherent and spatiotemporally correlated nature of the noise. On a $54$-dot spin qubit device, we map various small qLDPC codes, including color codes, surface codes, a quantum Reed-Muller code, etc. Circuit-level memory simulations of these codes are done under the developed noise model including dynamical decoupling pulse sequences, while SPAM errors are treated as stochastic Pauli errors. We find that coherent correlated errors produce higher logical failure rates (LFR) than their Pauli-twirled counterparts for $[[7,1,3]], [[12,2,3]]_{\\text{BB}} \\text{ and } [[12,3,3]]$. We investigate the threshold device parameters for break-even performance of all codes, which suggests that shuttling faster than 2 m/s, CZ gates shorter than 260 ns, pulse errors below $3\\times10^{-3}$ are required, while readouts as long as 30 $\\mu$s remain tolerable. Finally, we discuss logical Bell state preparation between two logical qubits of $[[12,2,3]]_{\\text{BB}}$ code, which fits within the same device architecture, pointing to fault-tolerant logic on near-term spin-qubit devices.",
+   "genre_ids": [
+    "qec",
+    "ft"
+   ]
+  },
+  {
+   "arxiv_id": "2612.16818",
+   "title": "Optimality of CSS codes with transversal non-Clifford gates under full logical action",
+   "authors": [
+    "Eric J. Kuehnke",
+    "Jens Eisert"
+   ],
+   "published_at": null,
+   "abstract": "Transversal gates implement logical operations through independent single-qubit gates, so errors cannot spread between physical qubits during the operation. We identify when the search for Pauli stabilizer codes with transversal non-Clifford gates can be restricted to Calderbank-Shor-Steane (CSS) codes. To formalize this, we introduce a full logical action condition which is fulfilled when non-Pauli transversal actions collectively involve all encoded qubits, independently of the logical basis. Then, we prove that every non-decomposable stabilizer code of distance at least two with full logical action and a physically non-Clifford transversal gate has a CSS counterpart. This counterpart uses the same numbers of physical and logical qubits, has at least the original distance, and retains every original transversal logical action. The construction uses a diagonal-Clifford transformation in a suitable local basis where every transversal non-Clifford action has a physical representative that is diagonal up to Pauli operators. In a suitable logical Clifford basis, the induced gates have the same form. Even under the full logical action condition, we show that diagonal-Clifford transformations can still reduce the maximum stabilizer generator weight. When non-Pauli transversal action involves only part of the logical space, we construct a code that supports a transversal non-Clifford gate and has greater distance than any CSS code with the same qubit counts.",
+   "genre_ids": [
+    "ft",
+    "qec"
+   ]
+  },
+  {
+   "arxiv_id": "2612.16497",
+   "title": "Extensive robust magic cost of controlled-Clifford gates",
+   "authors": [
+    "Zhenhuan Liu",
+    "Tobias Haug",
+    "Zhenyu Cai",
+    "Leandro Aolita",
+    "Ingo Roth"
+   ],
+   "published_at": null,
+   "abstract": "Magic enables universal quantum computation beyond the efficiently simulable stabilizer regime but is costly to realize fault tolerantly. Controlled-Clifford gates implement widely used primitives such as Hadamard and SWAP tests, linear-combination-of-unitaries algorithms, and coherent checks in magic-state cultivation. We show that for a broad class of these gates on $n$ target qubits, both the single-copy $T$-count and the asymptotic $T$-count per copy under joint compilation scale as $\\Theta(n)$ at fixed small approximation error. This class includes controlled-SWAP and coherent transversal Hadamard checks, and this scaling contrasts with the recent result for the Toffoli gate. The main techniques for proving the lower bounds rely on two robust stabilizer nullities that quantify the magic cost of approximate compilation. The obtained extensiveness of the $T$-count holds in spite of simple observations that might otherwise hint at lower magic requirements, such as the fact that controlled-Cliffords feature bounded stabilizer-rank amplification and dephasing only on a single qubit (the control qubit) is enough to fully destroy their magic. The latter in turn motivates alternatives that use fewer $T$ gates in specific tasks. In stabilizer codes, we show that the magic cost of logical controlled-Clifford gates can be reduced at the expense of greater error propagation. In quantum certification, we show that a broad class of states with extensive magic can be certified efficiently using at most one trusted $T$ gate per experimental round.",
+   "genre_ids": [
+    "ft",
+    "qec"
+   ]
+  },
+  {
+   "arxiv_id": "2612.16311",
+   "title": "Streaming Neural Decoding of Quantum LDPC Codes with Delayed Erasures Information",
+   "authors": [
+    "Ming-Yuan Liang",
+    "Hao-Wen Cheng",
+    "Yu-Hao Deng",
+    "Cheng-Cheng Yu",
+    "Zi-Han Chen",
+    "Chao-Yang Lu",
+    "Jian-Wei Pan"
+   ],
+   "published_at": null,
+   "abstract": "Atom loss provides a valuable source of error information for fault-tolerant neutral-atom quantum computing. In practice, however, loss is often detected only at readout, leaving its occurrence time and associated error propagation uncertain. Here we introduce \\texttt{LA-CNN}, a loss-aware neural decoder that directly infers logical errors from syndromes and delayed erasure heralds, eliminating the need for shot-dependent error-model reconstruction and iterative decoding. In circuit-level simulations of the \\bbcode{} bivariate bicycle quantum LDPC code, \\texttt{LA-CNN} achieves a per-round, per-logical-qubit error rate of $3.9\\times 10^{-8}$ at a physical error rate of $10^{-3}$ with a 60\\% loss fraction, outperforming uniform-mixture Relay-BP by a factor of 4.4 and approaching the performance of an oracle decoder with access to exact loss timing. A fixed computational graph enables single-shot decoding of six syndrome rounds on a consumer GPU with a mean latency of $0.249\\,\\mathrm{ms}$ and a 99th-percentile latency of $0.306\\,\\mathrm{ms}$. Furthermore, stateless sliding-window inference sustains decoding over 9,216 rounds with constant inference memory and no appreciable degradation in the effective per-round logical error rate. These results demonstrate the potential of learned decoding to reconcile accuracy, predictable latency, and continuous operation in loss-dominated, high-rate quantum error correction.",
+   "genre_ids": [
+    "qec",
+    "ft"
+   ]
+  },
+  {
+   "arxiv_id": "2612.16042",
+   "title": "A magic-based black hole decoder",
+   "authors": [
+    "Lana Bozanic",
+    "Kenneth Higginbotham",
+    "Alex May",
+    "Chris Waddell"
+   ],
+   "published_at": null,
+   "abstract": "The complexity of quantum states and transformations has been raised several times in the context of understanding deep puzzles surrounding gravity and black holes. A natural object sitting at the interface of state and unitary complexity is the Choi problem, which asks about the relative complexity of an isometry $V$ and its Choi state $| \\Psi^V \\rangle = \\mathcal{I}\\otimes V | \\Psi^+ \\rangle$. This problem has also appeared under the name of ``restricted vs unrestricted complexity'' in the context of the python's lunch conjecture, where applying the inverse $V^{\\dagger}$ corresponds to decoding information stored within a lunch geometry. As well, for highly scrambled black holes, black hole decoding can also be reduced to the Choi problem. In this work, we give a new relationship between the complexity of preparing a Choi state $|\\Psi^{V} \\rangle$, and the complexity of applying the corresponding Choi isometry $V$. We show that if an $n$ qubit Choi state $|\\Psi^V \\rangle$ can be prepared using a Clifford+$T$ circuit with $T$-count $\\nu$, then the unitary $V$ has complexity at most $O(n^2/\\log n)+O(\\nu4^{\\nu})$. This shows that low magic Choi states correspond to simple isometries. This shows highly scrambled black hole states with low magic, and python's lunch states with low magic, are easy to decode.We also revisit a Choi decoding algorithm given earlier in the context of the python's lunch problem, and comment on the decoding complexity upper bounds that it gives from the perspective of the Choi problem and state preparation circuits.",
+   "genre_ids": [
+    "ft",
+    "complexity",
+    "qec"
+   ]
+  },
   {
    "arxiv_id": "2612.14414",
    "title": "Rank-two scalar compressions and the dimension threshold for a correctable qubit",
@@ -281,252 +425,6 @@
    ],
    "published_at": null,
    "abstract": "A logical measurement returns one bit, but the checks needed to interpret it can be spread over two processors and many rounds. We derive classical communication area laws for recovering a logical sign on a shared surface-code patch. At sufficiently low independent Pauli noise, exponential error suppression costs order $n$ bits across a seam of length $n$. In a modular Clifford circuit with noisy destructive readout it costs order $nT$ bits over $T$ rounds, even for one deferred frame. We certify this law at simultaneous local circuit noise of $0.10\\%$ and arbitrary Pauli noise of $1\\%$ on independent Bell links. Adaptive communication in both directions preserves these lower bounds. On the Bell square with independent bit and phase faults, one bit per boundary site recovers the joint decoder's leading low-noise exponent at fixed interior coverage. On an asymmetric repetition comb, reversing the direction lowers the rate sufficient for the full joint selective exponent. For flagged erasures, $3L+2$ bits recover the exact posterior on a strip of width $L$. We compare boundary messages on 22,966,000 simulated blocks and 885,204 experimental shots from four superconducting and neutral-atom processors.",
-   "genre_ids": [
-    "qec",
-    "ft"
-   ]
-  },
-  {
-   "arxiv_id": "2612.11662",
-   "title": "Absence and Presence of Noise-Robust Quantum Learning Advantage",
-   "authors": [
-    "Weikang Li",
-    "Qi Ye",
-    "Dong-Ling Deng"
-   ],
-   "published_at": null,
-   "abstract": "Quantum memory allows a learner to store copies of an unknown state and measure them jointly, offering exponential sample advantages over single-copy strategies, yet shallow depth and decoherence threaten this separation. Whether constant-depth local sources under fixed-rate independent depolarization sustain a superpolynomial sample advantage at polynomial quantum copy cost, and whether it admits polynomial-time postprocessing, have remained open. Here, we resolve both questions and rigorously prove a sharp dimensional dichotomy linked to site percolation. In one dimension at any fixed nonzero noise rate, every $n$-qubit output state is trace-norm learnable from polynomially many single-qubit Pauli measurements, ruling out superpolynomial advantages for polynomial-copy quantum learners. By contrast, in two and three dimensions below a constant noise threshold, we construct fully separable states hiding linear-code correlations in unknown local Pauli bases. Distinguishing them from a reference state takes $\\exp[\\Omega(\\sqrt{n}/\\log n)]$ and $\\exp[\\Omega(n^{2/3}/\\log^2 n)]$ adaptive single-copy measurements, respectively, whereas pairwise inter-sample Bell tests on $64$ copies succeed by reading all three Pauli parities at once. An explicit two-dimensional code-based construction achieves this separation with constant-copy Bell tests and deterministic polynomial-time postprocessing.",
-   "genre_ids": [
-    "qec",
-    "qml"
-   ]
-  },
-  {
-   "arxiv_id": "2612.10362",
-   "title": "Coherent and incoherent deformations of non-Abelian quantum doubles and fracton codes: spectral gaps, off-RK stability, and $n=1$ mixed-state transitions",
-   "authors": [
-    "Yuanda Xu"
-   ],
-   "published_at": null,
-   "abstract": "We study coherent Rokhsar-Kivelson (RK) deformations and incoherent local decoherence in non-Abelian quantum doubles $D(G)$ ($d\\ge 2$) and bounded-degree CSS fracton codes including 3D X-cube, unified by constant-fiber local orbit lifting and contractible-box flat trivialization. In Part I, isometric spin lifts, path coupling, and multiscale ratio-mixing (Theorem A) yield explicit uniform single-site Dobrushin and paired-block gaps across all disordered $D(G)$ and $2^{6L-3}$ X-cube sectors (Theorems B-C). For 2D Potts-deformed $D(G)$ ($q=|G|$), we prove an all-sector order-four critical gap dichotomy at $\\beta_c(q)=\\log(1+\\sqrt{q})$: uniform gaps for $0\\le\\beta < \\beta_c(q)$, exponential closing $\\Delta_L(\\beta_c)=e^{-\\Theta(L)}$ for $q > 4$ (all non-Abelian $G$), and (quasi-)polynomial lower and $C(\\log L)/L$ upper bounds for $q\\le 4$ (Theorem D). Box trivialization gives uniform local gaps and exponential Local-TQO, opening off-RK stability tubes against quasi-local perturbations in all three gapped regimes (Theorem E). In Part II, under group-basis $D(G)$ dephasing, R\\'enyi-2 purity maps to $q$-state Potts and each nontrivial irrep's normalized strong-to-weak spontaneous symmetry breaking (SWSSB) correlator equals Fortuin-Kasteleyn connectivity $\\phi_{q,p_2}(u\\leftrightarrow v)$, forcing a simultaneous 2D first-order jump for all non-Abelian $G$, and normal series give multi-stage cascades separating solvable and simple groups (Theorem F). At physical $n=1$, full-space box trivialization gives a fusion-free local reset channel for arbitrary local noise and boundary-supported Gauss projector; via multiscale RG clustering, percolation concavity, and CPTP quotient degradation, we prove constructive recovery and two-sided $\\mathrm{Rep}(G)$ Fidelity-SWSSB and memory transitions for all finite $G$ (e.g., $S_3$ and simple $A_5$) and $Z$-dephased X-cube (Theorem G).",
-   "genre_ids": [
-    "qec",
-    "foundations"
-   ]
-  },
-  {
-   "arxiv_id": "2612.09243",
-   "title": "Quantum chip seismology: Locating and classifying correlated errors from error-correction syndromes",
-   "authors": [
-    "Saroj Baral",
-    "Manoj Khatri"
-   ],
-   "published_at": null,
-   "abstract": "Quantum error correction suppresses independent errors exponentially, so rare correlated events set its error floor. High-energy impacts raise the error rates of many qubits at once, and faulty qubits, such as ones that leak or couple to a defect, make errors that recur for many cycles. Locating and identifying such events has so far required monitor qubits, on-chip resonators or external particle detectors. We show that the syndromes a running code already measures form a sensor array for its own chip, much as a network of seismometers locates an earthquake. A likelihood inversion of the syndromes estimates each event's position, onset, strength and footprint, and a classifier separates impacts from faults of single qubits. In circuit-level simulation the locator reaches about one qubit spacing, and injections into real data validate the classifier. Applied to public data from two generations of Google processors, the syndromes show that extended error bursts are about 210 times rarer per cycle in a Willow distance-29 repetition code than in the 2022 codes. Counting only bursts that raise at least half of a patch's checks by 0.035 per cycle, they are at least 45 times rarer on a 105-qubit Willow chip. Four outlier qubits cause 78% of the single-qubit faults on that chip. In the distance-29 code, the syndromes isolate the population of correlated events, about one per hour, that has been implicated in its error floor. These events decay within about a millisecond, spread in the plane of the chip rather than along the code, and appear in the syndromes and raw outcomes as symmetric measurement errors of the measure qubits, consistent with impacts that shift qubit frequencies. Error correction can thus double as a continuous diagnostic of the chip it runs on.",
-   "genre_ids": [
-    "qec",
-    "nisq"
-   ]
-  },
-  {
-   "arxiv_id": "2612.11609",
-   "title": "Improving Weighted Union-Find Decoding Toward MWPM for Near-Term Surface-Code Quantum Computing",
-   "authors": [
-    "Heramb Kumar Karil",
-    "Selvagangai C.",
-    "Foram P. Shingala",
-    "Natarajan Venkatachalam"
-   ],
-   "published_at": null,
-   "abstract": "Real-time fault-tolerant quantum error correction (QEC) on planar surface codes motivates decoders combining high accuracy with hardware-amenable operations. Weighted Union-Find (WUF) is an attractive alternative to Minimum-Weight Perfect Matching (MWPM), but suffers a persistent logical error rate (LER) gap under realistic noise. We trace this gap to (i) boundary-sink ambiguity in opposing-boundary bridging clusters and (ii) premature halting (\"over-locality\") of hook-fault clusters. We evaluate two refinements in C++ on Stim rotated surface-code circuits (odd $3 \\le d \\le 13$; $10^6$ near-threshold, $10^8$ deep sub-threshold shots/point). Decoder 1 ($D_1$) applies multi-root minimum-weight tree peeling only to bridging clusters, improving upon WUF in all regimes. To overcome over-locality, we add growth-time-deficit secondary expansion, exposing a \"bliss point\" dilemma: unconditional growth helps $d \\in \\{3,5\\}$ but over-merges for $d \\ge 7$, degrading deep sub-threshold circuit-level logarithmic MWPM-gap closure ($0\\%$=WUF, $100\\%$=MWPM) to $-407.13\\%$ at $d=13$. Decoder 2 ($D_2$) resolves this via dual-path selection, choosing the lighter spanning-tree chain across both forests per shot. Without $(d,p)$-retuning, $D_2$ eliminates over-merging and preserves WUF-comparable thresholds ($0.7207\\%$ vs. $0.7186\\%$ circuit-level; $3.5657\\%$ vs. $3.5724\\%$ phenomenological), closing $+14.86\\%$ near threshold (up to $+19.78\\%$) and $+12.38\\%$ deep sub-threshold of the $d=13$ circuit-level gap ($+27.16\\%$ phenomenological). Finally, $P_{99.9}$ peeling workloads ($10^7$ shots/point, $d \\ge 5$) scale in detector count $N$ as $N^{0.76}, N^{0.63}$ for $D_1$ and $N^{1.06}, N^{1.12}$ for $D_2$'s extended branch (super-linear Mean), with an unoptimized serial multiplier up to $102.9\\times$ at $d=13$ motivating tighter growth bounds and FPGA/ASIC synthesis.",
-   "genre_ids": [
-    "qec",
-    "ft"
-   ]
-  },
-  {
-   "arxiv_id": "2612.10464",
-   "title": "A High-Rate qLDPC Code Encoding 970 Logical Qubits",
-   "authors": [
-    "Yuliang Xiong",
-    "Yicheng Guang",
-    "Yueqi Chen",
-    "Xun Gao"
-   ],
-   "published_at": null,
-   "abstract": "Fault-tolerant quantum algorithms operate on hundreds to thousands of logical qubits, so a code should be judged by the failure probability and the physical cost of holding all of them. Surface codes and bivariate bicycle (BB) codes encode few logical qubits per block, and such a task spans tens to hundreds of blocks. High-rate pair-partition codes can hold close to one thousand logical qubits in one block, but verified distance lower bounds and task-level evaluations are seldom established for such blocks. In this work, we present P241, a quasi-cyclic pair-partition code with parameters $\\code{2892}{970}{d}$ and weight-12 checks. We established $d\\geq32$ using a symmetry-reduced exhaustive search, and an explicit logical operator of weight 96 gives $d\\leq96$. Under data depolarization at $6.5\\%$ with perfect syndromes, P241 held 970 logical qubits in 2892 data qubits with a task failure probability of $1.30\\%$, whereas the 144- and 288-qubit BB codes needed 4.03 and 8.07 times as many data qubits and had task failure probabilities of $14.28\\%$ and $2.80\\%$. Under circuit-level noise, P241 used 4820 physical qubits including measurement ancillas, the fewest among the five codes compared. With a relay-BP decoder, we observed zero failures in 4096 samples in each of three noise conditions over six syndrome cycles, which bounds its task failure probability below $0.129\\%$ at 95\\% confidence.",
-   "genre_ids": [
-    "qec",
-    "ft"
-   ]
-  },
-  {
-   "arxiv_id": "2612.10090",
-   "title": "Real-Time Controller-Decoder Demonstration for Early Logical Non-Clifford Circuits",
-   "authors": [
-    "Yaniv Kurman",
-    "Tom Dvir",
-    "Avishai Ziv",
-    "Ethan Baratz",
-    "Dean Poulos",
-    "Lorenzo Leandro",
-    "Yoav Romach",
-    "Yonatan Cohen"
-   ],
-   "published_at": null,
-   "abstract": "Executing non-Clifford logical circuits under quantum error correction requires real-time control logic and controller-decoder coordination. In particular, magic-state preparation relies on heralded protocols with real-time decision making, and non-Clifford logic requires decoding-dependent pulse modification. Here, we show how an integrated controller-decoder system orchestrates these operations within a unified execution framework. As a representative workload, we implement logical iterative quantum phase estimation on a distance-3 surface code, where each shot performs heralded abort-and-retry state preparation and decoding-dependent feed-forward, with gate parameters updated from decoded logical outcomes within the same execution flow. Although no physical qubits are used, the system executes the full control and decoding workload as it would with quantum hardware. Using a CPU-based MWPM decoder, we measure latencies below 3.2 us and 2.84 us for 90% and 75% of shots, respectively, at a physical error rate of 0.3%, including decoding, bidirectional communication, and feed-forward processing. To further reduce this latency, we implement a real-time decoder-selection between an embedded decoder in the controller's Pulse Processing Unit (PPU) and the CPU decoder. The embedded decoder is used when all ancillary qubits are measured in |0>, achieving a deterministic decoding latency of 236 ns and reducing the average decoding latency to 349 ns (558 ns) at physical error rates of 0.1% (0.3%). These results demonstrate a controller-decoder orchestration framework for non-Clifford logical circuits that is independent of the error-correcting code, decoder implementation, and qubit modality. Moreover, this qubitless setup enables systematic exploration of the scaling, performance, and architecture of the classical hardware required for fault-tolerant quantum computing.",
-   "genre_ids": [
-    "ft",
-    "qec"
-   ]
-  },
-  {
-   "arxiv_id": "2612.09313",
-   "title": "Extended detector error model",
-   "authors": [
-    "Isaac H. Kim"
-   ],
-   "published_at": null,
-   "abstract": "We propose an extension of the detector error model for designing universal fault-tolerant quantum circuits, which is a natural generalization of \\texttt{stim}'s detector error model in the presence of $T$-gates. For many magic state preparation protocols, the model lets us simulate the exact measurement statistics of detectors and logical observables purely from Pauli stabilizer operations. This leads to a fast sampling method and a framework for finding Clifford corrections. We provide an open-source implementation, \\texttt{xtim}.",
-   "genre_ids": [
-    "ft",
-    "qec"
-   ]
-  },
-  {
-   "arxiv_id": "2612.08566",
-   "title": "ChatQEC: An Assistant for Quantum Error Correction with Cited Answers, Simulations, and Hardware Runs",
-   "authors": [
-    "Sharmin Afrose",
-    "Vicente A. Leyton-Ortega",
-    "Ethan Seefried",
-    "Nicholas Stapleton",
-    "Sangram Deshpande",
-    "Seung-Hwan Lim",
-    "Travis S. Humble",
-    "Tirthankar Ghosal"
-   ],
-   "published_at": null,
-   "abstract": "Quantum computers need quantum error correction (QEC) to run long computations, yet QEC is hard to learn and its software hard to use. General-purpose chat models do not close the gap: they quote wrong thresholds, confuse code parameters, and often cannot run the circuit they describe. We present ChatQEC, an assistant that answers QEC questions only from evidence it can cite or from a tool it actually ran, and refuses when it has neither. It combines a curated canonical wiki and a typed source registry with hybrid, authority-aware retrieval, and a tool loop in which the model can call 28 tools for QEC simulation, decoding, fault-tolerant compilation, and running circuits on IBM Quantum and IQM hardware. In one conversation, a learner can go from a cited definition to a simulated circuit to that circuit mapped onto a real device, and a researcher can compare decoders without writing a script. The ChatQEC web interface provides clickable citations and each tool's input and output. We evaluate tool use on two external QEC benchmarks, decoder-bench and FTPrimitiveBench, and compare ChatQEC with the same models answering without retrieval or tools. On 98 questions, four models pass 85-89% with ChatQEC and 49-63% without it, with the gain in computation and literature. ChatQEC is available at https://github.com/QSCSoftwareEcosystem/ChatQEC, and a narrated video is provided as supplementary material.",
-   "genre_ids": [
-    "qec",
-    "ft"
-   ]
-  },
-  {
-   "arxiv_id": "2612.11514",
-   "title": "Ultra-high-rate qLDPC codes with static qubits",
-   "authors": [
-    "Laura Pecorari",
-    "Guido Pupillo"
-   ],
-   "published_at": null,
-   "abstract": "Quantum error correction can enable reliable quantum computation, but its physical-qubit overhead remains a major obstacle. High-rate codes, which encode many logical qubits within one block, reduce this overhead, but at the highest rates their connectivity requirements have mostly tied them to reconfigurable qubit platforms. Here we show that compact ultra-high-rate quantum low-density parity-check codes can instead run on static processors. Removing selected checks from bivariate bicycle codes with heavier checks caps the distance at the check weight. We develop a family of codes that saturate this cap at rates up to $3/7$ with exactly certified distances up to $18$ with just a few hundred data qubits, while higher rates are reached below the cap. Their checks are either confined to a bounded disk, as required for neutral atoms coupled through atomic buses, or combine a compact core with a few long-range links, as suited to multilayer superconducting circuits. Under circuit-level noise at a physical error rate of $10^{-3}$, a distance-$16$ code reaches a logical error rate of $\\sim2\\times10^{-11}$ per logical qubit and round with fewer than four physical qubits per logical qubit, and an extrapolated $\\sim10^{-17}$ under erasure-dominated gate noise, as relevant for erasure conversion and detected atom loss. In static atom arrays, the estimated gate and readout times per logical qubit are two to three orders of magnitude shorter than in shuttling-based experiments. These results open a route to compact, fast quantum memories without qubit transport.",
-   "genre_ids": [
-    "qec"
-   ]
-  },
-  {
-   "arxiv_id": "2612.10265",
-   "title": "Unraveling the structure of topological entanglement entropy through irreducible correlations",
-   "authors": [
-    "Le-Yi Lu",
-    "D. L. Zhou"
-   ],
-   "published_at": null,
-   "abstract": "Topological entanglement entropy is an important tool for probing topological order and its long-range correlations. However, the occurrence of spurious topological entanglement entropy calls for a closer examination of the correlations underlying this quantity. Here, we investigate topological entanglement entropy in stabilizer codes using irreducible correlations and decompose it according to the nonlocality of the underlying correlations. This decomposition reveals how long-range correlations contribute to topological entanglement entropy and how localized long-range correlations give rise to spurious contributions. We further analyze the correlation structure of topological entanglement entropy numerically in selected stabilizer codes.",
-   "genre_ids": [
-    "qec"
-   ]
-  },
-  {
-   "arxiv_id": "2612.11713",
-   "title": "Online Neural Postselection of Fault-Tolerant Quantum Resources",
-   "authors": [
-    "Hongkun Chen",
-    "Grace M. Sommers",
-    "J. Wilson Staples",
-    "Yifan F. Zhang"
-   ],
-   "published_at": null,
-   "abstract": "Postselection can suppress logical errors in quantum error-correcting codes. Applying it to resource states before use allows rejected resources to be prepared again without restarting the entire computation. However, selection must then rely on incomplete detector records, making it challenging to assess the quality of resource states. We develop a general framework for scalable online postselection in fault-tolerant quantum computation, in which a neural network is trained to assess resource-state quality using only the partial detector record available at the time of selection. When applied to surface codes, our postselector substantially suppresses logical error rates. At moderate physical error rates and modest postselection rates, postselected resource states achieve performance comparable to perfect resource states, with the residual logical error dominated by noisy teleportation. We further show that postselection gains depend crucially on the spatiotemporal range of the available detector record, and offer a physical interpretation through statistical mechanics.",
-   "genre_ids": [
-    "ft",
-    "qec"
-   ]
-  },
-  {
-   "arxiv_id": "2612.11582",
-   "title": "Fault-Tolerant Compilation of Guppy Programs",
-   "authors": [
-    "Pablo Andres-Martinez",
-    "Henry Semenenko",
-    "Maximilian R\\\"usch",
-    "Callum Macpherson",
-    "Alec Edgington",
-    "Douglas Wilson",
-    "Seyon Sivarajah"
-   ],
-   "published_at": null,
-   "abstract": "We present Guppy FT, an open-source framework for fault-tolerant compilation of quantum programs written in Guppy. With Guppy FT, users with no QEC background can automatically encode their programs using quantum error correction (QEC) architectures that are independently developed by experts. QEC architecture developers enjoy all the expressivity Guppy provides to implement their gadgets, being able to create their own data structures and program arbitrary classical logic alongside their quantum gates. Guppy FT leverages the real-time capabilities of the Quantinuum software stack, enabling developers to program real-time criteria for the management of the QEC architecture's resources. We demonstrate the use of Guppy FT to automatically encode an application-inspired benchmark, and report results from running it on the Quantinuum Helios-1 quantum computer. The experiment uses a Steane code architecture that supports automated QEC cycle insertion and parallel preparation of resource states; both features are shown to contribute to error suppression.",
-   "genre_ids": [
-    "ft",
-    "qec"
-   ]
-  },
-  {
-   "arxiv_id": "2612.10436",
-   "title": "Wider, not deeper: Low-latency decoding of quantum LDPC codes by pruning degenerate faults",
-   "authors": [
-    "Hee-Youl Kwak",
-    "Sangbu Yun",
-    "Jaehee Kim",
-    "Youngjoo Lee",
-    "Young-Ik Sohn",
-    "Jong Yeon Lee",
-    "Dae-Young Yun"
-   ],
-   "published_at": null,
-   "abstract": "Accurate, low-latency decoding is essential for fault-tolerant computing with quantum low-density parity-check codes. Parallel ensembles of belief propagation (BP) decoders can avoid the accumulated latency of sequential decoders, but require diverse branches. We introduce WideBP, an ensemble in which each branch prunes a different set of degenerate faults without losing any logical class. The pruning changes which degenerate errors a branch keeps, turning degeneracy from an obstacle to BP into the source of this diversity. As the ensemble widens with more branches, WideBP becomes both more accurate and faster. On the $[[144,12,12]]$ bivariate-bicycle code at $p=0.1\\%$, it is more accurate than Relay-BP and decodes $29\\times$ faster on average and $464\\times$ faster in the worst case. Designed as a 28-nm ASIC decoder, WideBP reaches a logical error rate per round of $2.5\\times10^{-8}$ at a mean latency of $0.24\\,\\mu$s per round, below the $1\\,\\mu$s error-correction cycle of superconducting processors. On an ultra-high-rate $[[472,122,16]]$ code, WideBP also outperforms Relay-BP in both latency and logical error rate. These results establish ensemble width as a route to more accurate, lower-latency quantum decoding.",
-   "genre_ids": [
-    "qec",
-    "ft"
-   ]
-  },
-  {
-   "arxiv_id": "2612.09580",
-   "title": "Logical Bell-State Verification with Limited Syndrome Information",
-   "authors": [
-    "Yunguang Han",
-    "Zihan Yu",
-    "Xingyuan Bu",
-    "Mohamed Nawareg",
-    "Jiabin Yuan"
-   ],
-   "published_at": null,
-   "abstract": "We study the verification of logical Bell states specified by a Pauli recovery when destructive measurements reveal only basis-compatible syndrome information. If indistinguishable syndromes require opposite Pauli corrections, perfect completeness forces a parity test to accept both outcomes. For two identical blocks using the same decoder and local syndrome-record rules, with separate records and all syndrome pairs included, a positive verification gap requires a common pair of inferable corrected parities. Within the three destructive Pauli settings, the optimal gap is $1/2$, or $2/3$ when all three parities are inferable. In the latter case, equal sampling gives a homogeneous verifier that determines the recovered Bell fidelity and is optimal among single-copy measurements separable across the two blocks. For the Steane code, two maximum-likelihood decoders attain the same single-block success but yield gaps $0$ and $1/2$. A decoder with two inferable parities can correct every single-qubit error, whereas requiring all three under the same readout restrictions forces the optimal logical failure probability to be linear in the physical error probability. Thus a larger verification gap can come at the expense of the code's error suppression.",
-   "genre_ids": [
-    "ft",
-    "qec"
-   ]
-  },
-  {
-   "arxiv_id": "2612.08202",
-   "title": "Towards utility-scale quantum computing using 'LoPi' spin shuttling latticeworks",
-   "authors": [
-    "Zhenyu Cai",
-    "Tim Chan",
-    "Hamza Jnane",
-    "Richard Meister",
-    "Shaun Pexton",
-    "Adam Siegel",
-    "Armands Strikis",
-    "Zhu Sun",
-    "Thomas R. Bromley",
-    "Simon C. Benjamin"
-   ],
-   "published_at": null,
-   "abstract": "High-speed, high-fidelity spin qubit shuttling has been demonstrated in silicon devices. We explore the implications for full-scale QEC in a Looped Pipeline (LoPi) architecture. Using silicon-specific noise models we confirm that surface codes with strong logical error suppression ($\\Lambda\\sim 10$) are supported by current or near-current component fidelities. We model several scenarios; notably when shuttling and gate noise are biased towards phase, permissible two-qubit gate error rates can reach $0.3\\%$. Moreover, LoPi enables transversal operations between logical patches and we find that this benefits logical connectivity in memory, compute, and magic state generation. As an example we show that the common quantum addition subroutine becomes significantly more efficient, matching or exceeding the wall-clock speeds for superconducting systems. Allowing for practical issues such as coherent noise and $1\\%$ component dropout, we estimate that full utility-scale applications (e.g. FeMoco, RSA) are supported by a QPU occupying only a few square millimetres of chip surface.",
    "genre_ids": [
     "qec",
     "ft"

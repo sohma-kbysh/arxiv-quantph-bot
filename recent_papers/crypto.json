@@ -1,6 +1,22 @@
 {
- "generated_at": "2026-12-10T23:55:16Z",
+ "generated_at": "2026-12-11T16:31:57Z",
  "papers": [
+  {
+   "arxiv_id": "2612.16702",
+   "title": "Decoupling physical and key dimensions in quantum key distribution",
+   "authors": [
+    "Anubhav Chaturvedi",
+    "Gustavo H. dos Santos",
+    "Carlos Jara",
+    "Gustavo Lima",
+    "Marcin Paw{\\l}owski"
+   ],
+   "published_at": null,
+   "abstract": "Quantum key distribution (QKD) creates cryptographic keys secured by the laws of physics. High-dimensional (HD) QKD encodes photons in $D>2$ modes, increasing the key and the tolerable error rates. However, every additional mode brings extra noise, so HD QKD outperforms qubit-based QKD only over short distances. With the key dimension fixed before transmission, this trade-off has been regarded as intrinsic. Nonetheless, here we show that this is actually not the case. We introduce a second sifting step that decouples the key dimension from the physical dimension. After the conventional basis sifting, Alice now announces a random subset of $d$ outcomes containing her symbol; Bob keeps the round only if his outcome is in it, so the key dimension $d$ is chosen after the measurement. This strategy keeps every correct detection and removes a fixed fraction of errors, at the cost of revealing $\\log_2(D/d)$ bits. The resulting effect is that HD QKD can now also reach longer propagation distances than qubit-based QKD. Thus, confirming the intuitive idea that HD-QKD should have better performance in realistic scenarios. This second sifting strategy is tailored to work with any decoy-state BB84-like protocol generating composable secure finite-keys. Thus, it can be incorporated into any already deployed QKD system to increase its performance. For instance, considering realistic operating parameters of modern 4D-QKD systems, second sifting yields 70\\% more net key from the same acquired data.",
+   "genre_ids": [
+    "crypto"
+   ]
+  },
   {
    "arxiv_id": "2612.15380",
    "title": "Tight error tolerance thresholds for quantum key distribution",
@@ -196,106 +212,6 @@
    "published_at": null,
    "abstract": "Twin-field quantum key distribution replaces the linear loss scaling of direct transmission with a square-root law by interfering two phase-coherent signals at an untrusted relay, but all demonstrations so far have encoded the key in discrete variables. We show that this advantage persists with Gaussian-modulated coherent states: both users send independent Gaussian-modulated coherent states to an untrusted relay, which announces the click pattern; only single clicks are retained, and a public shift merges the two users' phase sectors into one key string. Asymptotic and composable security against collective attacks is established from measured moments via entanglement-based equivalence, dimension reduction, and semidefinite programming. Simulations show that secret-key rates exceed the repeaterless bound at distances beyond 300 km. These results demonstrate that the twin-field advantage extends to continuous-variable quantum cryptography.",
    "genre_ids": [
-    "crypto"
-   ]
-  },
-  {
-   "arxiv_id": "2612.11461",
-   "title": "Quantum Advantage for All-or-nothing Oblivious Transfer",
-   "authors": [
-    "Esther H\\\"anggi",
-    "Severin Winkler"
-   ],
-   "published_at": null,
-   "abstract": "All-or-nothing (Rabin) oblivious transfer lets a sender transmit a bit $x$ that the receiver obtains with probability $p$, while the sender does not learn whether it arrived. We prove that this primitive cannot be implemented with unconditional security, even approximately, and that for perfectly correct protocols at $p=1/2$ quantum protocols nevertheless outperform all classical ones. Classically, perfect correctness forces a dichotomy: one party can cheat with certainty. A sharp trade-off $2\\epsilon_A+\\epsilon_B\\geq1/2$ between the receiver's and the sender's guessing advantages holds even against semi-honest parties and degrades explicitly with the correctness error. A known quantum protocol achieves $2\\epsilon_A+\\epsilon_B=(2\\sqrt2-1)/4<1/2$ against malicious adversaries, and balancing it with trivial protocols yields a curve of advantages below the classical frontier that meets it only at the two classical endpoints. Our quantum impossibility bound is non-asymptotic, tolerates correctness and security errors, and holds already against purified adversaries, who follow the protocol coherently and only choose a different final measurement. It transfers to guessing-based and to stand-alone simulation definitions. At perfect correctness and $p=1/2$, explicit protocols attain the bound's conditional information measures within the purified model, so stronger guessing bounds must go beyond these measures; the optimal guessing trade-off remains open. In the malicious model, for perfectly correct protocols at $p=1/2$ with finitely many messages, a product bound $(1/2+\\epsilon_B)(1/4+\\epsilon_A)\\geq1/4$ raises the known lower bound on the cheating advantage from $1.097$ to $(1+\\sqrt7)/3\\approx1.215$. Finally, in perfectly correct protocols a purified sender learns the receipt event with certainty whenever the receiver has no guessing advantage.",
-   "genre_ids": [
-    "crypto"
-   ]
-  },
-  {
-   "arxiv_id": "2612.09995",
-   "title": "Quantum Fair Exchange",
-   "authors": [
-    "Hao Chung",
-    "Yi Lee",
-    "Justin Raizes",
-    "Sri AravindaKrishnan Thyagarajan"
-   ],
-   "published_at": null,
-   "abstract": "In quantum fair exchange, two mutually distrustful parties exchange quantum states whose validity can be publicly checked. Fairness requires that an honest party receive the other party's verified state if the exchange succeeds, or recover its own state after verification if it fails. Unlike classical data, which parties can copy before an exchange, quantum states in general admit no such backup. In this work, we give the first formal treatment of quantum fair exchange via a simulation-based definition and establish two complementary results. On the impossibility side, we show that, with a fully classical trusted third party, quantum fair exchange is impossible for non-trivial verification circuits, even against fail-stop adversaries. We give two incomparable results. The first is information-theoretic: it rules out perfect security whenever both accepting subspaces have dimension at least two. The second is computational: assuming unclonable states exist, it rules out negligible-error security for exchanging such states, without any restriction on the dimension of the accepting subspaces. On the feasibility side, we consider a trusted party whose only quantum capability is storage: it can receive, store, and send quantum states, but performs no quantum computation. In light of the impossibility results, this is arguably the minimal quantum capability a trusted party needs to enable quantum fair exchange. In this setting, we construct a protocol that achieves quantum fair exchange provided the trusted party is given input-independent quantum states from a trusted preprocessing phase. Whether this preprocessing can be removed remains open.",
-   "genre_ids": [
-    "crypto"
-   ]
-  },
-  {
-   "arxiv_id": "2612.08831",
-   "title": "Experimental evaluation of quantum physically unclonable functions on cloud-accessible quantum processors",
-   "authors": [
-    "Moon-Seok Kim",
-    "Yongjin Yeom",
-    "Wonmin Son"
-   ],
-   "published_at": null,
-   "abstract": "Quantum physically unclonable functions (QPUFs) offer device authentication based on quantum mechanical rather than computational assumptions, but their security analyses assume noiseless devices. We implement the phase-estimation QPUF of Ghosh et al. [Phys. Rev. Research 6, 043306 (2024)] as a two-stage quantum phase estimation protocol and run it on cloud-accessible trapped ion and superconducting processors, to find out whether hardware noise leaves the authentication signal intact. On the trapped-ion processor with all-to-all connectivity, the two phase-estimation outcomes remain strongly correlated: their coincidence counts cluster at the eigen phases of the secret unitary up to ten precision qubits, and the acceptance rate stays above the analytic lower bound and, for larger registers, far above the chance of a uniform guess. A genuine response is therefore distinguishable from guessing, although noise lowers the acceptance below its noiseless value. On a superconducting processor the acceptance equals the guessing level, so the protocol cannot be demonstrated there with current noise, and error mitigation recovers little. These results show that the completeness of the protocol, rather than its unforgeability, is what present hardware can test, and that the benchmarks are consistent with all-to-all connectivity and low two-qubit error being the decisive hardware features, although the devices could not be compared at equal circuit size. We also give the token-memory error that the acceptance can tolerate. Runs on a second trapped-ion processor used a circuit with a bit-order error and are excluded from these conclusions.",
-   "genre_ids": [
-    "crypto",
-    "hardware"
-   ]
-  },
-  {
-   "arxiv_id": "2612.09036",
-   "title": "Quantum Pseudorandomness of Concatenation-Keyed Permutation-based Functions",
-   "authors": [
-    "Min Liang",
-    "Fengmei Liu"
-   ],
-   "published_at": "2026-12-05T17:00:42Z",
-   "abstract": "Permutation-based design has become the dominant paradigm for modern symmetric primitives, including the NIST standard SHA-3, Ascon, and ChaCha20. We study the quantum pseudorandomness of permutation-based functions in the quantum ideal permutation model with fully quantum access to all oracles. In quantum ideal permutation model, we prove the quantum pseudorandomness of three permutation-based functions---namely $E^{I}_k(x)=P(k\\parallel x)\\oplus(k\\parallel 0^m)$, $E^{II}_k(x)=P(k\\parallel x)\\oplus(k\\parallel x)$, and $E^{III}_k(x)=\\mathrm{trunc}_r(P(k\\parallel x))$. These three constructions are, in order, a variant of Even-Mansour cipher, the underlying structure of Salsa/ChaCha20, and the single-round keyed sponge. All these constructions use \\emph{concatenation} rather than \\emph{XOR} while absorbing the key. In order to achieve the quantum security proof, we propose a decoupling lemma which is useful for proving quantum security of concatenation-keyed constructions. Finally, we settle two minimality questions: $E^{I}_k$ is a minimal QPRP with only one permutation call, and the truncated construction $E^{III}_k(x)$ is the minimal QPRF obtainable from a single permutation call.",
-   "genre_ids": [
-    "pqc",
-    "crypto"
-   ]
-  },
-  {
-   "arxiv_id": "2612.10926",
-   "title": "Noise-Aware Simulation and Finite-Check Analysis of Local-Operations Quantum Secret Sharing",
-   "authors": [
-    "Kartick Sutradhar"
-   ],
-   "published_at": null,
-   "abstract": "Quantum secret sharing (QSS) distributes a secret among spatially separated participants so that only an authorized coalition can reconstruct it. Local operations and classical communication (LOCC) provide an attractive recovery model because participants need not perform a joint quantum operation. This paper presents a reproducible simulation-based performance study of the standard $(2,n)$ LOCC-QSS construction based on orthogonal multipartite $d$-qudit states. The study is motivated by the local distinguishability and security framework of Yang \\emph{et al.} and does not claim a new quantum sharing primitive. We formulate a transparent stochastic channel model in which each transmitted qudit is independently replaced by a maximally mixed state with probability $p$. This yields a closed-form check-error probability and a finite-sample probability of falsely aborting an honest session. We compare these quantities with a deliberately simplified intercept-measure- resend benchmark in which a disturbed check outcome is uniformly randomized. Monte Carlo experiments use $200\\,000$ trials per parameter point, prime dimensions $d\\in\\{3,5,7,11\\}$, $n=d$ participants/qudits, and four channel noise levels. The results show the expected trade-off: increasing the number of check rounds improves detection of the benchmark attack but also increases the probability of an honest abort under channel noise. We report analytic values alongside simulation estimates, standard errors, assumptions, and limitations so that the numerical results are auditable. The paper provides a baseline for subsequent density-matrix and device-level studies of LOCC-QSS.",
-   "genre_ids": [
-    "crypto"
-   ]
-  },
-  {
-   "arxiv_id": "2612.09687",
-   "title": "Modeling continuous variable quantum key distribution over space-division multiplexed multicore fibers",
-   "authors": [
-    "Ivana Gasulla",
-    "Francisco Javier Fraile-Pelaez",
-    "Jos\\'e Capmany"
-   ],
-   "published_at": null,
-   "abstract": "We extend a crosstalk aware model of space division multiplexed quantum key distribution in multicore fibers, previously developed for decoy state BB84 [Opt. Express 27(5), 7047 (2019)], to Gaussian modulated coherent state continuous variable QKD with homodyne or heterodyne detection. Intercore crosstalk from quantum and classical cores is mapped onto untrusted excess noise, and the per core modulation variances become coupled optimization variables. For 7 core fibers, continuous variable QKD is more sensitive than discrete variable QKD to crosstalk among quantum cores, because leaked power scales with the modulation variance, but tolerates copropagating classical channels better.",
-   "genre_ids": [
-    "crypto",
-    "network"
-   ]
-  },
-  {
-   "arxiv_id": "2612.11168",
-   "title": "The complexity of classical shadows and minimal quantum cryptography",
-   "authors": [
-    "Bruno Cavalar",
-    "Boyang Chen",
-    "Matthew Gray",
-    "Zhengfeng Ji"
-   ],
-   "published_at": null,
-   "abstract": "We characterize the existence of i.o.-EFI pairs by the infinitely-often weak hardness of a meta-complexity problem over uniformly samplable distributions. This partially solves an open question of [Cavalar, Chen, Coladangelo, Gray, Hu, Ji, and Li, ECCC TR25-221], who obtained a characterization with strong hardness holding only over non-uniformly samplable distributions. Along the way, we also introduce a new state complexity measure (shadow complexity) that measures the typical mutual algorithmic information between a quantum state and its classical shadows. This may be of independent interest.",
-   "genre_ids": [
-    "complexity",
     "crypto"
    ]
   }

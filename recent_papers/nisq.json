@@ -1,6 +1,54 @@
 {
- "generated_at": "2026-12-10T23:55:16Z",
+ "generated_at": "2026-12-11T16:31:57Z",
  "papers": [
+  {
+   "arxiv_id": "2612.16668",
+   "title": "Learning Target-Equivalent Noise Channels with Applications in Hamiltonian Simulation",
+   "authors": [
+    "Ruiqi Zhang",
+    "Zhiwen Zong",
+    "Yi-Cong Zheng",
+    "Rui-Cheng Guo",
+    "Zhenxing Zhang",
+    "Yulei Ye",
+    "Weixiao Sun",
+    "Sainan Huai",
+    "Shuo Zhou",
+    "Shengyu Zhang",
+    "Zhaohui Wei"
+   ],
+   "published_at": null,
+   "abstract": "Many quantum error mitigation (QEM) protocols rely on detailed knowledge of the underlying noise, but obtaining such information through complete noise-channel reconstruction can be costly. We introduce target-equivalent noise learning (TENL), a QEM framework that learns a sparse Pauli--Lindblad (SPL) model from noisy Pauli expectation values obtained from structure-matched Clifford circuits. This target-equivalent model reproduces the noisy expectation values of a target circuit without necessarily reconstructing the full and more complicated physical noise model. Under an angle-independent SPL noise assumption, we prove that exact agreement on the complete structure-matched Clifford circuit family extends to arbitrary rotation angles, including those yielding non-Clifford circuits. We further establish that target-equivalent models support common QEM protocols, including zero-noise extrapolation (ZNE) and probabilistic error cancellation (PEC) and perform well on actual noisy quantum circuits. Using nine connected qubits of a 13-qubit superconducting quantum processor, we experimentally demonstrate that TENL-assisted ZNE substantially reduces computational errors in finite-step Ising dynamics, while subsequent Trotter-error extrapolation further improves agreement with the continuous-time reference. For a ten-step circuit containing up to 180 native controlled-$Z$ gates, TENL-assisted mitigation gives a zero-noise point estimate within $10^{-2}$ of the noiseless finite-$N$ reference. Finite-shot numerical simulations on circuits with up to 64 qubits provide further evidence of the effectiveness of TENL at larger circuit sizes.",
+   "genre_ids": [
+    "nisq"
+   ]
+  },
+  {
+   "arxiv_id": "2612.16220",
+   "title": "Measurement-order dependence of spin-1/2 dephasing under Brownian noise in a single noise realization",
+   "authors": [
+    "Qirui He",
+    "Ren-Bao Liu"
+   ],
+   "published_at": null,
+   "abstract": "Non-stationary noises are widely encountered in both natural and engineered systems. In quantum systems, decoherence caused by such noises is difficult to characterize and control, due to the divergence of the noise spectra at the low-frequency limit. In this work, we focus on an important class of non-stationary noise, namely, Brownian noise, which arises from Brownian motion and has a power spectrum scaling as $1/f^2$. We numerically simulate the dephasing of a spin-1/2 subject to Brownian noise and investigate how the observed decoherence depends on the measurement protocol. Specifically, we compare two commonly adopted measurement protocols: (1) the block-by-time protocol, in which all $N$ shots at a given evolution time are performed consecutively, and (2) the interleaved-by-iteration protocol, in which each of $N$ iterations sweeps through all evolution times. For both protocols, we derive analytic expressions for the mean polarization and its variance, verify them by Monte Carlo sampling, and use them to construct pointwise 95% prediction bands whose coverage we check numerically. Our results show that the order and timing of repeated measurements can significantly influence the statistical properties of the observed dephasing, an effect that must be considered when noise parameters are inferred from a single noise realization.",
+   "genre_ids": [
+    "foundations",
+    "nisq"
+   ]
+  },
+  {
+   "arxiv_id": "2612.15594",
+   "title": "QUBO Formulations of Optimized Finite State Machine Sequences",
+   "authors": [
+    "Robert A. Dunn"
+   ],
+   "published_at": null,
+   "abstract": "We present a means of creating optimal state transition sequences as an ordered set of distinct actions. We expand our earlier work on cellular automata by considering the selection of operations on the state from multiple options, with examples presented for unconstrained operations on fixed-size states (Rubik's cube), constrained operations on fixed-size states (sliding tile puzzles), pattern matching replacement operations on variable-size states (automated proof generation), and multiple input, multiple output algorithm construction on variable-size states (the Minimum Circuit Size Problem).",
+   "genre_ids": [
+    "nisq"
+   ]
+  },
   {
    "arxiv_id": "2612.14600",
    "title": "Tensor-network noise learning of untwirled CZ layers on an IBM heavy-hex processor",
@@ -182,103 +230,6 @@
    "genre_ids": [
     "nisq",
     "sim"
-   ]
-  },
-  {
-   "arxiv_id": "2612.08813",
-   "title": "Instance hardness and hardware readiness for quantum optimization in breast-cancer screening: a pre-specified benchmark at operations and per-exam scale",
-   "authors": [
-    "Achraf Toufah",
-    "Rana Saad",
-    "Moulay Youssef El Hafidi"
-   ],
-   "published_at": null,
-   "abstract": "Quantum optimization is a promising direction for healthcare operations, and identifying the instances that are hard for state-of-the-art classical solvers is the first step towards targeting it. We present a pre-specified benchmark of quantum-optimization candidates at the two scales of a breast-cancer screening service: national screening operations and the per-exam imaging pipeline. Twelve operations candidates were enumerated; five were benchmarked on seeded synthetic instances calibrated to published Saudi screening statistics, and seven were assessed analytically. A pre-specified rule classified a candidate as classically certified when a classical solver proved an optimality gap of at most 1.0% within the operational time limit on every realistic instance. CP-SAT proved optimality at national scale for radiologist rostering (3,864 binary variables, 0.28-0.41 s), double-reading assignment and matched-cohort selection, and reached a worst proven gap of 0.16% for screening-site location, so four of five candidates were classically certified. Mobile-unit routing remains open: LKH-3 and OR-Tools routes agree to within about 2%, but the best valid lower bounds leave gaps of 72.7-96.8% at cluster and national scale. National instances exceed the larger current annealer clique-embedding ceiling by factors of 21.5 to 20,881. At the per-exam scale, cross-view lesion correspondence posed as a QUBO went beyond a linear assignment in 7 of 200 patient-sides (6 of 151 on a held-out cohort), three solvers returned identical matches, and the highest-confidence pairing had the highest dual-view ground-truth overlap in both analysis runs. We release the generators, formulations and embedding measurements as a readiness benchmark for future hardware and for tighter routing bounds.",
-   "genre_ids": [
-    "nisq",
-    "algo"
-   ]
-  },
-  {
-   "arxiv_id": "2612.09243",
-   "title": "Quantum chip seismology: Locating and classifying correlated errors from error-correction syndromes",
-   "authors": [
-    "Saroj Baral",
-    "Manoj Khatri"
-   ],
-   "published_at": null,
-   "abstract": "Quantum error correction suppresses independent errors exponentially, so rare correlated events set its error floor. High-energy impacts raise the error rates of many qubits at once, and faulty qubits, such as ones that leak or couple to a defect, make errors that recur for many cycles. Locating and identifying such events has so far required monitor qubits, on-chip resonators or external particle detectors. We show that the syndromes a running code already measures form a sensor array for its own chip, much as a network of seismometers locates an earthquake. A likelihood inversion of the syndromes estimates each event's position, onset, strength and footprint, and a classifier separates impacts from faults of single qubits. In circuit-level simulation the locator reaches about one qubit spacing, and injections into real data validate the classifier. Applied to public data from two generations of Google processors, the syndromes show that extended error bursts are about 210 times rarer per cycle in a Willow distance-29 repetition code than in the 2022 codes. Counting only bursts that raise at least half of a patch's checks by 0.035 per cycle, they are at least 45 times rarer on a 105-qubit Willow chip. Four outlier qubits cause 78% of the single-qubit faults on that chip. In the distance-29 code, the syndromes isolate the population of correlated events, about one per hour, that has been implicated in its error floor. These events decay within about a millisecond, spread in the plane of the chip rather than along the code, and appear in the syndromes and raw outcomes as symmetric measurement errors of the measure qubits, consistent with impacts that shift qubit frequencies. Error correction can thus double as a continuous diagnostic of the chip it runs on.",
-   "genre_ids": [
-    "qec",
-    "nisq"
-   ]
-  },
-  {
-   "arxiv_id": "2612.09623",
-   "title": "Scalable Decomposition-based Quantum Optimization for Wireless Communications: Algorithm and Evaluation",
-   "authors": [
-    "Gan Zheng",
-    "Ioannis Krikidis"
-   ],
-   "published_at": "2026-12-06T11:10:13Z",
-   "abstract": "This paper studies large-scale quadratic unconstrained Ising optimization problems in wireless communications by exploiting the small-scale quantum approximate optimization algorithm (QAOA) that can be reliably executed on a Noisy Intermediate-Scale Quantum (NISQ) device. We propose an iterative hybrid partition method that effectively decomposes the original large Ising problem into smaller ones while retaining the interactions between variables. As an illustrative case study, we consider the problem of phase shift optimization where a reconfigurable intelligent surface (RIS) with $1$-bit phase resolution is optimized to facilitate the communications. Extensive results up to $100$ RIS elements through simulators and realistic emulators verify that the proposed algorithm can achieve over $98\\%$ of the optimum performance and is robust against the quantum noise, due to the small number of qubits and the shallow circuits employed. This paves the way for efficiently solving large scale optimization problems in wireless communications using small-scale quantum computers in the NISQ era.",
-   "genre_ids": [
-    "nisq"
-   ]
-  },
-  {
-   "arxiv_id": "2612.08644",
-   "title": "Optimizing Quantum Measurement Shots",
-   "authors": [
-    "Tong Li",
-    "Yipei Liu",
-    "Jinyang Li",
-    "Lei Yang"
-   ],
-   "published_at": null,
-   "abstract": "In today's quantum-as-a-service cloud offerings, users are charged by the number of measurement shots, and the shot count also directly determines output fidelity. Existing tools either stop execution online or derive a budget from a closed-form noise model; neither predicts the fidelity a given circuit will actually reach. We propose an automated optimization framework for quantum measurement shots: given a query circuit and a target backend, it determines a shot budget that balances fidelity and cost. Its main path retrieves behaviorally similar records from an offline shot-fidelity database, fits a parametric convergence model, and derives a confidence-bounded recommendation. On 327 test circuits spanning four circuit families and six noise snapshots, the framework raises the fidelity attainment rate of the 271 circuits served by its main path from 80.4% to 93.0% under the same total budget and, over all circuits, meets the fidelity target with 23% fewer shots (790 on average) than a uniform baseline. Validation on a real IBM Quantum device confirms that the recommendations transfer to hardware: the measured fidelity matches the simulation within 0.0033, and the recommended budget is near-optimal, with further shots yielding only marginal reliability gains.",
-   "genre_ids": [
-    "nisq"
-   ]
-  },
-  {
-   "arxiv_id": "2612.10163",
-   "title": "Heuristic Quantum Advantage from the Butterfly Effect: OTOCs of Charge-Conserving Circuits on a Trapped-Ion Processor",
-   "authors": [
-    "Hrant Gharibyan",
-    "Siddharth Hariprakash",
-    "Nicholas E. Sherman",
-    "Cheng-Ju Lin",
-    "Hovnatan Karapetyan",
-    "Mohammed Zuhair Mullath",
-    "Lukas Broers",
-    "Seiji Yunoki",
-    "Hayk Tepanyan"
-   ],
-   "published_at": null,
-   "abstract": "Out-of-time-ordered correlators (OTOCs) quantify the quantum butterfly effect, the sensitivity of many-body dynamics to a local perturbation, and are leading candidates for a verifiable quantum advantage. In circuits without conservation laws, however, the butterfly signal decays with depth and falls below $10^{-2}$ by the time classical simulation becomes intractable. Here we show that a $U(1)$ conservation law removes this trade-off. For charge-conserving random circuits we obtain the late-time second- and fourth-order OTOC of every charge sector in closed form from a sector-wise Haar average, and find values of order one away from half filling, with the fourth-order correlator separating into a classical random walk of the charge and a coherent remainder that nearly cancel above half filling. The larger signal makes the protocol about a 1000 times more shot-efficient than without a conservation law, and thereby feasible on trapped-ion processors. We implement it on Helios, Quantinuum's 98-qubit trapped-ion quantum computer, and measure the fourth-order OTOC of a single circuit as a function of the initial charge $q$. This circuit is exactly solvable in its dilute and nearly full sectors, which calibrate a one-parameter error mitigation, and classically challenging in between, where the processor measures the butterfly signal to an accuracy that is beyond the reach of state-of-the-art classical methods, including Pauli-path and tensor-network simulation. Our results identify OTOCs of charge-conserving circuits as a viable path to shot-efficient practical quantum advantage.",
-   "genre_ids": [
-    "nisq",
-    "algo"
-   ]
-  },
-  {
-   "arxiv_id": "2612.09815",
-   "title": "Algorithmic error mitigation for Quantum Vector Symbolic Architectures through iterative retraining",
-   "authors": [
-    "Fabio Cumbo",
-    "Varun Puram",
-    "Bryan Raubenolt",
-    "Jayadev Joshi",
-    "Abu Kaisar Mohammad Masum",
-    "Sercan Aygun",
-    "Daniel Blankenberg"
-   ],
-   "published_at": null,
-   "abstract": "Quantum Vector Symbolic Architectures (QHDC) enable exponential state-space compression for neuromorphic computing, but executing Multiply-Add-Permute operations on Noisy Intermediate-Scale Quantum (NISQ) hardware remains challenging. Conventional designs rely on Linear Combination of Unitaries (LCU) for bundling, Quantum Fourier Transforms (QFT) for permutation, and multi-controlled Hadamard tests for similarity, incurring prohibitive circuit depths and ancilla overhead. We redesign QHDC around Symbolic Phase Accumulation (SPA), which shifts bundling from quantum adders to classical unitary synthesis. Compiling M vectors into one diagonal operator makes bundling cost independent of M. Paired with a digital modulo-2N permutation and a control-free compute-uncompute similarity test, SPA uses only 12-14 two-qubit gates and zero ancillas on a 4-qubit register for bundles up to M=128, versus over 36,000 two-qubit gates for an LCU multiplexer at M=16. Sweeping hypervector dimensionality (D) and input resolution maps the NISQ operating envelope: noise-free accuracy peaks at D=32, while noisy performance degrades monotonically with two-qubit gate count. At D=512, 1,020 two-qubit gates collapse accuracy to chance, isolating D=8 to 32 as the NISQ-viable regime. This depth compression enables iterative retraining directly on quantum hardware. Closing the training loop through the noisy channel acts as intrinsic error mitigation, adapting decision boundaries to the device decoherence signature. Unlike ideal retraining, hardware-in-the-loop retraining on an IBM Heron processor recovers roughly half the accuracy lost to noise (+0.112 held-out ROC-AUC; +0.098 overall accuracy), showing quantum neuromorphing models can intrinsically compensate for hardware errors.",
-   "genre_ids": [
-    "nisq",
-    "qml"
    ]
   }
  ]

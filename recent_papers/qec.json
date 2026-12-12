@@ -1,6 +1,63 @@
 {
- "generated_at": "2026-12-11T20:36:03Z",
+ "generated_at": "2026-12-12T00:19:29Z",
  "papers": [
+  {
+   "arxiv_id": "2612.17294",
+   "title": "Provably stable quantum thermal phases of matter",
+   "authors": [
+    "Chao Yin",
+    "Yaodong Li",
+    "Vedika Khemani",
+    "Tibor Rakovszky"
+   ],
+   "published_at": null,
+   "abstract": "We prove the stability of ground-state order to both nonzero temperature and arbitrary weak local Hamiltonian perturbations for a class of quantum stabilizer Hamiltonians that includes the four-dimensional toric code and certain quantum LDPC codes. We identify sufficient conditions for such stability that build on two local-topological-order-type conditions familiar from ground-state stability --- local indistinguishability of ground states, and consistency between local and global ground spaces --- supplemented by a third condition requiring that small connected components of excitations be removable by operators acting locally in their vicinity. These conditions yield a convergent series expansion for the quantum partition function, which establishes three complementary manifestations of phase stability: analyticity of the free energy, robustness of bottlenecks in Hilbert space giving rise to long-lived passive memories, and, in finite spatial dimensions, equivalence of thermal states via two-way local quantum channel circuits. Our proof extends classical cluster-expansion methods to quantum systems via a spacetime path-integral representation of the partition function, an approach that also furnishes an alternative proof of ground-state stability. Our results provide a unified framework for understanding the robustness of low-temperature quantum phases of matter and passive quantum memories.",
+   "genre_ids": [
+    "qec",
+    "foundations"
+   ]
+  },
+  {
+   "arxiv_id": "2612.17014",
+   "title": "Learning Atom Loss with Scalable Neural Decoders for Quantum Error Correction",
+   "authors": [
+    "J. Chen",
+    "Y. Jing",
+    "D. Niu",
+    "E. Xiong",
+    "W. Geng",
+    "C. Zhu",
+    "J. Liu",
+    "X. Lv"
+   ],
+   "published_at": null,
+   "abstract": "Neutral-atom quantum processors provide a scalable platform for fault-tolerant quantum computing, with atom loss representing a primary physical error mechanism. Lost atoms complicate syndrome decoding and must be actively replaced before vacancies accumulate. We address both challenges on surface codes with a single causal, multi-scale convolutional architecture, ASCEND. Progressively grown from distance 3 to 19 with favorable depth scaling, ASCEND reduces the logical error rate at distance 19 to 0.15 times that of envelope matching and 0.44 times that of its correlated variant under circuit-level noise. With final-readout loss flags, its effective loss distance scales nearly as $d$. Using only feed-forward convolutions without recurrent state, ASCEND decodes continuously in a streaming mode by evaluating each round once and maintains a stable logical error per round over 1,025 rounds at distance 9. We further explore using ASCEND for closed-loop atom replacement by adding an output head that estimates per-site loss probabilities. At $d=7$ under a projected rubidium noise model with a one-round feedback delay, this approach nearly halves the logical error per round compared with the best periodic schedule, while requiring only about one-sixth as many replacements. A single neural architecture therefore has the potential to unify scalable decoding and closed-loop control for neutral-atom qubits.",
+   "genre_ids": [
+    "qec",
+    "ft"
+   ]
+  },
+  {
+   "arxiv_id": "2612.16200",
+   "title": "Optimizing Quantum Error Correction Codes for Biased Noise with Spatial Non-Uniformity and Correlations",
+   "authors": [
+    "Remmy Zen",
+    "Giacomo Pantaleoni",
+    "Omprakash Chandra",
+    "John F. Kam",
+    "Fazeleh S. Kazemian",
+    "Thomas M. Stace",
+    "Gavin K. Brennen",
+    "Kavan Modi",
+    "Angus Southwell"
+   ],
+   "published_at": null,
+   "abstract": "Quantum error correction (QEC) codes are often designed and evaluated using independent and identically distributed noise. In physical devices, however, the noise is often biased toward one Pauli error, varies across the device, and can be correlated between qubits. We introduce a framework that tailors QEC codes to such noise in both the code-capacity and circuit-level settings. It combines three approaches of increasing cost: patch Clifford deformation, which optimizes a small repeating unit of qubits; global Clifford deformation; and direct code search. We test our framework on the surface, color, and bivariate bicycle codes. First, we find that the optimization needs an accurate model of the target noise. Deformations optimized in the code-capacity setting transfer poorly to the circuit-level setting, the code size matters, and the bias strength need not be known exactly but should not be underestimated. Second, the more costly approaches can give larger gains, but the cheapest one still gives a large gain. Direct code search often finds the best small codes, while patch deformation comes close to global deformation with a search space that does not grow with the code size. The patch improves the logical performance of the largest codes we study by 30-90$\\times$ under strong bias. These results suggest that tailoring codes to a characterized device, at least with a patch, is a low-cost way to improve QEC experiments.",
+   "genre_ids": [
+    "qec",
+    "ft"
+   ]
+  },
   {
    "arxiv_id": "2612.06368",
    "title": "Succinct Post-Quantum Zero-Knowledge Proofs of Floating-Point Language-Model Inference",

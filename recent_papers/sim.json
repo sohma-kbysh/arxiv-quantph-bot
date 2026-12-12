@@ -1,6 +1,39 @@
 {
- "generated_at": "2026-12-11T20:36:03Z",
+ "generated_at": "2026-12-12T00:19:29Z",
  "papers": [
+  {
+   "arxiv_id": "2612.17309",
+   "title": "Coherent-core simulation for quantum dynamics",
+   "authors": [
+    "Pablo Bermejo",
+    "M. Cerezo"
+   ],
+   "published_at": null,
+   "abstract": "The correlations generated during the evolution of a quantum system need not be equally important for all quantities of physical interest. Motivated by this observation, we introduce a general framework for simulating quantum dynamics called coherent-core simulation (CCS). In CCS, we exploit the structure of the evolution, possibly through a change of representation, to identify a subsystem, the coherent core, within which we retain the quantum dynamics. The rest of the system is treated as an environment whose influence on the core is described at a lower computational cost. In particular, we discuss how to couple the coherent core to effective fields, stochastic trajectories, and compressed quantum states, and how to account for additional quantum correlations by combining simulations on different coherent subsystems. CCS thus allows us to tailor the simulation of quantum dynamics to the physical quantities we wish to calculate.",
+   "genre_ids": [
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.15933",
+   "title": "QuantumBenchPhase: A quantum simulation and benchmarking library for generating phase diagrams",
+   "authors": [
+    "Adam Godel",
+    "Adrian Acosta",
+    "Maggie Bao",
+    "Connor Howe",
+    "Sarah Chehade",
+    "Vardaan Sahgal",
+    "Joan \\'Etude Arrow",
+    "Brian J. McDermott"
+   ],
+   "published_at": null,
+   "abstract": "Application-oriented quantum benchmarking increasingly centers on Hamiltonians rather than hardware metrics, but a Hamiltonian alone is not a benchmark: it must be mapped, swept across a parameter family, executed, and reduced to an observable. We argue that phase diagrams organize this workflow, asking whether a method reproduces the shape of an entire parameterized family, including any boundary where behavior changes, rather than a single circuit. We present QuantumBenchPhase (QBP), a modular open-source Python library that configures this workflow in one command. QBP provides built-in lattice models, the variational quantum eigensolver (VQE), iterative quantum phase estimation (IQPE), the density matrix renormalization group (DMRG), open and periodic boundaries, and parallel execution, and ingests any HamLib Hamiltonian. Its error mitigation (dynamical decoupling, zero-noise extrapolation, and M3 readout correction) shares a common interface, so new techniques plug in modularly. Because model, geometry, observable, method, backend, and mitigation are independent parameters of one specification, a single change isolates one variable, and quantum results are checked against classical or exact references. VQE reproduces the analytic Haldane energy landscape to a mean absolute error of 0.90 against DMRG's 0.011, and a noisy single-qubit band-structure run holds VQE's mean error to 0.013 against IQPE's 0.036. Hubbard spin structure factors recover paramagnetic, ferromagnetic, and antiferromagnetic phases, site densities separate hard-wall from soft-confinement boundaries, and on IQM Garnet our error mitigation cuts mean energy error from 2.08 to 0.79. HamLib's molecular hydrogen, transverse-field Ising, and 3-SAT Hamiltonians run through the same interface, resolving on hardware where a fixed 3-SAT instance family becomes unsatisfiable, to within 0.10 clauses.",
+   "genre_ids": [
+    "nisq",
+    "sim"
+   ]
+  },
   {
    "arxiv_id": "2612.17286",
    "title": "Sampling Pauli-Propagated Operators with Neural Quantum States: Real-Time Correlations and Excitation Spectra of 2D Quantum Magnets",

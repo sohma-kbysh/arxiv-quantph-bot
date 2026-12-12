@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T19:21:55Z",
+ "generated_at": "2026-12-12T22:58:45Z",
  "papers": [
   {
    "arxiv_id": "2612.17208",
@@ -74,35 +74,6 @@
    "abstract": "Constant-depth quantum circuits can solve relation problems that their classical counterparts provably cannot solve. Until now, the strongest complexity-theoretic separation for $QNC^0$-circuits was against $AC^0$, the class of constant-depth, polynomial-size classical circuits composed of unbounded fan-in AND and OR gates, as well as NOT gates. The classical lower bounds in all demonstrations of that separation rely on random restrictions and switching lemmas. Here we extend these separations to $AC^0[p]$, the class obtained by augmenting $AC^0$ with unbounded fan-in $MOD_p$ gates. In a first result, we give, for each prime $p$, a relation problem that $QNC^0$-circuits over a fixed finite gate set can solve with probability at least 99/100, but that cannot be solved by $AC^0[p]$-circuits with probability at least 2/3. The validity of a proposed solution can nevertheless be checked in $AC^0[p]$. The classical hardness is proven by deriving a contradiction with the fundamental lower bound by Razborov-Smolensky that $MOD_6$ cannot be approximated by $AC^0[p]$-circuits for any prime $p$. In a second result, we apply the polynomial-approximation method behind this lower bound. Using known fault-tolerant techniques, this yields a separation between $AC^0[2]$ and noisy 2D-local $QNC^0$-circuits. Since no lower bounds comparable to those of Razborov-Smolensky are known for even slightly stronger models such as $AC^0[6]$, extending this unconditional quantum advantage to such models will require a breakthrough in classical circuit complexity.",
    "genre_ids": [
     "complexity"
-   ]
-  },
-  {
-   "arxiv_id": "2612.13584",
-   "title": "The Source of the Power and Limitations of QAC$^0$",
-   "authors": [
-    "Lucas Gretta",
-    "Malvika Raj Joshi"
-   ],
-   "published_at": null,
-   "abstract": "OpenAI recently proved that Parity $\\not \\in$ QAC$^0$. Although they left it as an implicit bound, their proof yields a $\\Omega(\\log \\log \\log n)$ lower bound for parity for both QAC$^0$ and QAC$^0[\\mathrm{QRAM}]$ (i.e. with an Indexing oracle) with polynomially many ancillae. We present some new independent results that both strengthen OAI's lower bound and highlight the gaps in the current understanding of QAC$^0$ Our results show: 1. Any $O(1)$-depth QAC circuit can be compressed so that its ancilla count is polynomial in its size (number of multi-qubit gates), while exactly preserving the induced channel on any designated set of target registers. This means that even with arbitrarily large quantum advice, i.e. QAC$^0/\\infty$, any non-negligible correlation with Parity is impossible in $O(1)$ depth using only poly$(n)$ multi-qubit gates. Note, OAI's proof only rules out poly$(n)$-qubit advice. 2. Strong pseudo-randomness is not achievable in QAC$^0$. In fact, both classical PRGs and their quantum analogues, (strong) pseudo-random unitaries, are equivalent to Fanout/Parity. In contrast, weak PRUs, which do not provide security against inverse queries, are known to be in QAC$^0$. 3. For any fixed index state (not necessarily classical), the map implementing coherent indexing on every data input can be performed cleanly in QAC$^0$. This upper-bound adds severe limitations on any separation attempts between QAC$^0$ and QAC$^0[\\mathrm{QRAM}]$ via state-synthesis. We also provide a human explanation of the motivation and insights behind OAI's proof, showing that \"localization\" is simply the Fourier tail bound of the corresponding input-preserving (dirty-computation) circuit. Finally, we rewrite the proof to explicitly show the tail bound and isolate where it loses the crucial structure needed for a sharper bound.",
-   "genre_ids": [
-    "complexity"
-   ]
-  },
-  {
-   "arxiv_id": "2612.12924",
-   "title": "A tight lower bound on exact quantum query complexity for symmetric Boolean functions",
-   "authors": [
-    "Zekun Ye",
-    "Yunqi Huang",
-    "Lvzhou Li",
-    "Shenggen Zheng"
-   ],
-   "published_at": null,
-   "abstract": "A fundamental problem in the query model is to determine the largest separation between deterministic query complexity $D(f)$ and exact quantum query complexity $Q_{\\mathrm{E}}(f)$. We resolve this problem for symmetric total Boolean functions on $n$ bits by proving that every nonconstant function $f$ in this class satisfies $Q_{\\mathrm{E}}(f) \\ge \\lceil n/2 \\rceil$, which is tight for the parity function. Since $D(f)=n$ for every such function, we obtain $D(f)\\le 2 Q_{\\mathrm{E}}(f)$, showing that exact quantum algorithms achieve at most a twofold speedup on this class and answering an open question of Ambainis, Iraids, and Nagaj (SOFSEM 2017). Our proof uses Blekherman's decomposition into sums of squares to establish a tight lower bound for symmetric partial Boolean functions more generally: every such nonconstant function $f$ defined on inputs of $N$ Hamming weights satisfies $Q_{\\mathrm{E}}(f)\\ge \\lfloor {N/2} \\ rfloor$. In particular, $Q_{\\mathrm{E}}(f)=T$ implies $N\\le 2T+1$. Moreover, when $N=2T+1$ and $f(x)=1$ for a single Hamming weight, we show that $Q_{\\mathrm{E}}(f)=T$ if and only if $f$ is a generalized Deutsch--Jozsa function.",
-   "genre_ids": [
-    "complexity",
-    "algo"
    ]
   }
  ]

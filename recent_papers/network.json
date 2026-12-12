@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T15:32:31Z",
+ "generated_at": "2026-12-12T19:21:55Z",
  "papers": [
   {
    "arxiv_id": "2612.16951",
@@ -208,38 +208,6 @@
    "abstract": "Distributed quantum computing offers a path to scaling up quantum computers by connecting multiple processors. Remote gates between processors consume Bell pairs generated stochastically over photonic links, and these pairs decohere during storage. Compilation fixes which remote gates a program requires, but not when their Bell pairs are generated. When several gates compete for a link, the scheduler must decide at runtime which request to serve next, a choice that shapes both execution time and fidelity. Here we introduce an actor-critic reinforcement-learning scheduler that refines a pretrained cost model with a transformer that accounts for interactions among competing requests. The policy is fine-tuned with proximal policy optimization and uses only information available at decision time. In discrete-event simulations of eight 100-qubit circuits distributed across two processors, it achieves the lowest mean execution time on seven, outperforming rule-based and planning methods. The learned scheduler reduces mean completion time relative to first-come, first-served dispatch on all eight circuits, with the largest reduction of 15.6% on an Ising-model circuit. At a higher entanglement-generation rate, its advantage over a critical-path priority heuristic persists on five of the eight circuits. In a separate simulation of Ising circuits, a modeled 15% reduction in execution time raises fitted 28-qubit output-state fidelity by 47%, although absolute fidelity remains low. On an 18-qubit Ising circuit, the scheduler roughly halves mean Bell-pair storage time. An illustrative distributed error-correction model projects a lower logical failure probability as a result. These results show that learned scheduling, which requires no changes to hardware or compiled programs, can make better use of entanglement across diverse distributed programs.",
    "genre_ids": [
     "network"
-   ]
-  },
-  {
-   "arxiv_id": "2612.13352",
-   "title": "Optimal characterization of graph-diagonal states for quantum networks",
-   "authors": [
-    "Matheus Moreno",
-    "David Elkouss",
-    "Akihito Soeda"
-   ],
-   "published_at": null,
-   "abstract": "Efficiently characterizing resources is essential for achieving large-scale quantum communication. Here, we consider the problem of learning a distributed graph state by revisiting the Bell Sampling for Quantum Networks protocol, which utilizes local Bell measurements and classical post-processing to estimate the graph-diagonal elements of a density matrix, enabling full reconstruction for incoherent mixtures. In particular, we prove that, for fixed confidence and lower-bounded fidelity, this strategy's sample complexity matches that of a fully coherent measurement setup, thus demonstrating that local operations and classical communication can achieve minimax-optimal scaling in practical scenarios. We also review a lightweight version of the method, devised to learn a single diagonal entry (including the state's fidelity) with reduced computational overhead. Numerical simulations corroborate our analytical predictions, showing that Bell sampling is a sample-efficient solution for quantum state characterization in near- and long-term network architectures.",
-   "genre_ids": [
-    "network"
-   ]
-  },
-  {
-   "arxiv_id": "2612.11953",
-   "title": "Blind generation of frequency-tunable shaped microwave photons through qubit-based calibration",
-   "authors": [
-    "Zhiling Wang",
-    "Takeaki Miyamura",
-    "Kotaro Uchida",
-    "Hiroto Mukai",
-    "Kohei Matsuura",
-    "Yasunobu Nakamura"
-   ],
-   "published_at": null,
-   "abstract": "Quantum communication between discrete quantum modules is a promising approach toward scalable quantum computing. For superconducting quantum systems, itinerant microwave photons provide a natural medium for quantum communication, and controlling temporal envelopes and frequencies of such photons is essential for realizing high-fidelity quantum interfaces. Here, we demonstrate a photon shaping protocol that generates frequency-tunable microwave photons with programmable temporal modes via calibration based on measurements performed solely on a fixed-frequency emitter qubit. By combining qubit decay and Ramsey measurements, we extract the information needed to characterize the photon envelope and instantaneous frequency, establishing a mapping between them and the applied drive parameters. This emitter-only protocol enables us to estimate the temporal envelope and instantaneous frequency of the emitted photon and to recalibrate its generation without directly measuring the propagating field, an approach we term blind photon shaping. We experimentally generate photons over a tunable frequency range of $60$ MHz with controllable temporal modes, achieving an average mode overlap of $97.5\\%$ across the tested frequencies and temporal modes. Our approach provides a hardware-efficient strategy for microwave photon shaping and offers a practical route toward scalable modular superconducting quantum networks.",
-   "genre_ids": [
-    "network",
-    "hardware"
    ]
   }
  ]

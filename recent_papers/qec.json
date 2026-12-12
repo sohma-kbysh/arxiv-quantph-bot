@@ -1,6 +1,66 @@
 {
- "generated_at": "2026-12-12T00:19:29Z",
+ "generated_at": "2026-12-12T15:32:31Z",
  "papers": [
+  {
+   "arxiv_id": "2612.06380",
+   "title": "Robust Post-Quantum Watermarking for Diffusion Models Using Tree-Ring Latent Embedding",
+   "authors": [
+    "Khushi Dixit",
+    "Siba Sundar Panda",
+    "Vishakha Bhandari",
+    "Vinsha Shaik",
+    "and Priyanka Singh"
+   ],
+   "published_at": "2026-12-03T11:34:45Z",
+   "abstract": "Generative AI models, particularly diffusion models, have made it possible to produce increasingly realistic images. However, determining the origin and authenticity of generated content remains a challenge. This paper presents a post-quantum secure in-generation watermarking framework for diffusion-based image synthesis. Unlike conventional watermarking methods that modify an image after generation, the proposed approach embeds watermark information directly into the generation process. The framework uses the Discrete Cosine Transform (DCT) to represent the watermark, while Reed-Solomon error correction coding (ECC) provides redundancy for payload recovery and integrity verification. The watermark payload is encrypted using ML-KEM-768 to protect it against potential attacks from both classical and quantum computers. The encrypted bits are embedded in the Fourier domain of the diffusion model latent using a differential tree-ring strategy. Each bit is represented through a comparison between frequency-domain signal groups and corresponding reference groups, allowing blind extraction using a secret key. Experimental evaluation shows a peak PSNR of 41.67 dB and an SSIM of 0.97. The framework also demonstrates low bit error rates and consistent error correction verification across different signal processing and geometric attacks, indicating its ability to preserve watermark information and support image ownership verification.",
+   "genre_ids": [
+    "pqc",
+    "qec"
+   ]
+  },
+  {
+   "arxiv_id": "2612.15959",
+   "title": "Kibble-Zurek Scaling at Phase Transitions That Preserve Multipartite Entanglement",
+   "authors": [
+    "Ximo Wang",
+    "Xi Zhao",
+    "Yichi Zhang"
+   ],
+   "published_at": null,
+   "abstract": "In quantum error correction, logical information is encoded across qubits, and repeated syndrome measurements track errors over time. A quantum-disordered state can carry entanglement even when its spatial order has vanished. We ask which of these properties survive a driven transition in a spin array coupled to a common environment. We give a sufficient criterion for genuine multipartite entanglement throughout the evolution and certify entanglement along a twelve-spin trajectory with spin-density-wave, spin-glass and quantum-disordered correlations. For a linear exchange ramp, the difference between the quasistatic and driven responses of the parallel-pair count to dissipation scales with one less power of the ramp rate than the residual energy. Separate fits to the two observables for 48 and 96 spins give exponent differences close to one. After the full array loses genuine multipartite entanglement, states of depth four can contain a four-atom entangled group within one array or across both. Four-atom pulse simulations give return fidelities above 0.99997 for a Bell pair and four-qubit Greenberger-Horne-Zeilinger (GHZ) and cluster states after the short drive and recovery pulse.",
+   "genre_ids": [
+    "qec",
+    "foundations"
+   ]
+  },
+  {
+   "arxiv_id": "2612.17257",
+   "title": "Parallel escape of cultivated magic states into quantum LDPC codes",
+   "authors": [
+    "Kun Liu",
+    "Shifan Xu",
+    "Yongshan Ding"
+   ],
+   "published_at": null,
+   "abstract": "Magic state cultivation offers a low-overhead approach to high-fidelity $T$ states, yet prior protocols target single-logical-qubit topological codes. Meanwhile, recent advances in quantum low-density parity-check (qLDPC) codes promise substantial reductions in fault-tolerant overhead through higher encoding rates, making efficient $T$-state preparation on qLDPC architectures essential. We formulate parallel escape: transferring $m$ independently cultivated $T$ states simultaneously into designated logical qubits of one shared qLDPC host block. We construct two circuit-level methods: in-place code switching and logical teleportation via homomorphic CNOTs. We evaluate both under open-boundary postselection at $p = 10^{-3}$ uniform circuit-level depolarizing noise. More specifically, in-place code switching loads all eight logical qubits of a $[[56,8,6]]$ self-dual bivariate bicycle code with cultivated $T$ states at mean marginal infidelity $8.97 \\times 10^{-7}$ and spacetime cost $1.36 \\times 10^{4}$ active qubit-ticks per delivered $T$ state. Homomorphic CNOTs teleport four cultivated $T$ states into a $[[72,12,6]]$ Half-Gross code at infidelity $2.93 \\times 10^{-6}$ and spacetime cost $4.03 \\times 10^{4}$ under soft postselection. On the $[[144,12,12]]$ Gross code, full-block 12-state homomorphic CNOT teleportation reaches infidelity $1.20 \\times 10^{-6}$ at $p = 10^{-3}$ with low whole-batch yield; at $p = 10^{-4}$, it reaches 37.6% end-to-end acceptance and infidelity $3.95 \\times 10^{-9}$. These results bridge magic state cultivation and high-rate qLDPC architectures, charting a practical path toward low-overhead magic state preparation in multi-qubit blocks.",
+   "genre_ids": [
+    "qec",
+    "ft"
+   ]
+  },
+  {
+   "arxiv_id": "2612.16440",
+   "title": "In situ cultivation in high-rate processor codes via quotients",
+   "authors": [
+    "Gideon Lee"
+   ],
+   "published_at": null,
+   "abstract": "Processors built on high-rate quantum low-density parity-check codes typically require magic states transferred from a separate magic state factory. In this work, we instead cultivate a magic state in a small code and grow it in place into any odd-degree lift of that code. Growth into a larger code can lower the fault distance in general. We give an explicit protocol and prove that growing along a lift does not. A processor code can therefore prepare its own magic states whenever one of its quotients supports cultivation. This gives a general recipe for checking when a processor code is cultivatable, and searching for cultivatable codes otherwise. As an instance of delivery into a processor code, we directly cultivate a magic state into the Gross code, which we validate via the full non-Clifford simulation. We give further examples in mitten codes and two-block codes.",
+   "genre_ids": [
+    "qec",
+    "ft"
+   ]
+  },
   {
    "arxiv_id": "2612.17294",
    "title": "Provably stable quantum thermal phases of matter",
@@ -419,46 +479,6 @@
    ],
    "published_at": null,
    "abstract": "Local unitaries can map a single stabilizer state to states in exponentially many distinct local Clifford classes. We prove that any two Calderbank-Shor-Steane (CSS) codes in the same local-unitary orbit are local Clifford equivalent. We give one algorithm that decides local-unitary equivalence between two stabilizer codes and another that finds a CSS representative in a given code's local-unitary orbit or determines that none exists. Both use minimal stabilizer supports to reduce their graph-state searches to binary affine equations. For arbitrary $[[n,k]]$ codes specified by independent generators, each algorithm uses $\\widetilde{O}(n^4)$ bit operations and constructs the local gates whenever a conversion exists. Moreover, we show how the phases of a transversal diagonal layer on a CSS code determine whether the output is a stabilizer code and, if so, which logical gate the layer implements. In our distance-three examples, a single transversal $\\mathsf{T}$ layer maps the entire CSS code space onto a stabilizer code whose local Clifford class contains no CSS code. The switch itself implements a logical $\\mathsf{T}^\\dagger$, taking an encoded $\\lvert+\\rangle$ directly to a magic state in the new encoding.",
-   "genre_ids": [
-    "qec",
-    "ft"
-   ]
-  },
-  {
-   "arxiv_id": "2612.13664",
-   "title": "A Decoder Exploiting Lift Structure in Binary Quantum LDPC Codes",
-   "authors": [
-    "Yoji Uchiyama",
-    "Kenta Kasai"
-   ],
-   "published_at": null,
-   "abstract": "We propose a decoder that exploits the lift structure of binary quantum low-density parity-check (LDPC) codes to decode a measured binary syndrome. In a suitable basis, each sparse binary block in the second lift represents multiplication by a finite-field element. The decoder uses this correspondence to group binary checks into symbol checks and estimate error-pattern probabilities by nonbinary belief propagation (BP). It then uses the bit marginals to obtain a binary correction consistent with the measured syndrome. Each check contains six blocks with at most two ones per row and column, so each physical check acts on at most 12 qubits. All four rate-$1/3$ examples attain this bound for both $X$ and $Z$ checks. On the $[[1458,486,14]]$ code over a depolarizing channel with perfect syndrome measurements, the observed frame error rate at depolarizing probability $0.050$ was $4.07\\times10^{-4}$ for the binary decoder and $1.07\\times10^{-6}$ for the proposed decoder, about $1/380$ of the binary decoder's rate.",
-   "genre_ids": [
-    "qec"
-   ]
-  },
-  {
-   "arxiv_id": "2612.12161",
-   "title": "HINT: Reducing Memory Overheads in a Disaggregated Quantum Memory Hierarchy",
-   "authors": [
-    "Suhas Vittal",
-    "Moinuddin Qureshi"
-   ],
-   "published_at": null,
-   "abstract": "Fault-Tolerant Quantum Computers (FTQCs) use error correction to protect program qubits throughout program execution. Modern FTQC architectures use the surface code for computation. However, as the surface code inefficiently stores program qubits, FTQCs instead use Quantum Low Density Parity Check (QLDPC) codes for efficiently storing idle program qubits. The surface code compute subsystem and QLDPC code memory subsystem form a memory hierarchy. Ideally, the compute subsystem should be fast to maximize performance. The memory subsystem should have high capacity to store many program qubits. Unfortunately, no single hardware platform currently supports both high instruction throughput and high capacity. In this paper, we study FTQCs with a disaggregated memory hierarchy, where the compute subsystem is implemented using hardware capable of high instruction throughput (e.g., superconducting) and the memory subsystem is implemented using hardware capable of achieving high capacity (e.g., neutral atom). In a disaggregated FTQC (DA-FTQC), the memory subsystem is 1000x slower than the compute subsystem. Our studies find that high memory access latency coupled with suboptimal memory access scheduling causes DA-FTQCs to be 13.4x slower than an idealized (fast and high capacity) FTQC. To this end, we propose the High-Intensity (HINT) memory access scheduler. HINT optimizes the memory stream for (1) compute intensity, or the amount of computation done per memory access, and (2) memory-level parallelism, or the amount of memory accesses done concurrently. HINT reduces the slowdown of a DA-FTQC relative to ideal from 13.4x to 1.8x, bridging 93.7% of the performance gap.",
-   "genre_ids": [
-    "ft",
-    "qec"
-   ]
-  },
-  {
-   "arxiv_id": "2612.11822",
-   "title": "Universal Fault-Tolerant Computation on Three-Dimensional Layer Codes at Optimal Distance",
-   "authors": [
-    "Aryaman Katoch"
-   ],
-   "published_at": null,
-   "abstract": "Layer codes built from good CSS low-density parity-check codes of length $N$ saturate the three-dimensional Bravyi-Poulin-Terhal bound $kd=O(n)$, with $n=\\Theta(N^3)$, $k=\\Theta(N)$ and $d=\\Theta(N^2)$. We prove a threshold theorem for universal fault-tolerant computation on layer codes using only nearest-neighbor operations, for local-stochastic circuit noise below a constant threshold. Logical measurements preserve the static distance $d$ of the encoded data, which retain circuit-level fault distance $\\Omega(d)$; errors that resource states acquire in transit are suppressed by distillation. Gauging-based measurements derive their distance from ancilla-graph expansion, which large nearest-neighbor graphs in three dimensions lack. We instead exploit geometry: in an explicit layer-code realization, pure-$X$ and pure-$Z$ logical classes have representatives on single flat layers at every position, so a nearest-neighbor grid of $O(n)$ ancillas filling the block has relative expansion at least one with respect to them and measures them at full distance. For blocks side by side this volume is necessary: a thin interface lowers the joint-measurement distance to $O(N)$, and every nearest-neighbor gauging grid keeping distance $\\Omega(d)$ needs $\\Omega(N^3)$ ancillas. A depth-$T$ circuit on $W$ logical sites in a bounded-aspect box uses $O(Wf+f^{3/2})$ qubits at fault distance $f=O(\\log(WT/\\varepsilon))$ for target error $\\varepsilon$, which is $\\Theta(f)$ qubits per logical qubit for $W=\\Omega(\\sqrt{f})$, compared with $\\Theta(f^2)$ for surface codes. At physical error rate $10^{-3}$, however, distillation makes the space-time cost 4.8 to 6.3 orders of magnitude larger than for surface-code layouts. Simulations of layer-code blocks and small repetition-code experiments on superconducting processors corroborate the measurement mechanisms.",
    "genre_ids": [
     "qec",
     "ft"

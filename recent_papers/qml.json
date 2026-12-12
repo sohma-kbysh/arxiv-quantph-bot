@@ -1,6 +1,48 @@
 {
- "generated_at": "2026-12-12T00:19:29Z",
+ "generated_at": "2026-12-12T15:32:31Z",
  "papers": [
+  {
+   "arxiv_id": "2612.17060",
+   "title": "Exact Quadratic Functional Boosting for IQP Circuit Born Machines",
+   "authors": [
+    "Emiliano Tolotti",
+    "Oriol Ball\\'o-Gimbernat",
+    "Laia Domingo",
+    "Enrico Blanzieri",
+    "Fernando Vilari\\~no"
+   ],
+   "published_at": null,
+   "abstract": "Instantaneous quantum polynomial-time (IQP) circuits can be trained classically and then sampled on quantum hardware, while certain families are conjectured to be classically hard to sample. Shallow IQP circuits with hardware-native connectivity are therefore practical quantum circuit Born machines (QCBMs) for near-term processors, although a single shallow circuit often fails to model complex distributions. Ensembles of shallow circuits add expressivity without adding depth, but first-order Frank-Wolfe boosting is degenerate for the squared maximum mean discrepancy (MMD), since its linear minimization oracle is solved by a point mass. Here we show that the residual objective for a prescribed mixing weight has a closed form, because the squared MMD is exactly quadratic in distribution space. The resulting dual-MMD loss balances attraction to the data, repulsion from the current ensemble and a self-energy term that penalizes point-mass solutions. For IQP-QCBMs, every term reduces to classically estimable Pauli-Z moments, so training never samples the quantum circuit. On 20-qubit benchmarks, fully corrective ensembles of sparse shallow IQP-QCBMs reduce the exact total variation distance by up to 83% relative to compute-matched single-circuit baselines. On a 54-qubit quantum processor, the fully corrective ensemble keeps balanced mode coverage and nearly halves the mean Hamming distance to the nearest target mode relative to its first component. The residual objective is exact for any kernel, and classical training extends to any shift-invariant kernel and any circuit whose Pauli-Z moments can be estimated classically.",
+   "genre_ids": [
+    "nisq",
+    "qml"
+   ]
+  },
+  {
+   "arxiv_id": "2612.15807",
+   "title": "Performant Generative AI with Quantum Priors",
+   "authors": [
+    "Ian Lu",
+    "J. Quetzalc\\'oatl Toledo-Mar\\'in",
+    "Vladimir Vargas-Calder\\'on",
+    "Anahita Mansouri Bigvand",
+    "Jack Raymond",
+    "Mahdieh Malekian",
+    "Pau Farr\\'e",
+    "Steve Sidhu",
+    "Geoffrey Fox",
+    "Karsten Kreis",
+    "Rishit Sheth",
+    "Firas Hamze",
+    "Kevin Chern",
+    "Mohammad Amin"
+   ],
+   "published_at": null,
+   "abstract": "Quantum systems can represent complex, multimodal probability distributions, making them promising candidates for use as priors in generative models. Among current quantum computing platforms, quantum annealing processors are particularly attractive for their large scale and demonstrated access to spin-glass distributions that are hard to reproduce classically. Here we use these distributions as a generative resource within an image autoencoder and demonstrate competitive performance. The priors are prepared over a wide range of annealing times on a 4096-qubit subgraph of an Advantage2 quantum annealer. Incorporating such a large-scale, non-Boltzmann prior into an advanced generative framework required several technical innovations, including Hamiltonian-informed bridges, distribution matching across mixed continuous and discrete spaces, and a projected discriminator. Our model achieves considerably lower Fr\\'echet Inception Distance (FID) than a Bernoulli-prior baseline and is competitive with the state-of-the-art across multiple image datasets. For the studied priors, performance is best at annealing times where coherent evolution dominates the generation of critical correlations, so the quantum prior behaves more like a Born machine than a Boltzmann machine. To explain this, we introduce the correlation capacity, a spectral measure of the structure and effective dimensionality of the correlations available for encoding information, and show that it captures the observed behavior of FID vs annealing time.",
+   "genre_ids": [
+    "qml"
+   ]
+  },
   {
    "arxiv_id": "2612.16625",
    "title": "Leveraging Quantum Game Readouts in Reservoir Computing for Robust Photovoltaic Output Forecasting",
@@ -246,34 +288,6 @@
    ],
    "published_at": null,
    "abstract": "In hybrid architectures with classical inter-layer interfaces, intermediate features are measured into classical numbers and re-encoded for the next layer, incurring data-loading costs and discarding amplitude-level information at each such boundary. We construct a layer architecture in which this quantum--classical--quantum round trip is absent. A batch of indexed, complex-valued data items is amplitude-encoded together with an index register; every layer operation is block diagonal in the index basis, so one query applies the layer to all items at once, while a channel register collects the kernel index; the layer output is an amplitude-encoded feature map, ready for the next layer. The architecture inherits a resource accounting from the dephasing-gap theory of one-shot quantum decisions. Within the binary-readout model this accounting is exact: index coherence is not used inside the layer, arithmetic is carried by interference within each index block, and measuring and re-encoding a boundary incurs the information loss characterized by \\(g\\). A global post-selection on the channel register supplies an $\\ell^2$-normalization nonlinearity; its success probability is a spectral property of the data---an $N$-independent constant for i.i.d.\\ patch ensembles, $\\approx0.8$ per layer in our smoothed-noise ensemble---and we prove that no fixed data-independent unitary or isometry can perform the stated coherent per-item extraction for \\(d\\ge3\\).",
-   "genre_ids": [
-    "qml"
-   ]
-  },
-  {
-   "arxiv_id": "2612.13434",
-   "title": "Overlapotron: Zero-Shot Molecular Transfer for Quantum State Preparation",
-   "authors": [
-    "Kouhei Nakaji",
-    "Alex Zook",
-    "J\\'er\\^ome F. Gonthier",
-    "Al\\'an Aspuru-Guzik"
-   ],
-   "published_at": null,
-   "abstract": "Fault-tolerant quantum algorithms for chemistry need an initial state with high overlap with the target state. Current methods build that state for one molecule at a time, from a classical solution of that same molecule or from a per-molecule quantum optimization. In this paper, we propose Overlapotron, a model that predicts the initial-state preparation circuit of an unseen molecule from the molecule alone, with no target state and no per-molecule optimization at test time. An equivariant molecular-orbital encoder feeds heads whose output size follows the molecule while the learned weights stay fixed. We show transfer in two regimes. On exact state-vector targets, the heads emit unitary coupled cluster with singles and doubles (UCCSD) and coupled exchange operator (CEO) circuits. On density matrix renormalization group (DMRG) matrix product state (MPS) targets computed at a fixed bond dimension, we introduce the brickwall family, whose overlap with an MPS contracts as a tensor network, so training scales past the state-vector limit. One brickwall model trained on 25,877 QM7 states of at most 88 qubits transfers to QM9 targets of 90 to 112 qubits. Its predicted circuits exceed the overlap of a target-aware non-variational benchmark that compiles each target state directly, at 84% of its T count and 19% of its T depth. On held-out hydrogen chains of 68 to 100 qubits, the margin over the benchmark averages 5x and grows to 8x on the longest chain. Two new datasets of 30,000 CASCI state vectors and 7,165 DMRG matrix product states, with a 25,877-state geometry sweep, support the training.",
-   "genre_ids": [
-    "sim",
-    "qml"
-   ]
-  },
-  {
-   "arxiv_id": "2612.11867",
-   "title": "Benchmarking Quantum Models for Climate Modeling and Earth Observation: Capacity, Generalization, and Potential Quantum Advantage",
-   "authors": [
-    "Soronzonbold Otgonbaatar"
-   ],
-   "published_at": null,
-   "abstract": "Quantum machine learning (QML) and quantum algorithms are studied for the classification of Earth observation images and for weather and climate models. However, most studies test a QML model on data from the same source as its training data, often without a classical counterpart on the same inputs. Hence, it is unclear whether the reported accuracy carries over to unseen data and whether it stems from the quantum model or its inputs. We implement quantum, quantum-inspired, and conventional models from the peer-reviewed literature. We train 14 models on EuroSAT and test them on a Sentinel-2 scene of Berlin outside the training set, and 13 classifiers on parts of three hyperspectral scenes (Indian Pines, Pavia University, Salinas), tested on held-out blocks. We also train a quantum circuit and conventional models to supply the effect of unresolved variables in the two-scale Lorenz-96 system at one forcing, and run the system at five forcings. Frontier large language models, Claude Fable 5.2 and OpenAI Codex, generated and refined the benchmark code and ran the experiments from the articles we provided. We found that (1) the accuracy on held-out blocks of Pavia University is on average 17 points below that beside the training pixels; (2) the best quantum models are as accurate as the classical model on the same inputs, whereas the entangling kernel is behind; (3) the input features contribute more than the model family; (4) a model with a higher effective dimension is not more accurate; and (5) in the climate model, the quantum circuit is as accurate as a neural network of the same size in its training climate, whereas outside it the circuit loses more accuracy unless its rotation angles are bounded. Hence, the quantum methods work well on these tasks, at the level of their classical counterparts and surprisingly better in some instances. Code: https://github.com/sozoluffy/QC4SI",
    "genre_ids": [
     "qml"
    ]

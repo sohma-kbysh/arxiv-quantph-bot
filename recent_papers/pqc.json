@@ -1,6 +1,50 @@
 {
- "generated_at": "2026-12-12T00:19:29Z",
+ "generated_at": "2026-12-12T15:32:31Z",
  "papers": [
+  {
+   "arxiv_id": "2612.12393",
+   "title": "Topology-Induced Equilibrium-SAT-Based Post-Quantum Cryptography",
+   "authors": [
+    "Keum-Bae Cho"
+   ],
+   "published_at": "2026-12-08T03:27:23Z",
+   "abstract": "Current post-quantum public-key cryptography (PQC) establishes computational asymmetry by introducing noise or errors or by concealing algebraic or combinatorial structures. Noise-based schemes require careful parameter selection and implementation overhead, while structure-hiding approaches may leave residual information that provides clues for recovery attacks. Although many NP-hard problems have been studied as mathematical foundations for cryptography, worst-case hardness alone does not guarantee that cryptographically hard instances are consistently generated during public-key generation. In this work, we propose a new topology as a Hardness Filter designed to restrict the generation of easy instances by combining structures from two representative NP-complete problems, SAT and Hamiltonian Cycle (HC). This topology is constructed using a Toroidal Binomial Lattice (TBL) and Modular Stride Encapsulation (MSE). The proposed method structurally restricts the public-key generation distribution so that generated instances share a common Topology Invariant. We combine the Equilibrium-SAT-based cryptosystem introduced on arXiv in 2025 with this topology-based key-generation method to propose a noise-free cryptosystem termed Topology-Induced Equilibrium-SAT-Based Post-Quantum Cryptography. The proposed algorithm is designed to establish computational asymmetry between public and private keys and between plaintexts and ciphertexts through different mathematical structures. It uses topology instead of noise to control the structural properties of the public-key generation distribution and provides exact decryption for correctly generated keys and ciphertexts. The proposed structure also offers potential extensions to cooperative decryption, hierarchical encryption, and homomorphic encryption.",
+   "genre_ids": [
+    "pqc"
+   ]
+  },
+  {
+   "arxiv_id": "2612.06728",
+   "title": "Benchmarking Stateful Post-Quantum Signatures Under Failover in Redundant Industrial Controllers",
+   "authors": [
+    "Rishabh Das",
+    "Gerald Agendia",
+    "Douglas Bowie",
+    "Jibriel Adjei"
+   ],
+   "published_at": "2026-12-04T02:32:54Z",
+   "abstract": "Stateful hash-based signature (HBS) schemes such as LMS and XMSS require each one-time-signature (OTS) leaf to sign at most one message. Redundant industrial controllers complicate this requirement because failover and recovery can transfer signing authority to a controller with stale or overlapping state. This work examines stateful post-quantum signing as a redundancy, availability, and recovery problem in industrial controllers. We build a two-controller Raspberry Pi5 testbed running OpenPLC and evaluate runtime failures, state-management strategies, lifecycle recovery, and control-loop timing. The experiments produce four main findings. First, runtime failures cause OTS reuse when redundant controllers operate from overlapping signing state. Second, preventing overlap requires either coordination, reserved OTS capacity, or stateless signing. Each approach preserves safety through a different tradeoff. Third, lifecycle recovery can reintroduce previously consumed signing state unless the returning controller is restricted to capacity established as unspent. Finally, the evaluated signing failures and safeguards do not disrupt the PLC control task. These results show that stateful HBS can support redundant industrial controllers, but safe failover requires explicit management of signing authority across both runtime operation and recovery. We also show that preallocated disjoint capacity can preserve both OTS safety and partition-time signing availability, but only for a bounded signing horizon.",
+   "genre_ids": [
+    "pqc"
+   ]
+  },
+  {
+   "arxiv_id": "2612.06380",
+   "title": "Robust Post-Quantum Watermarking for Diffusion Models Using Tree-Ring Latent Embedding",
+   "authors": [
+    "Khushi Dixit",
+    "Siba Sundar Panda",
+    "Vishakha Bhandari",
+    "Vinsha Shaik",
+    "and Priyanka Singh"
+   ],
+   "published_at": "2026-12-03T11:34:45Z",
+   "abstract": "Generative AI models, particularly diffusion models, have made it possible to produce increasingly realistic images. However, determining the origin and authenticity of generated content remains a challenge. This paper presents a post-quantum secure in-generation watermarking framework for diffusion-based image synthesis. Unlike conventional watermarking methods that modify an image after generation, the proposed approach embeds watermark information directly into the generation process. The framework uses the Discrete Cosine Transform (DCT) to represent the watermark, while Reed-Solomon error correction coding (ECC) provides redundancy for payload recovery and integrity verification. The watermark payload is encrypted using ML-KEM-768 to protect it against potential attacks from both classical and quantum computers. The encrypted bits are embedded in the Fourier domain of the diffusion model latent using a differential tree-ring strategy. Each bit is represented through a comparison between frequency-domain signal groups and corresponding reference groups, allowing blind extraction using a secret key. Experimental evaluation shows a peak PSNR of 41.67 dB and an SSIM of 0.97. The framework also demonstrates low bit error rates and consistent error correction verification across different signal processing and geometric attacks, indicating its ability to preserve watermark information and support image ownership verification.",
+   "genre_ids": [
+    "pqc",
+    "qec"
+   ]
+  },
   {
    "arxiv_id": "2612.11211",
    "title": "Can AI Migrate Us to the Post-Quantum Era? A Survey of Trustworthy Cryptographic Asset Discovery, Migration, and Security Assurance",

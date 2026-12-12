@@ -1,6 +1,24 @@
 {
- "generated_at": "2026-12-12T00:19:29Z",
+ "generated_at": "2026-12-12T15:32:31Z",
  "papers": [
+  {
+   "arxiv_id": "2612.17208",
+   "title": "The Power of Depth in QAOA",
+   "authors": [
+    "Dylan Herman",
+    "Guneykan Ozgul",
+    "Sami Boulebnane",
+    "Junhyung Lyle Kim",
+    "Ruslan Shaydulin",
+    "Shouvanik Chakrabarti"
+   ],
+   "published_at": null,
+   "abstract": "We establish a query-complexity hierarchy for the quantum approximate optimization algorithm (QAOA). For every fixed $p\\geq1$, we construct a classically hard ensemble of oracle objectives $C$ on $N$-bit strings. Starting from the uniform superposition, a $p$-layer QAOA circuit with the standard transverse-field mixer and fixed, instance-independent angles finds an optimal solution on every instance in polynomial time with probability $1-2^{-\\Omega(N)}$. Under quantum evaluation access by coherent modular addition, every quantum algorithm fixed independently of the sampled instance and making fewer than $p$ total queries has success probability at most $2^{-\\Omega(N)}$ on average over the ensemble. The same bound holds for randomized adaptive classical algorithms making $2^{o(N)}$ evaluation queries. To our knowledge, this is the first constant-versus-exponential quantum-classical oracle-query separation for optimization using standard constant-depth QAOA. We further construct a single fixed oracle for which, at every fixed depth $p$, a $p$-layer QAOA solves a search problem outside the $(p-1)$-query level of bounded-error quantum polynomial-time search ($\\mathsf{FBQP}$). This yields strict total evaluation-query hierarchies for QAOA and $\\mathsf{FBQP}$. Additionally, we show that $(p-1)$-layer QAOA still fails to solve the $p$-th oracle problem even when provided angles that are optimized separately for each sampled objective, further solidifying the power of depth in QAOA.",
+   "genre_ids": [
+    "algo",
+    "complexity"
+   ]
+  },
   {
    "arxiv_id": "2612.16258",
    "title": "A superlinear quantum query lower bound for four-cycle detection",
@@ -96,20 +114,6 @@
    ],
    "published_at": null,
    "abstract": "Quantum weak coin flipping allows two mutually distrustful parties to generate a fair random bit with arbitrarily small cheating bias $\\epsilon$, even against computationally unbounded adversaries. Determining the minimum number of communication rounds $R(\\epsilon)$ needed to reach bias at most $\\epsilon$ has remained open, with prior upper bounds exponential in $\\epsilon^{-1}\\ln(1/\\epsilon)$ separated from Miller's universal lower bound exponential in $\\epsilon^{-1/2}$. By constructing explicit finite point games, we establish $R(\\epsilon) = {\\rm exp}(\\Theta(\\epsilon^{-1/2}))$, or equivalently an optimal bias $\\epsilon_{\\mathrm{opt}}(T) = \\Theta((\\ln T)^{-2})$ as $T \\to \\infty$ when at most $T$ rounds are allowed. Replacing the continuum profile of conventional beta ladders with a fourth-power Chebyshev-Jackson profile lowers the required polynomial order from $\\Theta(\\epsilon^{-1})$ to $\\Theta(\\epsilon^{-1/2})$, while a symmetric kernel reconstruction keeps the total absolute move weight singly exponential. A sparse finite support and coordinate-preserving compilation allow the resulting protocols to use at most $(7/2)\\log_2(1/\\epsilon) + O(1)$ qubits during honest execution.",
-   "genre_ids": [
-    "complexity"
-   ]
-  },
-  {
-   "arxiv_id": "2612.13040",
-   "title": "How OpenAI Proved Parity $\\notin$ QAC$^0$ and the State of Quantum Circuit Complexity",
-   "authors": [
-    "Daniel Grier",
-    "Jackson Morris",
-    "Francisca Vasconcelos"
-   ],
-   "published_at": null,
-   "abstract": "We present an accessible exposition of OpenAI's recent proof of the long-standing conjecture Parity $\\notin QAC^0$. We begin by motivating the problem, reviewing prior progress, and explaining the significance of its resolution for shallow quantum circuit complexity. We then develop the central ideas underlying the proof, followed by a concise, self-contained formal derivation of the full result. Building on the proof and its techniques, we derive consequences for quantum state preparation and learning, and establish new results on quantum pseudorandomness, classical simulation, and lower bounds for circuit models beyond $QAC^0$. Finally, we examine the limitations of the current techniques, highlighting open problems that suggest promising directions for future research.",
    "genre_ids": [
     "complexity"
    ]

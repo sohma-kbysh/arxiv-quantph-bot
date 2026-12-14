@@ -1,6 +1,48 @@
 {
- "generated_at": "2026-12-14T15:38:41Z",
+ "generated_at": "2026-12-14T20:33:03Z",
  "papers": [
+  {
+   "arxiv_id": "2612.18740",
+   "title": "Helical propagation of Lieb-Robinson correlations in the XY chain with a transverse field",
+   "authors": [
+    "Brendan J. Mahoney",
+    "Craig S. Lent"
+   ],
+   "published_at": null,
+   "abstract": "The Lieb-Robinson (LR) correlation function is the norm of the commutator of operators acting on separate subsystems. It quantifies in a state-independent way the transport of specifically quantum correlations through a composite system such as a qubit array. Using a newly developed method, we calculate the LR correlation function for linear XY chains with a transverse field. The method enables calculation of long qubit chains. A helical correlation front moves down the chain at a speed given by the fastest quasiparticle group velocity. Behind the moving front, the correlations saturate to values dependent on the inter-qubit coupling and anisotropy. We can understand and predict these saturation values by mapping the many-body XY model onto a single-particle tight-binding model. The trapping of single-particle probability in a Majorana zero mode provides a qualitative explanation and a quantitative expression for the asymptotic values of the LR correlation.",
+   "genre_ids": [
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.17406",
+   "title": "Pairing Quantum Algorithms with Hardware Platforms for Nonlinear Rotating Machinery",
+   "authors": [
+    "Muhammad Umar",
+    "Nasren Azad",
+    "Azeem Akbar",
+    "Arif Ali Khan"
+   ],
+   "published_at": null,
+   "abstract": "In classical physics and engineering, structural dynamics in particular, nonlinear differential equations tend to govern a wide range of problems that typically require highperformance state of the art computing platforms. With the classical computing infrastructure approaching the atomic scale, technological development towards increased computing power has slowed considerably over the past decade. This transition potentially demonstrates an end to Moore's law, with quantum computing emerging as a candidate paradigm for accelerating nonlinear engineering simulations. In this research work, we examine the applicability of quantum algorithms in tandem with current challenges to the governing nonlinear differential equations in structural dynamics. We present an overview of recent progress in quantum algorithms for nonlinear systems solving as well as advancements in quantum hardware technologies. Furthermore, we identify potential pairings between algorithmic approaches and hardware platforms that may enhance computational performance. These developments offer new prospects for the simulation of complex nonlinear structural dynamics.",
+   "genre_ids": [
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.18587",
+   "title": "Loading mesh-based geometry via signed distance functions for quantum engineering simulations",
+   "authors": [
+    "Yuki Sato",
+    "Hiroshi Yano"
+   ],
+   "published_at": null,
+   "abstract": "Quantum algorithms for solving partial differential equations offer the potential to accelerate large-scale scientific and engineering simulations. However, their practical application requires efficient techniques for loading geometric information into quantum computers. In this work, we propose a framework for converting three-dimensional mesh-based geometries into block-encodings for quantum computation. The framework approximates a signed distance function using multivariate Chebyshev polynomials, constructs the corresponding diagonal operator as a matrix product operator (MPO), and converts it into a block-encoding through local unitary dilations. We establish a sufficient bound on the bond dimensions of an MPO that is independent of grid resolution for fixed polynomial degrees and patch decomposition of a computational domain. Furthermore, we formulate gauge optimization for an MPO as an equivalent semidefinite program, enabling global optimization of the subnormalization factor within the gauge family considered, with quantifiable optimality gaps. Numerical experiments demonstrate accurate geometric representations with moderate bond dimensions, substantial reductions in subnormalization factors through gauge optimization, and improved geometric fidelity through multipatch approximation. Our framework provides an interface between conventional engineering geometry data and quantum algorithms for partial differential equations.",
+   "genre_ids": [
+    "sim",
+    "algo"
+   ]
+  },
   {
    "arxiv_id": "2612.18015",
    "title": "Hybrid quantum simulation of ultraweak bond-quadrupolar anisotropy in a spin-1/2 antiferromagnet",
@@ -243,101 +285,6 @@
    "abstract": "Fault-tolerant quantum computing (FTQC) could improve molecular electronic-structure predictions, but its near-term value for drug discovery requires experimentally grounded targets. We develop a quantum-classical workflow for predicting glutathione (GSH) reactivity of covalent warheads and benchmark activation free energies against measurements for 50 compounds. Density functional theory (DFT) gives a mean absolute error (MAE) of 6.0 kcal/mol and systematically underestimates reaction barriers. Coupled-cluster singles and doubles with complete-basis-set correction (CCSD/CBS) lowers the MAE to 1.9 kcal/mol and gives a Spearman rank correlation of 0.70. For four diverse warheads, density matrix renormalization group (DMRG) calculations extrapolated to infinite bond dimension reveal coupled-cluster correlation-energy errors of up to 7 kcal/mol. Nevertheless, reactant and transition-state errors largely cancel, keeping barrier errors at or below 0.6 kcal/mol across these cases. Thus, accurate barriers alone do not establish that coupled-cluster correlation energies are accurate, and the extent of cancellation cannot be known in advance. We use these results to define an Additive-Subtractive Composite Reaction-Energy (A-SCORE) workflow that combines full-system coupled-cluster energies, complete-basis-set corrections, active-space corrections, and DFT thermal and entropic contributions. The active-space correction maps to quantum phase estimation. Resource estimates for four transition states span 247-1224 logical qubits, depending on the space-time tradeoff; even the largest active space (84 electrons in 59 orbitals) requires 426 logical qubits at maximum batching, suggesting that all targets may fall within the logical-qubit budgets projected for near-term FTQC hardware. These results establish GSH reactivity as an experimentally validated benchmark for FTQC in drug discovery.",
    "genre_ids": [
     "ft",
-    "sim"
-   ]
-  },
-  {
-   "arxiv_id": "2612.17283",
-   "title": "Coherent-core simulation of out-of-time-order correlators",
-   "authors": [
-    "Pablo Bermejo",
-    "M. Cerezo"
-   ],
-   "published_at": null,
-   "abstract": "Here we use our recently introduced coherent-core simulation (CCS) framework to calculate first- and second-order out-of-time-order correlators (OTOCs) for the two-dimensional quantum circuits implemented on Google's Willow quantum processor [Nature 646, 825 (2025)]. Our approach is based on retaining quantum coherence within a subset of qubits selected according to their relevance to the correlator, while accounting for the influence of the remaining qubits through correlated stochastic fields. For the $40$-qubit first-order OTOCs, we achieve a signal-to-noise ratio (SNR) of $13.93$, outperforming Willow and previously reported classical simulations while reducing the reported classical runtime by a factor of $3000$ using only four CPU threads and $1.33$ GiB of memory. For the off-diagonal second-order OTOCs, we achieve an SNR of $8.20$, compared to $1.1$ and $3.9$ for the reported classical simulations and Willow, respectively. Furthermore, we reproduce the fluctuations of the $65$-qubit off-diagonal second-order OTOCs with an SNR of $2.24$ against the experimental data, in a regime for which a practical quantum advantage was claimed, despite the limitations of the original benchmarking protocol relying on finite Pauli averages. For the $95$-qubit Pauli-averaged first-order OTOCs, CCS achieves an SNR of $11.16$ against conventional Monte Carlo, compared with the reported experimental one of $3.5$, and $20.62$ against a statistically more precise reference. Our results challenge previous estimates of the computational cost of simulating higher-order OTOCs and motivate a reassessment of their use in establishing quantum advantage.",
-   "genre_ids": [
-    "sim"
-   ]
-  },
-  {
-   "arxiv_id": "2612.16547",
-   "title": "A few digital gates exponentially improve analog quantum computation",
-   "authors": [
-    "Hao Zhang",
-    "Fuqiang Guo",
-    "Miao Cai",
-    "Yanliang Guo",
-    "Zheng Yan"
-   ],
-   "published_at": null,
-   "abstract": "Local conservation laws divide the configurations of frustrated magnets, gauge theories and constrained optimization problems into topological sectors that no local move connects, and quantum annealing is trapped when the optimum lies in a sector that quantum fluctuations disfavor. We insert the logical operators of the constraint, strings that wind around the system, into the sweep as gate layers, and they enlarge the minimum gap by a factor exponential in the distance around the system. At every size studied, about $10^3$ entangling gates per run reach success probabilities comparable to or higher than those of the quantum approximate optimization algorithm, whose full run takes over $10^{12}$ gates, and annealing alone would likewise need a sweep orders of magnitude longer to match them. The method applies wherever a local constraint separates the optimum from the states that quantum fluctuations favor, as verified in seven combinatorial optimization problems and in simulated Rydberg-atom arrays on a torus and with open boundaries. Taken together, these results reveal that a few digital gates can exponentially improve analog quantum computation.",
-   "genre_ids": [
-    "sim"
-   ]
-  },
-  {
-   "arxiv_id": "2612.15940",
-   "title": "Quantum computation of $NN$ scattering in 1+1D \\`a la RESOs",
-   "authors": [
-    "Ivan M. Burbano",
-    "Anthony N. Ciavarella",
-    "Thomas R. Richardson",
-    "Ermal Rrapaj",
-    "Ra\\'ul A. Brice\\~no",
-    "Andr\\'{e} Walker-Loud"
-   ],
-   "published_at": null,
-   "abstract": "We present a detailed account of the first implementation of real-time estimators for scattering observables (RESOs) on quantum hardware, whose results were previously presented in Ref. arXiv:2609.31889. We study a one-dimensional analog of the pionless effective field theory of nucleons, tuned to introduce a bound deuteron state. The theory is placed in a discretized periodic finite volume, allowing for an efficient representation of the Hamiltonian that is amenable to simulating real-time evolution in terms of a circuit acting on qubits. After Trotterizing the time-evolution operator, we evaluate real-time correlators of this theory using IBM's quantum computer. The calculation is performed for a range of volumes requiring up to 109 qubits. After Fourier transforming the spacetime correlators and averaging over three total momenta, we obtain physical scattering amplitudes from the ratio of the real and imaginary parts of the correlator. The results are benchmarked with analytic and classical computing determinations of these correlation functions using the same regulators. The quantum hardware results agree with the continuum results in the kinematic region where discretization and Trotterization errors are expected to be within 25%.",
-   "genre_ids": [
-    "sim",
-    "other"
-   ]
-  },
-  {
-   "arxiv_id": "2612.15889",
-   "title": "Quantum simulation of the $\\mathbb{Z}_3$ chiral clock model with globally driven Rydberg atom arrays",
-   "authors": [
-    "Denis V. Kurlov",
-    "Anatoliy I. Lotkov",
-    "Valerii K. Kozin",
-    "Chayma Bouazza",
-    "Jelena Klinovaja",
-    "Daniel Loss"
-   ],
-   "published_at": null,
-   "abstract": "The $\\mathbb{Z}_3$ chiral clock model is the minimal lattice model that hosts parafermion edge modes, the interacting $\\mathbb{Z}_n$ generalization of Majorana modes. We show how a globally driven Rydberg atom array realizes this model in its low-energy sector. A logical qutrit is encoded in the single-excitation manifold of a triangular three-atom cell. The global Rabi drive generates the transverse field and a common rotation of the unit cells makes the effective qutrit-qutrit interaction chiral. The $\\mathbb{Z}_3$ symmetry broken by the bond geometry is restored by two Rabi-dressed ancilla atoms per bond, whose adiabatic response cancels the two-body $\\mathbb{Z}_3$-breaking terms, and by per-vertex detuning offsets that absorb the one-body $\\mathbb{Z}_3$-breaking remainder. We use a realistic parameter regime achievable in present-day experiments. The exact diagonalization of the full microscopic Rydberg Hamiltonian demonstrates excellent agreement between its low-energy spectrum and the full spectrum of the chiral clock model. In noiseless simulations, a global anneal prepares the low-energy ordered manifold. Time-programmable per-atom detunings prepare clock configurations whose subsequent quench dynamics closely follow the target model. Both demonstrated preparation protocols exceed the platform's quoted total programmed-duration limit.",
-   "genre_ids": [
-    "sim",
-    "hardware"
-   ]
-  },
-  {
-   "arxiv_id": "2612.16784",
-   "title": "Efficient classical training of bosonic Born machines beyond binary outputs",
-   "authors": [
-    "Juan Pablo Rubio P\\'erez",
-    "Zolt\\'an Kolarovszki",
-    "Bence Bak\\'o",
-    "Zolt\\'an Zimbor\\'as",
-    "Micha{\\l} Oszmaniec"
-   ],
-   "published_at": null,
-   "abstract": "Born machines are quantum generative models that learn to produce samples resembling a given dataset. Their appeal stems from near-term protocols, such as Boson Sampling and its variants, which generate samples believed to be hard to produce classically. Training Born machines on realistic quantum hardware, however, requires costly measurements to estimate the loss function and its gradients. For certain models and loss functions, training can instead be performed entirely on a classical computer, reserving quantum hardware for sampling from the trained model. Existing approaches have largely focused on binary outcomes or collision-free output regimes. In this work, we overcome these restrictions by exploiting the spectral representation of the maximum mean discrepancy, which expresses the loss in terms of the characteristic functions of the target and model distributions. This formulation accommodates integer-valued data and allows both the kernel and the underlying group structure to be chosen according to the properties of the data. For bosonic models with photon-number-resolving measurements, these characteristic functions correspond to expectation values of phase-shifter operators, which admit efficient classical estimation for Boson Sampling and displaced Gaussian Boson Sampling, even with output collisions. We demonstrate our framework on synthetic and real-world datasets using models with up to 1,024 modes and 6,297,600 parameters. Our results suggest that retaining non-binary outcomes can reduce the required number of modes without compromising training performance.",
-   "genre_ids": [
-    "qml",
-    "sim"
-   ]
-  },
-  {
-   "arxiv_id": "2612.05679",
-   "title": "Neural Quantum States for Strongly Correlated Systems",
-   "authors": [
-    "Annabelle Bohrdt"
-   ],
-   "published_at": null,
-   "abstract": "These lecture notes provide an introduction to neural quantum states, in particular as variational representations of strongly correlated quantum systems. We develop intuition for their ability to represent quantum many-body states and discuss common neural-network architectures. We explain the basic principles of training neural quantum states and provide a brief overview of optimization methods. We also motivate fermionic constructions based on determinants and pairing wavefunctions. The emphasis is on physical intuition, illustrative examples, and the interplay between expressivity, sampling, and optimization. These notes are intended as an introduction for newcomers to the field rather than an exhaustive review of the literature.",
-   "genre_ids": [
-    "qml",
     "sim"
    ]
   }

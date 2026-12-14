@@ -1,6 +1,65 @@
 {
- "generated_at": "2026-12-14T15:38:41Z",
+ "generated_at": "2026-12-14T20:33:03Z",
  "papers": [
+  {
+   "arxiv_id": "2612.18757",
+   "title": "A diffusion model based on quantum-channel corruption: Application to oral cancer images",
+   "authors": [
+    "Ada Nu\\'evalos-Gadea",
+    "Yolanda Vives-Gilabert",
+    "Jos\\'e V. Bag\\'an",
+    "Jos\\'e D. Mart\\'in-Guerrero"
+   ],
+   "published_at": null,
+   "abstract": "Severe data scarcity and high morphological heterogeneity hinder the training of deep learning models for medical imaging. Standard diffusion models rely almost exclusively on additive Gaussian noise; we investigate whether quantum noise, traditionally viewed as an obstacle in current quantum computers, can serve as a physically motivated degradation mechanism for generative synthesis. We introduce a quantum-inspired diffusion model whose forward process simulates a pixelwise single-qubit depolarizing channel, and compare it with a Gaussian baseline on oral cancer images. Because this corruption is discrete, stochastic and pixel-dependent, it lacks a separable additive residual, so standard Gaussian samplers do not apply; we therefore adapt two restoration algorithms from the Cold Diffusion framework for the reverse process. To address data scarcity, both models use the same U-Net backbone, pre-trained on 6,266 general intraoral images and fine-tuned on 517 photographs of oral squamous cell carcinoma from 337 patients. Performance is assessed with Fr\\'echet Inception Distance (FID), Kernel Inception Distance (KID) and CLIP Maximum Mean Discrepancy (CMMD) under bootstrap resampling, complemented by qualitative inspection. The classical model obtains better scores on all three metrics (test FID 199.2 vs. 232.0). Nevertheless, the quantum-inspired model resolves the reverse trajectory and generates structurally coherent and chromatically consistent samples in a real, heterogeneous clinical domain, while requiring fewer reverse-process evaluations (1.85 s vs. 3.8 s per image). Since quantum computers are inherently noisy, this forward process is a natural fit for quantum hardware. These results support depolarizing-channel corruption as a viable degradation mechanism for diffusion-style generation in data-scarce medical imaging.",
+   "genre_ids": [
+    "other"
+   ]
+  },
+  {
+   "arxiv_id": "2612.18483",
+   "title": "Tunable nonreciprocal transmission and amplification in a coherently coupled resonator system",
+   "authors": [
+    "Xiaohan Wang",
+    "Jie Zhao",
+    "Jian-Qi Zhang",
+    "Yang Yu"
+   ],
+   "published_at": null,
+   "abstract": "Nonreciprocity plays a crucial role in fundamental science and applied technologies. Here, we propose a scheme to achieve tunable nonreciprocal transmission and amplification within a coherently coupled resonator system operating in the linear response regime. This nonreciprocity originates from the interplay between the spatially asymmetric probe ports on the target resonator and a coherent pump field driving a frequency-tunable auxiliary resonator. By modulating the phase and amplitude of this pump field, we can precisely control both the nonreciprocity and the transmission amplification. Furthermore, tuning the frequency of the auxiliary resonator enables us to extend the operational bandwidth of the nonreciprocal response. Our scheme offers a versatile framework for exploring tunable nonreciprocity in linear and coherently coupled physical systems by harnessing the synergistic combination of distinct physical mechanisms.",
+   "genre_ids": [
+    "other"
+   ]
+  },
+  {
+   "arxiv_id": "2612.17553",
+   "title": "Non-Hermitian splash states: harnessing degenerate states as a global ultra-strong amplifier",
+   "authors": [
+    "Jun Wei Tan",
+    "Russell Yang",
+    "Han-Ze Li",
+    "Ching Hua Lee"
+   ],
+   "published_at": null,
+   "abstract": "In non-Hermitian lattices, it is generally taken for granted that a stronger response requires stronger or more extensive non-Hermiticity. Intuitively, this is because exceptional points, the non-Hermitian skin effect (NHSE) and impurity-induced localization all rely on finite non-Hermiticity. In this work, we demonstrate how this conventional scenario can be dramatically violated: In a phenomenon which we term the non-Hermitian splash state, reversing a single, arbitrarily weakly non-reciprocal bond drives every initial state onto a line spanning the entire lattice; even more dramatically than the bounded dynamics of globally aligned non-Hermiticity. This unexpected behavior arises from a level whose degeneracy grows with the system size $L$, which enhances the growth rate induced by the bond to $\\propto1/L$, against $1/L^2$ for all others. Splash states are fundamentally distinct from the NHSE, possessing neither a threshold nor a localization length, and constitute the non-Hermitian counterpart of a nesting instability. Requiring only a straight line of degenerate momenta, as in the square and honeycomb lattices, they are platform-agnostic, and can be identified through a line-shaped steady state in generic non-Hermitian metamaterials and quantum simulators.",
+   "genre_ids": [
+    "other"
+   ]
+  },
+  {
+   "arxiv_id": "2612.15477",
+   "title": "An Intrinsically Active Ordered Phase on a Tree",
+   "authors": [
+    "Zac Tobias",
+    "Charles Stahl",
+    "Vedika Khemani"
+   ],
+   "published_at": null,
+   "abstract": "We introduce a simple, spatially uniform nonreciprocal majority-vote rule on the Cayley tree that stabilizes long-range order (LRO) that cannot exist in equilibrium. The Ising model on a tree with free boundary conditions, like its one-dimensional counterpart, cannot host LRO in thermal equilibrium because it has no loops, so arbitrarily large domains can be flipped at a finite energy cost. This also limits memory times in both the chain and the tree to at most polynomial in the number of spins $N_s$, with memory loss on the tree driven by fluctuations at its extensive boundary. The possibility of overcoming such obstructions with active dynamics has a long history in one dimension, but known constructions involve complicated rules that either vary in space and time or require extremely large local state spaces. In contrast, we show that the Cayley tree provides an alternative setting in which a much simpler rule suffices: each spin just weights its parent by a factor $R$ relative to each of its $K$ children. For $R>1$, the dynamics is nonreciprocal and suppresses the inward propagation of errors, while $R< K$ preserves bulk erosion. The dynamics exhibits a rich hierarchical structure governed by nested, flipped subtrees growing and shrinking. Exploiting the self-similarity of these processes, we develop a self-consistent model that predicts an ordered phase with a strong emergent separation of timescales between successive generations, spontaneous magnetization, long-range correlations extending to the leaves, and a stretched-exponential memory time $\\tau_{\\mathrm{mem}} \\sim\\exp(aN_s^b)$, with $b=\\log_K R$. Numerical simulations support this picture and reveal a continuous transition out of the ordered phase. Our results demonstrate how simple local active dynamics can overcome geometric obstructions to equilibrium ordering.",
+   "genre_ids": [
+    "other"
+   ]
+  },
   {
    "arxiv_id": "2612.18751",
    "title": "MacMahon necklaces meet Motzkin spin chains",
@@ -246,106 +305,6 @@
    "published_at": null,
    "abstract": "Equivariant machine learning force fields represent each atom by spherical tensor features, and their central design question is how one atom's features should influence another's. The standard Clebsch-Gordan (CG) tensor product couples tensors that share an origin, whereas an interatomic message combines features expanded about different atoms, so the product guarantees equivariance but gives the message no physical meaning. We instead read a hidden state, as in SOAP and ACE, as the expansion of a function describing the atom's environment. An interatomic interaction then has two parts: a change of origin that re-expresses the sender's function about the receiver, and a map that extracts the sender's influence from it. The change of origin is an O(2)-equivariant linear map about the bond axis, and the second part must share this symmetry, which is stricter than the edge-aligned SO(2) layers of existing models. Building on this symmetry, we design ATOMTRICK, a CG-free equivariant transformer whose keys and values are learned, radially gated O(2)-linear projections in the bond frame, with provable O(3) equivariance. ATOMTRICK matches or improves on strong equivariant baselines on rMD17, MD22 and SPICE, is faster than the equivariant transformers it is compared with in nearly every setting, and runs stable nanosecond molecular dynamics.",
    "genre_ids": [
-    "other"
-   ]
-  },
-  {
-   "arxiv_id": "2612.17273",
-   "title": "Neural Wavefunctions in Quantum Field Theory II: Spontaneous Symmetry Breaking",
-   "authors": [
-    "Paulo F. Bedaque",
-    "Hersh Kumar",
-    "Suryansh Rajawat",
-    "Gregory W. Ridgway"
-   ],
-   "published_at": null,
-   "abstract": "We use Variational Monte Carlo with Neural Quantum States (NQS) to study real scalar $\\phi^4$ theory in $1+1$ dimensions with a lattice regulator and take its continuum limit. In the continuum limit, divergent short-wavelength contributions to the energy eclipse long-wavelength contributions, which is one of the key challenges of the variational method in continuum quantum field theories. We overcome this obstacle by developing a coarse-graining procedure for the NQS that enables more efficient optimization of the variational wavefunction at long wavelengths. With this new ansatz, we are able to compute continuum observables in the symmetric and broken phases, locate the continuum critical point separating the two phases, and determine critical exponents.",
-   "genre_ids": [
-    "other"
-   ]
-  },
-  {
-   "arxiv_id": "2612.16853",
-   "title": "Space-time dependent correlations in electron-positron pair creation",
-   "authors": [
-    "Chen Wei",
-    "Christian Kohlf\\\"urst",
-    "Naser Ahmadiniaz",
-    "Friedemann Queisser",
-    "Ralf Sch\\\"utzhold"
-   ],
-   "published_at": null,
-   "abstract": "Via a combination of analytical and numerical methods, we study the creation of electron-positron pairs by strong electromagnetic fields (matter from light) with special emphasis on the induced correlations of the charge densities at different positions. Our findings corroborate the intuitive picture that the electrons and positrons emerge at a finite distance corresponding to the tunneling length in the non-perturbative Sauter-Schwinger regime while they originate from the same position in the dynamical Breit-Wheeler regime (and intermediate distances for interpolations of them).",
-   "genre_ids": [
-    "other"
-   ]
-  },
-  {
-   "arxiv_id": "2612.16655",
-   "title": "Local Stability Does Not Guarantee Quantum Accuracy: Gaussian Caustics in Multidimensional and Interacting Systems",
-   "authors": [
-    "Jaros{\\l}aw R. Jarzynka"
-   ],
-   "published_at": null,
-   "abstract": "Local-harmonic approximations offer a computationally efficient route to quantum equilibrium statistics, but their accuracy is difficult to assess in anharmonic, multidimensional potentials with negative curvature. This work develops a mass-weighted tensorial extension of a renormalized local-harmonic approximation and tests whether local Gaussian existence implies quantitative quantum accuracy. Independent quantum references and path-integral Monte Carlo calculations reveal substantial density errors before the first Gaussian caustic, where the lowest fixed-endpoint fluctuation eigenvalue vanishes. The first caustic need not occur at a stationary point, and the geometric extent of regions where the Gaussian is undefined need not reflect their equilibrium occupation. Interacting electron-hole benchmarks exhibit large pre-caustic errors even after curvature clipping. A separate, exactly separable interacting benchmark shows that subsequent harmonic mapping does not uniformly improve accuracy. These results establish Gaussian existence, density accuracy, and equilibrium occupation as distinct diagnostics of the reliability of local-harmonic approximations.",
-   "genre_ids": [
-    "other"
-   ]
-  },
-  {
-   "arxiv_id": "2612.16533",
-   "title": "Real Revenue, Not Yet Advantage: A Three-Lens Assessment of Quantum Computing's Commercial Readiness",
-   "authors": [
-    "Ming-Fong Sie"
-   ],
-   "published_at": null,
-   "abstract": "Quantum computing attracts record public funding and capital-market attention, yet managers lack a consistent way to judge how close the technology is to delivering commercial value. Existing readiness frameworks rely on coarse readiness levels, and even logical-qubit counts are not comparable unless the type of error correction is reported. This article proposes a three-lens readiness framework that combines technical evidence (logical qubits, code distance, error-correction type, and use of postselection), application evidence (the strength of evidence for quantum speedup by problem class), and business evidence (revenue classified by buyer purpose, contracted backlog, and cash runway). Applying the framework to seven publicly listed pure-play quantum computing firms and to U.S. government programs as of early December 2026, we find that quantum revenue is real but not yet advantage-driven. Firms define commercial revenue inconsistently; once revenue is reclassified by why customers pay, government procurement, research systems, and exploratory enterprise budgets dominate, while disclosed production use remains marginal. The largest logical-qubit demonstrations all rely on postselection or error detection. The firms hold about USD 7.8 billion in cash, roughly three years at current burn rates: enough to reach the fault-tolerance milestones vendors target for around 2029, but not to bridge the gap to scaled commercial revenue, which is unlikely before the 2030s. Governments are filling this gap in two distinct roles, as lead buyers and, since 2026, as equity investors. We offer a vendor-claim checklist for technology managers, implications for policymakers facing a 2030-2033 funding gap, and guidance on post-quantum cryptography migration, whose timing should no longer be tied to quantum hardware milestones.",
-   "genre_ids": [
-    "other"
-   ]
-  },
-  {
-   "arxiv_id": "2612.15638",
-   "title": "How Black Holes Hide Information: Geometrized Eigenstate Thermalization",
-   "authors": [
-    "Avik Chakraborty",
-    "Tanay Kibe",
-    "Ayan Mukhopadhyay",
-    "Nicolas Pinochet"
-   ],
-   "published_at": null,
-   "abstract": "Black-hole formation in AdS is the thermalization of a closed quantum system. The initial state is hidden, not lost. Eigenstate thermalization (ETH) explains why microstates look thermal, but it is blind to space. It does not say which regions forget the microstate, or how this relates to recovery. For a holographic CFT on a spatial circle, we propose geometrized ETH (G-ETH), stating that on unions of intervals with bounded information about a microcanonical shell, energy eigenstates look thermal and their coherences vanish up to exponentially small errors. These G-ETH domains are regions whose complement's HRT surface contains the horizon. Geometry says where information hides, and G-ETH says how. Together they reveal two threshold lengths. At leading order, an interval cannot tell energy eigenstates apart up to half the circle, but hides their superpositions only up to a shorter length set by the shell's charges. In between, diagonal ETH holds but off-diagonal ETH is too weak, so exponentially small coherences collectively leak. Arbitrary superpositions are thus faithfully recoverable only from complements of G-ETH domains. Exact sum rules bound G-ETH errors by $e^{-S/2}$ for shells with no preferred basis and regions with bounded R\\'enyi-2 information. G-ETH also recovers the architecture of HRT surfaces and predicts new gravitational theorems, proved here. The entanglement wedges of all correctable erasures, even disconnected ones, lie in a single bulk region, the corona. Recovery wedges stay connected as erasures shrink, and erased intervals obey a sharp length-ordered hierarchy. Under G-ETH, a purification of the erased regions common to the whole shell implies that part of the codespace between corona and horizon purifies the corona, the rest the black-hole interior. The hierarchy also caps how many regions of a given size can be probed jointly without revealing the microstate.",
-   "genre_ids": [
-    "other"
-   ]
-  },
-  {
-   "arxiv_id": "2612.15550",
-   "title": "From Caldeira-Leggett to Multiplicative Noise: State-Dependent Coupling Channels for Heavy-Tailed Financial Returns",
-   "authors": [
-    "Vaibhav Prakash"
-   ],
-   "published_at": null,
-   "abstract": "Financial returns exhibit power-law tails with an exponent near two that has resisted a convincing physical explanation. We ask whether an open-system Langevin framework rooted in Caldeira-Leggett dynamics can reproduce them, and if not, what minimal extension is needed. A three-body model of coupled airline equities driven by empirical market noise is probed in four stages against the target alpha-bar ~ 2.04. A Gaussian equilibrium bath gives Gaussian output, confirming the baseline is consistent. The measured S&P 500 bath is instead non-Gaussian, with kurtosis 16 and a Hill exponent of 2.29, which invalidates the equilibrium reservoir hypothesis. Driving the system with these empirical returns still fails to preserve heavy tails, because the linear response averages roughly thirty independent draws per relaxation time and the bath has finite variance. Only a Levy-stable input would be immune to this averaging and the empirical bath is not stable. Student-t convolutions whose index is provably preserved below nu = 2 demonstrate that this attenuation is estimator bias rather than tail loss. The additive model nevertheless fails to reproduce the airline exponent of 2.04 because even perfect preservation would return only the bath value of 2.29. Making the coupling state-dependent breaks the linear response and lets the output tails run heavier than the bath, and our core finding is that the timescale of the coupling variable decides the efficiency. The slow position coordinate reaches the target only at a coupling more than two orders of magnitude above leverage-regression estimates, while the fast velocity and realized-volatility variables reach it at a coupling roughly twenty times smaller. The shared bath also yields cross-stock co-exceedance ratios of seven to nine at zero direct coupling, above the level seen in the data. All results carry multi-seed uncertainty estimates.",
-   "genre_ids": [
-    "other"
-   ]
-  },
-  {
-   "arxiv_id": "2612.15940",
-   "title": "Quantum computation of $NN$ scattering in 1+1D \\`a la RESOs",
-   "authors": [
-    "Ivan M. Burbano",
-    "Anthony N. Ciavarella",
-    "Thomas R. Richardson",
-    "Ermal Rrapaj",
-    "Ra\\'ul A. Brice\\~no",
-    "Andr\\'{e} Walker-Loud"
-   ],
-   "published_at": null,
-   "abstract": "We present a detailed account of the first implementation of real-time estimators for scattering observables (RESOs) on quantum hardware, whose results were previously presented in Ref. arXiv:2609.31889. We study a one-dimensional analog of the pionless effective field theory of nucleons, tuned to introduce a bound deuteron state. The theory is placed in a discretized periodic finite volume, allowing for an efficient representation of the Hamiltonian that is amenable to simulating real-time evolution in terms of a circuit acting on qubits. After Trotterizing the time-evolution operator, we evaluate real-time correlators of this theory using IBM's quantum computer. The calculation is performed for a range of volumes requiring up to 109 qubits. After Fourier transforming the spacetime correlators and averaging over three total momenta, we obtain physical scattering amplitudes from the ratio of the real and imaginary parts of the correlator. The results are benchmarked with analytic and classical computing determinations of these correlation functions using the same regulators. The quantum hardware results agree with the continuum results in the kinematic region where discretization and Trotterization errors are expected to be within 25%.",
-   "genre_ids": [
-    "sim",
     "other"
    ]
   }

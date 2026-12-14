@@ -1,6 +1,24 @@
 {
- "generated_at": "2026-12-14T15:38:41Z",
+ "generated_at": "2026-12-14T20:33:03Z",
  "papers": [
+  {
+   "arxiv_id": "2612.18118",
+   "title": "PQ-DNS over QUIC: An Empirical Analysis",
+   "authors": [
+    "Fokke Heikamp",
+    "Syed W. Shah",
+    "Je Sen Teh",
+    "Zubair Baig",
+    "Robin Doss",
+    "Dongxi Liu",
+    "Warren Armstrong"
+   ],
+   "published_at": "2026-12-11T08:00:20Z",
+   "abstract": "DNSSEC, the security extension of DNS, will suffer from a `maximum message size issue' once NIST's newly selected post-quantum digital signature algorithms are adopted. This could slow resolution when the standard DNS protocol with TCP fallback is used and significantly increase the proportion of queries over TCP. Additionally, unlike conventional DNS, the Internet community is increasingly leaning toward encrypted DNS, especially between resolvers and authoritative servers. In light of these two issues, we investigate DNS over QUIC (DoQ) as a solution for the post-quantum era. To do this, we built a custom testbed with QUIC support while ensuring a quantum-safe state. We then deployed our testbed on AWS across different geographic locations, simulating a real-world DNS infrastructure, and conducted comprehensive data collection and analysis under different settings and modes. Our investigation shows that DoQ with 0-RTT offers benefits over standard DNS with TCP fallback and leads to 43-57\\% faster resolution when hybrid signatures are used in DNSSEC. Similarly, with UDP-DoQ, the resolution time with hybrid signatures stays within 4 - 5 ms of what was observed with classical signatures or vanilla DNS (i.e., without DNSSEC). This demonstrates DoQ's efficacy for the post-quantum era in terms of resolution time. However, this advantage comes with CPU overhead that may be partly due to faster resolution over QUIC. Further investigation is needed to pinpoint the exact cause and devise an appropriate remedy for optimising the CPU usage.",
+   "genre_ids": [
+    "pqc"
+   ]
+  },
   {
    "arxiv_id": "2612.17780",
    "title": "Localizing Post-Quantum TLS Authentication Overhead in TLS 1.3: An Empirical Study for Migration Readiness",
@@ -148,51 +166,6 @@
    ],
    "published_at": "2026-12-02T03:16:18Z",
    "abstract": "Large language models are usually served through interfaces that keep their weights secret, and a user cannot check that an answer was really computed by the advertised model and not by a cheaper substitute. The provider can settle this with a zero-knowledge proof: it commits to the weights and proves that the committed model produced the answer, while the proof reveals nothing else about the weights. To be useful, the proof should cover the floating-point arithmetic actually used to serve the model, be small and fast to check, and stay sound against quantum computers. We build such a proof for bf16 inference in which every dot product is computed exactly and rounded once. Its core is a new hash-based commitment that stores thousands of tables as rows of one Reed-Solomon code and checks all their claims, and the validity of every row, with a single folding proof. We prove it sound and hiding and bound the error of every verifier challenge by 2^-128, giving nominal 128-bit classical and 64-bit quantum security; zero knowledge of the complete proof holds under an explicit masking condition. On two cores, proving GPT-2 small takes 53 minutes and 5.1 GiB of memory; the proof is 51.6 MiB and is verified in 5.7 seconds, against 846 MiB (16 times larger) and 27.9 seconds with a standard commitment whose proof grows with the square root of the data. All 897 tampering and cheating attacks we tried were rejected.",
-   "genre_ids": [
-    "pqc",
-    "qec"
-   ]
-  },
-  {
-   "arxiv_id": "2612.16739",
-   "title": "QEdgeChainDB: Efficient Post-Quantum Edge Ledgers for Resilient IoT Telemetry Through Signed Batching and Asynchronous Finalization",
-   "authors": [
-    "Kabeh Mohsenzadegan",
-    "Vahid Tavakkoli",
-    "Kyandoghere Kyamakya"
-   ],
-   "published_at": "2026-12-10T13:17:42Z",
-   "abstract": "Long-lived Internet of Things (IoT) telemetry requires verifiable retention and recovery despite intermittent connectivity. Post-quantum signatures increase ledger overhead, while synchronous quorum finalization can delay recovery. QEdgeChainDB extends a continuity-aware edge ledger with standardized ML-DSA-65 signatures, SHA-384 commitments, single-device signed record envelopes, authenticated encryption, and decoupled laboratory quorum finalization. On a commodity 16-logical-CPU host, 180 concurrent HTTP trials finalized 187,200 logical records. For 20 devices with encrypted storage, 32-record envelopes increased median paired throughput by 17.37 times relative to individual signing and reduced signature bytes per record by 95.83%. On the same host and screening design as the classical predecessor (180/180 passes), the initial post-quantum Docker campaign passed 179/180 runs; all three targeted repetitions of the timed-out configuration passed after reliability changes. A separate 48-run campaign with verified IPv4 kernel drop rules at configured probabilities up to 10% finalized all 48,000 events. These findings support signature amortization and durable acceptance as complementary mechanisms for resilient post-quantum telemetry. The evaluated quorum authorities are co-located; distributed Byzantine fault tolerance, realized packet-loss rates, and independent security assurance remain outside the established claims.",
-   "genre_ids": [
-    "pqc"
-   ]
-  },
-  {
-   "arxiv_id": "2612.10400",
-   "title": "PQC Migration: End-to-End Performance Profiling of Quantum Cryptographic Algorithms in QUIC",
-   "authors": [
-    "Rahul",
-    "Manjesh K. Hanawal",
-    "Sameer G. Kulkarni",
-    "K Tirumaleswar Reddy"
-   ],
-   "published_at": "2026-12-07T06:01:07Z",
-   "abstract": "Post-quantum signatures make the TLS 1.3 handshake several times larger, and QUIC limits what a server may send to an unvalidated client to three times the bytes it has received. We measure how this limit interacts with the ClientHello and with the certificate. We implement in aioquic, on the final FIPS 203 and FIPS 204 algorithms, three ClientHello key-share strategies, the four certificate-size reductions named in the IETF guidance for post-quantum TLS (cached information, compression, abridged certificates and Trust Anchor IDs), and landmark-relative and standalone Merkle Tree Certificates with an issuance log, two cosigners and trust anchor negotiation. Over 672 configurations, four emulated networks and 1.19 million verified handshakes, the round-trip count follows from flight size against budget in every cell, and the key share sets the budget. A three-certificate ML-DSA-44 chain takes two round trips (126 ms on LTE against 65 ms for ECDSA); abridging and Trust Anchor IDs halve the flight but still overflow. A landmark-relative Merkle Tree Certificate restores one round trip (65 ms), but only behind a post-quantum ClientHello, whose second datagram doubles the budget; after an X25519 ClientHello the same certificate stalls. A standalone Merkle Tree Certificate stalls even with an ECDSA key, and HelloRetryRequest adds a round trip in our measurement without ever saving one.",
-   "genre_ids": [
-    "pqc"
-   ]
-  },
-  {
-   "arxiv_id": "2612.06526",
-   "title": "Aggregate Hash-Based Signatures via Deterministic QUASI",
-   "authors": [
-    "Maksym Ioffe",
-    "Dahlia Malkhi",
-    "Benjamin Marsh",
-    "Alejandro Ranchal-Pedrosa"
-   ],
-   "published_at": "2026-12-03T20:51:54Z",
-   "abstract": "We present deterministic constructions of QUASI, a hash-based, post-quantum aggregate signature primitive over pre-validated statements. Surprisingly, each party can authenticate as few as one byte while a group attests to the whole input statement. Combining error-correcting codes with deterministic coordinate assignments, we obtain a range of tradeoffs between the number of participants, contribution size, and computational effort. For a $32$-byte statement, our constructions require only two authenticated bytes per party with $70$ parties, or one byte with $94$ parties or more. A complementary construction reduces codeword length and encoding cost at the expense of larger per-party contributions. All constructions use independent keys and require no trusted setup or interactive preprocessing.",
    "genre_ids": [
     "pqc",
     "qec"

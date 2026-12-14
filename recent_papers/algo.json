@@ -1,6 +1,20 @@
 {
- "generated_at": "2026-12-14T15:38:41Z",
+ "generated_at": "2026-12-14T20:33:03Z",
  "papers": [
+  {
+   "arxiv_id": "2612.18587",
+   "title": "Loading mesh-based geometry via signed distance functions for quantum engineering simulations",
+   "authors": [
+    "Yuki Sato",
+    "Hiroshi Yano"
+   ],
+   "published_at": null,
+   "abstract": "Quantum algorithms for solving partial differential equations offer the potential to accelerate large-scale scientific and engineering simulations. However, their practical application requires efficient techniques for loading geometric information into quantum computers. In this work, we propose a framework for converting three-dimensional mesh-based geometries into block-encodings for quantum computation. The framework approximates a signed distance function using multivariate Chebyshev polynomials, constructs the corresponding diagonal operator as a matrix product operator (MPO), and converts it into a block-encoding through local unitary dilations. We establish a sufficient bound on the bond dimensions of an MPO that is independent of grid resolution for fixed polynomial degrees and patch decomposition of a computational domain. Furthermore, we formulate gauge optimization for an MPO as an equivalent semidefinite program, enabling global optimization of the subnormalization factor within the gauge family considered, with quantifiable optimality gaps. Numerical experiments demonstrate accurate geometric representations with moderate bond dimensions, substantial reductions in subnormalization factors through gauge optimization, and improved geometric fidelity through multipatch approximation. Our framework provides an interface between conventional engineering geometry data and quantum algorithms for partial differential equations.",
+   "genre_ids": [
+    "sim",
+    "algo"
+   ]
+  },
   {
    "arxiv_id": "2612.17727",
    "title": "An efficient quantum Fourier transform over $SU(2)$",
@@ -75,32 +89,6 @@
    "abstract": "We investigate how many quantum queries are needed to determine if a graph has a four-cycle in the adjacency-matrix model. In this model, one query reveals whether two vertices of the unknown $N$-vertex graph are adjacent. Childs and Kothari gave an algorithm with $\\tilde{O}(N^{5/4})$ queries. The best lower bound was the $\\Omega(N)$ bound from unstructured search. We prove that every bounded-error algorithm needs $\\Omega(N^{19/18})$ queries, even when the graph is bipartite with a known bipartition and contains at most one four-cycle. We also show that $O(N^{5/4})$ queries suffice, without logarithmic factors; more generally, $O(N\\sqrt{D})$ queries suffice when $D \\ge 1$ and every input without a four-cycle has root-mean-square degree at most $D$. For the lower bound we follow the method that Cornelissen, Gilani, and Zhou developed for triangle finding. We compare a random bipartite graph conditioned to have no four-cycle with one containing a single planted four-cycle, through a map on inputs that almost commutes with every query. The upper bound is a single dual adversary solution whose weights grow with the number of neighbors found so far. Both theorems are formalized in Lean 4.",
    "genre_ids": [
     "complexity",
-    "algo"
-   ]
-  },
-  {
-   "arxiv_id": "2612.17325",
-   "title": "An efficient quantum Fourier transform over the symmetric group",
-   "authors": [
-    "Joel Rajakumar",
-    "Dikshant Rathore",
-    "Leo Zhou"
-   ],
-   "published_at": null,
-   "abstract": "We construct an explicit circuit implementation of the quantum Fourier transform (QFT) over the symmetric group $S_n$ using $\\widetilde{O}(n^{5/2})$ one- and two-qubit gates and $\\widetilde{O}(n)$ qubits. This improves upon the prior state of the art using $\\widetilde{O}(n^{3})$ gates by Bruinsma, Grinko, and Ozols (2026) via the inductive construction of Beals (STOC 1997). Our reduction in gate complexity is achieved via replacing the $O(n)$-step inner loop in the Beals-type construction that uncomputes an ancilla register by an $O(n^{1/2})$-step oblivious amplitude amplification protocol. To facilitate future implementation and improvement, we compute logical resource estimates for the QFT over $S_n$ at arbitrary $n$ in an open-source repository, and we identify the dominant constant factor costs.",
-   "genre_ids": [
-    "algo"
-   ]
-  },
-  {
-   "arxiv_id": "2612.16272",
-   "title": "Quantum Algorithms for Matrix Multiplication Verification under Sparsity Assumptions",
-   "authors": [
-    "Lihao Xu"
-   ],
-   "published_at": null,
-   "abstract": "We study quantum algorithms for matrix multiplication verification in two input models. In the first model, $A,B,C$ are $n\\times n$ integer matrices with binary-string entries, and each query reads one bit of an entry. We verify $AB=C$ when every row of $A$ or every column of $B$ has at most a constant number of nonzero entries. The nonzero positions are not supplied. Let $d$ be the maximum magnitude bit length in $A,B$, with $\\log n=O(d)$. For $AB\\ne C$, our quantum walk algorithm has expected running time and bit query complexity $\\widetilde O(n\\sqrt d+nd/\\sqrt{h(W)})$, where $|W|$ counts incorrect entries of $C$ and $h(W)=\\min\\{|W|,n\\}$. Worst-case bounds are $\\widetilde O(nd)$. The algorithm has one-sided error. Every reported mismatch identifies an erroneous bit and the correct product entry. For $1\\le t_C\\le n^2d$ erroneous output bits, a sparse family requires $\\Omega(n\\sqrt{d/\\lceil t_C/(nd)\\rceil})$ bit queries. For every $d\\le w\\le n$, the worst expected cost at $|W|=w$ is $\\widetilde\\Theta(n\\sqrt d)$. In the second model, we verify the unitary matrix product $U_1(t)U_2(t)=U(t)$ for all $t\\ge0$ using forward time evolution queries. The unknown traceless Hamiltonians $H_1,H_2,H$ each have at most $M$ nonzero coefficients in the Pauli basis, all bounded in absolute value by a known $\\Lambda$. When $H_1$ and $H_2$ commute, verification reduces to checking $H_1+H_2=H$. We assume either this equality holds or the maximum coefficient magnitude of $H_1+H_2-H$ is at least $\\Delta>0$. Learning the coefficients takes expected total evolution time $\\widetilde O(M/\\Delta)$. After storage preparation, Grover search verifies the coefficient relation in $\\widetilde O(\\sqrt M)$ time.",
-   "genre_ids": [
     "algo"
    ]
   }

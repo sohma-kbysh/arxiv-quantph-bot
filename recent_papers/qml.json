@@ -1,6 +1,32 @@
 {
- "generated_at": "2026-12-14T15:38:41Z",
+ "generated_at": "2026-12-14T20:33:03Z",
  "papers": [
+  {
+   "arxiv_id": "2612.18058",
+   "title": "Holographic Quantum Recurrent Neural Networks for Single-Shot Generative Modeling",
+   "authors": [
+    "Jiwon Choi",
+    "Chae-Yeun Park"
+   ],
+   "published_at": null,
+   "abstract": "We introduce the holographic quantum recurrent neural network (HQRNN), a parameterized quantum circuit architecture for generative modeling and sequential forecasting. The HQRNN partitions qubits into data and hidden registers coupled via cross-register Ising-$ZZ$ interactions. Partial measurement of the data register induces a non-unitary update of the unmeasured hidden register, establishing an intrinsic recurrent memory mechanism even without explicit time-encoding or measurement-feedback loops. Such an architecture enables modeling a classically intractable probability distribution even in a short-depth limit. In noiseless simulation, the HQRNN attains the best balance between novelty and coverage of the data distribution among six classical generative models with matched parameter budgets. Trained on real IBM hardware, it generates human-recognizable, downsampled MNIST images of the digits 0 and 1 using only 14 qubits, without any classical post-processing. We further extend our model to time-series forecasting by encoding binary representations of the rates of change into computational basis states. Such an encoding enables single-shot inference: with a depth-1 circuit of only 78 trainable parameters, the HQRNN attains the highest total return and directional accuracy on two financial time series among classical statistical baselines.",
+   "genre_ids": [
+    "qml"
+   ]
+  },
+  {
+   "arxiv_id": "2612.17508",
+   "title": "Memory Performance of an Open Quantum System for Single-Time and Two-Time Machine Learning Tasks",
+   "authors": [
+    "Abbas Chimeh",
+    "Arash Mousavi"
+   ],
+   "published_at": null,
+   "abstract": "Quantum reservoir computing (QRC) is a recurrent machine-learning framework in which a fixed quantum dynamical system maps an input sequence into a temporal feature representation that a trained readout uses to perform a task. We investigate how an open quantum reservoir supports two distinct sequence-reconstruction tasks: recovery of an individual input sample (single-time memory) and recovery of a selected product involving current and delayed samples (two-time memory). The comparison is carried out in a coherently driven, dissipative network of three coupled qubits, using time-multiplexed observables and matched linear-readout evaluations for Legendre orders one to three. We scan ten coherent-exchange strengths over a broad range of dissipation rates. Single-time memory generally yields higher peak and logarithmic-range-averaged capacities, whereas two-time memory exhibits distinct dissipation profiles and, for third-order targets, exceeds single-time memory over two separated dissipation intervals. Across the coupling sweep, first-order two-time peak capacity shows the larger relative endpoint gain, while higher-order single-time capacities respond more strongly to coupling. The results show that reconstruction of individual samples and representation of pairwise temporal relations are distinct computational properties; single-time benchmarks alone therefore provide an incomplete assessment of a reservoir's sequence-processing capability.",
+   "genre_ids": [
+    "qml"
+   ]
+  },
   {
    "arxiv_id": "2612.17792",
    "title": "QCeNN-Laya: Towards Quantum-Native Decision Intelligence",
@@ -129,52 +155,6 @@
    "genre_ids": [
     "nisq",
     "qml"
-   ]
-  },
-  {
-   "arxiv_id": "2612.16784",
-   "title": "Efficient classical training of bosonic Born machines beyond binary outputs",
-   "authors": [
-    "Juan Pablo Rubio P\\'erez",
-    "Zolt\\'an Kolarovszki",
-    "Bence Bak\\'o",
-    "Zolt\\'an Zimbor\\'as",
-    "Micha{\\l} Oszmaniec"
-   ],
-   "published_at": null,
-   "abstract": "Born machines are quantum generative models that learn to produce samples resembling a given dataset. Their appeal stems from near-term protocols, such as Boson Sampling and its variants, which generate samples believed to be hard to produce classically. Training Born machines on realistic quantum hardware, however, requires costly measurements to estimate the loss function and its gradients. For certain models and loss functions, training can instead be performed entirely on a classical computer, reserving quantum hardware for sampling from the trained model. Existing approaches have largely focused on binary outcomes or collision-free output regimes. In this work, we overcome these restrictions by exploiting the spectral representation of the maximum mean discrepancy, which expresses the loss in terms of the characteristic functions of the target and model distributions. This formulation accommodates integer-valued data and allows both the kernel and the underlying group structure to be chosen according to the properties of the data. For bosonic models with photon-number-resolving measurements, these characteristic functions correspond to expectation values of phase-shifter operators, which admit efficient classical estimation for Boson Sampling and displaced Gaussian Boson Sampling, even with output collisions. We demonstrate our framework on synthetic and real-world datasets using models with up to 1,024 modes and 6,297,600 parameters. Our results suggest that retaining non-binary outcomes can reduce the required number of modes without compromising training performance.",
-   "genre_ids": [
-    "qml",
-    "sim"
-   ]
-  },
-  {
-   "arxiv_id": "2612.16002",
-   "title": "Physiological Parameter Recovery from Few-Qubit Quantum Encodings of Biosignals",
-   "authors": [
-    "Deepak Bolleddu",
-    "Yan Li",
-    "Prabal Datta Barua",
-    "Edward J. Ciaccio",
-    "U Rajendra Acharya"
-   ],
-   "published_at": null,
-   "abstract": "Quantum machine learning models for biosignals encode signal descriptors into a few qubits, but it is unclear how accurately physiological parameters can be recovered after this step. We compared five quantum encoders across voice, electrocardiography (ECG), photoplethysmography (PPG) and electroencephalography (EEG). Synthetic signals with 33 known generating parameters enabled recovery assessment. Separate analyses evaluated prediction changes on four clinical datasets. At 12 qubits, half-range product encoding kept 85\\% of raw-descriptor recovery for voice and at least 95\\% for ECG, PPG and EEG. Classical principal component analysis (PCA) matched to the product-state dimension bound lost at most 6\\%. Angle encoding after PCA kept 33--80\\%. Halving the rotation range raised mean recovery in all four signals. Moving qubits towards the vocal-tract register increased F1 and F3 recovery by 8\\% and 19\\% but reduced speed-quotient and return-phase recovery by 18\\% and 28\\% relative to equal allocation. These directions recurred on a separately generated 1,500-item test set. In angle-PCA with fixed inputs, adding controlled-Z (CZ) gates lowered mean recovery by 5--43\\% relative to no CZ under the standard readout. Adjusting the observables restored no-CZ scores. Half-range product encoding changed clinical breathiness and PPG age $R^2$ by $-0.049$ (95\\% paired interval $[-0.080,-0.018]$) and $-0.064$ ($[-0.127,-0.007]$), approximately 11\\% below raw scores. Angle-PCA lowered these scores by 79\\% and 85\\%. Encoder studies should report rotation range, qubit allocation and measured observables.",
-   "genre_ids": [
-    "qml"
-   ]
-  },
-  {
-   "arxiv_id": "2612.05679",
-   "title": "Neural Quantum States for Strongly Correlated Systems",
-   "authors": [
-    "Annabelle Bohrdt"
-   ],
-   "published_at": null,
-   "abstract": "These lecture notes provide an introduction to neural quantum states, in particular as variational representations of strongly correlated quantum systems. We develop intuition for their ability to represent quantum many-body states and discuss common neural-network architectures. We explain the basic principles of training neural quantum states and provide a brief overview of optimization methods. We also motivate fermionic constructions based on determinants and pairing wavefunctions. The emphasis is on physical intuition, illustrative examples, and the interplay between expressivity, sampling, and optimization. These notes are intended as an introduction for newcomers to the field rather than an exhaustive review of the literature.",
-   "genre_ids": [
-    "qml",
-    "sim"
    ]
   }
  ]

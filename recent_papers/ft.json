@@ -1,6 +1,37 @@
 {
- "generated_at": "2026-12-14T15:38:41Z",
+ "generated_at": "2026-12-14T20:33:03Z",
  "papers": [
+  {
+   "arxiv_id": "2612.18976",
+   "title": "Universal logic with the toric code",
+   "authors": [
+    "Kiran Amin",
+    "Andrew Patterson",
+    "Ophelia Crawford",
+    "Annie Ray",
+    "Daniel Sabsovich"
+   ],
+   "published_at": null,
+   "abstract": "In this work, we introduce a novel technique we call cylindrisation to decouple the two logical qubits of the toric code during syndrome extraction, and present a unified framework for addressable logic with the toric code. We report numerical simulations of our addressable transversal Clifford operations under $p=0.1\\%$ circuit-level, uniform depolarising noise and find that they consistently outperform the corresponding logical operations on the rotated planar code, while being competitive with existing methods for addressable logic in the toric code. Moreover, for a fixed target logical error probability at $p=0.1\\%$, we find that the toric code is $1.3$-$5\\times$ more qubit efficient than the rotated planar code for logic and memory. We also introduce novel techniques for magic state cultivation in the toric code that outperform previous methods for cultivation in the planar code. In particular, we achieve a logical error probability of $5.9\\times10^{-7}$ per $|T\\rangle$ state at an expected volume cost of $1.6\\times10^{3}$ qubit-rounds for $p=0.1\\%$. Combined with the known transversal global Clifford operations of the toric code, this allows fast and parallel teleportation of T gates into the toric code, including an addressable S correction as necessary. We use our novel framework for addressable logic to present a universal gate set for the toric code enabling flexible, low-depth compilation that exploits the parallelisability as well as addressability of the toric code.",
+   "genre_ids": [
+    "qec",
+    "ft"
+   ]
+  },
+  {
+   "arxiv_id": "2612.17638",
+   "title": "XOR-SAT and Belief Propagation for Correlation Surfaces in Fault-Tolerant Quantum Circuits",
+   "authors": [
+    "Alexandru Paler",
+    "Ioana Moflic"
+   ],
+   "published_at": null,
+   "abstract": "Fault-tolerant quantum computations built from surface-code lattice surgery are commonly specified as ZX-diagrams, whose logical correctness is certified by \\emph{correlation surfaces}: sets of stabilizers that propagate logical Pauli operators from inputs to outputs. Computing these surfaces relies either on general SAT encodings or ad-hoc graph traversal. We show that correlation surfaces are solutions of an XOR-SAT instance, derived from a ZX-diagram by decomposing every spider into three-legged spiders with linear parity (``pairwise'') or equality (``all-or-none'') constraints. This formulation (i) is solvable in polynomial time by Gaussian elimination, (ii) detects local and non-local applications of the Hopf rule through unsatisfiability, and (iii) maps directly to a parity-check matrix, so that message-passing decoders such as belief-propagation (BP) and ordered statistics decoding (OSD) can be reused as correlation-surface compilers. Moreover, the SAT formulation can be used by MaxSAT solvers for compiling optimal (i.e. minimal size) correlation surfaces. We show that BP-OSD finds every existing surface and is more than two orders of magnitude faster than MaxSAT on large diagrams. Its surfaces are on average only 2--8\\% larger than the minimum, while the surfaces found by a SAT solver can be more than 1000 times larger. We run benchmarks on ZX diagrams with up to $10^5$ spiders, and show that our method makes just-in-time compilation of large fault-tolerant circuits practical.",
+   "genre_ids": [
+    "ft",
+    "qec"
+   ]
+  },
   {
    "arxiv_id": "2612.18734",
    "title": "Gradual Patch Rotations: Logical Hadamards at a Quarter of the Space-Time Volume in the Rotated Surface Code",
@@ -195,110 +226,6 @@
    "genre_ids": [
     "qec",
     "ft"
-   ]
-  },
-  {
-   "arxiv_id": "2612.17296",
-   "title": "High-rate Quantum LDPC codes on a near-term shuttling spin-qubit processor under correlated noise",
-   "authors": [
-    "Xinru Tang",
-    "Omprakash Chandra",
-    "Abhikbrata Sarkar",
-    "Ji Zou",
-    "Jelena Klinovaja",
-    "Gavin K. Brennen",
-    "Daniel Loss"
-   ],
-   "published_at": null,
-   "abstract": "High-rate quantum low-density parity-check (qLDPC) codes can reduce the spacetime overhead of large-scale fault-tolerant quantum computing compared with surface codes, but their nonlocal checks are difficult to realize in planar spin-qubit arrays. We develop an optimization protocol to map stabilizer codes onto $2\\times N$ and $3\\times N$ quantum dot arrays equipped with conveyor mode shuttling. In order to take into account realistic device disorder, we develop a device-specific circuit-level noise model, which captures the coherent and spatiotemporally correlated nature of the noise. On a $54$-dot spin qubit device, we map various small qLDPC codes, including color codes, surface codes, a quantum Reed-Muller code, etc. Circuit-level memory simulations of these codes are done under the developed noise model including dynamical decoupling pulse sequences, while SPAM errors are treated as stochastic Pauli errors. We find that coherent correlated errors produce higher logical failure rates (LFR) than their Pauli-twirled counterparts for $[[7,1,3]], [[12,2,3]]_{\\text{BB}} \\text{ and } [[12,3,3]]$. We investigate the threshold device parameters for break-even performance of all codes, which suggests that shuttling faster than 2 m/s, CZ gates shorter than 260 ns, pulse errors below $3\\times10^{-3}$ are required, while readouts as long as 30 $\\mu$s remain tolerable. Finally, we discuss logical Bell state preparation between two logical qubits of $[[12,2,3]]_{\\text{BB}}$ code, which fits within the same device architecture, pointing to fault-tolerant logic on near-term spin-qubit devices.",
-   "genre_ids": [
-    "qec",
-    "ft"
-   ]
-  },
-  {
-   "arxiv_id": "2612.17131",
-   "title": "A Distributed Fault-Tolerant Quantum Computing Architecture Matching Monolithic Running Times",
-   "authors": [
-    "Aharon Brodutch",
-    "Andrii Maksymov",
-    "Dhruv Devulapalli",
-    "Jeremy Sage",
-    "John Chiaverini",
-    "Nicolas Delfosse"
-   ],
-   "published_at": null,
-   "abstract": "A distributed quantum computer is composed of modules that can be fabricated, tested and replaced independently, but distributing entanglement between them can slow down quantum algorithms. We present a distributed architecture for fault-tolerant quantum computing with trapped ions based on the walking cat architecture (WCA). We show that quantum Hamiltonian simulation circuits with 418 logical qubits can be executed over 19 modules with the same expected runtime as the monolithic WCA, using Bell states with 97.6% fidelity and entanglement distribution rates of 2.1 kHz per module, close to experimentally demonstrated values.",
-   "genre_ids": [
-    "ft",
-    "network"
-   ]
-  },
-  {
-   "arxiv_id": "2612.16818",
-   "title": "Optimality of CSS codes with transversal non-Clifford gates under full logical action",
-   "authors": [
-    "Eric J. Kuehnke",
-    "Jens Eisert"
-   ],
-   "published_at": null,
-   "abstract": "Transversal gates implement logical operations through independent single-qubit gates, so errors cannot spread between physical qubits during the operation. We identify when the search for Pauli stabilizer codes with transversal non-Clifford gates can be restricted to Calderbank-Shor-Steane (CSS) codes. To formalize this, we introduce a full logical action condition which is fulfilled when non-Pauli transversal actions collectively involve all encoded qubits, independently of the logical basis. Then, we prove that every non-decomposable stabilizer code of distance at least two with full logical action and a physically non-Clifford transversal gate has a CSS counterpart. This counterpart uses the same numbers of physical and logical qubits, has at least the original distance, and retains every original transversal logical action. The construction uses a diagonal-Clifford transformation in a suitable local basis where every transversal non-Clifford action has a physical representative that is diagonal up to Pauli operators. In a suitable logical Clifford basis, the induced gates have the same form. Even under the full logical action condition, we show that diagonal-Clifford transformations can still reduce the maximum stabilizer generator weight. When non-Pauli transversal action involves only part of the logical space, we construct a code that supports a transversal non-Clifford gate and has greater distance than any CSS code with the same qubit counts.",
-   "genre_ids": [
-    "ft",
-    "qec"
-   ]
-  },
-  {
-   "arxiv_id": "2612.16497",
-   "title": "Extensive robust magic cost of controlled-Clifford gates",
-   "authors": [
-    "Zhenhuan Liu",
-    "Tobias Haug",
-    "Zhenyu Cai",
-    "Leandro Aolita",
-    "Ingo Roth"
-   ],
-   "published_at": null,
-   "abstract": "Magic enables universal quantum computation beyond the efficiently simulable stabilizer regime but is costly to realize fault tolerantly. Controlled-Clifford gates implement widely used primitives such as Hadamard and SWAP tests, linear-combination-of-unitaries algorithms, and coherent checks in magic-state cultivation. We show that for a broad class of these gates on $n$ target qubits, both the single-copy $T$-count and the asymptotic $T$-count per copy under joint compilation scale as $\\Theta(n)$ at fixed small approximation error. This class includes controlled-SWAP and coherent transversal Hadamard checks, and this scaling contrasts with the recent result for the Toffoli gate. The main techniques for proving the lower bounds rely on two robust stabilizer nullities that quantify the magic cost of approximate compilation. The obtained extensiveness of the $T$-count holds in spite of simple observations that might otherwise hint at lower magic requirements, such as the fact that controlled-Cliffords feature bounded stabilizer-rank amplification and dephasing only on a single qubit (the control qubit) is enough to fully destroy their magic. The latter in turn motivates alternatives that use fewer $T$ gates in specific tasks. In stabilizer codes, we show that the magic cost of logical controlled-Clifford gates can be reduced at the expense of greater error propagation. In quantum certification, we show that a broad class of states with extensive magic can be certified efficiently using at most one trusted $T$ gate per experimental round.",
-   "genre_ids": [
-    "ft",
-    "qec"
-   ]
-  },
-  {
-   "arxiv_id": "2612.16311",
-   "title": "Streaming Neural Decoding of Quantum LDPC Codes with Delayed Erasures Information",
-   "authors": [
-    "Ming-Yuan Liang",
-    "Hao-Wen Cheng",
-    "Yu-Hao Deng",
-    "Cheng-Cheng Yu",
-    "Zi-Han Chen",
-    "Chao-Yang Lu",
-    "Jian-Wei Pan"
-   ],
-   "published_at": null,
-   "abstract": "Atom loss provides a valuable source of error information for fault-tolerant neutral-atom quantum computing. In practice, however, loss is often detected only at readout, leaving its occurrence time and associated error propagation uncertain. Here we introduce \\texttt{LA-CNN}, a loss-aware neural decoder that directly infers logical errors from syndromes and delayed erasure heralds, eliminating the need for shot-dependent error-model reconstruction and iterative decoding. In circuit-level simulations of the \\bbcode{} bivariate bicycle quantum LDPC code, \\texttt{LA-CNN} achieves a per-round, per-logical-qubit error rate of $3.9\\times 10^{-8}$ at a physical error rate of $10^{-3}$ with a 60\\% loss fraction, outperforming uniform-mixture Relay-BP by a factor of 4.4 and approaching the performance of an oracle decoder with access to exact loss timing. A fixed computational graph enables single-shot decoding of six syndrome rounds on a consumer GPU with a mean latency of $0.249\\,\\mathrm{ms}$ and a 99th-percentile latency of $0.306\\,\\mathrm{ms}$. Furthermore, stateless sliding-window inference sustains decoding over 9,216 rounds with constant inference memory and no appreciable degradation in the effective per-round logical error rate. These results demonstrate the potential of learned decoding to reconcile accuracy, predictable latency, and continuous operation in loss-dominated, high-rate quantum error correction.",
-   "genre_ids": [
-    "qec",
-    "ft"
-   ]
-  },
-  {
-   "arxiv_id": "2612.16042",
-   "title": "A magic-based black hole decoder",
-   "authors": [
-    "Lana Bozanic",
-    "Kenneth Higginbotham",
-    "Alex May",
-    "Chris Waddell"
-   ],
-   "published_at": null,
-   "abstract": "The complexity of quantum states and transformations has been raised several times in the context of understanding deep puzzles surrounding gravity and black holes. A natural object sitting at the interface of state and unitary complexity is the Choi problem, which asks about the relative complexity of an isometry $V$ and its Choi state $| \\Psi^V \\rangle = \\mathcal{I}\\otimes V | \\Psi^+ \\rangle$. This problem has also appeared under the name of ``restricted vs unrestricted complexity'' in the context of the python's lunch conjecture, where applying the inverse $V^{\\dagger}$ corresponds to decoding information stored within a lunch geometry. As well, for highly scrambled black holes, black hole decoding can also be reduced to the Choi problem. In this work, we give a new relationship between the complexity of preparing a Choi state $|\\Psi^{V} \\rangle$, and the complexity of applying the corresponding Choi isometry $V$. We show that if an $n$ qubit Choi state $|\\Psi^V \\rangle$ can be prepared using a Clifford+$T$ circuit with $T$-count $\\nu$, then the unitary $V$ has complexity at most $O(n^2/\\log n)+O(\\nu4^{\\nu})$. This shows that low magic Choi states correspond to simple isometries. This shows highly scrambled black hole states with low magic, and python's lunch states with low magic, are easy to decode.We also revisit a Choi decoding algorithm given earlier in the context of the python's lunch problem, and comment on the decoding complexity upper bounds that it gives from the perspective of the Choi problem and state preparation circuits.",
-   "genre_ids": [
-    "ft",
-    "complexity",
-    "qec"
    ]
   }
  ]

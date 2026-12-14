@@ -1,6 +1,84 @@
 {
- "generated_at": "2026-12-14T15:38:41Z",
+ "generated_at": "2026-12-14T20:33:03Z",
  "papers": [
+  {
+   "arxiv_id": "2612.18517",
+   "title": "A Model-Free, Data-Driven Causal Graph Framework for Characterization and Calibration of Superconducting Quantum Chips",
+   "authors": [
+    "Wei-Feng Zhuang",
+    "Peng Qian",
+    "Xiao Xiao",
+    "Zheng Zhao",
+    "Yan-Wu Gu",
+    "Xu-Dan Chai",
+    "Dong E. Liu"
+   ],
+   "published_at": null,
+   "abstract": "As superconducting quantum processors scale, calibration becomes a critical bottleneck, characterized by high-dimensional parameter spaces, inter-qubit crosstalk, and non-stationary noise. Conventional model-based approaches often struggle to capture these complexities, while black-box optimization lacks interpretability. In this work, we propose a model-free, causality-aware framework that treats the system's underlying dependency structure as an explicit inference target for characterization and calibration. We construct interpretable layered dependency graphs by screening candidate edges with numerical independence tests and orienting retained edges according to the calibration sequence. Through numerical experiments on flux-to-frequency mapping and pulse-level tuning, we show that endpoint-conditioned flux scores rank residual coupling strengths under independent flux sampling. The pulse graphs show how responses spread across qubits and identify candidate performance metrics to remeasure after a control change. Given the inferred graphs, grouping perturbations reduces the optimization queries needed to reach a prescribed mean single-qubit Haar fidelity in the uncoupled and segmented-chain simulations of noiseless two-level qubits, even though the chain graph misses some affected targets in the recheck benchmark. These results support the framework as a diagnostic for calibration complexity and a data-driven description of effective connectivity, providing a systematic basis for modular system characterization.",
+   "genre_ids": [
+    "hardware"
+   ]
+  },
+  {
+   "arxiv_id": "2612.18225",
+   "title": "Robust atom transport in optical tweezers under the acousto-optic lensing effect",
+   "authors": [
+    "Swayangdipta Bera"
+   ],
+   "published_at": null,
+   "abstract": "In neutral-atom architectures, atoms are transported with acousto-optic deflectors (AODs) to rearrange arrays, bring qubits together for entangling gates and shuttle them between separate zones. Moving a tweezer requires a frequency chirp in the AOD, which then acts as a cylindrical lens. The trap minimum shifts along the beam during the move. This shift excites axial oscillations of the atom and causes heating and atom loss. We design transport profiles that suppress this excitation. A convex optimization yields a smooth, forward-only path whose axial and transverse kicks are minimized. Then gradient-based optimal control through the full three-dimensional dynamics of thermal atoms refines it. For a move of about one axial trap period, the optimized path heats the atom two orders of magnitude less than commonly used shortcut-to-adiabaticity (STA) and zero-jerk trajectories. We further design paths that are robust against trap-depth variations. For all move distances considered, these paths keep the heating below a fixed threshold without detectable atom loss at substantially shorter move times than STA and the zero-jerk profile.",
+   "genre_ids": [
+    "hardware"
+   ]
+  },
+  {
+   "arxiv_id": "2612.17653",
+   "title": "Microwave calibration and temperature response of granular aluminum grown on room-temperature and cooled substrate",
+   "authors": [
+    "Aron Klevansky",
+    "Shay Hacohen-Gourgy"
+   ],
+   "published_at": null,
+   "abstract": "Accurate kinetic-inductance estimates are essential for granular-aluminum microwave circuits. We compare the standard transport estimate with resonator measurements for six films grown on room-temperature or cooled substrates, each supplying a Hall bar and eight coplanar-waveguide resonators. With measured device widths, a coupling-capacitance correction and the midpoint transition temperature, the two determinations agree within 8\\% for all six films. Microwave values reach $4.01\\nHsq$ for a room-temperature film and $2.06\\nHsq$ for a cooled-substrate film, at resistivities up to $2.4\\times10^{4}\\muOcm$. In the three most resistive films the low-temperature frequency decrease exceeds the Mattis--Bardeen prediction for a gap near the weak-coupling value tenfold at 0.3\\,K; interpreted inductively, its logarithmic slope is about 3 below 0.3\\,K and steepens with temperature, so no single power law describes it. Agreement of the low-temperature inductance with transport thus coexists with a temperature response beyond the activated description, relevant to both circuit design and the electrodynamics of granular superconductors.",
+   "genre_ids": [
+    "hardware"
+   ]
+  },
+  {
+   "arxiv_id": "2612.18912",
+   "title": "Experimental Demonstration of Long-Distance Air-to-Ground Photon-Ion Interaction",
+   "authors": [
+    "Sheng-Hsuan Huang",
+    "Hans Dang",
+    "Sebastian Luff",
+    "Thomas Dirmeier",
+    "Martin Fischer",
+    "Carlo Riester",
+    "Till Dolejsky",
+    "Markus Rothe",
+    "Ingo Gebhart",
+    "Peter Krause",
+    "Yannick H\\\"offner",
+    "Conor Waldron",
+    "Lea Bohne",
+    "Martin Landmann",
+    "Matthias Goy",
+    "Gregor Sauer",
+    "Nayana Jalimarad Shankarappa",
+    "Tushar Parab",
+    "Fabian Steinlechner",
+    "Markus Sondermann",
+    "Florian Moll",
+    "Gerd Leuchs",
+    "Christoph Marquardt"
+   ],
+   "published_at": null,
+   "abstract": "The realization of long-distance quantum networks poses one of the main challenges in establishing a global quantum internet. In recent years, there has been a focus on using satellites or other high-altitude platforms and free-space optical links to overcome distance limitations due to absorption in fiber networks. Yet, extending those connections beyond optical point-to-point links by introducing quantum memories/repeaters poses additional challenges, as the sources of quantum states have to be tuned and stabilized to narrow linewidth transitions while still complying with size and power constraints. The memory furthermore needs to be optimized for photon interaction efficiency. In this work, we demonstrate the successful coupling of light from a narrow-band downconversion source on board a research aircraft to a single trapped ion via an optical free-space link with a total link loss of approximately 55 dB.",
+   "genre_ids": [
+    "network",
+    "hardware"
+   ]
+  },
   {
    "arxiv_id": "2612.18454",
    "title": "Dynamically encircling a singularity nexus for chiral state transfer",
@@ -187,71 +265,6 @@
    "published_at": null,
    "abstract": "In this work, we numerically exploit superlattice engineering in lithium niobate on insulator waveguides for generating spectrally pure photon-pair states in a frequency comb structure spanning telecommunication band. Considering type II phase matched spontaneous parametric down conversion process in a superlattice waveguide, we examine the influence of waveguide design parameters on the output biphoton spectra, thus providing a strategy for frequency domain quantum state engineering. Based on this analysis, we propose an optimized superlattice waveguide design that supports multiple high purity, spectrally factorable photon pair states arranged in a frequency comb pattern, spanning 124 nm with a channel spacing of 7 to 8 nm. The proposed source holds a strong potential for frequency domain quantum technologies, including wavelength multiplexed quantum communication and quantum spectroscopy.",
    "genre_ids": [
-    "hardware"
-   ]
-  },
-  {
-   "arxiv_id": "2612.17341",
-   "title": "Nanocavity-enabled anti-Stokes initialisation of trions in quantum dots",
-   "authors": [
-    "Lille B{\\o}rresen",
-    "Zhenyao Jiang",
-    "Rowena Davies",
-    "Shijie Zhu",
-    "Ishaan Lohia",
-    "Caterina Ducati",
-    "Jeremy J. Baumberg",
-    "Rakesh Arul"
-   ],
-   "published_at": null,
-   "abstract": "Anti-Stokes photoluminescence (asPL) from colloidal semiconductor quantum dots (QDs), where light appears at higher photon energy than an optical pump, has application in upconversion light harvesting, optical cooling, and sub-bandgap LED pumping. This phenomenon is important for both technological applications and fundamental understanding of QD defect states and photophysics. Plasmonic nanocavities elicit unconventional optical behaviours from QDs, due to their extreme optical field confinement. Here, CdSe/CdS core/shell QDs embedded in plasmonic nanocavities display asPL for pump photons detuned up to 400 meV below the QD exciton. Such large anti-Stokes shifts are rarely observed. A narrow excitation resonance at 360 meV below the exciton, a linear power dependence, and a shorter prompt decay than Stokes PL (sPL) support a surface-state-assisted pathway to emissive trion-like configurations. Bright and dim asPL populations have comparable mean photon delays, indicating that fluctuations primarily modulate access to the emitting state. We propose a cycle in which charge priming enables sub-gap absorption and near-band-edge recombination, while non-equilibrium interfacial processes supply the energy required for repeated emission. Exciton-polariton signatures and correlated enhancement of asPL and ligand Raman scattering further reveal the influence of the local nanocavity environment. These results provide a route to probe individual sub-gap pathways and explore selective optical access to charged QD states for quantum technologies and optoelectronics.",
-   "genre_ids": [
-    "hardware"
-   ]
-  },
-  {
-   "arxiv_id": "2612.16703",
-   "title": "Quantum Memory beyond Classical Bounds for Long-Context Language Models",
-   "authors": [
-    "Maida Wang",
-    "Xiao Xue",
-    "Minh Chung",
-    "Tobias Guggemos",
-    "Peter V. Coveney"
-   ],
-   "published_at": null,
-   "abstract": "How language models retain an ever growing context within limited memory is a major challenge in long-context tasks. This paper explores the potential of quantum memory as a contextual resource for language models, specifically by encoding relational information from history into quantum states, with the retrieval method determined by subsequent queries. In a controlled long-context relational task, we rigorously establish an upper bound on accuracy achievable by any classical memory given a fixed capacity and surpass this limit on the Quantinuum H2 trapped-ion processor. When storing relationships among 64 and 128 people, the single shot accuracy was 0.965 and 0.882, respectively, higher than that of any classical memory of the same scale. Frozen language models can turn this quantum readout directly into natural language answers. Scaling further to 12 qubits, we stored context comprising over 100,000 tokens. With error correction, a history of a few million tokens would fit in a few dozen logical qubits. This demonstration provides verifiable experimental evidence for context-specific quantum memory and offers a new starting point for future memory architectures in language models that integrate quantum and classical systems.",
-   "genre_ids": [
-    "hardware"
-   ]
-  },
-  {
-   "arxiv_id": "2612.16374",
-   "title": "Kinetics of many-body subradiance in atom chains with strong hopping",
-   "authors": [
-    "Alexander N. Poddubny"
-   ],
-   "published_at": null,
-   "abstract": "We numerically study the spontaneous emission from a periodic subwavelength chain of $N$ two-level atoms collectively emitting photons into free space. We reveal two general features of the decay kinetics in the regime of strong nearest-neighbor hopping between the atoms. First, while the initial decay is nonuniversal and sensitive to the array period $d$, the total number of photons emitted after about $2$-$2.6$ atom lifetimes $1/\\Gamma_{0}$ is close to $0.89N$ regardless of the array period. Second, in the following many-body subradiance regime, the decay for strongly subwavelength arrays is approximately algebraic, $n_{\\rm exc}(\\tau)\\propto1/\\tau^{\\alpha}$, but with a decay exponent $\\alpha$ that drifts towards the value $1/2$ at very long times in a non-monotonic way, starting from the lower quasi-universal value $\\alpha=0.42\\pm0.05$ and having a non-universal maximum above $1/2$. Numerical calculations based on many-body configuration sampling are supported by an analytical kinetic description. The fact that our analysis also involved state-of-the-art generative artificial intelligence models and intensive numerical calculations, and yielded intermediate decay exponents $\\alpha$ of about $0.42$ may indicate that the study of collective dissipation processes in strongly interacting systems is related to the Great Question of Life, the Universe and Everything.",
-   "genre_ids": [
-    "hardware"
-   ]
-  },
-  {
-   "arxiv_id": "2612.15889",
-   "title": "Quantum simulation of the $\\mathbb{Z}_3$ chiral clock model with globally driven Rydberg atom arrays",
-   "authors": [
-    "Denis V. Kurlov",
-    "Anatoliy I. Lotkov",
-    "Valerii K. Kozin",
-    "Chayma Bouazza",
-    "Jelena Klinovaja",
-    "Daniel Loss"
-   ],
-   "published_at": null,
-   "abstract": "The $\\mathbb{Z}_3$ chiral clock model is the minimal lattice model that hosts parafermion edge modes, the interacting $\\mathbb{Z}_n$ generalization of Majorana modes. We show how a globally driven Rydberg atom array realizes this model in its low-energy sector. A logical qutrit is encoded in the single-excitation manifold of a triangular three-atom cell. The global Rabi drive generates the transverse field and a common rotation of the unit cells makes the effective qutrit-qutrit interaction chiral. The $\\mathbb{Z}_3$ symmetry broken by the bond geometry is restored by two Rabi-dressed ancilla atoms per bond, whose adiabatic response cancels the two-body $\\mathbb{Z}_3$-breaking terms, and by per-vertex detuning offsets that absorb the one-body $\\mathbb{Z}_3$-breaking remainder. We use a realistic parameter regime achievable in present-day experiments. The exact diagonalization of the full microscopic Rydberg Hamiltonian demonstrates excellent agreement between its low-energy spectrum and the full spectrum of the chiral clock model. In noiseless simulations, a global anneal prepares the low-energy ordered manifold. Time-programmable per-atom detunings prepare clock configurations whose subsequent quench dynamics closely follow the target model. Both demonstrated preparation protocols exceed the platform's quoted total programmed-duration limit.",
-   "genre_ids": [
-    "sim",
     "hardware"
    ]
   }

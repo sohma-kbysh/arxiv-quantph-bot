@@ -1,6 +1,18 @@
 {
- "generated_at": "2026-12-14T15:38:41Z",
+ "generated_at": "2026-12-14T20:33:03Z",
  "papers": [
+  {
+   "arxiv_id": "2612.18650",
+   "title": "Fewer Qubits for Quantum Computation: Partial Strong-Disorder Renormalization before Variational Quantum Eigensolvers on Random Quantum Chains",
+   "authors": [
+    "Fawaz Hrahsheh"
+   ],
+   "published_at": null,
+   "abstract": "Variational quantum eigensolvers on noisy processors are limited by the number of qubits and by circuit depth. For strongly disordered quantum chains, the strong-disorder renormalization group (SDRG) removes the strongest local terms one at a time by perturbation theory. We stop this procedure at a control ratio r_c and pass the remaining, shorter chain to the variational stage. We test this partial SDRG (pSDRG) on the random transverse-field Ising chain (up to 2048 sites) and the random Ashkin-Teller chain on its four-state Potts line (up to 256 qubits). The 90th percentile of the relative energy error decreases with chain length, while the fraction of qubits removed is nearly independent of it. At the strongest disorder studied, r_c = 8 removes 40% of the Ashkin-Teller qubits at a 90th-percentile error of 1.8 x 10^-4, where full SDRG errs by 1.4 x 10^-2. The leading error of a decimation, derived for both chains, predicts the error of each chain and, added to the energy, lowers the 90th-percentile error by a factor of 4.6 to 17. We also simulate 12-qubit chains at the strongest disorder, with angles optimized without noise and evaluated with depolarizing noise and error mitigation. With a Hamiltonian variational ansatz at equal depth, the reduced chains at r_c = 8 reach a median error equal to or below that of the full chains with one half to two thirds of the two-qubit gates; at these depths the ansatz is not converged on the full chains. For the Ising chain, with a circuit built from the SDRG clusters, the gain in accuracy is smaller, and pSDRG mainly saves gates.",
+   "genre_ids": [
+    "nisq"
+   ]
+  },
   {
    "arxiv_id": "2612.17940",
    "title": "Anchored Block Gibbs Denoising of Utility-Scale Instantaneous Quantum Polynomial Circuits",
@@ -148,54 +160,6 @@
    "genre_ids": [
     "nisq",
     "qml"
-   ]
-  },
-  {
-   "arxiv_id": "2612.16668",
-   "title": "Learning Target-Equivalent Noise Channels with Applications in Hamiltonian Simulation",
-   "authors": [
-    "Ruiqi Zhang",
-    "Zhiwen Zong",
-    "Yi-Cong Zheng",
-    "Rui-Cheng Guo",
-    "Zhenxing Zhang",
-    "Yulei Ye",
-    "Weixiao Sun",
-    "Sainan Huai",
-    "Shuo Zhou",
-    "Shengyu Zhang",
-    "Zhaohui Wei"
-   ],
-   "published_at": null,
-   "abstract": "Many quantum error mitigation (QEM) protocols rely on detailed knowledge of the underlying noise, but obtaining such information through complete noise-channel reconstruction can be costly. We introduce target-equivalent noise learning (TENL), a QEM framework that learns a sparse Pauli--Lindblad (SPL) model from noisy Pauli expectation values obtained from structure-matched Clifford circuits. This target-equivalent model reproduces the noisy expectation values of a target circuit without necessarily reconstructing the full and more complicated physical noise model. Under an angle-independent SPL noise assumption, we prove that exact agreement on the complete structure-matched Clifford circuit family extends to arbitrary rotation angles, including those yielding non-Clifford circuits. We further establish that target-equivalent models support common QEM protocols, including zero-noise extrapolation (ZNE) and probabilistic error cancellation (PEC) and perform well on actual noisy quantum circuits. Using nine connected qubits of a 13-qubit superconducting quantum processor, we experimentally demonstrate that TENL-assisted ZNE substantially reduces computational errors in finite-step Ising dynamics, while subsequent Trotter-error extrapolation further improves agreement with the continuous-time reference. For a ten-step circuit containing up to 180 native controlled-$Z$ gates, TENL-assisted mitigation gives a zero-noise point estimate within $10^{-2}$ of the noiseless finite-$N$ reference. Finite-shot numerical simulations on circuits with up to 64 qubits provide further evidence of the effectiveness of TENL at larger circuit sizes.",
-   "genre_ids": [
-    "nisq"
-   ]
-  },
-  {
-   "arxiv_id": "2612.16220",
-   "title": "Measurement-order dependence of spin-1/2 dephasing under Brownian noise in a single noise realization",
-   "authors": [
-    "Qirui He",
-    "Ren-Bao Liu"
-   ],
-   "published_at": null,
-   "abstract": "Non-stationary noises are widely encountered in both natural and engineered systems. In quantum systems, decoherence caused by such noises is difficult to characterize and control, due to the divergence of the noise spectra at the low-frequency limit. In this work, we focus on an important class of non-stationary noise, namely, Brownian noise, which arises from Brownian motion and has a power spectrum scaling as $1/f^2$. We numerically simulate the dephasing of a spin-1/2 subject to Brownian noise and investigate how the observed decoherence depends on the measurement protocol. Specifically, we compare two commonly adopted measurement protocols: (1) the block-by-time protocol, in which all $N$ shots at a given evolution time are performed consecutively, and (2) the interleaved-by-iteration protocol, in which each of $N$ iterations sweeps through all evolution times. For both protocols, we derive analytic expressions for the mean polarization and its variance, verify them by Monte Carlo sampling, and use them to construct pointwise 95% prediction bands whose coverage we check numerically. Our results show that the order and timing of repeated measurements can significantly influence the statistical properties of the observed dephasing, an effect that must be considered when noise parameters are inferred from a single noise realization.",
-   "genre_ids": [
-    "foundations",
-    "nisq"
-   ]
-  },
-  {
-   "arxiv_id": "2612.15594",
-   "title": "QUBO Formulations of Optimized Finite State Machine Sequences",
-   "authors": [
-    "Robert A. Dunn"
-   ],
-   "published_at": null,
-   "abstract": "We present a means of creating optimal state transition sequences as an ordered set of distinct actions. We expand our earlier work on cellular automata by considering the selection of operations on the state from multiple options, with examples presented for unconstrained operations on fixed-size states (Rubik's cube), constrained operations on fixed-size states (sliding tile puzzles), pattern matching replacement operations on variable-size states (automated proof generation), and multiple input, multiple output algorithm construction on variable-size states (the Minimum Circuit Size Problem).",
-   "genre_ids": [
-    "nisq"
    ]
   }
  ]

@@ -1,6 +1,33 @@
 {
- "generated_at": "2026-12-12T22:58:45Z",
+ "generated_at": "2026-12-14T15:38:41Z",
  "papers": [
+  {
+   "arxiv_id": "2612.17780",
+   "title": "Localizing Post-Quantum TLS Authentication Overhead in TLS 1.3: An Empirical Study for Migration Readiness",
+   "authors": [
+    "Md Tareq Hasan",
+    "Asif Alif",
+    "Khondokar Fida Hasan"
+   ],
+   "published_at": "2026-12-10T23:34:14Z",
+   "abstract": "Over the past few years, post-quantum cryptography has moved from a research agenda into a standardization reality, and the discussion has shifted from whether migration is necessary to how deployed systems will absorb it. Because the replacement signatures are larger by orders of magnitude, migrating TLS authentication is widely assumed to be expensive. But where does that expense actually fall, on cryptographic computation, on baseline network latency, or on carrying the enlarged material across a constrained link? To answer this, this paper presents a measurement study spanning seven signature schemes across a 557-fold single-signature size range, from 64 B for ECDSA P-256 to 35,664 B for SLH-DSA-192f, over 802.11ac Wi-Fi and Classic Bluetooth BR/EDR, with 30 repetitions per configuration and per-handshake packet capture. Client and server CPU stay within 10 ms per handshake except for SLH-DSA-192f (48 ms); over Bluetooth, handshake duration rises from 0.12 s to 1.25 s and the non-client-CPU residual grows from 71% to 95% of the total. Baseline round-trip time cannot account for this, being a fixed property of a path. Instead, the time spent waiting inside the handshake grows by 7.65 ms per kilobyte carried ($R^2 = 0.999$ over all 48 signature-KEM pairings, SLH-DSA-192f included), matching the link's measured 0.75 Mb/s capacity rather than its 2.1 Mb/s nominal rate: the path is limited by serializing the enlarged material. On this testbed, a device can therefore pass a CPU-only readiness benchmark while substantial overhead still appears on its constrained path.",
+   "genre_ids": [
+    "pqc"
+   ]
+  },
+  {
+   "arxiv_id": "2612.17488",
+   "title": "Learning from Modular Bits with an Application to Post-Quantum Encryption",
+   "authors": [
+    "Rustem Takhanov"
+   ],
+   "published_at": "2026-12-08T15:29:07Z",
+   "abstract": "A single observation of $cx\\bmod p$ at a known nonzero input $x$ reveals the multiplier $c$ by division in the prime field $\\mathbb F_p$. Suppose we observe products at many inputs, but each observation reveals only one bit, always in the same prescribed position. Can we find a multiplier consistent with all the observed bits? The problem deciding whether such a multiplier exists is called \\emph{Learning from Modular Bits} problem. For every efficiently chosen bit position $i$, we prove that $\\mathsf{Learning}$-$\\mathsf{from}$-$\\mathsf{Modular}$-$\\mathsf{Bits}_i$ is $\\mathsf{NP}$-hard in the worst case under randomized polynomial-time reductions. A randomized polynomial-time algorithm that recovers a consistent multiplier with a nonnegligible probability on every realizable list would imply $\\mathsf{NP}=\\mathsf{RP}$. We reduce a constant-gap promise version of directed simultaneous Diophantine approximation ($\\mathsf{DSDA}$) to $\\mathsf{Learning}$-$\\mathsf{from}$-$\\mathsf{Modular}$-$\\mathsf{Bits}_i$. We also construct a public-key encryption scheme whose public labels are the least significant bits of modular products with a private multiplier $c$. Recovering $c$ with nonnegligible probability, or predicting the message bit in a fresh ciphertext with nonnegligible advantage, would suffice to solve the worst-case gap shortest vector problem $\\mathsf{GapSVP}_\\gamma$. The reductions are classical and use the decision version of scalar learning with errors. For every sufficiently large $n$-bit public prime, the lattice dimension is $\\ell=\\lfloor\\sqrt{n-1}\\rfloor$ and the approximation factor is $\\gamma(\\ell)=\\widetilde O(\\ell^{11/2})$.",
+   "genre_ids": [
+    "pqc",
+    "qec"
+   ]
+  },
   {
    "arxiv_id": "2612.12393",
    "title": "Topology-Induced Equilibrium-SAT-Based Post-Quantum Cryptography",

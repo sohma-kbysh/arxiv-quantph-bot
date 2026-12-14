@@ -1,6 +1,20 @@
 {
- "generated_at": "2026-12-12T22:58:45Z",
+ "generated_at": "2026-12-14T15:38:41Z",
  "papers": [
+  {
+   "arxiv_id": "2612.18107",
+   "title": "Quantum Pulse Mode Shifter for Programmable Temporal-Mode Control and High-Dimensional Photonic Entanglement",
+   "authors": [
+    "Mitra Malekhosseini",
+    "Rahman Nouroozi"
+   ],
+   "published_at": null,
+   "abstract": "High-dimensional photonic entanglement offers a powerful resource for quantum information processing, yet its practical implementation requires operations that are scalable, programmable, and deterministic. Temporal modes (TMs) provide a particularly attractive encoding platform, combining compatibility with fiber-optic systems with robustness against environmental perturbations. Here, we present the Quantum Pulse Mode Shifter (QPMS), a programmable architecture that performs deterministic cyclic permutations of photonic temporal modes using cascaded quantum pulse gates. Building on an extension of the path-identity principle to the temporal domain, the QPMS enables the generation of high-dimensional entangled states directly in the temporal-mode basis. A key feature of this approach is that entanglement is heralded solely through photon-pair detection, without the need for projective filtering. Numerical simulations show that, for quantum-pulse-gate efficiencies of 98% and 95%, the generated states achieve normalized second-order Renyi entropies of 0.92 and 0.86, respectively, for (d=4), and 0.93 and 0.85 for (d=8). In all four cases, an entanglement-dimension witness certifies the full dimensionality (d), although higher-dimensional operation places increasingly stringent demands on gate efficiency. By combining programmable temporal-mode transformations with a filtering-free approach to heralded entanglement generation, the QPMS offers a promising architecture for high-dimensional quantum communication, photonic quantum computing, and quantum networks.",
+   "genre_ids": [
+    "network",
+    "hardware"
+   ]
+  },
   {
    "arxiv_id": "2612.16951",
    "title": "Single-copy deterministic entanglement concentration and routing in star quantum networks",
@@ -91,105 +105,6 @@
    "genre_ids": [
     "ft",
     "network"
-   ]
-  },
-  {
-   "arxiv_id": "2612.14806",
-   "title": "Exploiting Network Dynamics for Distributed Quantum Sensing via Cyclic Causal Routing",
-   "authors": [
-    "Binke Xia",
-    "Yuxiang Yang"
-   ],
-   "published_at": null,
-   "abstract": "Traditionally, distributed quantum sensing (DQS) focuses on using multipartite entanglement to surpass classical precision limits. By contrast, the network dynamics, including inter-node propagation and routing geometry, is either neglected or regarded as detrimental. Here, we establish network dynamics itself as a metrological resource for DQS. We identify a cyclic causal routing protocol as the key to activate the metrological power of network dynamics. Under suitable unitary propagation, the protocol attains optimal exponential scaling of accessible metrological information with the number of sensors. Under noisy propagation, the protocol can still surpass the optimal entanglement-based DQS benchmark for finite sensor numbers under dissipation and even retain a polynomial scaling advantage under diffusion. These results expand the metrological resources available for DQS and open a route toward practical quantum sensing networks in the noisy intermediate-scale quantum (NISQ) regime.",
-   "genre_ids": [
-    "sensing",
-    "network"
-   ]
-  },
-  {
-   "arxiv_id": "2612.13887",
-   "title": "Graphs and Complex Networks in Quantum Information Theory: Realistic and Resource-Aware Quantum Information Processing",
-   "authors": [
-    "Alessandro Romancino"
-   ],
-   "published_at": null,
-   "abstract": "Quantum information protocols are often developed under assumptions of ideal and perfect resources, while realistic systems operate within finite settings and noise. This thesis investigates how these limitations affect quantum information processing, using complex networks as a unifying framework. First, we study entanglement percolation in heterogeneous quantum networks. We demonstrate that classical entanglement percolation with independently and identically distributed link entanglement is equivalent to homogeneous percolation at the average singlet-conversion probability. Conversely, quantum preprocessing suffers from entanglement losses that is due to heterogeneity removing its advantage even when the noise is weak. Polarization-dependent loss in photonic quantum networks provides a physical example of such heterogeneity. Second, we investigate finite-shot training in quantum machine learning with fixed quantum dynamics, including quantum extreme learning machines and quantum reservoir computing. We show that conventional pseudoinverse training has a systematic bias and fix it by introducing Online Training, a detector-tomography-inspired method that removes the finite-shot error plateau, enables incremental learning without storing the training history, and reduces computational costs. Finally, we use mutual information networks to characterize quantum reservoirs in an image classification task. We establish a relationship between reservoir performance and correlation heterogeneity, introducing the quantum Gini coefficient to quantify it. Together, these results show that the complex networks approach can help us see which features matter for a given quantum task. Once finite and imperfect resources are taken into account, the best protocol can change, and recovering a quantum advantage requires using those resources in a more clever way.",
-   "genre_ids": [
-    "network",
-    "qml"
-   ]
-  },
-  {
-   "arxiv_id": "2612.14552",
-   "title": "Optimal compression for remote qubit gates",
-   "authors": [
-    "Yuxiang Yang",
-    "Jinzhao Wang"
-   ],
-   "published_at": null,
-   "abstract": "In quantum sensing or computing, it is a fundamental task for Alice, who holds an unknown input, to request the action of a quantum device from a remote party, Bob, with the goal of minimizing the total communication cost. We consider the task of remote qubit gate compression, where Alice's request is $n$ parallel queries of the device, which implements the same unknown qubit gate $U$ in each query, and Bob makes exactly $n$ black-box queries to $U$. We show that the optimal leading-order cost is $3\\log_2 n$ qubits when the laboratories can communicate in between queries and $(7/2)\\log_2 n$ otherwise.",
-   "genre_ids": [
-    "qit",
-    "network"
-   ]
-  },
-  {
-   "arxiv_id": "2612.14214",
-   "title": "Reliable global entanglement distribution based on probabilistic photon sources",
-   "authors": [
-    "Pei-Xi Liu",
-    "Yu-Ping Lin",
-    "Zong-Quan Zhou",
-    "Chuan-Feng Li",
-    "Guang-Can Guo"
-   ],
-   "published_at": null,
-   "abstract": "Probabilistic photon sources (PPS) are the most mature quantum light sources and offer a practical route toward a quantum-repeater-based quantum internet. However, the intrinsic noise from multi-photon emission has hindered the construction of global-scale quantum repeaters with multiple elementary links. Recently, the multiplexed quantum repeater protocol based on time measurements (MQR-TM) has combined high heralding rates with phase robustness in entanglement generation, making it compatible with both fiber and free-space quantum channels. Nevertheless, scaling MQR-TM to multiple links remains challenging, because intrinsic multi-photon noise compromises the faithful swapping and further distribution of temporal entanglement. Here, we develop an efficient time-to-polarization conversion method and incorporate polarization-encoded entanglement swapping into MQR-TM, which filters intrinsic noise while preserving the efficient and phase-robust temporal entanglement generation. Furthermore, by using free-space backbone channels to minimize the nesting level, we show that this MQR-TM-based architecture attains a sub-hertz entanglement distribution rate over 10,000 km with a fidelity exceeding 90\\%, using feasible parameters for quantum memories and PPS.",
-   "genre_ids": [
-    "network"
-   ]
-  },
-  {
-   "arxiv_id": "2612.14841",
-   "title": "Integrated quantum key distribution:devices to networks",
-   "authors": [
-    "Yanni Ou",
-    "Xin Hua",
-    "Shang Gao",
-    "Xu Yan",
-    "Qianhui Guo",
-    "Xun Zhu",
-    "Yanxin Han",
-    "Zhikai Lu",
-    "Kai Jin",
-    "Xi Xiao",
-    "Kun Xu"
-   ],
-   "published_at": null,
-   "abstract": "Quantum key distribution (QKD) is widely recognized as a foundational technology for future quantum-secure communications systems and networks.In recent years, advances in photonic integration have expanded QKD research from chip-level quantum-state preparation and measurement toward packaged systems, field-deployed transmission experiments, and network-level demonstrations. Meanwhile, the growing diversity of QKD protocols and photonic integration material platforms has led to a rapid evolving technological landscape, in which different approaches exhibit distinct capabilities, limitations, and deployment suitability. This review provides a comprehensive overview of integrated QKD technologies from device-, system-, and network-level perspectives. We first survey representative implementations across major QKD protocol families and photonic integration platforms, and then analyze the trade-offs among different material platforms. We further review recent advances in quantum-classical coexistence over practical optical networks. Particular attention is paid to the transition from standalone QKD devices toward network-oriented quantum communication infrastructures, including transmission-system deployment, multi-user interconnection, and network control-plane orchestration. We conclude by discussing the key technical challenges and emerging research opportunities that will shape the next stage of integrated QKD development, outlining a pathway toward scalable, interoperable, reconfigurable and compatible quantum-secure optical communication networks.",
-   "genre_ids": [
-    "crypto",
-    "network"
-   ]
-  },
-  {
-   "arxiv_id": "2612.14286",
-   "title": "Machine-learning-enabled predictive polarization channel stabilization in fiber-optic quantum networks",
-   "authors": [
-    "Edward W. Steele",
-    "Jacob E. Humberd",
-    "Priya Drashni",
-    "Mohmad Junaid Ul Haq",
-    "Ike Deitch",
-    "Donald R. Reising",
-    "Tian Li"
-   ],
-   "published_at": null,
-   "abstract": "Preserving the integrity of photonic quantum states transmitted through dynamically fluctuating optical fibers remains a fundamental challenge in realizing practical and scalable quantum networks. Conventional polarization stabilization schemes predominantly rely on reactive feedback, correcting channel-induced distortions only after they have been detected, often at the expense of additional optical hardware and auxiliary reference signals. Here, we demonstrate machine learning-driven predictive quantum channel stabilization that anticipates and proactively compensates for channel-induced polarization fluctuations. Using photon pairs generated via type-II spontaneous parametric down-conversion at 1570 nm, we characterize the temporal evolution of polarization amplitudes and relative phases at a sampling rate of 1 kHz across four distinct fiber-optic quantum channels, including two deployed metropolitan-scale fiber links. A two-layer long short-term memory (LSTM) network trained on diverse channel dynamics predicts polarization evolution over a 500-ms horizon, with average relative phase prediction errors as low as 0.12% in mean squared error. By integrating the LSTM predictions with an electronically driven polarization controller, we experimentally demonstrate real-time predictive stabilization, achieving an average quantum state fidelity of approximately 0.99 across the four polarization states employed in the BB84 protocol. Accounting for the end-to-end system latency, high state fidelities are maintained over effective control windows ranging from 75 to 224 ms. These results establish the feasibility of shifting quantum channel stabilization from reactive feedback toward proactive, software-driven control, opening a new avenue for intelligent, adaptive, and readily scalable quantum networks.",
-   "genre_ids": [
-    "network",
-    "qml"
    ]
   }
  ]

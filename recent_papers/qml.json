@@ -1,6 +1,32 @@
 {
- "generated_at": "2026-12-12T22:58:45Z",
+ "generated_at": "2026-12-14T15:38:41Z",
  "papers": [
+  {
+   "arxiv_id": "2612.17792",
+   "title": "QCeNN-Laya: Towards Quantum-Native Decision Intelligence",
+   "authors": [
+    "Vahid Tavakkoli",
+    "Kabeh Mohsenzadegan",
+    "Kyandoghere Kyamakya"
+   ],
+   "published_at": null,
+   "abstract": "Deploying pretrained intelligence on near-term quantum processors calls for interfaces whose outputs can be recovered from a small measured register. We introduce , a schema-aware quantum decision architecture combining deterministic lexical encoding, local parity cells and coherent prefix routing to support binary, categorical and ordinal decisions. Its conditional Born law enables closed-form probability-to-angle inversion, weighted ridge distillation without dense statevector training, and explicit guarantees on legal outputs and reachable distributions; a new analytical characterization identifies the best attainable target distribution for fixed cell visibilities. In simulator experiments, a 24-qubit student with 513 classical angle-map coefficients achieved 70/300 correct multiple-choice decisions (23.3%) versus 84/300 (28.0%) for the 421M-parameter Laya teacher and 66/300 (22.0%) for a matched logistic student (paired $p=0.523$); separate typed-decision pilots achieved 64.4% and 65.0% teacher agreement, below their quality gate. The fixed-gate supervised variant provides a second, more restrictive implementation with weaker preliminary accuracy. Together, these results establish a simulator-level construction and resource-accounting framework for teacher-independent quantum decision circuits, not yet practical deployment or quantum advantage.",
+   "genre_ids": [
+    "qml"
+   ]
+  },
+  {
+   "arxiv_id": "2612.17507",
+   "title": "Investigation of Short- and Long-Term Memory Distribution in Optically Driven Non-Markovian Quantum Reservoirs",
+   "authors": [
+    "Abbas Chimeh"
+   ],
+   "published_at": null,
+   "abstract": "Memory of past inputs is a central resource in quantum reservoir computing (QRC). Here, we investigate how delayed optical residual feedback shapes the temporal distribution of linear memory in an optically driven quantum reservoir. The system is an interacting network of two-level emitters driven coherently and subject to local amplitude damping. In the feedback mechanism, a weighted contribution from a previously stored reservoir state is reintroduced after a controlled delay, adding a second timescale to the dynamics. We evaluate the linear memory capacity as a function of the input-recall lag and distinguish the short-term response from the delayed long-term contribution that emerges around the feedback delay. We then examine how the integrated capacities of these two contributions depend on the local dissipation and residual-feedback rates. Our results show that delayed optical feedback can redistribute accessible memory across timescales, providing a means to control the temporal memory profile of an open quantum reservoir.",
+   "genre_ids": [
+    "qml"
+   ]
+  },
   {
    "arxiv_id": "2612.17060",
    "title": "Exact Quadratic Functional Boosting for IQP Circuit Born Machines",
@@ -149,101 +175,6 @@
    "genre_ids": [
     "qml",
     "sim"
-   ]
-  },
-  {
-   "arxiv_id": "2612.15105",
-   "title": "Fidelity susceptibility across the long-range Ising phase diagram from Foundation Neural Quantum States",
-   "authors": [
-    "Ahmedeo Shokry",
-    "Alessandro Santini",
-    "Guido Giachetti",
-    "Filippo Vicentini"
-   ],
-   "published_at": null,
-   "abstract": "We compute the fidelity susceptibility of the long-range transverse-field Ising chain with respect to both the transverse field $h$ and the interaction exponent $\\alpha$, using Foundation Neural Quantum States, which are differentiable in the Hamiltonian parameters. The $h$-susceptibility follows the known finite-size scaling in the mean-field, long-range and short-range regimes. The $\\alpha$-susceptibility is largest inside the long-range regime. We show that it is inherited from the $h$-response through the slope of the critical line: for $\\alpha\\gtrsim3/2$ the quantum geometric tensor approaches a rank-one structure with increasing system size. As a consequence, the critical sensitivity of the ground state depends only on the distance from the critical line.",
-   "genre_ids": [
-    "sim",
-    "qml"
-   ]
-  },
-  {
-   "arxiv_id": "2612.13887",
-   "title": "Graphs and Complex Networks in Quantum Information Theory: Realistic and Resource-Aware Quantum Information Processing",
-   "authors": [
-    "Alessandro Romancino"
-   ],
-   "published_at": null,
-   "abstract": "Quantum information protocols are often developed under assumptions of ideal and perfect resources, while realistic systems operate within finite settings and noise. This thesis investigates how these limitations affect quantum information processing, using complex networks as a unifying framework. First, we study entanglement percolation in heterogeneous quantum networks. We demonstrate that classical entanglement percolation with independently and identically distributed link entanglement is equivalent to homogeneous percolation at the average singlet-conversion probability. Conversely, quantum preprocessing suffers from entanglement losses that is due to heterogeneity removing its advantage even when the noise is weak. Polarization-dependent loss in photonic quantum networks provides a physical example of such heterogeneity. Second, we investigate finite-shot training in quantum machine learning with fixed quantum dynamics, including quantum extreme learning machines and quantum reservoir computing. We show that conventional pseudoinverse training has a systematic bias and fix it by introducing Online Training, a detector-tomography-inspired method that removes the finite-shot error plateau, enables incremental learning without storing the training history, and reduces computational costs. Finally, we use mutual information networks to characterize quantum reservoirs in an image classification task. We establish a relationship between reservoir performance and correlation heterogeneity, introducing the quantum Gini coefficient to quantify it. Together, these results show that the complex networks approach can help us see which features matter for a given quantum task. Once finite and imperfect resources are taken into account, the best protocol can change, and recovering a quantum advantage requires using those resources in a more clever way.",
-   "genre_ids": [
-    "network",
-    "qml"
-   ]
-  },
-  {
-   "arxiv_id": "2612.15362",
-   "title": "Quantum Reservoir Computing as a Denoiser for Diffusion-Based Quantum-State Reconstruction and Image Generation",
-   "authors": [
-    "Giovanni S. Franco",
-    "Felipe Mahlow",
-    "Rafael Sim\\~oes do Carmo",
-    "Pedro M. Prado",
-    "Renato Dias de Souza",
-    "Felipe Fernandes Fanchini"
-   ],
-   "published_at": null,
-   "abstract": "Diffusion models have emerged as an alternative for generating quantum-state ensembles and synthetic images. They rely on progressively corrupting the data and training a neural-network denoiser to guide the reverse process. We propose a denoiser based on quantum reservoir computing, in which a fixed reservoir extracts features from the noisy input and the diffusion time step, and a trained classical ridge readout estimates the clean representation. To assess this approach, we consider annealing-based reservoirs, using simulated quantum annealing and a D-Wave quantum processor, and simulated digital reservoirs. The benchmarks cover direct reconstruction of pure and thermal mixed quantum states from corrupted Pauli representations and iterative latent-space generation of Fashion-MNIST and BloodMNIST images. The results demonstrate the feasibility of quantum reservoir computing as a denoiser for quantum-state reconstruction and image generation, with training confined to a classical linear readout. A simulated digital reservoir with multi-basis encoding and a full Pauli readout improves on the classical ridge baseline in every benchmark. Experiments on a D-Wave processor further show that both tasks can be performed on current quantum annealing hardware, with hardware-derived features improving the mean reconstruction fidelity over the classical baseline for most quantum-state families.",
-   "genre_ids": [
-    "qml"
-   ]
-  },
-  {
-   "arxiv_id": "2612.14451",
-   "title": "QuMUSE: Generative Pretraining from Local Measurements for Characterizing Quantum Many-Body Ground States",
-   "authors": [
-    "Manwen Liao",
-    "Weitian Zhang",
-    "Yuxiang Yang"
-   ],
-   "published_at": null,
-   "abstract": "Characterizing quantum many-body ground states is fundamental to understanding quantum matter and advancing quantum technologies. However, most existing learning methods remain specialized to a particular Hamiltonian family, system size, or tasks, limiting knowledge reuse across physical systems. We introduce QuMUSE, a local measurement-native generative foundation model that learns unified, reusable representations of many-body ground states from local observables, targeting Hamiltonian families of variable scales and lattice geometries. QuMUSE consists of a variational autoencoder that compresses variable-dimensional measurement data into a fixed-size, physical system-aware latent state representation that decodes local observables, and a conditional latent flow model that generates state representations from physical specifications alone. Therefore, one unified representation supports both characterization from measurements and prediction without target-state measurements. Jointly pretrained on five 1D and 2D Hamiltonian families with up to 100 qubits, QuMUSE achieves the best overall observable-reconstruction and conditional-generation performance among baselines. Despite training only on local observables, the representations support predicting nonlinear and global properties, data-efficient adaptation to unseen Hamiltonian families, and unsupervised phase boundary witnessing. These results demonstrate the potential of measurement-native generative pretraining to reuse physical information across quantum systems and learning tasks.",
-   "genre_ids": [
-    "qml",
-    "sim"
-   ]
-  },
-  {
-   "arxiv_id": "2612.15267",
-   "title": "Shaping measurement back-action in online quantum reservoir computing",
-   "authors": [
-    "Laia Domingo",
-    "Olga Tsurkan",
-    "Asel Sagingalieva"
-   ],
-   "published_at": null,
-   "abstract": "Online quantum reservoir computing processes time series by retaining information about previous inputs in an evolving quantum state. However, extracting information through measurements also changes the state carrying the memory, potentially reducing the reservoir's performance. In this work, we introduce a measurement protocol that turns this back-action into a resource for improving memory. By applying an outcome-conditioned rotation, we control the state left after each measurement without changing its immediate outcome probabilities. This connects phase damping and amplitude damping through intermediate configurations that we call tilted resets. We derive the resulting quantum channel and its effect on purity, and introduce a Pauli-spreading measure to understand how measurement back-action redistributes information while limiting population forgetting. Across memory capacity, nonlinear processing, and forecasting tasks, we show that tilted resets improve performance, particularly with finite shot budgets. At $10^4$ shots, the best tilted reset achieves approximately 2.5 times the memory capacity of phase damping, while amplitude damping requires an estimated 4--7 times more shots to match its performance across the tested tasks. We further investigate the role of reservoir dynamics using analog and digital quantum reservoirs, and demonstrate the protocol on a superconducting quantum processor. Our results establish measurement back-action as an additional control for improving quantum reservoir performance, opening a promising direction for hybrid digital-analog architectures that combine native quantum dynamics with simple measurement-conditioned operations.",
-   "genre_ids": [
-    "qml",
-    "foundations"
-   ]
-  },
-  {
-   "arxiv_id": "2612.14286",
-   "title": "Machine-learning-enabled predictive polarization channel stabilization in fiber-optic quantum networks",
-   "authors": [
-    "Edward W. Steele",
-    "Jacob E. Humberd",
-    "Priya Drashni",
-    "Mohmad Junaid Ul Haq",
-    "Ike Deitch",
-    "Donald R. Reising",
-    "Tian Li"
-   ],
-   "published_at": null,
-   "abstract": "Preserving the integrity of photonic quantum states transmitted through dynamically fluctuating optical fibers remains a fundamental challenge in realizing practical and scalable quantum networks. Conventional polarization stabilization schemes predominantly rely on reactive feedback, correcting channel-induced distortions only after they have been detected, often at the expense of additional optical hardware and auxiliary reference signals. Here, we demonstrate machine learning-driven predictive quantum channel stabilization that anticipates and proactively compensates for channel-induced polarization fluctuations. Using photon pairs generated via type-II spontaneous parametric down-conversion at 1570 nm, we characterize the temporal evolution of polarization amplitudes and relative phases at a sampling rate of 1 kHz across four distinct fiber-optic quantum channels, including two deployed metropolitan-scale fiber links. A two-layer long short-term memory (LSTM) network trained on diverse channel dynamics predicts polarization evolution over a 500-ms horizon, with average relative phase prediction errors as low as 0.12% in mean squared error. By integrating the LSTM predictions with an electronically driven polarization controller, we experimentally demonstrate real-time predictive stabilization, achieving an average quantum state fidelity of approximately 0.99 across the four polarization states employed in the BB84 protocol. Accounting for the end-to-end system latency, high state fidelities are maintained over effective control windows ranging from 75 to 224 ms. These results establish the feasibility of shifting quantum channel stabilization from reactive feedback toward proactive, software-driven control, opening a new avenue for intelligent, adaptive, and readily scalable quantum networks.",
-   "genre_ids": [
-    "network",
-    "qml"
    ]
   }
  ]

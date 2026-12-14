@@ -1,6 +1,81 @@
 {
- "generated_at": "2026-12-12T22:58:45Z",
+ "generated_at": "2026-12-14T15:38:41Z",
  "papers": [
+  {
+   "arxiv_id": "2612.17488",
+   "title": "Learning from Modular Bits with an Application to Post-Quantum Encryption",
+   "authors": [
+    "Rustem Takhanov"
+   ],
+   "published_at": "2026-12-08T15:29:07Z",
+   "abstract": "A single observation of $cx\\bmod p$ at a known nonzero input $x$ reveals the multiplier $c$ by division in the prime field $\\mathbb F_p$. Suppose we observe products at many inputs, but each observation reveals only one bit, always in the same prescribed position. Can we find a multiplier consistent with all the observed bits? The problem deciding whether such a multiplier exists is called \\emph{Learning from Modular Bits} problem. For every efficiently chosen bit position $i$, we prove that $\\mathsf{Learning}$-$\\mathsf{from}$-$\\mathsf{Modular}$-$\\mathsf{Bits}_i$ is $\\mathsf{NP}$-hard in the worst case under randomized polynomial-time reductions. A randomized polynomial-time algorithm that recovers a consistent multiplier with a nonnegligible probability on every realizable list would imply $\\mathsf{NP}=\\mathsf{RP}$. We reduce a constant-gap promise version of directed simultaneous Diophantine approximation ($\\mathsf{DSDA}$) to $\\mathsf{Learning}$-$\\mathsf{from}$-$\\mathsf{Modular}$-$\\mathsf{Bits}_i$. We also construct a public-key encryption scheme whose public labels are the least significant bits of modular products with a private multiplier $c$. Recovering $c$ with nonnegligible probability, or predicting the message bit in a fresh ciphertext with nonnegligible advantage, would suffice to solve the worst-case gap shortest vector problem $\\mathsf{GapSVP}_\\gamma$. The reductions are classical and use the decision version of scalar learning with errors. For every sufficiently large $n$-bit public prime, the lattice dimension is $\\ell=\\lfloor\\sqrt{n-1}\\rfloor$ and the approximation factor is $\\gamma(\\ell)=\\widetilde O(\\ell^{11/2})$.",
+   "genre_ids": [
+    "pqc",
+    "qec"
+   ]
+  },
+  {
+   "arxiv_id": "2612.19024",
+   "title": "Optimal bounds on permutation-invariant quantum error-correcting codes",
+   "authors": [
+    "Thomas van Meer",
+    "Vladyslav Visnevskyi",
+    "Liam J. Bond",
+    "Ji\\v{r}\\'{i} Min\\'{a}\\v{r}",
+    "Maris Ozols",
+    "Arghavan Safavi-Naini"
+   ],
+   "published_at": null,
+   "abstract": "We prove an optimal scaling law for the minimum blocklength of permutation-invariant (PI) quantum codes. For PI codes which encode a logical system of dimension $K$ into qudits of local dimension $q$ and correct $t$ deletions, we derive a lower bound on the blocklength in terms of all three parameters and prove the existence of PI codes whose blocklength is within a constant factor of this bound. The minimum blocklength satisfies $n_{\\min}(K,q,t)=\\Theta\\left(\\left(1+\\frac{t}{q-1}\\right)S_q(K,t)\\right)$ where $S_q(K,t)$ is the smallest blocklength allowed by the symmetric quantum Singleton bound, a version of the quantum Singleton bound adapted to the symmetric subspace. Through the correspondence with fixed-excitation bosonic codes, our result determines, up to constant factors, the minimum total excitation number required to encode a logical system of dimension $K$ in $q$ bosonic modes and correct $t$ losses.",
+   "genre_ids": [
+    "qec"
+   ]
+  },
+  {
+   "arxiv_id": "2612.17450",
+   "title": "Quantum Locally Repairable Codes from Bicycle Codes",
+   "authors": [
+    "Ruipan Yang",
+    "Qiang Fu",
+    "Liangdong Lu"
+   ],
+   "published_at": null,
+   "abstract": "In this paper, we study quantum locally repairable codes (qLRCs), in which any single erased qudit can be recovered from only a few others. qLRCs are a candidate primitive for large-scale quantum data storage. Known qLRC constructions are algebraic (evaluation codes, cyclic or constacyclic codes, algebraic-geometry codes, matrix-product codes, combinatorial designs); none exploits the quantum LDPC families used in fault-tolerant practice. We show that strict bicycle codes, i.e., the self-orthogonal CSS codes with $H_X=H_Z=[A\\mid A^T]$ and $A$ a circulant of column weight $w$, are binary quantum LDPC codes that are qLRCs with locality $r\\le2w-1$. We determine their recovery-set structure ($t=w$ sets per qudit, pairwise intersections even and at least $2$, with a difference-set formula for the intersection parameter), the dimension $k=2\\deg\\gcd(a,\\bar a,x^\\ell-1)$, and two-sided distance bounds. A Magma-assisted search certifies 41 new binary qLRCs, all with locality $r\\le7$, including an $[\\![80,10,8]\\!]$ code with $kd^2/n=8.0$. Compared with the bivariate bicycle benchmark $[\\![72,12,6]\\!]$ (locality $9$, failing the punctured-code criterion), our $[\\![72,12,6]\\!]$ has locality $7$. Bicycle qLRCs thus fill a previously open niche: genuinely LDPC quantum LRCs with certified locality and an explicit availability structure.",
+   "genre_ids": [
+    "qec"
+   ]
+  },
+  {
+   "arxiv_id": "2612.18734",
+   "title": "Gradual Patch Rotations: Logical Hadamards at a Quarter of the Space-Time Volume in the Rotated Surface Code",
+   "authors": [
+    "Modesto Orozco-Ruiz",
+    "Ophelia Crawford"
+   ],
+   "published_at": null,
+   "abstract": "Patch rotations and logical Hadamard gates in the rotated surface code are conventionally built from purely spatial deformation steps, each of which displaces logical corners within a single time slice and is followed by $d$ rounds of syndrome extraction. We introduce a family of gradual patch rotations in which the logical corners are displaced by two rows every two rounds while syndrome extraction continues, so that their world lines are inclined in space-time. The members of the family differ in how the displacements of the corners are divided between the growth and the contraction of the patch, and so trade the number of rounds against the space needed around the patch. The smallest leading-order space-time volume in the family, $3d^3/2$, is attained in about $d$ rounds. It is a quarter of the volume of the known rotation that brings the patch back to its original support, and we show that no such rotation can do better to leading order. Completed by a transversal Hadamard layer and an in-place background-lattice change, the rotations yield logical Hadamard gates with the same reduction in volume, which preserve the circuit-level fault distance $d$ with a six-layer syndrome-extraction schedule set by a single rule. Under SI1000 noise at a physical error rate of $1.3\\times10^{-3}$, their logical error probability is 34% to 65% lower than that of the earlier time-like logical Hadamard gates at $d=3$ to 11. The flexibility of the family makes it applicable to a range of settings. Three applications illustrate it: logical Hadamards on two patches that share a free region, a logical Hadamard applied to a patch while it is being moved, and a shorter measurement of the outer-code checks of one-dimensional yoked surface codes.",
+   "genre_ids": [
+    "ft",
+    "qec"
+   ]
+  },
+  {
+   "arxiv_id": "2612.17631",
+   "title": "Hardware-Efficient Recurrent Neural Decoders for Surface Codes: Toward Real-Time FPGA Deployment",
+   "authors": [
+    "Karrie Kah Yee Chey",
+    "Giuseppe Di Guglielmo",
+    "Vince Kurtz",
+    "Andy C. Y. Li",
+    "Gabriel N. Perdue"
+   ],
+   "published_at": null,
+   "abstract": "Real-time surface-code quantum error correction requires accurate decoders that operate within the resource and timing constraints of classical hardware. There may be scaling advantages to running decoding algorithms on edge hardware, with the possibility of co-locating in the cryogenics offering even further savings. This motivates studies of efficient decoders that may be translated to hardware. We study neural-network decoders based on gated recurrent units (GRUs) for rotated surface codes at distances d=5,7,9 under simulated circuit-level noise. Across the tested physical error rates of 0.3%, 0.4%, and 0.5%, single-basis Z-memory GRU decoders reduce logical error probabilities by 14.3-41.8% relative to uncorrelated minimum-weight perfect matching (MWPM). At p=0.4%, sharing recurrent layers between X- and Z-memory decoders reduces the total parameter count by 31-50% while retaining an advantage over uncorrelated MWPM in both bases. Distilled student models achieve 3.68-fold and 3.31-fold parameter reductions at d=5 and d=7, respectively, while retaining a decoding advantage over uncorrelated MWPM after quantization. At d=9, mixed-precision quantization preserves the performance of the full teacher with no statistically detectable degradation on the evaluated samples. Correlated MWPM outperforms the joint GRU decoders at d=7 and d=9. FPGA synthesis shows that reducing numerical precision can shift resource usage from digital signal processing (DSP) blocks to lookup tables (LUTs) with comparable inference latency. At d=5, the estimated initiation interval of 5.44 $\\mu$s at 200 MHz is shorter than the nominal shot duration of 5.5 $\\mu$s. These findings demonstrate the complementary roles of architectural and numerical compression and motivate the joint optimization of decoding accuracy, model complexity, and hardware efficiency for scalable quantum error correction.",
+   "genre_ids": [
+    "qec",
+    "ft"
+   ]
+  },
   {
    "arxiv_id": "2612.06380",
    "title": "Robust Post-Quantum Watermarking for Diffusion Models Using Tree-Ring Latent Embedding",
@@ -367,74 +442,6 @@
    "genre_ids": [
     "ft",
     "complexity",
-    "qec"
-   ]
-  },
-  {
-   "arxiv_id": "2612.14414",
-   "title": "Rank-two scalar compressions and the dimension threshold for a correctable qubit",
-   "authors": [
-    "Bowei Liu"
-   ],
-   "published_at": null,
-   "abstract": "How many independent noise constraints can an $n$-level quantum system support while still guaranteeing a perfectly correctable qubit? We prove that any $m$ Hermitian matrices of size $n$ have a common two-dimensional subspace on which their compressions are scalar whenever $n\\ge m+2$. This is sharp. For a quantum channel, the relevant dimension counts the independent pairwise products of its Kraus operators. If their span has dimension at most $n-1$, an encoded qubit can be recovered exactly. Complete dephasing shows that dimension $n$ can already destroy every such code. The theorem determines the lower quantum Tur\\'{a}n number for rank-two anticliques and gives a positive answer for three Hermitian matrices of size five. The proof uses the Pauli matrices to find four variations of a candidate code whose combined curvature rules out a positive minimum. The compression theorem and its Tur\\'{a}n consequence are verified in Lean.",
-   "genre_ids": [
-    "qec"
-   ]
-  },
-  {
-   "arxiv_id": "2612.14103",
-   "title": "Logical Compiler for Pauli-based Computation with QLDPC Codes",
-   "authors": [
-    "Pratyush Anand",
-    "Dhruv Devulapalli",
-    "Brendan Pankovich",
-    "Dirk R. Englund",
-    "Johannes Borregaard"
-   ],
-   "published_at": null,
-   "abstract": "A fault-tolerant quantum compiler translates a high-level quantum algorithm into a logical instruction set architecture (ISA) suited to the underlying error-correcting code and system architecture. For quantum low-density parity-check (QLDPC) codes, Pauli-based computation (PBC) is a natural logical ISA because multi-qubit Pauli product measurements (PPMs) can be executed natively via generalized code surgery. PBC decomposes a circuit into Clifford and non-Clifford operations, with the non-Clifford operations requiring external magic states supplied by dedicated, throughput-limited factories. In this work, we design a logical compiler for QLDPC codes that maximizes the parallel execution of commuting non-Clifford operations in PBC, reducing circuit depth while scheduling execution under magic-state factory supply constraints. Our compiler uses graph-based scheduling to group commuting operations into minimum-depth batches, then exploits the idle time between magic-state deliveries to lower their Pauli weights - shuffling measurement generators and selectively reintroducing Clifford gates to reduce QLDPC code-surgery space overhead with minimal change in total runtime. Our approach hence co-optimizes both the schedule and representation degrees of freedom of the circuit. Benchmarked across 63 QASMBench circuits and 11 FTCircuitBench Hamiltonian-simulation circuits, our compiler achieves average logical-depth reductions of 30-70% over a greedy parallelizer and further reduces space overhead by 18.6-25.0% through canonicalization for a representative factory and code configuration. Finally, to establish rigorous correctness guarantees for the core compiler stages, we formally verify key transformations of our pipeline in Lean 4.",
-   "genre_ids": [
-    "ft",
-    "qec"
-   ]
-  },
-  {
-   "arxiv_id": "2612.14056",
-   "title": "Quantum Tanner Codes from Cube Complexes and Quaternionic Lattices",
-   "authors": [
-    "Nadia S. Larsen",
-    "Alina Vdovina"
-   ],
-   "published_at": null,
-   "abstract": "We construct binary quantum Tanner codes from quaternionic congruence quotients and directional cube complexes. Left and right multiplication by arithmetic generating sets defines four-type square complexes with strict Cartesian framings and directional Ramanujan bounds. For every positive arithmetic characteristic and every prescribed rate $R\\in(0,1)$, suitable fixed component codes give unconditional qLDPC families of rate at least $R$ and positive relative distance, with a linear-time decoder from exact syndromes. We prove a spectral distance and decoding theorem for compatible square data with changing local coordinates, following the minimum-line-norm and mismatch arguments of Leverrier and Z\\'emor. Strict Cartesian framings make the arithmetic construction compatible with any fixed pair of component codes. Two-sided product expansion then supplies the required robust pairs through a terminating finite selection procedure. With the local data fixed, the sparse check matrices are constructible in $O(n\\operatorname{polylog}n)$ bit operations from the congruence data. For top-dimensional tensor checks, non-antipodal corner selectors ensure commutation in every dimension. We establish dimension and sparsity bounds, a fiber decomposition giving sharper dimension estimates, and explicit three-dimensional quaternionic families.",
-   "genre_ids": [
-    "qec"
-   ]
-  },
-  {
-   "arxiv_id": "2612.15295",
-   "title": "Guided Frontier: Using BP to Guide Dynamic-Programming Decoding of Quantum LDPC Codes",
-   "authors": [
-    "Anthony Leverrier"
-   ],
-   "published_at": null,
-   "abstract": "The Frontier decoder approximates logical-class probabilities in quantum low-density parity-check (qLDPC) memories by sweeping across fault locations, merging partial error patterns with the same unsatisfied checks and logical action, and summing their probabilities. A central open question left by Frontier is how to score partial states during this sweep so that limited memory retains those most likely to complete into valid, probable error patterns. Here we introduce Guided Frontier, which runs belief propagation (BP) to estimate how likely the remaining faults are to satisfy small blocks of checks and uses this score to guide state pruning. Across Gross [[144,12,12]], BB288 [[288,12,18]], and the high-rate Mitten [[300,60,14]] code, a single fixed configuration outperforms published high-budget settings of leading iterative decoders, PriorTilt and Relay-BP, achieving lower logical error rates at comparable or lower single-core CPU time. Together, these results show that Guided Frontier is an out-of-the-box CPU decoder well suited to high-rate qLDPC memories.",
-   "genre_ids": [
-    "qec"
-   ]
-  },
-  {
-   "arxiv_id": "2612.14126",
-   "title": "Distance-preserving surface code lattice surgery with $d$ intermodule Bell pairs",
-   "authors": [
-    "Timo Hillmann",
-    "Trond Hjerpekj{\\o}n Haug"
-   ],
-   "published_at": null,
-   "abstract": "Modular surface-code processors require logical interfaces that tolerate noisy quantum links without demanding an impractical supply of intermodule entanglement. Teleporting every seam-crossing gate of a conventional distance-$d$ lattice-surgery merge preserves distance but consumes $2d-1$ Bell pairs per syndrome round. Bell-measurement surgery lowers this cost to $d$ Bell pairs on a square layout, at the price of shortened logical paths in the detector graph. Here we remove that penalty by embedding the interface in a dynamic surface code with degree-three, hexagonal connectivity. Teleporting the gate on each of them therefore consumes $d$ Bell pairs per syndrome-extraction round, or $d^2$ over a $d$-round merge. The result identifies the spacetime geometry of a modular boundary as a resource for fault-tolerant computation.",
-   "genre_ids": [
-    "ft",
     "qec"
    ]
   }

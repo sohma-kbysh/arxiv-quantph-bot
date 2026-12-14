@@ -1,6 +1,22 @@
 {
- "generated_at": "2026-12-12T22:58:45Z",
+ "generated_at": "2026-12-14T15:38:41Z",
  "papers": [
+  {
+   "arxiv_id": "2612.17727",
+   "title": "An efficient quantum Fourier transform over $SU(2)$",
+   "authors": [
+    "Anupam Prakash",
+    "Shree Hari Sureshbabu",
+    "Alexander Buts",
+    "Shouvanik Chakrabarti"
+   ],
+   "published_at": null,
+   "abstract": "We give a quantum Fourier transform over $SU(2)$ whose gate count is polylogarithmic in the degree cutoff and in the inverse error. The input is a function on $SU(2)\\cong S^3$ of degree at most $D$, sampled on a grid, and the output is the state $\\sum_{j,m,n}c^j_{mn}|2j,2m,2n\\rangle$ of its coefficients in the normalized Wigner $D$-functions. For error $\\epsilon$, the circuit uses $\\text{poly}(\\log(D),\\log(1/\\epsilon))$ quantum gates. As applications of this construction, we obtain circuits with polylogarithmic gate counts for the quantum Jacobi and Hahn transforms with integer parameters, for evolution under the trigonometric P\\\"oschl--Teller Hamiltonians, for the Clebsch--Gordan transform and Schur transforms with polylogarithmic depth, and for spherical harmonic transforms on spheres of every dimension. These results substantially further the study of quantum algorithms for orthogonal polynomial transforms, and resolve open questions posed by Low (2007) and by Prakash, Sureshbabu, Herman, and Chakrabarti (2026). Using the hydrogen atom as an intermediate system, we map normalized Wigner $D$-function to a single number state of four harmonic oscillators, with occupation numbers $j\\pm m$ and $j\\pm n$, which are then read out using quantum Hermite transform.",
+   "genre_ids": [
+    "algo",
+    "sim"
+   ]
+  },
   {
    "arxiv_id": "2612.16941",
    "title": "Hamiltonian Updates for Quantum Finance: Symmetric Option Bounds and Portfolio Selection",
@@ -84,122 +100,6 @@
    ],
    "published_at": null,
    "abstract": "We study quantum algorithms for matrix multiplication verification in two input models. In the first model, $A,B,C$ are $n\\times n$ integer matrices with binary-string entries, and each query reads one bit of an entry. We verify $AB=C$ when every row of $A$ or every column of $B$ has at most a constant number of nonzero entries. The nonzero positions are not supplied. Let $d$ be the maximum magnitude bit length in $A,B$, with $\\log n=O(d)$. For $AB\\ne C$, our quantum walk algorithm has expected running time and bit query complexity $\\widetilde O(n\\sqrt d+nd/\\sqrt{h(W)})$, where $|W|$ counts incorrect entries of $C$ and $h(W)=\\min\\{|W|,n\\}$. Worst-case bounds are $\\widetilde O(nd)$. The algorithm has one-sided error. Every reported mismatch identifies an erroneous bit and the correct product entry. For $1\\le t_C\\le n^2d$ erroneous output bits, a sparse family requires $\\Omega(n\\sqrt{d/\\lceil t_C/(nd)\\rceil})$ bit queries. For every $d\\le w\\le n$, the worst expected cost at $|W|=w$ is $\\widetilde\\Theta(n\\sqrt d)$. In the second model, we verify the unitary matrix product $U_1(t)U_2(t)=U(t)$ for all $t\\ge0$ using forward time evolution queries. The unknown traceless Hamiltonians $H_1,H_2,H$ each have at most $M$ nonzero coefficients in the Pauli basis, all bounded in absolute value by a known $\\Lambda$. When $H_1$ and $H_2$ commute, verification reduces to checking $H_1+H_2=H$. We assume either this equality holds or the maximum coefficient magnitude of $H_1+H_2-H$ is at least $\\Delta>0$. Learning the coefficients takes expected total evolution time $\\widetilde O(M/\\Delta)$. After storage preparation, Grover search verifies the coefficient relation in $\\widetilde O(\\sqrt M)$ time.",
-   "genre_ids": [
-    "algo"
-   ]
-  },
-  {
-   "arxiv_id": "2612.14749",
-   "title": "Quantum Image Denoising: Operator Correspondence,Cost Accounting, and the Limits of Implementability",
-   "authors": [
-    "Tongfu L\\\"u",
-    "Junde Wu"
-   ],
-   "published_at": null,
-   "abstract": "Image denoising is a canonical ill-posed inverse problem whose computational cost grows with the number of pixels $N$, and it has become the bottleneck in hyperspectral imaging, video processing and medical imaging. Quantum computing carries an $N$-dimensional datum in $\\log N$ qubits, opening a new complexity path for neighbourhood statistics, transform-domain filtering and linear-system inversion. FRQI, NEQR and their variants are compared in qubit count, preparation cost and lossless recoverability, and \\emph{state preparation}, not the algorithm, is identified as the real cost centre. The three classical mathematical routes of denoising---neighbourhood order statistics, sparse transforms and regularised linear systems---are mapped onto quantum median filtering, quantum wavelet thresholding, HHL-type solvers and quantum subspace methods, with learning-based schemes such as quantum autoencoders treated alongside them.",
-   "genre_ids": [
-    "algo"
-   ]
-  },
-  {
-   "arxiv_id": "2612.14274",
-   "title": "Quantum computation of monoenergetic neoclassical transport in stellarators",
-   "authors": [
-    "Jaemin Seo"
-   ],
-   "published_at": null,
-   "abstract": "Stellarator development for low-carbon fusion power requires repeated kinetic transport calculations whose response space grows rapidly with resolution. Quantum linear-system algorithms offer a compact route from that response to a small set of transport observables. We apply this approach to monoenergetic neoclassical transport on a prescribed nonaxisymmetric magnetic surface. A Fourier--Legendre discretization converts the drift-kinetic equation into a constrained linear system. A Harrow--Hassidim--Lloyd quantum circuit encodes its inverse, and an interference measurement estimates the radial transport coefficient. Ideal quantum estimates reproduce the transport coefficient calculated by a classical solver, DKES, within 0.54%. A phase-precision scan separates inverse error from physical discretization, while repeated Born-rule sampling verifies the $S^{-1/2}$ decrease of statistical uncertainty with shot count $S$. A resolution study suggests potentially favorable quantum computational cost scaling, provided the evolution operators can be implemented efficiently. These results provide a proof of concept for compact plasma-transport calculations on future quantum processors and identify the operator and measurement costs that determine their scalability.",
-   "genre_ids": [
-    "algo",
-    "sim"
-   ]
-  },
-  {
-   "arxiv_id": "2612.14542",
-   "title": "The Cost of Nonlinearity in Fault-Tolerant Quantum Neural Networks",
-   "authors": [
-    "Mejbah Ahammad",
-    "Tashin Islam",
-    "Md. Saef Ullah Miah",
-    "M. Mostafizur Rahman"
-   ],
-   "published_at": null,
-   "abstract": "Running a neural network coherently, for example as the oracle of Grover search or amplitude estimation, requires every activation to be a reversible Clifford+T circuit. We give a precision-adaptive compiler that returns the cheapest such circuit for a target error, built around two dyadic piecewise-linear families (adder-free DPWL-0 and slope-multiplexed DPWL-SM), and a symbolic simulator that proves every circuit correct for all inputs and all mid-circuit measurement outcomes. At 16-bit input, a sigmoid costs 19-27 Toffolis at loose tolerances and 47-113 at moderate ones, 4.5-14x fewer than a measurement-cleaned SELECT-SWAP table, and it matches the T-depth of earlier table circuits with about 880x fewer qubits. On 20 benchmark datasets with cross-validation, every smooth-activation circuit is equivalent to floating point within +/-0.25 percentage points. Compiled activations take a median 1.5% of all Toffolis in multilayer perceptrons and about 1% in convolutional networks, where tables would take 16-75% and compilation saves up to 4x on the whole network; in a sigmoid-attention transformer they take 0.25%, and products of quantum registers set the cost. Softmax attention, built from the same compiler, takes 3% of all Toffolis and matches an exact softmax to within 0.06 points. In a CNN trained on CIFAR-10 (53,760 activations, 78.6% accuracy), DPWL-0 activations take 0.31% of all Toffolis against 42% for unary tables, at 77.5% exact fixed-point accuracy, and quantisation-aware fine-tuning gains nothing over equally long training in floating point.",
-   "genre_ids": [
-    "algo",
-    "ft"
-   ]
-  },
-  {
-   "arxiv_id": "2612.14505",
-   "title": "Grover's Algorithm at Thirty: From Oracle Queries to Verified Answers",
-   "authors": [
-    "Mingzi Jin",
-    "Sicheng Hu",
-    "Yaqi Bu",
-    "Zhihao Zheng",
-    "Rong-Hang Chen"
-   ],
-   "published_at": null,
-   "abstract": "Grover's algorithm finds a marked item in an unstructured search space with a quadratic reduction in oracle queries. This review examines how the initial probability of a marked outcome and the intended use of the output guide the choice of search procedure. When the output must remain coherent, phase matching can give exact amplification for a known initial probability, while fixed-point search provides a success guarantee given a lower bound. When a measured candidate can be verified, the relevant cost is the expected work to obtain the first verified solution. In the sparse-target limit, early measurement and independent restarts reduce the expected number of Grover iterations by about 12% relative to measurement at the first success peak, provided that preparation, readout, and verification costs are negligible. We examine how oracle implementation, noise, and spatial access affect search costs, and survey applications in cryptanalysis, adaptive optimization, and amplitude estimation for numerical integration. Experiments on spin, superconducting, and trapped-ion processors illustrate how the choice of marked outcomes and the treatment of discarded trials affect reported success probabilities.",
-   "genre_ids": [
-    "algo"
-   ]
-  },
-  {
-   "arxiv_id": "2612.14086",
-   "title": "Nearest-Neighbor-Like Behavior of the Equivariant Quantum Circuit",
-   "authors": [
-    "Jonathan Teo",
-    "Xin Wei Lee",
-    "Hoong Chuin Lau"
-   ],
-   "published_at": null,
-   "abstract": "We present empirical evidence that the \\textit{Equivariant Quantum Circuit} (EQC) for solving the TSP does not exhibit a robust advantage over a classical Probabilistic Nearest Neighbor (PNN) algorithm. The original EQC work reported near-optimal performance on TSP instances up to 20 nodes. Despite strong interest since its publication, we find that EQC's performance at depth 1 is closely matched by a PNN baseline in terms of optimality gap on both TSP instances with uniform node locations, as well as TSPLIB instances up to 350 nodes. Under strict time limit constraints, EQC can be competitive with, and sometimes outperform, time-restricted PNN. However, this advantage disappears when PNN is given additional sampling budget, with higher-budget PNN variants attaining lower optimality gaps on TSPLIB instances. On a set of handcrafted adversarial TSP instances designed to expose local decision making, the tours produced by EQC at depths 1 to 3 are not statistically distinguishable from those produced by PNN variants. These results suggest that the EQC for TSP largely exhibits nearest-neighbor-like greedy behavior, and that increasing circuit depth up to 3 does not remove its local decision-making bias.",
-   "genre_ids": [
-    "nisq",
-    "algo"
-   ]
-  },
-  {
-   "arxiv_id": "2612.14825",
-   "title": "Quantum Algorithms for High-Dimensional Covariance Matrix Estimation: Statistical Accuracy and Computational Cost",
-   "authors": [
-    "Ali Habibnia",
-    "Houman Kazemzadeh"
-   ],
-   "published_at": null,
-   "abstract": "We review quantum algorithms for estimating high-dimensional covariance matrices from classical observations. Using principal orthogonal complement thresholding (POET) as a benchmark, we compare quantum and classical costs at numerical tolerances derived from statistical error rates. We derive entrywise error bounds for two ways of using an approximate factor subspace. When the leading eigenvalues dominate, our bound for least-squares regression on the estimated scores allows larger subspace errors than our bound for direct reconstruction. In 100 simulated panels, we rotated the leading subspace towards three variables. Under the default hard threshold, subtracting the directly fitted common covariance yielded six positive-definite estimates. Projecting out the factors or refitting the loadings by least squares yielded 100 each. With few factors, forming all residual covariances can cost more than extracting the factors. Published bounds leave open whether quantum computation reduces the total cost.",
-   "genre_ids": [
-    "algo"
-   ]
-  },
-  {
-   "arxiv_id": "2612.14310",
-   "title": "Quantum circulant operators: a novel tool for sound source localization",
-   "authors": [
-    "Tal Gurfinkel",
-    "Yusen Wu",
-    "Jie Pan",
-    "Jingbo B Wang"
-   ],
-   "published_at": null,
-   "abstract": "We present a novel quantum algorithm for Sound Source Localization (SSL) built on the framework of Quantum Circulant Operators (QCOs). This approach integrates QCOs with Quantum Singular Value Transformation (QSVT)-based regression, forming a powerful computational primitive for detection and pattern-matching tasks. By exploiting the structure of circulant operators, our method provides a significant quantum advantage over classical algorithms for estimating the Time Difference of Arrival (TDOA), the key component in multilateration-based SSL. Specifically, the complexity of computing the TDOA between two signals of length $N$ is reduced to $\\mathcal{O}(\\log N)$, improving upon the classical complexity of $\\mathcal{O}(N\\log N)$. This performance gain is especially impactful when dealing with large number of signal pairs and long sample lengths frequently encountered in practical applications. The algorithm is validated through numerical simulations and tested on real-world acoustic datasets, delivering a high-performance quantum solution to a key signal processing problem, which has broad applications, including environmental monitoring, audio surveillance, and industrial safety.",
-   "genre_ids": [
-    "algo"
-   ]
-  },
-  {
-   "arxiv_id": "2612.13912",
-   "title": "Optimal preparation of W states by fractional revival on symmetric spin junctions",
-   "authors": [
-    "Luc\\'ia Morey",
-    "Rafael I. Nepomechie",
-    "Christino Tamon",
-    "Luc Vinet"
-   ],
-   "published_at": null,
-   "abstract": "We use fractional revival on symmetric spin junctions to prepare W states among distant qubits, starting from any of them. Revival on the ends requires simultaneous periodicity, up to individual phases, of two effective chains. Symmetry and unitarity limit balanced sharing in one period to four ends. Local phase gates between periods overcome this bound without changing the couplings. The least number of periods equals the optimal query count for exact Grover search. Hahn junctions attain it for any number and length of the arms, with phase gates between periods on the launching qubit only.",
    "genre_ids": [
     "algo"
    ]

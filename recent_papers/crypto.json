@@ -1,6 +1,21 @@
 {
- "generated_at": "2026-12-12T22:58:45Z",
+ "generated_at": "2026-12-14T15:38:41Z",
  "papers": [
+  {
+   "arxiv_id": "2612.17564",
+   "title": "Quantum vs. Pseudo-Random Number Generation in Randomized Machine Learning Algorithms: A Controlled Empirical Study",
+   "authors": [
+    "Ravindranath Sedidi",
+    "Charles Nicholas",
+    "Ajinkya Borle"
+   ],
+   "published_at": null,
+   "abstract": "Quantum random number generators (QRNGs) have been proposed as a source of superior randomness for a variety of applications, originally targeted at cybersecurity. Whether that promise extends to machine learning is less clear, and rigorous controlled comparisons against modern pseudo-random number generators (PRNGs) remain sparse. We present a fixed-input controlled study comparing two QRNG sources (the QCi photonic cloud API and the ANU quantum random number service) against two PRNG algorithms (PCG64 and MT19937) across three randomized ML algorithms: Randomized Singular Value Decomposition (SVD), K-Means clustering, and Random Forest classification. Experiments used n=80 trials per condition, with all five primary conditions additionally replicated at n=121; the SVD 16-bit condition has about 80% statistical power for effect size d=0.36 at n=121. Of the 22 comparisons, 21 were non-significant by Welch's t-test at the 0.05 level, and the one exception does not survive multiple-comparison correction (Section 4.2). No comparison met the strict +/-0.20 TOST equivalence criterion, so the study fails to reject the null hypothesis of no difference but does not establish equivalence. JZS Bayes factors gave BF01 from 0.99 to 7.10 across the 22 comparisons: 19 indicate moderate evidence for the null, two only anecdotal evidence for the null, and one (ANU SVD 32-bit at n=80, BF01 = 0.99) is indecisive (nominally anecdotal for the alternative). For the workloads and scales tested, we find no statistically significant difference between QRNG and PRNG sources that is robust across tests, sources, or sample sizes, although a small difference for the ANU 32-bit source cannot be ruled out. API-based QRNG access also adds substantial overhead in these settings, which reflects the delivery mechanism and not the quality of the underlying devices.",
+   "genre_ids": [
+    "crypto",
+    "hardware"
+   ]
+  },
   {
    "arxiv_id": "2612.17145",
    "title": "Security evaluation framework for integrated photonic components in quantum key distribution",
@@ -60,71 +75,6 @@
    "abstract": "Quantum key distribution (QKD) creates cryptographic keys secured by the laws of physics. High-dimensional (HD) QKD encodes photons in $D>2$ modes, increasing the key and the tolerable error rates. However, every additional mode brings extra noise, so HD QKD outperforms qubit-based QKD only over short distances. With the key dimension fixed before transmission, this trade-off has been regarded as intrinsic. Nonetheless, here we show that this is actually not the case. We introduce a second sifting step that decouples the key dimension from the physical dimension. After the conventional basis sifting, Alice now announces a random subset of $d$ outcomes containing her symbol; Bob keeps the round only if his outcome is in it, so the key dimension $d$ is chosen after the measurement. This strategy keeps every correct detection and removes a fixed fraction of errors, at the cost of revealing $\\log_2(D/d)$ bits. The resulting effect is that HD QKD can now also reach longer propagation distances than qubit-based QKD. Thus, confirming the intuitive idea that HD-QKD should have better performance in realistic scenarios. This second sifting strategy is tailored to work with any decoy-state BB84-like protocol generating composable secure finite-keys. Thus, it can be incorporated into any already deployed QKD system to increase its performance. For instance, considering realistic operating parameters of modern 4D-QKD systems, second sifting yields 70\\% more net key from the same acquired data.",
    "genre_ids": [
     "crypto"
-   ]
-  },
-  {
-   "arxiv_id": "2612.15380",
-   "title": "Tight error tolerance thresholds for quantum key distribution",
-   "authors": [
-    "Zhenghang Shi",
-    "Xiao Ling",
-    "Quan Gu",
-    "Zhenyu Du",
-    "Xiongfeng Ma"
-   ],
-   "published_at": null,
-   "abstract": "The security of quantum key distribution rests on the principle that information gain entails disturbance. How much disturbance can Alice and Bob tolerate and still extract a secret key? For equal error rates in the tested bases, we prove that the BB84 threshold under general classical postprocessing of the prescribed $X/Z$ measurement outcomes is exactly $1/5$, resolving a question open for more than two decades. The same proof gives the six-state threshold of $(5-\\sqrt5)/10 \\approx 27.64\\%$. Below each threshold, advantage distillation generates secret key against arbitrary attacks. At and above it, a compatible Pauli attack rules out a positive net key rate. Quantum operations at one end leave both thresholds unchanged. Remarkably, local operations on just two qubits per party, implemented as bilateral parity checks, already suffice to distill a secret key from any entangled two-qubit state, attaining the ultimate error tolerance of unrestricted local operations and classical communication.",
-   "genre_ids": [
-    "crypto"
-   ]
-  },
-  {
-   "arxiv_id": "2612.14154",
-   "title": "Quantum Cryptography without Entanglement",
-   "authors": [
-    "Minki Hhan",
-    "Tomoyuki Morimae",
-    "Keita Xagawa"
-   ],
-   "published_at": null,
-   "abstract": "One-way functions (OWFs) constitute the minimal assumption in classical cryptography, whereas this is not necessarily the case in quantum cryptography. Pseudorandom unitaries (PRUs) and pseudorandom function-like state generators (PRFSGs) could exist even if OWFs do not, yet enable many applications including IND-CPA SKE, EUF-CMA MACs, non-interactive bit commitments, and multiparty computations. However, Haar random states are highly-entangled, and these quantum cryptographic applications require the manipulation of highly-entangled states, which poses experimental challenges. This raises a natural question: Can we realize quantum cryptography without OWFs and without entanglement? In this paper, we answer the question in the affirmative. - We introduce new cryptographic primitives, which we call product pseudorandom unitary functions ($\\otimes$PRUFs) and unitaries ($\\otimes$PRUs). $\\otimes$PRUs are a ``tensor-product version'' of PRUs: A $\\otimes$PRU is a family of tensor products of single-qubit unitaries such that they are computationally indistinguishable from a tensor product of single-qubit Haar random unitaries. $\\otimes$PRUFs are a ``function version'' of $\\otimes$PRUs. - We show that if quantum-computable PRGs exist, then $\\otimes$PRUFs exist. On the other hand, we show a unitary oracle relative to which $\\otimes$PRUFs exist but quantum-computable PRGs even allowing negligible errors do not. - We show that if $\\otimes$PRUFs exist, then quantum-accessible PRFSGs exist. - From $\\otimes$PRUFs or $\\otimes$PRUs, we construct several applications including IND-CPA SKE, one-time SKE, and EUF-CMA MACs. There, quantum ciphertexts and quantum tags are products of single-qubit states, and therefore they are entanglement-free. - Finally, we present several candidate constructions and cryptanalysis for $\\otimes$PRUs, $\\otimes$PRUFs, and $\\otimes$PRUEs.",
-   "genre_ids": [
-    "crypto"
-   ]
-  },
-  {
-   "arxiv_id": "2612.14882",
-   "title": "Security of Key Distribution Systems Cloaked by Quantum Noise",
-   "authors": [
-    "Geraldo A. Barbosa"
-   ],
-   "published_at": null,
-   "abstract": "This paper discusses fundamental differences between security key distribution systems using mesoscopic states of light as signal carriers and its digital counterpart, in which digital noise is added to the signals, intending to mimic the quantum noise in the light carrier of the optical system. Statistical cryptanalysis of the Digital Key Distribution System Cloaked by Quantum Noise is described and contrasted with the optical system.",
-   "genre_ids": [
-    "crypto"
-   ]
-  },
-  {
-   "arxiv_id": "2612.14841",
-   "title": "Integrated quantum key distribution:devices to networks",
-   "authors": [
-    "Yanni Ou",
-    "Xin Hua",
-    "Shang Gao",
-    "Xu Yan",
-    "Qianhui Guo",
-    "Xun Zhu",
-    "Yanxin Han",
-    "Zhikai Lu",
-    "Kai Jin",
-    "Xi Xiao",
-    "Kun Xu"
-   ],
-   "published_at": null,
-   "abstract": "Quantum key distribution (QKD) is widely recognized as a foundational technology for future quantum-secure communications systems and networks.In recent years, advances in photonic integration have expanded QKD research from chip-level quantum-state preparation and measurement toward packaged systems, field-deployed transmission experiments, and network-level demonstrations. Meanwhile, the growing diversity of QKD protocols and photonic integration material platforms has led to a rapid evolving technological landscape, in which different approaches exhibit distinct capabilities, limitations, and deployment suitability. This review provides a comprehensive overview of integrated QKD technologies from device-, system-, and network-level perspectives. We first survey representative implementations across major QKD protocol families and photonic integration platforms, and then analyze the trade-offs among different material platforms. We further review recent advances in quantum-classical coexistence over practical optical networks. Particular attention is paid to the transition from standalone QKD devices toward network-oriented quantum communication infrastructures, including transmission-system deployment, multi-user interconnection, and network control-plane orchestration. We conclude by discussing the key technical challenges and emerging research opportunities that will shape the next stage of integrated QKD development, outlining a pathway toward scalable, interoperable, reconfigurable and compatible quantum-secure optical communication networks.",
-   "genre_ids": [
-    "crypto",
-    "network"
    ]
   }
  ]

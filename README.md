@@ -836,7 +836,9 @@ Phrase matching normalizes case, hyphens, and common plural forms. New classific
 | `azure_target_language` | unset | Optional Azure-specific target language code. Defaults to `target_language` |
 | `azure_translator_endpoint` | unset | Optional Azure endpoint. Defaults to `https://api.cognitive.microsofttranslator.com` |
 | `google_target_language` | unset | Optional Google-specific target language code. Defaults to `target_language` |
-| `translated_title_label` | `"邦題"` | Label shown before the translated title in Discord embeds |
+| `translated_title_label` | `"邦題"` | Label shown before the translated title in the embed body when `translated_title_first` is `false` |
+| `translated_title_first` | `true` | Use the translated title as the Discord embed title (shown first) and move the English title into the embed body. `false` restores the old layout (English title first, translated title in the body) |
+| `original_title_label` | `"原題"` | Label shown before the English title in the embed body when `translated_title_first` is `true` |
 | `translate_batch_size` | `5` | Number of papers grouped into one request |
 | `max_translate_chars` | `2000` | Maximum abstract length passed to translation backends. Longer abstracts are truncated |
 | `azure_min_interval_sec` | `1.2` | Minimum spacing between Azure Translator requests |
@@ -1752,7 +1754,9 @@ quantum secret sharing, quantum authentication, quantum bit commitment
 | `azure_target_language` | 未設定 | Azure 専用の翻訳先言語コード。未設定時は `target_language` を使う |
 | `azure_translator_endpoint` | 未設定 | Azure endpoint。未設定時は `https://api.cognitive.microsofttranslator.com` |
 | `google_target_language` | 未設定 | Google 専用の翻訳先言語コード。未設定時は `target_language` を使う |
-| `translated_title_label` | `"邦題"` | Discord embed で翻訳済みタイトルの前に表示するラベル |
+| `translated_title_label` | `"邦題"` | `translated_title_first` が `false` のとき、Discord embed 本文で翻訳済みタイトルの前に表示するラベル |
+| `translated_title_first` | `true` | 翻訳済みタイトル(邦題)を Discord embed の見出しにして先頭に表示し、英語タイトルは本文へ移す。`false` で従来の表示(英語タイトルが先、邦題は本文)に戻る |
+| `original_title_label` | `"原題"` | `translated_title_first` が `true` のとき、embed 本文で英語タイトルの前に表示するラベル |
 | `translate_batch_size` | `5` | 1リクエストにまとめる論文数 |
 | `max_translate_chars` | `2000` | 翻訳バックエンドに渡す abstract の最大文字数(超過は切り捨て) |
 | `azure_min_interval_sec` | `1.2` | Azure Translator リクエスト間の最小間隔(秒) |

@@ -1802,6 +1802,20 @@ def translated_title_label(cfg: dict) -> str:
     return default
 
 
+def translated_title_first(cfg: dict) -> bool:
+    return bool(cfg.get("translated_title_first", True))
+
+
+def original_title_label(cfg: dict) -> str:
+    default = "原題" if target_language(cfg).lower() == "ja" else "Original title"
+    configured = str(cfg.get("original_title_label", "")).strip()
+    if configured and not (
+        configured == "原題" and target_language(cfg).lower() != "ja"
+    ):
+        return configured
+    return default
+
+
 def translation_log_matches(entry: dict, cfg: dict) -> bool:
     return entry.get("translation_language", "ja") == target_language(cfg)
 
@@ -3024,10 +3038,20 @@ def truncate(s: str, n: int) -> str:
     return s if len(s) <= n else s[: n - 1] + "…"
 
 
+def embed_title(paper: dict, jp_title: str | None, cfg: dict) -> str:
+    if (jp_title and show_translated_title(cfg)
+            and translated_title_first(cfg)):
+        return jp_title
+    return paper["title"]
+
+
 def embed_description(paper: dict, jp_title: str | None,
                       jp_abstract: str | None, cfg: dict) -> str:
     abstract = jp_abstract if jp_abstract else paper["abstract"]
     if jp_title and show_translated_title(cfg):
+        if translated_title_first(cfg):
+            return (f"**{original_title_label(cfg)}:** {paper['title']}"
+                    f"\n\n{abstract}")
         return f"**{translated_title_label(cfg)}:** {jp_title}\n\n{abstract}"
     return abstract
 
@@ -3037,7 +3061,7 @@ def post_to_discord(webhook: str, paper: dict, genre_name: str,
                     cfg: dict, extra_fields: list[dict] | None = None) -> bool:
     desc = embed_description(paper, jp_title, jp_abstract, cfg)
     embed = {
-        "title": truncate(paper["title"], 256),
+        "title": truncate(embed_title(paper, jp_title, cfg), 256),
         "url": paper["link"],
         "description": truncate(desc, 4000),
         "color": 0xB31B1B,  # arXiv red

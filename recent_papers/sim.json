@@ -1,6 +1,168 @@
 {
- "generated_at": "2026-12-15T03:30:22Z",
+ "generated_at": "2026-12-15T20:28:47Z",
  "papers": [
+  {
+   "arxiv_id": "2612.22328",
+   "title": "Transfer-Matrix Calculus for the One-Dimensional Many-Body Schr\\\"odinger Equation in the Continuum",
+   "authors": [
+    "Qi Yang",
+    "Philippe Corboz"
+   ],
+   "published_at": null,
+   "abstract": "We present an efficient tensor network method for solving the many-body Schr\\\"odinger equation in the thermodynamic limit for particles in one dimension that interact through a general pair potential. The method is based on the gap-basis matrix product state (MPS), an ansatz in which we expand the wave function in an orthonormal basis of functions of the gaps between neighboring particles and describe the entanglement between the gaps with an infinite MPS (iMPS). With the transfer-matrix calculus that we developed recently, the energy, the correlations, and the excitations follow from the Laplace transform of the transfer matrix, and the standard iMPS algorithms apply directly to this ansatz. Our approach yields ground-state energies, correlation functions, excitation spectra, and real-frequency dynamical structure factors without analytic continuation. For contact and inverse-square interactions, the results reproduce the exact solutions with high accuracy, and for the Coulomb interaction they agree with quantum Monte Carlo results.",
+   "genre_ids": [
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.21762",
+   "title": "Interaction-complete hierarchies of equations of motion for strongly correlated dissipative quantum impurities",
+   "authors": [
+    "Thomas Blommel",
+    "Vojtech Vlcek"
+   ],
+   "published_at": null,
+   "abstract": "Simulating open quantum impurities with strong local interactions and dissipation remains challenging when non-Markovian baths require accurate continuum representations. We introduce closures of the cumulant equation-of-motion hierarchy, which we call the interaction-complete (IC) levels, that keep every on-site two-body term and discard only impurity-bath hopping terms, unlike density-matrix coupled cluster, which breaks down in such baths. Every IC level finds a physical, stable stationary state from weak to very strong interaction, with and without loss, and converges systematically to exact and tensor-network benchmarks with an intrinsic error estimate. Orbital-basis pruning retains less than one percent of the unknowns while preserving interaction completeness. Applied to a Hubbard impurity with pair loss, the IC levels resolve the resonance at the chemical potential across the loss-driven crossover and its time-resolved spectra after sudden loss quenches.",
+   "genre_ids": [
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.21411",
+   "title": "Hybrid quantum inverse scattering for soliton and radiation dynamics in reduced AKNS systems",
+   "authors": [
+    "Hongjuan Tian",
+    "Jiaxi Peng",
+    "Hu Jin"
+   ],
+   "published_at": null,
+   "abstract": "We develop a hybrid quantum inverse scattering transform (HQ-IST) for isospectral Ablowitz-Kaup-Newell-Segur (AKNS) flows with the compact reduction $r=-q^*$ and rapidly decaying initial data. Compatible flows share a spatial spectral problem and a Gelfand-Levitan-Marchenko (GLM) formulation, while their spectral dispersions determine the time evolution. We establish conditions for unitary spatial propagation and construct a midpoint Strang direct-scattering circuit with second-order accuracy on a fixed spatial interval. For $N_s$ spatial slices and an $m$-qubit spectral register, it retains the $O(N_s m)$ high-level rotation count of Lie-Trotter splitting without additional propagation ancillas. For polynomial dispersions of fixed degree $d_\\Omega$, our temporal phase circuits require $O(m^{d_\\Omega})$ high-level phase gates. We compute and evolve discrete scattering data classically and use quantum singular value transformation (QSVT) to solve the discretized GLM systems after classical assembly and any required preconditioning. Ideal statevector simulations cover the focusing nonlinear Schrodinger (NLS) and real modified Korteweg-de Vries (mKdV) equations. For a single NLS soliton at $N_s=1024$, midpoint Strang reduces the maximum spurious reflection by a factor of about 120 relative to Lie-Trotter splitting. Across four reflectionless benchmarks, the maximum final-time relative $L^2$ error against exact soliton solutions is $6.21\\times10^{-5}$. Three real mKdV benchmarks with nonzero reflection resolve left-going radiation alone or alongside right-moving solitons. The largest final-time relative $L^2$ discrepancies from independent numerical PDE solutions are $2.33\\times10^{-4}$ over the full profiles and $2.37\\times10^{-4}$ over the radiation windows.",
+   "genre_ids": [
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.21178",
+   "title": "$2+1$D SU$(2)$ Gauge Theory with Dynamical Matter via Intelligent Hardware-Efficient Quantum Computing",
+   "authors": [
+    "Paulo F. Bedaque",
+    "Juan Antonio Gil Fraile",
+    "Md Habib E Islam",
+    "Taku Izubuchi",
+    "Methun Kamruzzaman",
+    "Raza Sabbir Sufian",
+    "Kwangmin Yu"
+   ],
+   "published_at": null,
+   "abstract": "SU$(2)$ gauge theory in $2+1$D provides a minimal setting for confinement and string breaking with electric flux and magnetic plaquette dynamics. Using a physics-informed and AI-assisted workflow, we compute real-time flux-string dynamics with dynamical fermions on IBM's superconducting processors with remarkable precision. Gauge-invariant measurements track string evolution between static charges at opposite lattice corners, with simultaneous screening and vanishing flux on all links signaling string breaking. We benchmark against exact evolution in the full gauge-invariant sectors after electric flux truncation and examine higher flux cutoffs. Our workflow combines Krylov reduction with direct circuit synthesis, avoiding Trotterization errors, while circuit optimization reduces native \\gate{CZ} counts by $61$--$73\\%$ for the joint measurement on one and two plaquettes. This lays the groundwork for AI-assisted quantum computations of quantum chromodynamics, where rising classical costs motivate the pursuit of quantum advantage.",
+   "genre_ids": [
+    "sim",
+    "nisq"
+   ]
+  },
+  {
+   "arxiv_id": "2612.19634",
+   "title": "Multi-Texture Hamiltonian Quantum Simulation",
+   "authors": [
+    "Cristian L. Cortes",
+    "Sam Heavey",
+    "Zheting Jin",
+    "Ryan Levy",
+    "Joseph Peetz",
+    "Modjtaba Shokrian Zini",
+    "William A. Simon"
+   ],
+   "published_at": "2026-12-12T04:30:13Z",
+   "abstract": "Many Hamiltonians of interest in condensed-matter physics are short sums of local operator patterns, each translated across a lattice with spatially varying weights. We call these operators multi-texture Hamiltonians and show how to block-encode them so that the cost of reaching the right place on the lattice is paid once per query, independently of how complicated the local patterns are. The central primitive is the axis-sequential expansion router (ASER) which implements the translation of a bounded region of any lattice of unit cells with $2N+o(N)$ Toffoli gates, where $N$ is the number of system qubits. It comes with a Jordan--Wigner (JW) dynamic encoding that keeps all associated Clifford cost sub-extensive and it combines naturally with sum-of-squares spectral amplification (SOSSA). Borrowing from recent ideas, an improvement of ASER using multiple so-called selection trees brings the sub-leading non-Clifford cost $o(N)$ down to $O(\\log N)$ while keeping ASER's advantage of subextensive Clifford cost. Two major improvements, with no to negligible qubit trade-off, apply to any routed block encoding: reusing the outermost routing layer between consecutive queries, which brings long query sequences to $\\sim 1.5N$ routing Toffolis per query; synthillating shared-control Toffolis in batches of four, which saves $\\sim 26\\%$ of their active volume. We instantiate our algorithm on two frustrated spin models and the Fermi--Hubbard model. For the latter, at extensive energy precision on lattices from $10\\times10$ to $120\\times120$, a routed SOSSA gives a phase-estimation with up to $\\sim 7\\times$ and $\\sim10\\times$ less Toffoli and active-volume compared to a prior baseline. Our circuits also outperform by more than $2\\times$ recent router-based block encoding algorithms and compete with the more performant trotterization-based phase estimation on active volume for sizes up to $20\\times 20$.",
+   "genre_ids": [
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.19244",
+   "title": "Classical Simulation of Fermionic Quantum Circuits using Excitation Propagation",
+   "authors": [
+    "Erik Schultheis",
+    "Thierry N. Kaldenbach"
+   ],
+   "published_at": "2026-12-11T19:00:01Z",
+   "abstract": "The need to assess the performance of quantum algorithms at scales beyond current hardware capabilities has driven rapid progress in the field of classical quantum circuit simulation. Approximate Heisenberg evolution techniques such as Pauli Propagation and its adaptation to fermionic problems Majorana Propagation have recently gained wide popularity. In this work, we present a new classical simulation framework, Excitation Propagation, that leverages the cubic relation of excitation generators $G^3=G$ to simulate quantum circuits build from fermionic excitations. We show that propagating a fermionic observable through one such fermionic excitation only takes one propagation step while producing at most two new operators. This holds regardless of the order of the excitation, unlike for Majorana Propagation, where the number of propagation steps scales exponentially in the order. Our algorithm exactly preserves the fermionic circuits' symmetries in the presence of truncation schemes such as coefficient- or weight truncation. This is not the case for Majorana Propagation, where truncations can introduce small symmetry violations. We present exact analytical results for pairing probabilities to motivate various truncation strategies. Further, we present energy errors for deep ground state preparation circuits on systems of up to 52 spin orbitals and 90 double excitations to showcase the convergence of Excitation Propagation based on various truncation parameters.",
+   "genre_ids": [
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.17988",
+   "title": "Cost-Optimal Interpolation Between Biased and Unbiased Hamiltonian Simulation",
+   "authors": [
+    "Yuto Morohoshi",
+    "Kosuke Mitarai",
+    "Chusei Kiumi"
+   ],
+   "published_at": null,
+   "abstract": "Randomized product-formula algorithms offer advantages over their deterministic counterparts and are expected to play a key role in achieving the first practical quantum advantage in the early fault-tolerant era. Among them, qDRIFT trades bias against gate count, whereas Time Evolution by Probabilistic Angle Interpolation (TE-PAI) is unbiased but trades gate count against sampling overhead. In this work, we propose Generalized TE-PAI, a framework that unifies these ideas and allows the trade-off among bias, gate count, and sampling overhead to be tuned to a prescribed accuracy. Generalized TE-PAI continuously interpolates between TE-PAI and its biased variant (Biased TE-PAI), which is the counterpart of qDRIFT within the framework. Like TE-PAI, Generalized TE-PAI retains a finite expected gate count in the limit of infinitely many Trotter steps; in this limit, its error bound depends on the interpolation parameters only through a weighted $\\ell_1$-norm of the Hamiltonian coefficients, which replaces the $\\ell_1$-norm governing qDRIFT and TE-PAI. Under suitable approximations, we analytically minimize the total cost under a prescribed error budget. We find that for small error budgets, an intermediate interpolation between TE-PAI and Biased TE-PAI achieves a lower cost than either method alone. Numerical simulations further demonstrate cost advantages at the same actual MSE across multiple Hamiltonian instances, input states, and observables. Our framework provides a systematic way to allocate a prescribed error budget between bias and statistical fluctuations, offering flexibility in meeting problem-specific accuracy requirements.",
+   "genre_ids": [
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.22336",
+   "title": "Complexity bounds for counterdiabatic Hamiltonian simulation with application to optimal-scaling quantum linear-system solving",
+   "authors": [
+    "Bento Montenegro",
+    "M. C. de Oliveira",
+    "F. F. Fanchini"
+   ],
+   "published_at": null,
+   "abstract": "Considerable performance gains from counterdiabatic driving in quantum optimization and quantum simulation have recently been demonstrated on IBM quantum processors. Addressing a gap in the literature, we provide complexity bounds for digital counterdiabatic Hamiltonian simulation in terms of the magnitude and the rate of change of the driving throughout a given adiabatic path. We then show that this procedure can be combined with subsequent eigenstate filtering to yield an alternative route toward high-precision state preparation. As an application, we construct a quantum linear system solver that achieves optimal query complexity, provided constant overlap with the target solution is attained.",
+   "genre_ids": [
+    "sim",
+    "algo"
+   ]
+  },
+  {
+   "arxiv_id": "2612.21530",
+   "title": "HAL QCD method as a quantum-classical hybrid algorithm for nuclear scattering",
+   "authors": [
+    "Arata Yamamoto"
+   ],
+   "published_at": null,
+   "abstract": "Scattering problems are important targets of quantum simulation in lattice quantum chromodynamics (QCD). Direct simulation requires deep quantum circuits to prepare incoming wave packets and follow their collision in real time. We formulate the HAL QCD method as a quantum-classical hybrid algorithm for scattering problems. The algorithm avoids such deep circuits by measuring static amplitudes on a quantum computer. A classical computer uses these amplitudes to calculate an effective interaction and scattering phase shifts. For a system encoded in $N$ qubits, we estimate that the algorithm requires $O(N)$ circuit executions with $O(N^2)$ gates per circuit.",
+   "genre_ids": [
+    "sim",
+    "algo"
+   ]
+  },
+  {
+   "arxiv_id": "2612.20421",
+   "title": "Beyond Bond Dimension: Neural Backflow String-Bond States for Chiral Topological Order",
+   "authors": [
+    "Haojie Shen",
+    "Rui Wang"
+   ],
+   "published_at": "2026-12-13T04:52:18Z",
+   "abstract": "A variational description of chiral topological order must capture nonlocal correlations in the many-body wave function. We introduce neural backflow string-bond states in which the matrices along each string depend on spins beyond its path. For a single product of row and column strings with on-site matrices, a conditional amplitude constraint imposes a fidelity bound independent of bond dimension. With global configuration dependence, we obtain explicit bond-dimension-one representations of the lattice Laughlin state on the plane and both bosonic Laughlin blocks on the torus. A determinant extension implements vortex attachment for fermions. To describe correlations beyond the analytical Laughlin form, we optimize the wave functions for a microscopic chiral spin Hamiltonian. We find that matrix readouts improve the ground-state fidelity over scalar readouts even when the receptive field spans the entire system. For low-energy excitations, a spin-exchange direction derived from a neutral Laughlin pair substantially improves the singlet fidelity on an open $4\\times4$ square. Conjugating the spatial weights yields little improvement at the same subspace dimension. On square tori up to $16\\times16$, our variational calculations without an imposed Laughlin factor disfavor the proposed noncoplanar chiral magnetic order. For both ground and excited states, the structure of the variational space matters beyond its dimension.",
+   "genre_ids": [
+    "sim",
+    "qml"
+   ]
+  },
+  {
+   "arxiv_id": "2612.19261",
+   "title": "Primitive Quantum Gates for Lattice Gauge Theories with Fermions",
+   "authors": [
+    "Luis Hidalgo",
+    "Edison M. Murairi",
+    "Henry Lamm",
+    "Erik J. Gustafson"
+   ],
+   "published_at": "2026-12-11T19:00:07Z",
+   "abstract": "Quantum simulations of lattice gauge theories require fermionic interactions. In this work, we enumerate a set of group- and digitization-agnostic primitive gates for simulating the gauge-invariant interactions included in common lattice gauge theory Hamiltonians for Wilson and staggered fermions. Using multiple discrete subgroup approximations as an example, we explicitly construct these gates for SU(2) and SU(3) and provide resource estimates for fault-tolerant quantum simulations. For a fiducial $3d$ simulation on a $10^3$ lattice with 50 Trotter steps and one fermion flavor, the necessary resources are between $7.6\\times10^{8}$ and $3.7\\times10^{10}$ T gates with staggered fermions and between $2.6\\times10^{9}$ and $8.7\\times10^{10}$ T gates with Wilson fermions, depending on the subgroup.",
+   "genre_ids": [
+    "sim",
+    "ft"
+   ]
+  },
   {
    "arxiv_id": "2612.20042",
    "title": "Neural-Network Backflow Resonating Valence Bond States for Frustrated Quantum Spin Systems",
@@ -122,79 +284,6 @@
    "genre_ids": [
     "algo",
     "sim"
-   ]
-  },
-  {
-   "arxiv_id": "2612.16889",
-   "title": "Tensor network study of confining flux tubes and effective strings in (2+1)D compact U(1) gauge theory",
-   "authors": [
-    "Alessio Negro",
-    "Carsten Urbach",
-    "Lorenzo Verzichelli"
-   ],
-   "published_at": null,
-   "abstract": "We investigate the static properties of confining flux tubes in (2+1)D compact U(1) lattice gauge theory using matrix product states in a dual formulation using a truncated local basis of single plaquette states. We present results for the static interquark potential, the transverse electric flux profile, and the flux tube's entanglement entropy. The results for the confining potential and for the transverse profile of the confining flux tube show remarkable agreement with effective string theory predictions from standard compact U(1) literature. Potential and profile broadening fits yield comparable measurements of the velocity of transverse fluctuations on the string, and fits to the flux tube's entanglement entropy yield a central charge of order one.",
-   "genre_ids": [
-    "sim",
-    "other"
-   ]
-  },
-  {
-   "arxiv_id": "2612.16447",
-   "title": "When quasiparticles are not enough: Emergent integrability and exact entanglement dynamics in noisy fermions",
-   "authors": [
-    "Vincenzo Alba"
-   ],
-   "published_at": null,
-   "abstract": "We derive exact results for the entanglement dynamics of the $\\nu$-QSSEP, a model of free fermions hopping with noisy amplitudes that are periodic in space with period $\\nu$. The noise-averaged moments of the correlation matrix evolve with a generator that is a sum of squares of collective $su(\\nu)$ generators; for $\\nu=2$ it is a direct sum of all-to-all spin-$1$ XXZ models with momentum-dependent couplings. In the diffusive scaling limit the slow dynamics is governed by the rational spin-$1$ Gaudin model, which is integrable and solvable by Bethe ansatz; for general $\\nu$ we conjecture, and verify for $\\nu=3,4$, that it is governed by rational $su(\\nu)$ Gaudin models. The entanglement entropy decomposes into clusters of correlators: pairs behave as diffusing quasiparticles, clusters of pairs enter with weights fixed by the fermionic trace, which can be negative, and connected clusters decay faster. This yields the exact expansion of the entropy at large $t/\\ell^2$, which we verify against numerical simulations.",
-   "genre_ids": [
-    "sim",
-    "foundations"
-   ]
-  },
-  {
-   "arxiv_id": "2612.15713",
-   "title": "Observation of string breaking in a minimal $2+1$D non-Abelian lattice gauge theory with dynamical matter on a fluxonium quantum computer",
-   "authors": [
-    "K. Liegener",
-    "F. Kofler",
-    "G. Cataldi",
-    "F. Ellerbrock",
-    "K. Xu",
-    "L. Ebner",
-    "M. Knudsen",
-    "N. Ata",
-    "J. Schirk",
-    "N. Bruckmoser",
-    "A. Scoles",
-    "F. Wallner",
-    "J. Gruetzmacher",
-    "L. Huang",
-    "M. Zetzl",
-    "B. Lienhard",
-    "F. A. Roy",
-    "C. M. F. Schneider",
-    "J. C. Halimeh",
-    "S. Filipp"
-   ],
-   "published_at": null,
-   "abstract": "Quarks are confined by gauge-flux strings that break when creating particle--antiparticle pairs becomes energetically favorable. Quantum simulators have realized string breaking in Abelian gauge theories, but for non-Abelian theories, relevant to the strong force, not yet with dynamical fermions and magnetic interactions together. Moreover, at common truncations a non-Abelian theory can resemble an Abelian one, and it is unclear whether a noisy device captures the difference. Here we prepare the ground state of an SU(2) lattice gauge theory with dynamical fermions, static charges, and a magnetic term on a single plaquette to map string breaking across the gauge and mass couplings, using six superconducting fluxonium qubits. This allows us to observe string breaking in two regimes: a level crossing protected by link-reflection symmetry enabled by the magnetic term, and a smooth crossover where electric energy dominates. To distinguish the physics of SU(2) from its Abelian $\\mathbb{Z}_2$ counterpart, we identify a noise-robust observable: the magnitude of the magnetic energy grows during pair creation only for SU(2). Although noise diminishes the signal, we experimentally demonstrate the correct behavior, which is inconsistent with the Abelian $\\mathbb{Z}_2$ theory for any couplings. Utilizing the scaling potential of fluxonium-based quantum processors paves the way for probing string dynamics in large-scale, higher-dimensional non-Abelian lattice gauge theories on near-term quantum devices.",
-   "genre_ids": [
-    "sim"
-   ]
-  },
-  {
-   "arxiv_id": "2612.16733",
-   "title": "qSHIFT$^+$: Higher-Order Simulation of Density-Matrix Dynamics via Signed Ensembles",
-   "authors": [
-    "Sangjin Lee",
-    "Sangkook Choi"
-   ],
-   "published_at": null,
-   "abstract": "Simulating density-matrix dynamics is an important building block for early fault-tolerant quantum algorithms. This regime calls for accurate estimation with limited circuit depths and qubit counts while keeping sampling costs manageable. Here, we propose qSHIFT$^{+}$, an auxiliary-gate sampling protocol for higher-order simulation of density-matrix dynamics using signed ensembles. qSHIFT$^{+}$ achieves higher-order precision by matching the Taylor expansion of the ideal dynamics using signed sampling weights, which can lead to a sign problem. Auxiliary gates enable us to adjust the sampling weights and balance circuit length against sampling cost. We prove that a number of auxiliary gates cubic in the matching order suffices to bound the signed-sampling overhead by a constant. For a fixed Hamiltonian and evolution time, the gate complexity per circuit scales polylogarithmically with the inverse bias tolerance. For observables with norm at most one, the sampling complexity scales quadratically with the inverse statistical tolerance. Neither bound depends explicitly on the number of Hamiltonian terms. Sampling weights are computed by solving a Hamiltonian-independent linear system whose dimension equals the matching order, while the quantum circuits require neither ancillary qubits nor controlled operations. By making the resource demands of accurate dynamics estimation explicit, qSHIFT$^{+}$ opens a route to incorporating this primitive into early fault-tolerant quantum algorithms.",
-   "genre_ids": [
-    "sim",
-    "ft"
    ]
   }
  ]

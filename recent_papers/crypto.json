@@ -1,6 +1,82 @@
 {
- "generated_at": "2026-12-15T03:30:22Z",
+ "generated_at": "2026-12-15T20:28:47Z",
  "papers": [
+  {
+   "arxiv_id": "2612.22955",
+   "title": "How to analyse stateful device independent adversaries: improved coin flipping and oblivious transfer protocols",
+   "authors": [
+    "Atul Singh Arora",
+    "Aryaman Manish Kolhe",
+    "Dominik Leichtle",
+    "Rishikesh Singh"
+   ],
+   "published_at": null,
+   "abstract": "Obtaining optimal device independent variants of many information-theoretically secure cryptographic primitives is still an open problem. A glaring example is weak coin flipping (WCF) --- a central primitive in (information-theoretic) quantum cryptography. There is a drastic gap between the security of the best known device-dependent and the best known device-independent weak coin flipping (DI-WCF) protocols. This is likely due to a lack of a general framework to study the security of device-independent protocols. This paper contributes towards filling this gap by proposing a systematic approach to analysing stateful adversaries --- adversaries that keep state across several rounds of classical interaction. We generalise algebraic techniques introduced in the study of compiled non-local games and show how they can be used to model and obtain concrete bounds for such adversaries by the means of NPA-like hierarchies of semi-definite programmes. We show the practicality of these techniques by analysing the protocols in [ASV'24] and, also study new variants that previous techniques could not handle. We obtain complete security proofs (sound against infinite dimensional adversaries) establishing DI-WCF protocols with a bias of 0.300, which is lower (better) than the current best [SCA+'11] (with bias 0.336) and matches (up to numerical precision) the bias reported by [ASV'24] which was proved under certain continuity conjectures (and even so, only held for finite dimensional adversaries). As a corollary, our result also yields strong coin flipping (SCF) protocols with improved bias. These protocols rely on prior self-testing (initially used for DI-WCF) that we capture algebraically by introducing what we call ghost operators. Finally, we employ prior self-testing to obtain better device-independent XOR oblivious transfer protocols.",
+   "genre_ids": [
+    "crypto"
+   ]
+  },
+  {
+   "arxiv_id": "2612.21931",
+   "title": "A Pure--Mixed State Dichotomy in the Activation of Nonlocality",
+   "authors": [
+    "Atanu Bhunia",
+    "Subrata Bera",
+    "Indranil Biswas",
+    "Preeti Parashar",
+    "Indrani Chattopadhyay",
+    "Debasis Sarkar"
+   ],
+   "published_at": null,
+   "abstract": "Quantum nonlocality in local state discrimination can serve as a resource for quantum cryptographic primitives such as quantum secret sharing and data hiding. It is therefore of considerable interest to activate hidden nonlocality in locally distinguishable sets via orthogonality preserving local measurements (OPLMs), a phenomenon known as the activation of hidden nonlocality. Although this phenomenon has been extensively studied for pure-state ensembles, a fundamental limitation arises in the many-copy scenario. Any set of $n$ mutually orthogonal pure states can be perfectly distinguished by adaptive LOCC using at most $n-1$ copies. Here, we overcome this limitation by constructing locally distinguishable mixed state ensembles whose nonlocality can be activated through OPLMs and persists for any finite number of copies. In particular, the resulting ensembles remain locally indistinguishable even across every bipartition, exhibiting genuine many-copy nonlocality. Our results exploit unextendibility beyond mutual orthogonality as a useful structural resource for activating many-copy quantum nonlocality, with potential applications to multipartite information hiding. In particular, choosing the support of one of the mixed states to be the subspace spanned by a suitable nonorthogonal unextendible product basis (nUPB) enables the construction of ensembles that remain indistinguishable even under PPT-POVMs. In contrast, the analogous construction based on an orthogonal unextendible product basis (oUPB) always admits a PPT-POVM that perfectly distinguishes the ensemble.",
+   "genre_ids": [
+    "foundations",
+    "crypto"
+   ]
+  },
+  {
+   "arxiv_id": "2612.21079",
+   "title": "Hash-Gated One-Time Memories and Publicly Verifiable Quantum Money without Trusted Hardware",
+   "authors": [
+    "Fabrizio Genovese"
+   ],
+   "published_at": null,
+   "abstract": "Conjugate-coding one-time memories (OTMs) give the most hardware-frugal public-key quantum money known. The holder only has to prepare and measure single qubits in two bases, which is what QKD equipment already does. Besides practical availability of quantum memories, the weak point from a theoretical standpoint is the gate that decides whether an opening is legitimate: so far, that gate has been a piece of trusted silicon shipped alongside every banknote. In this work we define hash-gated OTMs, where the gate is a published pair of salted iterated hashes plus a secret basis assignment drawn from a public candidate set of size tau. Opening becomes a classical computation anyone can perform and, crucially, anyone can check. This removes the dependency on trusted hardware; the price to pay is an explicit bounded-coherence assumption: an adversary who can evaluate the gate coherently breaks the scheme by gentle measurement. This makes our scheme practical only against noisy, not fully fault tolerant quantum computers, a fact we openly acknowledge.",
+   "genre_ids": [
+    "crypto"
+   ]
+  },
+  {
+   "arxiv_id": "2612.20900",
+   "title": "Optimal interferometer delays for key rate estimation in high-dimensional QKD",
+   "authors": [
+    "Roman Sola\\v{r}",
+    "Matej Pivoluska",
+    "Marcus Huber",
+    "Florian Kanitschar"
+   ],
+   "published_at": null,
+   "abstract": "High-dimensional quantum systems offer attractive theoretical advantages, including improved noise tolerance and potentially higher information capacity per detected system. Those advantages appear difficult to exploit experimentally because fully characterizing a high-dimensional system requires many measurement settings, and interferometric measurements become increasingly demanding as the dimension grows. However, our numerical results suggest that only a very small number of carefully chosen interferometric measurements already captures most of the obtainable asymptotic-key-rate advantage. More concretely, two carefully chosen interferometer delays capture most of the improvement. A third delay gives only a modest further gain. We show that useful high-dimensional QKD does not require anything close to full high-dimensional tomography. Our results, based on an exhaustive numerical comparison, provide a simple and experimentally relevant prescription for selecting interferometer lengths in high-dimensional protocols.",
+   "genre_ids": [
+    "crypto"
+   ]
+  },
+  {
+   "arxiv_id": "2612.18752",
+   "title": "Postprocessing of Trojan-Horse Back-Reflections in High-Dimensional Time-Bin Quantum Key Distribution",
+   "authors": [
+    "Beatriz Lopes da Costa",
+    "Carlos Andres Melo Luna",
+    "Karin Burger",
+    "Fabian Steinlechner",
+    "Christopher Spiess"
+   ],
+   "published_at": null,
+   "abstract": "High-dimensional quantum states are a promising resource for quantum key distribution (QKD), offering increased secure key rates and reliable low error rates in telecom networks when encoding in the temporal degree-of-freedom. While the practical security of two-dimensional systems against an idealized eavesdropper has been extensively studied, the practical implementation issues in high-dimensional systems are far less explored. Here, we experimentally explore postprocessing strategies available to an eavesdropper to maximize the extraction of secure bits from the back-reflected light in a Trojan-horse attack on parts of a QKD system employing four-dimensional time-bin states. We find that the amount of information the eavesdropper recovers depends on the relation between the time it takes the probe light to reach the reflection point after exiting the intensity modulator and the temporal bin width. Furthermore, we find that systems employing four-dimensional time-bin states consistently leak less information to this attack than systems employing two-dimensional states. We propose countermeasures to mitigate Trojan-horse attacks in time-bin setups. Our results provide insights into Trojan-horse vulnerabilities in high-dimensional time-bin QKD implementations and highlight the importance of system-specific practical security analyses.",
+   "genre_ids": [
+    "crypto"
+   ]
+  },
   {
    "arxiv_id": "2612.19372",
    "title": "Finite-key security of Gaussian-modulated CVQKD without active symmetrisation",
@@ -54,24 +130,6 @@
    "genre_ids": [
     "crypto",
     "hardware"
-   ]
-  },
-  {
-   "arxiv_id": "2612.17145",
-   "title": "Security evaluation framework for integrated photonic components in quantum key distribution",
-   "authors": [
-    "Chenyu Xu",
-    "Zhenbin Zhang",
-    "Ziji Wang",
-    "Xinze Li",
-    "Zijian Li",
-    "Yongqiang Du",
-    "Kejin Wei"
-   ],
-   "published_at": null,
-   "abstract": "Integrated photonics provides a promising platform for compact, robust, and scalable quantum key distribution (QKD) systems. Current integrated QKD systems predominantly rely on standard process design kits developed for classical optical communications. Such components may satisfy conventional performance specifications while violating the device assumptions required in security proofs. This is because minor device imperfections-tolerated in classical optical communications-can introduce critical security risks in QKD systems. In this work, we introduce a framework that enables the evaluation of components in chip-based QKD. The framework combines device-level electromagnetic simulations with system-level compact modeling to characterize device non-idealities, evaluate their impact on QKD security, and assess countermeasures before chip fabrication. We demonstrate the framework through two case studies: a multimode interferometer used for passive basis selection at the receiver and a carrier-depletion phase modulator used for state preparation at the transmitter. These studies confirm that the framework provides actionable pathways to incorporate security considerations into the early stages of QKD chip design, offering practical support for the development of high-security integrated QKD systems.",
-   "genre_ids": [
-    "crypto"
    ]
   }
  ]

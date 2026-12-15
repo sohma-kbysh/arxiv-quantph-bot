@@ -1,6 +1,115 @@
 {
- "generated_at": "2026-12-15T03:30:22Z",
+ "generated_at": "2026-12-15T20:28:47Z",
  "papers": [
+  {
+   "arxiv_id": "2612.22713",
+   "title": "Applications of invariant theory for CSS codes",
+   "authors": [
+    "Shiroman Prakash",
+    "Michael Zurel"
+   ],
+   "published_at": null,
+   "abstract": "We compute the invariant theory for certain weight enumerators of stabilizer codes on qubits and qutrits with a complete set of transversal Clifford gates. All such codes are CSS codes constructed from two copies of a self-orthogonal binary or ternary code. We use these results for qutrits to show that there are infinitely many codes that distill qutrit Strange states with cubic noise suppression and non-zero success probability. This includes all qutrit quadratic residue codes of length $n\\equiv11\\pmod{12}$. We use the invariant theory for qubits and qutrits to obtain linear programming bounds on properties of the codes, including their distance and their performance for magic state distillation. Finally, we use the qubit invariant theory to develop a framework for finding independent quantum constraints on classical self-dual binary codes. Applying it to the putative extremal Type II codes of lengths 72 and 96, we find their genus-two enumerators are consistent with all such constraints; at lengths 120 and 144 the constraints reduce the allowed enumerators substantially.",
+   "genre_ids": [
+    "qec",
+    "ft"
+   ]
+  },
+  {
+   "arxiv_id": "2612.22638",
+   "title": "Exponential Lifetime Advantage of Secret Links in Adversarial Quantum Memory",
+   "authors": [
+    "Qiwei Zhang",
+    "Weijian Liu"
+   ],
+   "published_at": null,
+   "abstract": "A long-range gate can move a qubit out of a region under attack. Yet a record of the gate tells the adversary where to strike next. Here we determine how the delay in releasing these records limits the lifetime of a quantum memory. A controller privately installs a matching of at most $s$ extra pairs on a square grid of $N$ qubits. After each layer a causal adversary may corrupt $b$ sites, where $b/N$ is a sufficiently small fixed fraction. For one logical qubit, $s\\to\\infty$ and $s=o(N)$, the optimal lifetime is $\\exp(\\Theta(s))$ layers without reports, $\\Theta(s/\\log s)$ with a one-layer delay and $\\Theta(1)$ with immediate reports. We fix the entanglement fidelity in $(1/2,1)$ after averaging over private choices for each attack. The model assumes a common ideal public encoder, ideal recovery and reliable private classical control. Fresh Pauli masks allow the controller to reuse the same hidden sites, while a moving cut bounds the number of crossings that survive disclosure. Even with adaptive gates, storing one qubit for $\\lceil(1/2+\\delta)N/b\\rceil$ layers at fixed $\\delta>0$ requires a linear-size expander in the graph of possible links between constant-size tiles.",
+   "genre_ids": [
+    "qec",
+    "ft"
+   ]
+  },
+  {
+   "arxiv_id": "2612.22323",
+   "title": "Fault-tolerant single-shot quantum error correction under general local circuit noise",
+   "authors": [
+    "Yuanchen Zhao",
+    "Zhengyi Han",
+    "Zi-Wen Liu"
+   ],
+   "published_at": null,
+   "abstract": "Single-shot quantum error correction (QEC) enables reliable error suppression from a single round of noisy syndrome measurements per cycle, substantially reducing time overhead. Existing theoretical analyses of single-shot QEC have focused primarily on phenomenological stochastic noise models. Here we establish single-shot thresholds under circuit-level general channel noise, where every elementary operation in the syndrome extraction and correction circuit is subject to arbitrary local CPTP channel noise. This setting accounts for circuit-level fault propagation, correlated data and readout errors, and coherent or non-Pauli errors across gates and measurements. We prove that any qLDPC code family with linear confinement admits a positive sustainable threshold, independent of the number of correction cycles, below which the logical error is exponentially suppressed in the confinement scale and code distance. Beyond this general guarantee, we establish positive sustainable thresholds with exponential suppression in the code distance for quantum expander, quantum Tanner, and asymptotically good quantum locally testable codes, using efficient local decoders with linear sequential and constant parallel runtime per cycle. Our results rigorously demonstrate general fault tolerance of single-shot QEC, laying the foundation for low-overhead quantum computing on realistic hardware.",
+   "genre_ids": [
+    "qec",
+    "ft"
+   ]
+  },
+  {
+   "arxiv_id": "2612.20433",
+   "title": "MagicQ: a C++ library for studying quantum magic in pure and mixed many-body states",
+   "authors": [
+    "Han-Ze Li",
+    "Xianquan Yan",
+    "Yu-Jun Zhao",
+    "Yi-Rui Zhang",
+    "Shuo Liu",
+    "Ching Hua Lee",
+    "Jian-Xin Zhong"
+   ],
+   "published_at": "2026-12-13T05:07:56Z",
+   "abstract": "We present MagicQ, a CPU-optimized open-source C++17 library for studying quantum magic, or nonstabilizerness, in pure and mixed many-body states. Its central dense algorithm uses Hermiticity to pair conjugate entries, reducing transform work, and accumulates Pauli moments family by family without storing the full Pauli spectrum. Together with matrix-product methods for long chains, it enables the study of stabilizer R\\'enyi entropies and mixed-state magic witnesses in many-body ground states, dynamics and noisy subsystems.",
+   "genre_ids": [
+    "qit",
+    "ft"
+   ]
+  },
+  {
+   "arxiv_id": "2612.20011",
+   "title": "PandoraZX: Scalable ZX-Calculus Simplification for Fault-Tolerant Quantum Compilation",
+   "authors": [
+    "Leo Niemikallio",
+    "Ioana Moflic",
+    "Alexandru Paler"
+   ],
+   "published_at": "2026-12-12T14:48:41Z",
+   "abstract": "Lattice surgery, the leading approach to fault-tolerant computation on surface codes, is naturally expressed by ZX diagrams, which makes ZX simplification a candidate first stage of lattice-surgery compilation. We present PandoraZX, which stores ZX diagrams in a relational database and implements the full\\_reduce routine of PyZX as set-based SQL procedures with candidate selection inside the queries. On circuits with up to 250,000 gates, PandoraZX is up to $176\\times$ faster than PyZX, is faster than QuiZX (written in Rust) on the largest adder, multiplier and IQP circuits, and produces the fewest edges on all but one circuit. On circuits with up to 200 qubits, when compiled with TopoLS, the space-time volumes resulting from PandoraZX are smaller than the ones from PyZX (14 out of 18 circuits) and from QuiZX (12 out of 17). The source code is open sourced at https://github.com/ioanamoflic/pandora/tree/pandorazx",
+   "genre_ids": [
+    "ft"
+   ]
+  },
+  {
+   "arxiv_id": "2612.19261",
+   "title": "Primitive Quantum Gates for Lattice Gauge Theories with Fermions",
+   "authors": [
+    "Luis Hidalgo",
+    "Edison M. Murairi",
+    "Henry Lamm",
+    "Erik J. Gustafson"
+   ],
+   "published_at": "2026-12-11T19:00:07Z",
+   "abstract": "Quantum simulations of lattice gauge theories require fermionic interactions. In this work, we enumerate a set of group- and digitization-agnostic primitive gates for simulating the gauge-invariant interactions included in common lattice gauge theory Hamiltonians for Wilson and staggered fermions. Using multiple discrete subgroup approximations as an example, we explicitly construct these gates for SU(2) and SU(3) and provide resource estimates for fault-tolerant quantum simulations. For a fiducial $3d$ simulation on a $10^3$ lattice with 50 Trotter steps and one fermion flavor, the necessary resources are between $7.6\\times10^{8}$ and $3.7\\times10^{10}$ T gates with staggered fermions and between $2.6\\times10^{9}$ and $8.7\\times10^{10}$ T gates with Wilson fermions, depending on the subgroup.",
+   "genre_ids": [
+    "sim",
+    "ft"
+   ]
+  },
+  {
+   "arxiv_id": "2612.18989",
+   "title": "Fidelity estimation of $T$-gate networks with stabilizer operations",
+   "authors": [
+    "Adam B\\'ilek",
+    "Paulina Lewandowska",
+    "Ryszard Kukulski",
+    "\\L{}ukasz Pawela",
+    "Zbigniew Pucha\\l{}a",
+    "Marek Lampart"
+   ],
+   "published_at": null,
+   "abstract": "In fault-tolerant architectures based on injected magic states, non-Clifford $T$ gates can dominate resource costs and logical errors, and their errors may be coherent, correlated between uses, and carried from one use to the next by a quantum memory. In this work, we treat the $N$ uses of a noisy $T$ gate as a quantum network and quantify them by a single number, the fidelity $F$ compared with $N$ ideal $T$ gates. We introduce a randomized routing protocol with random Clifford twirls that estimates $F$ with perfect stabilizer operations, final measurements and three qubits by sending each twirled use through a randomly chosen qubit. We prove that its estimator is unbiased and needs $\\lceil 4\\ln(2/\\lambda)/\\varepsilon^2\\rceil$ runs for precision $\\varepsilon$ and failure probability $\\lambda$, independently of $N$, and that this is optimal up to a constant factor even for procedures with arbitrary quantum operations, adaptivity and quantum memory. We also extend the analysis to Pauli noise in the tester.",
+   "genre_ids": [
+    "ft"
+   ]
+  },
   {
    "arxiv_id": "2612.20063",
    "title": "Growth rates of catalytic gate sets and the cost of Clifford+T rotation synthesis",
@@ -106,48 +215,6 @@
    ],
    "published_at": null,
    "abstract": "Real-time surface-code quantum error correction requires accurate decoders that operate within the resource and timing constraints of classical hardware. There may be scaling advantages to running decoding algorithms on edge hardware, with the possibility of co-locating in the cryogenics offering even further savings. This motivates studies of efficient decoders that may be translated to hardware. We study neural-network decoders based on gated recurrent units (GRUs) for rotated surface codes at distances d=5,7,9 under simulated circuit-level noise. Across the tested physical error rates of 0.3%, 0.4%, and 0.5%, single-basis Z-memory GRU decoders reduce logical error probabilities by 14.3-41.8% relative to uncorrelated minimum-weight perfect matching (MWPM). At p=0.4%, sharing recurrent layers between X- and Z-memory decoders reduces the total parameter count by 31-50% while retaining an advantage over uncorrelated MWPM in both bases. Distilled student models achieve 3.68-fold and 3.31-fold parameter reductions at d=5 and d=7, respectively, while retaining a decoding advantage over uncorrelated MWPM after quantization. At d=9, mixed-precision quantization preserves the performance of the full teacher with no statistically detectable degradation on the evaluated samples. Correlated MWPM outperforms the joint GRU decoders at d=7 and d=9. FPGA synthesis shows that reducing numerical precision can shift resource usage from digital signal processing (DSP) blocks to lookup tables (LUTs) with comparable inference latency. At d=5, the estimated initiation interval of 5.44 $\\mu$s at 200 MHz is shorter than the nominal shot duration of 5.5 $\\mu$s. These findings demonstrate the complementary roles of architectural and numerical compression and motivate the joint optimization of decoding accuracy, model complexity, and hardware efficiency for scalable quantum error correction.",
-   "genre_ids": [
-    "qec",
-    "ft"
-   ]
-  },
-  {
-   "arxiv_id": "2612.17257",
-   "title": "Parallel escape of cultivated magic states into quantum LDPC codes",
-   "authors": [
-    "Kun Liu",
-    "Shifan Xu",
-    "Yongshan Ding"
-   ],
-   "published_at": null,
-   "abstract": "Magic state cultivation offers a low-overhead approach to high-fidelity $T$ states, yet prior protocols target single-logical-qubit topological codes. Meanwhile, recent advances in quantum low-density parity-check (qLDPC) codes promise substantial reductions in fault-tolerant overhead through higher encoding rates, making efficient $T$-state preparation on qLDPC architectures essential. We formulate parallel escape: transferring $m$ independently cultivated $T$ states simultaneously into designated logical qubits of one shared qLDPC host block. We construct two circuit-level methods: in-place code switching and logical teleportation via homomorphic CNOTs. We evaluate both under open-boundary postselection at $p = 10^{-3}$ uniform circuit-level depolarizing noise. More specifically, in-place code switching loads all eight logical qubits of a $[[56,8,6]]$ self-dual bivariate bicycle code with cultivated $T$ states at mean marginal infidelity $8.97 \\times 10^{-7}$ and spacetime cost $1.36 \\times 10^{4}$ active qubit-ticks per delivered $T$ state. Homomorphic CNOTs teleport four cultivated $T$ states into a $[[72,12,6]]$ Half-Gross code at infidelity $2.93 \\times 10^{-6}$ and spacetime cost $4.03 \\times 10^{4}$ under soft postselection. On the $[[144,12,12]]$ Gross code, full-block 12-state homomorphic CNOT teleportation reaches infidelity $1.20 \\times 10^{-6}$ at $p = 10^{-3}$ with low whole-batch yield; at $p = 10^{-4}$, it reaches 37.6% end-to-end acceptance and infidelity $3.95 \\times 10^{-9}$. These results bridge magic state cultivation and high-rate qLDPC architectures, charting a practical path toward low-overhead magic state preparation in multi-qubit blocks.",
-   "genre_ids": [
-    "qec",
-    "ft"
-   ]
-  },
-  {
-   "arxiv_id": "2612.16733",
-   "title": "qSHIFT$^+$: Higher-Order Simulation of Density-Matrix Dynamics via Signed Ensembles",
-   "authors": [
-    "Sangjin Lee",
-    "Sangkook Choi"
-   ],
-   "published_at": null,
-   "abstract": "Simulating density-matrix dynamics is an important building block for early fault-tolerant quantum algorithms. This regime calls for accurate estimation with limited circuit depths and qubit counts while keeping sampling costs manageable. Here, we propose qSHIFT$^{+}$, an auxiliary-gate sampling protocol for higher-order simulation of density-matrix dynamics using signed ensembles. qSHIFT$^{+}$ achieves higher-order precision by matching the Taylor expansion of the ideal dynamics using signed sampling weights, which can lead to a sign problem. Auxiliary gates enable us to adjust the sampling weights and balance circuit length against sampling cost. We prove that a number of auxiliary gates cubic in the matching order suffices to bound the signed-sampling overhead by a constant. For a fixed Hamiltonian and evolution time, the gate complexity per circuit scales polylogarithmically with the inverse bias tolerance. For observables with norm at most one, the sampling complexity scales quadratically with the inverse statistical tolerance. Neither bound depends explicitly on the number of Hamiltonian terms. Sampling weights are computed by solving a Hamiltonian-independent linear system whose dimension equals the matching order, while the quantum circuits require neither ancillary qubits nor controlled operations. By making the resource demands of accurate dynamics estimation explicit, qSHIFT$^{+}$ opens a route to incorporating this primitive into early fault-tolerant quantum algorithms.",
-   "genre_ids": [
-    "sim",
-    "ft"
-   ]
-  },
-  {
-   "arxiv_id": "2612.16440",
-   "title": "In situ cultivation in high-rate processor codes via quotients",
-   "authors": [
-    "Gideon Lee"
-   ],
-   "published_at": null,
-   "abstract": "Processors built on high-rate quantum low-density parity-check codes typically require magic states transferred from a separate magic state factory. In this work, we instead cultivate a magic state in a small code and grow it in place into any odd-degree lift of that code. Growth into a larger code can lower the fault distance in general. We give an explicit protocol and prove that growing along a lift does not. A processor code can therefore prepare its own magic states whenever one of its quotients supports cultivation. This gives a general recipe for checking when a processor code is cultivatable, and searching for cultivatable codes otherwise. As an instance of delivery into a processor code, we directly cultivate a magic state into the Gross code, which we validate via the full non-Clifford simulation. We give further examples in mitten codes and two-block codes.",
    "genre_ids": [
     "qec",
     "ft"

@@ -1,6 +1,116 @@
 {
- "generated_at": "2026-12-15T03:30:22Z",
+ "generated_at": "2026-12-15T20:28:47Z",
  "papers": [
+  {
+   "arxiv_id": "2612.20304",
+   "title": "A Learning-Based Perspective on the Computational Cost of Post-Quantum Cryptanalysis",
+   "authors": [
+    "Soheil Zibakhsh",
+    "Pedram Aghazadeh",
+    "Gabrielle De Micheli",
+    "Farinaz Koushanfar"
+   ],
+   "published_at": "2026-12-12T23:30:10Z",
+   "abstract": "As the transition to post-quantum cryptography accelerates, recent advances in AI-assisted cryptanalysis have highlighted the importance of continually assessing its underlying mathematical assumptions and computational security. While recent efforts have investigated new theoretical attacks, we explore a complementary direction: using machine learning to improve established classical lattice-reduction algorithms. We study BKZ, a central lattice-reduction algorithm, whose enumeration-based implementation relies on pruning schedules traditionally optimized using analytical models of individual enumeration calls. Using policy-gradient optimization, we learn pruning schedules directly from measured BKZ runtime. On unseen Short Integer Solution (SIS) instances of dimensions 80, 100, and 120, the learned schedules achieve average speedups of 1.28, 1.14, and 1.06, respectively, over the best fplll configurations selected across pruning strategies and block sizes. Learned pruning also complements a recent BKZ variant, yielding a 2.98-fold speedup over its originally published unpruned configuration on the smallest instance family. Our runtime analysis shows that, in the experimental regime considered, basis maintenance can dominate enumeration costs, illustrating the limitations of optimizing enumeration in isolation. Although our experiments do not directly impact the security estimates of standardized cryptosystems, they demonstrate the potential of machine learning to uncover computational structure overlooked by analytical models and refine our understanding of the cost of classical cryptanalytic algorithms.",
+   "genre_ids": [
+    "pqc",
+    "qml"
+   ]
+  },
+  {
+   "arxiv_id": "2612.21893",
+   "title": "Dynamical readout enrichment for quantum reservoir computing",
+   "authors": [
+    "Roland Weiszm\\\"uller",
+    "Oscar Bulancea-Lindvall",
+    "Alexander G. Balanov",
+    "Alexandre Zagoskin",
+    "Viktor Iv\\'ady",
+    "Gerard McCaul"
+   ],
+   "published_at": null,
+   "abstract": "Quantum reservoir computing uses the natural dynamics of a quantum system as a computational resource. The input is encoded in the Hamiltonian, the system evolves, and a simple linear model is trained on measured expectation values. Which tasks such a reservoir can learn is usually explored by numerical trial and error. Here we show that, for a widely used readout in which a single coherent evolution is sampled at many times, the answer can be read off from the Hamiltonian. For a driven qubit, every sampled expectation value is a cosine or a sine of the input at a frequency set by the readout time, so the reservoir behaves like a Fourier synthesiser whose lines are set by the readout times. Its lines form a comb, and a target function can be learned to the extent that its harmonics fall on this comb. Two simple design rules follow. The evolution time must be long enough for the comb to reach the highest harmonic of the target, and the number of readout times must be large enough to resolve the harmonics. For coupled qubits, the Hellmann-Feynman theorem bounds how fast the comb grows with the evolution time, and an exact selection rule shows that interactions commuting with the input drive, such as the Heisenberg coupling, add no new lines at any strength. Anisotropic couplings, in contrast, lower the error by about four orders of magnitude, and every added qubit can shorten the required evolution time, at best in inverse proportion to the number of qubits. Simulations of one to five qubits confirm these predictions.",
+   "genre_ids": [
+    "qml"
+   ]
+  },
+  {
+   "arxiv_id": "2612.21357",
+   "title": "QOrder: Benchmarking classical and quantum learning of feature interactions by varying measurement body order",
+   "authors": [
+    "Haitao Wang",
+    "Cheng Xue",
+    "Zhicheng Zhao",
+    "Huanyu Liu",
+    "Zhaoyun Chen",
+    "Guoping Guo"
+   ],
+   "published_at": null,
+   "abstract": "In many machine learning tasks, the effect of one input feature depends on the values of others. In a quantum learning model, information about features can likewise be carried jointly by correlations among entangled qubits. This connection raises the question of how quantum and classical models learn interactions involving different numbers of features. We introduce QOrder, a synthetic dataset of nine binary classification tasks. At each input dimension, we generate tasks from a fixed quantum teacher circuit by varying the number of qubits in each measurement term. Fourier analysis shows that increasing this number produces targets whose Fourier components involve more features on average. Classical models trained on raw inputs generally lose accuracy as the mean interaction order increases. Providing periodic or explicit interaction features narrows the gap, yet all three quantum models achieve higher mean test accuracy than every classical model evaluated on each task. By making interaction order controllable, QOrder offers a way to identify which target structures favor quantum learning and to develop classical representations that better capture those structures.",
+   "genre_ids": [
+    "qml"
+   ]
+  },
+  {
+   "arxiv_id": "2612.20421",
+   "title": "Beyond Bond Dimension: Neural Backflow String-Bond States for Chiral Topological Order",
+   "authors": [
+    "Haojie Shen",
+    "Rui Wang"
+   ],
+   "published_at": "2026-12-13T04:52:18Z",
+   "abstract": "A variational description of chiral topological order must capture nonlocal correlations in the many-body wave function. We introduce neural backflow string-bond states in which the matrices along each string depend on spins beyond its path. For a single product of row and column strings with on-site matrices, a conditional amplitude constraint imposes a fidelity bound independent of bond dimension. With global configuration dependence, we obtain explicit bond-dimension-one representations of the lattice Laughlin state on the plane and both bosonic Laughlin blocks on the torus. A determinant extension implements vortex attachment for fermions. To describe correlations beyond the analytical Laughlin form, we optimize the wave functions for a microscopic chiral spin Hamiltonian. We find that matrix readouts improve the ground-state fidelity over scalar readouts even when the receptive field spans the entire system. For low-energy excitations, a spin-exchange direction derived from a neutral Laughlin pair substantially improves the singlet fidelity on an open $4\\times4$ square. Conjugating the spatial weights yields little improvement at the same subspace dimension. On square tori up to $16\\times16$, our variational calculations without an imposed Laughlin factor disfavor the proposed noncoplanar chiral magnetic order. For both ground and excited states, the structure of the variational space matters beyond its dimension.",
+   "genre_ids": [
+    "sim",
+    "qml"
+   ]
+  },
+  {
+   "arxiv_id": "2612.19485",
+   "title": "Multi-Task Quantum Reservoir Computing with Optomechanical and Kerr Nonlinearities",
+   "authors": [
+    "S.W. Parsons-Hall",
+    "L.C.G. Govia",
+    "B.D. Hauer"
+   ],
+   "published_at": "2026-12-11T23:35:00Z",
+   "abstract": "Quantum reservoir computing has emerged as a promising pathway towards computational advantage by using the dynamics of noisy intermediate-scale quantum devices for neural-network-inspired computation. This work investigates continuous-variable quantum reservoirs based on Kerr and optomechanical nonlinearities as computational resources for multi-task analog information processing. We evaluate each reservoir architecture across phase estimation, I/Q demodulation, and frequency-modulated continuous-wave (FMCW) radar ranging, using a fixed set of operating parameters for each architecture. Comparing full open-system quantum dynamics to equivalent mean-field classical models, we demonstrate task- and architecture-dependent improvements in predictive accuracy. Reservoirs built from a self-Kerr oscillator exhibit modest multi-task performance differences between quantum and classical models. However, optomechanical (OM) and hybrid Kerr-optomechanical (OMK) systems demonstrate improved performance under full master equation simulation, with a reduction in prediction error by several orders of magnitude for both I/Q demodulation and for FMCW range estimation when compared to a classical treatment. Analysis of these performance gains reveals they are caused by a change in computational structure, rather than an increase in effective dimension or a better conditioned feature space, when moving from classical to quantum models. The OM and OMK reservoirs demonstrate a broader distribution of target-aligned information across their measured responses when full quantum dynamics are retained. This quantum-enabled structure remains predictive on unseen data and underlies the observed improvements in predictive accuracy and cross-task computational versatility, highlighting the potential of OM and OMK systems for experimentally realizable, quantum-enhanced information processing.",
+   "genre_ids": [
+    "qml",
+    "nisq"
+   ]
+  },
+  {
+   "arxiv_id": "2612.17573",
+   "title": "Quantum Differential Equation Learning with Applications to Neural ODEs",
+   "authors": [
+    "Abhinav Muraleedharan",
+    "Nathan Wiebe"
+   ],
+   "published_at": null,
+   "abstract": "We present efficient quantum algorithms for learning the parameters of an unknown differential equation from input-output data generated by a dynamical system. Our algorithms estimate the Pauli coefficients of the underlying generator for unitary, general linear, and nonlinear dynamics from a block encoding of the input data. Our first contribution is to derive a closed-form solution to the learning problem for each problem which eliminates the need for a hybrid quantum-classical optimization algorithm. Our second result provides the optimal propagator from the data and recovers the generator through its matrix logarithm for the case of a linear differential equation. Our third result generalizes this to nonlinear dynamics by imposing the Carleman consistency relations as constraints, which reduces learning to a single regularized regression. When the data are well conditioned, the cost of learning is polylogarithmic in the dimension $D$ and quadratic in the inverse precision $1/\\epsilon$ for unitary and linear dynamics. For nonlinear dynamics with a bounded generator, it is also polylogarithmic in the evolution time and polynomial in $1/\\epsilon$. Finally, we show that the decision version of the unitary learning problem is BQP-complete, so no efficient classical algorithm is expected to solve it efficiently unless BQP=BPP. Our algorithms can be used to certify quantum differential equation solvers and also have natural applications in machine learning, for training Neural ODEs. We apply these ideas to then give quantum inference algorithms that sample from the output distributions of certain class of Neural ODEs of width $D$ and depth $T$ in time $\\mathrm{poly}(T,1/\\epsilon,\\log D)$. Together, these results give an end-to-end quantum framework for Neural ODEs, covering both training and inference, that can in some settings offer an advantage over classical algorithms.",
+   "genre_ids": [
+    "algo",
+    "qml"
+   ]
+  },
+  {
+   "arxiv_id": "2612.17457",
+   "title": "A Differentiable Ising Module for Hybrid Quantum-Classical Neural Networks",
+   "authors": [
+    "Matteo Marchiori",
+    "Emiliano Tolotti",
+    "Daniele Franch",
+    "Enrico Blanzieri",
+    "Davide Pastorello"
+   ],
+   "published_at": null,
+   "abstract": "Ising machines and quantum annealers solve combinatorial optimization problems by searching for low-energy spin configurations. Recent work has shown that Ising energy minimization can itself serve as a trainable supervised model. We turn this model into a reusable deep learning component: a differentiable Ising module. Its forward pass calls an annealing solver to compute the ground-state energy of a parametric Ising Hamiltonian; its backward pass computes the analytic gradient with respect to the couplings from the spin configuration the solver returns. The module is therefore compatible with automatic differentiation in PyTorch. On top of it we build the Ising network, a shallow architecture that combines several Ising modules through a trainable linear readout. We compare the single module against the network on nine UCI benchmarks, both in their original imbalanced form and in a balanced variant, and on XOR problems of growing dimensionality. The network matches or outperforms the single module on every benchmark: it removes the tendency to collapse onto one class under imbalance and captures interactions up to six dimensions, while remaining trainable within the standard PyTorch ecosystem. A final experiment trains both models on a D-Wave quantum processor and reproduces the simulated results on a reduced XOR task.",
+   "genre_ids": [
+    "qml",
+    "nisq"
+   ]
+  },
   {
    "arxiv_id": "2612.20056",
    "title": "Hypergraph-phase quantum kernels with 3-body terms: a measured concentration window, a closed-form surrogate and a pre-specified benchmark on simulated mammograms",
@@ -79,48 +189,6 @@
    ],
    "published_at": null,
    "abstract": "Memory of past inputs is a central resource in quantum reservoir computing (QRC). Here, we investigate how delayed optical residual feedback shapes the temporal distribution of linear memory in an optically driven quantum reservoir. The system is an interacting network of two-level emitters driven coherently and subject to local amplitude damping. In the feedback mechanism, a weighted contribution from a previously stored reservoir state is reintroduced after a controlled delay, adding a second timescale to the dynamics. We evaluate the linear memory capacity as a function of the input-recall lag and distinguish the short-term response from the delayed long-term contribution that emerges around the feedback delay. We then examine how the integrated capacities of these two contributions depend on the local dissipation and residual-feedback rates. Our results show that delayed optical feedback can redistribute accessible memory across timescales, providing a means to control the temporal memory profile of an open quantum reservoir.",
-   "genre_ids": [
-    "qml"
-   ]
-  },
-  {
-   "arxiv_id": "2612.17060",
-   "title": "Exact Quadratic Functional Boosting for IQP Circuit Born Machines",
-   "authors": [
-    "Emiliano Tolotti",
-    "Oriol Ball\\'o-Gimbernat",
-    "Laia Domingo",
-    "Enrico Blanzieri",
-    "Fernando Vilari\\~no"
-   ],
-   "published_at": null,
-   "abstract": "Instantaneous quantum polynomial-time (IQP) circuits can be trained classically and then sampled on quantum hardware, while certain families are conjectured to be classically hard to sample. Shallow IQP circuits with hardware-native connectivity are therefore practical quantum circuit Born machines (QCBMs) for near-term processors, although a single shallow circuit often fails to model complex distributions. Ensembles of shallow circuits add expressivity without adding depth, but first-order Frank-Wolfe boosting is degenerate for the squared maximum mean discrepancy (MMD), since its linear minimization oracle is solved by a point mass. Here we show that the residual objective for a prescribed mixing weight has a closed form, because the squared MMD is exactly quadratic in distribution space. The resulting dual-MMD loss balances attraction to the data, repulsion from the current ensemble and a self-energy term that penalizes point-mass solutions. For IQP-QCBMs, every term reduces to classically estimable Pauli-Z moments, so training never samples the quantum circuit. On 20-qubit benchmarks, fully corrective ensembles of sparse shallow IQP-QCBMs reduce the exact total variation distance by up to 83% relative to compute-matched single-circuit baselines. On a 54-qubit quantum processor, the fully corrective ensemble keeps balanced mode coverage and nearly halves the mean Hamming distance to the nearest target mode relative to its first component. The residual objective is exact for any kernel, and classical training extends to any shift-invariant kernel and any circuit whose Pauli-Z moments can be estimated classically.",
-   "genre_ids": [
-    "nisq",
-    "qml"
-   ]
-  },
-  {
-   "arxiv_id": "2612.15807",
-   "title": "Performant Generative AI with Quantum Priors",
-   "authors": [
-    "Ian Lu",
-    "J. Quetzalc\\'oatl Toledo-Mar\\'in",
-    "Vladimir Vargas-Calder\\'on",
-    "Anahita Mansouri Bigvand",
-    "Jack Raymond",
-    "Mahdieh Malekian",
-    "Pau Farr\\'e",
-    "Steve Sidhu",
-    "Geoffrey Fox",
-    "Karsten Kreis",
-    "Rishit Sheth",
-    "Firas Hamze",
-    "Kevin Chern",
-    "Mohammad Amin"
-   ],
-   "published_at": null,
-   "abstract": "Quantum systems can represent complex, multimodal probability distributions, making them promising candidates for use as priors in generative models. Among current quantum computing platforms, quantum annealing processors are particularly attractive for their large scale and demonstrated access to spin-glass distributions that are hard to reproduce classically. Here we use these distributions as a generative resource within an image autoencoder and demonstrate competitive performance. The priors are prepared over a wide range of annealing times on a 4096-qubit subgraph of an Advantage2 quantum annealer. Incorporating such a large-scale, non-Boltzmann prior into an advanced generative framework required several technical innovations, including Hamiltonian-informed bridges, distribution matching across mixed continuous and discrete spaces, and a projected discriminator. Our model achieves considerably lower Fr\\'echet Inception Distance (FID) than a Bernoulli-prior baseline and is competitive with the state-of-the-art across multiple image datasets. For the studied priors, performance is best at annealing times where coherent evolution dominates the generation of critical correlations, so the quantum prior behaves more like a Born machine than a Boltzmann machine. To explain this, we introduce the correlation capacity, a spectral measure of the structure and effective dimensionality of the correlations available for encoding information, and show that it captures the observed behavior of FID vs annealing time.",
    "genre_ids": [
     "qml"
    ]

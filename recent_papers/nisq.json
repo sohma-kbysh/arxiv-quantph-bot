@@ -1,6 +1,130 @@
 {
- "generated_at": "2026-12-15T03:30:22Z",
+ "generated_at": "2026-12-15T20:28:47Z",
  "papers": [
+  {
+   "arxiv_id": "2612.22181",
+   "title": "Variational quantum algorithms for charge diffusion through multi-layered electrolyzer membranes",
+   "authors": [
+    "Timur Gubaev",
+    "Gabriele Eichfelder",
+    "Christian Dre{\\ss}ler",
+    "J\\\"org Schumacher"
+   ],
+   "published_at": null,
+   "abstract": "We present a hybrid quantum-classical variational algorithm that solves a one-dimensional ion diffusion problem with a diffusion constant that depends nonlinearly on the water concentration. This process is relevant for the exchange of hydroxide ions across a three-layer membrane in alkaline electrolyzers, where the ion concentration determines the chemical stability for longer time periods. We use $8$ to $32$ grid points across the membrane which are, respectively, resolved by $n = 3$ to $5$ data qubits for ideal state-vector and shot-based quantum simulations using the Qiskit software. We demonstrate the applicability of the variational algorithm to a problem with nontrivial boundary conditions and a practically realistic water concentration-dependence of the diffusion constant. This class of membrane transport problems allows an incremental increase of the physical complexity to explore the possibilities and limitations of variational quantum computing. We introduce cardinality-constrained optimization as a potential tool for the optimization of the architecture of the parameterized quantum circuits and demonstrate its applicability using a heuristic algorithm.",
+   "genre_ids": [
+    "nisq"
+   ]
+  },
+  {
+   "arxiv_id": "2612.19258",
+   "title": "Finite-size corrections to the quantum approximate optimization algorithm on arbitrary order spin glasses",
+   "authors": [
+    "Abid Khan",
+    "Sami Boulebnane",
+    "Jeffrey Larson",
+    "Ruslan Shaydulin"
+   ],
+   "published_at": "2026-12-11T19:00:05Z",
+   "abstract": "Spin glasses are a central testbed for understanding the performance of the Quantum Approximate Optimization Algorithm (QAOA). Recently, a spin-boson mapping made the algorithm's performance computable in the thermodynamic (infinite-size) limit at high depth. Here we extend this analysis to large but finite system sizes $n$ by expanding the QAOA energy density in powers of $1/n$ to arbitrary order. This expansion rests on the observation that overlaps of spin configurations between any pair of times in the QAOA evolution concentrate in the thermodynamic limit, with their fluctuations determining the finite-size performance. Combining the expansion with a matrix product state (MPS) simulation of the spin-boson system, we compute the leading $1/n$ correction for pure $q$-spin models with $2\\le q\\le8$ through depth $p=40$, corrections up to order $1/n^4$ for the Sherrington--Kirkpatrick (SK) model ($q=2$) through $p=9$, and the exact finite-size energy density at $p=1$ for any spin glass. We find that finite-size effects become much stronger at higher spin order than at lower spin order. Statevector simulations up to $n=30$ confirm the corrected predictions for SK, whereas for higher spin orders the leading-order prediction fails already at shallow depths. In every case we examine, the finite-size energy density is lower than its thermodynamic value even though higher-order coefficients have mixed signs. We conjecture that, at fixed depth and with angles optimized in the thermodynamic limit, finite-size QAOA energy is always below its infinite-size limit.",
+   "genre_ids": [
+    "nisq"
+   ]
+  },
+  {
+   "arxiv_id": "2612.17702",
+   "title": "NASQ: Real-Time Noise-Aware Backend Orchestration for Quantum Cloud Computing with Automatic Circuit Partitioning",
+   "authors": [
+    "Lucian-Florin Godeanu"
+   ],
+   "published_at": null,
+   "abstract": "With the multitude of cloud-accessible quantum hardware now available from a variety of providers, there is a scheduling problem that existing tools do not address: how can it be decided which backend to send a quantum circuit to, and what if the circuit is not small enough for any one of the backends? This thesis introduces an experimental research framework, NASQ, that addresses this problem by integrating three contributions: the Quantum Reliability Score (QRS), which scores each circuit for each backend based on gate fidelity, depth penalty, calibration freshness and topology mismatch; automatic circuit partitioning via wire cutting, which transparently partitions circuits that are too large for the backend and predicts infeasibility without committing resources; and provider-specific noise simulation using thermal relaxation and depolarising models built from live calibration data. NASQ is validated through 89 executions distributed across five days on ten benchmark circuits (up to 200 qubits) across IBM Quantum and AWS Braket backends, under three systematic scenarios. Wire cutting enables execution of circuits exceeding backend capacity for sparse-entanglement families (QAOA, quantum adder), while correctly predicting infeasibility for all-to-all entanglement circuits (QFT). Matrix Product State simulation reduces memory from terabytes to megabytes for 40-qubit circuits. Three failure modes, sampling overhead saturation, depth-induced decoherence collapse, and MPS bond dimension explosion, are documented, turning scalability limits into measurable findings. The results demonstrate that noise-aware, calibration-driven backend orchestration is technically feasible and practically beneficial for QCaaS environments.",
+   "genre_ids": [
+    "nisq",
+    "hardware"
+   ]
+  },
+  {
+   "arxiv_id": "2612.21178",
+   "title": "$2+1$D SU$(2)$ Gauge Theory with Dynamical Matter via Intelligent Hardware-Efficient Quantum Computing",
+   "authors": [
+    "Paulo F. Bedaque",
+    "Juan Antonio Gil Fraile",
+    "Md Habib E Islam",
+    "Taku Izubuchi",
+    "Methun Kamruzzaman",
+    "Raza Sabbir Sufian",
+    "Kwangmin Yu"
+   ],
+   "published_at": null,
+   "abstract": "SU$(2)$ gauge theory in $2+1$D provides a minimal setting for confinement and string breaking with electric flux and magnetic plaquette dynamics. Using a physics-informed and AI-assisted workflow, we compute real-time flux-string dynamics with dynamical fermions on IBM's superconducting processors with remarkable precision. Gauge-invariant measurements track string evolution between static charges at opposite lattice corners, with simultaneous screening and vanishing flux on all links signaling string breaking. We benchmark against exact evolution in the full gauge-invariant sectors after electric flux truncation and examine higher flux cutoffs. Our workflow combines Krylov reduction with direct circuit synthesis, avoiding Trotterization errors, while circuit optimization reduces native \\gate{CZ} counts by $61$--$73\\%$ for the joint measurement on one and two plaquettes. This lays the groundwork for AI-assisted quantum computations of quantum chromodynamics, where rising classical costs motivate the pursuit of quantum advantage.",
+   "genre_ids": [
+    "sim",
+    "nisq"
+   ]
+  },
+  {
+   "arxiv_id": "2612.22202",
+   "title": "BloqSeed: a matched-control hardware test of a quantum seeding stage for low-autocorrelation binary sequences up to N = 67",
+   "authors": [
+    "Karthikeya Machiraju",
+    "Sreekuttan L S"
+   ],
+   "published_at": null,
+   "abstract": "BloqSeed is a hybrid method for the low-autocorrelation binary sequence (LABS) problem in which a shallow, problem-encoded quantum circuit supplies candidate sequences to a classical memetic tabu search. We test its quantum stage on two IBM Heron processors for odd lengths $N = 21$--$67$, using 10--33 qubits (one per free spin of a skew-symmetric encoding), and pair every encoded circuit with a gate-for-gate control whose coefficients carry random signs. The encoded circuit gives a lower mean energy than its control at all 13 lengths on both processors, with per-device $z$ of 2.5--23 at $N = 21$--$49$ and 3.3--6.7 at $N = 53$--$67$, and in all 98 interleaved repeats. A loss model fitted on the smaller sizes, about 0.47% of the signal per two-qubit gate, set the circuit size at $N = 53$--$67$, and the measured gains there matched values written down before the runs to within 0.005 standard deviations. The effect is small: at $N = 67$ the mean energy is 0.7--1.0% below random sampling, the best sampled energy (505--553) is far from the best known (241), and the experiment shows neither a speedup nor competitive solution quality. In noiseless simulation a deeper version of the quantum stage samples the optimum at a cost growing as about $1.40^N$ ($N = 12$--$28$), against $2.1^N$ for random sampling. With an earlier setting, seeding lowered the median search cost to $0.21\\times$ at $N = 16$--$24$; this gain comes from sampling the optimum directly, and where that fails, seeded and unseeded searches are indistinguishable.",
+   "genre_ids": [
+    "nisq",
+    "algo"
+   ]
+  },
+  {
+   "arxiv_id": "2612.17633",
+   "title": "Connecting Nonstabilizerness to Problem Hardness in the Quantum Approximate Optimization Algorithm",
+   "authors": [
+    "Georgios Arapantonis",
+    "Ben Shalom Elhadad",
+    "Gregory Quiroz",
+    "Paraj Titum"
+   ],
+   "published_at": null,
+   "abstract": "The quantum approximate optimization algorithm (QAOA) is a leading approach to solving optimization problems on near-term devices. However, its applicability to large-scale problems depends on the scaling of quantum resource requirements. Here, we explore the relationship between classical problem hardness and nonstabilizerness -also known as magic- within QAOA. Using numerical simulations of the Maximum Satisfiability problem as a test case, we leverage clause density (the ratio of clauses to variables) to systematically tune problem hardness. Our results reveal that the dynamics and scaling of magic in QAOA depend strongly on clause density, demonstrating a clear link between magic growth and problem characteristics. We also investigate the statistics of the Pauli spectrum, which we define as the set of expectation values of all Pauli operators. Our analysis shows that the distribution expands and contracts depending on the problem's clause density, which we characterize with a phenomenological variational model. Together, these findings establish a direct connection between classical hardness and the quantum resources required by QAOA.",
+   "genre_ids": [
+    "nisq",
+    "algo"
+   ]
+  },
+  {
+   "arxiv_id": "2612.19485",
+   "title": "Multi-Task Quantum Reservoir Computing with Optomechanical and Kerr Nonlinearities",
+   "authors": [
+    "S.W. Parsons-Hall",
+    "L.C.G. Govia",
+    "B.D. Hauer"
+   ],
+   "published_at": "2026-12-11T23:35:00Z",
+   "abstract": "Quantum reservoir computing has emerged as a promising pathway towards computational advantage by using the dynamics of noisy intermediate-scale quantum devices for neural-network-inspired computation. This work investigates continuous-variable quantum reservoirs based on Kerr and optomechanical nonlinearities as computational resources for multi-task analog information processing. We evaluate each reservoir architecture across phase estimation, I/Q demodulation, and frequency-modulated continuous-wave (FMCW) radar ranging, using a fixed set of operating parameters for each architecture. Comparing full open-system quantum dynamics to equivalent mean-field classical models, we demonstrate task- and architecture-dependent improvements in predictive accuracy. Reservoirs built from a self-Kerr oscillator exhibit modest multi-task performance differences between quantum and classical models. However, optomechanical (OM) and hybrid Kerr-optomechanical (OMK) systems demonstrate improved performance under full master equation simulation, with a reduction in prediction error by several orders of magnitude for both I/Q demodulation and for FMCW range estimation when compared to a classical treatment. Analysis of these performance gains reveals they are caused by a change in computational structure, rather than an increase in effective dimension or a better conditioned feature space, when moving from classical to quantum models. The OM and OMK reservoirs demonstrate a broader distribution of target-aligned information across their measured responses when full quantum dynamics are retained. This quantum-enabled structure remains predictive on unseen data and underlies the observed improvements in predictive accuracy and cross-task computational versatility, highlighting the potential of OM and OMK systems for experimentally realizable, quantum-enhanced information processing.",
+   "genre_ids": [
+    "qml",
+    "nisq"
+   ]
+  },
+  {
+   "arxiv_id": "2612.17457",
+   "title": "A Differentiable Ising Module for Hybrid Quantum-Classical Neural Networks",
+   "authors": [
+    "Matteo Marchiori",
+    "Emiliano Tolotti",
+    "Daniele Franch",
+    "Enrico Blanzieri",
+    "Davide Pastorello"
+   ],
+   "published_at": null,
+   "abstract": "Ising machines and quantum annealers solve combinatorial optimization problems by searching for low-energy spin configurations. Recent work has shown that Ising energy minimization can itself serve as a trainable supervised model. We turn this model into a reusable deep learning component: a differentiable Ising module. Its forward pass calls an annealing solver to compute the ground-state energy of a parametric Ising Hamiltonian; its backward pass computes the analytic gradient with respect to the couplings from the spin configuration the solver returns. The module is therefore compatible with automatic differentiation in PyTorch. On top of it we build the Ising network, a shallow architecture that combines several Ising modules through a trainable linear readout. We compare the single module against the network on nine UCI benchmarks, both in their original imbalanced form and in a balanced variant, and on XOR problems of growing dimensionality. The network matches or outperforms the single module on every benchmark: it removes the tendency to collapse onto one class under imbalance and captures interactions up to six dimensions, while remaining trainable within the standard PyTorch ecosystem. A final experiment trains both models on a D-Wave quantum processor and reproduces the simulated results on a reduced XOR task.",
+   "genre_ids": [
+    "qml",
+    "nisq"
+   ]
+  },
   {
    "arxiv_id": "2612.18880",
    "title": "AI-enhanced sampling efficiency in sample-based quantum diagonalization for Hamiltonian simulations demonstrated on a large-scale molecule dataset",
@@ -95,52 +219,6 @@
    "abstract": "Classically trained Instantaneous Quantum Polynomial (IQP) Quantum Circuit Born Machines (QCBMs) are scalable to large qubit counts during training, but hardware noise corrupts sampled bitstrings on noisy quantum processors, with standard expectation value and readout noise mitigators failing to effectively recover clean multi-qubit samples. This work introduces Anchored Block Gibbs (ABG) denoising, a training-free post-processing methodology that projects noisy Quantum Processing Unit (QPU) bitstrings onto a block factorized Boltzmann distribution while matching classically tractable IQP moments. For block size $|b|$, exact $2^{|b|}$ intra-block marginalization is performed to accelerate Markov Chain Monte Carlo (MCMC) mixing, while a closed-form least squares depolarizing estimator ($\\hat{\\alpha}_{\\mathrm{LS}}$) adaptively anchors the surrogate to empirical QPU block marginals. Experiments were run on ibm_fez, scaling from $25$ to $150$ qubits and up to $1320$ $CZ$ gates, achieving up to $4.3\\times$ lower $6$-qubit marginal total variation distance (TVD), up to $8\\times$ faster block sampling runtime, and up to $117\\times$ lower $\\mathrm{MMD}^2$ on trained IQP QCBMs.",
    "genre_ids": [
     "nisq"
-   ]
-  },
-  {
-   "arxiv_id": "2612.16619",
-   "title": "Beyond prepare-and-measure: Echo-mediated estimation of observable moments with fewer shots and suppressed noise-induced bias",
-   "authors": [
-    "Sergey N. Filippov",
-    "Tommaso Tufarelli",
-    "Stefan Knecht",
-    "Guillermo Garc\\'{\\i}a-P\\'{e}rez"
-   ],
-   "published_at": null,
-   "abstract": "Extracting reliable observable estimates from quantum computers is central to using these devices productively for studying complex many-body and molecular systems. Even the seemingly optimal direct-measurement estimation (DME), i.e., measuring the prepared state in the eigenbasis of the observable, is fundamentally limited in two ways: shot noise sets a floor on statistical precision (standard quantum limit), and residual hardware errors introduce a systematic estimation bias. Here we introduce echo-mediated estimation (EME), which infers certain functions $\\theta(\\langle A\\rangle, \\langle A^2\\rangle, \\ldots)$ of observable moments indirectly through the Loschmidt-echo return probability under a time-local perturbation $\\exp(-i\\delta A)$, rather than by measuring them directly. We provide theoretical guarantees that EME reduces the statistical error by 12-50\\% relative to the standard quantum limit in analytically tractable models, which is equivalent to a 1.3-4x shot reduction in attaining the same accuracy as DME. We support this finding numerically by considering magnetization fluctuations in the spin-liquid phase of the Kitaev material. Being equipped with a natural calibration point at $\\delta = 0$, EME also suppresses the dominant part of the noise-induced systematic bias without requiring any noise characterization. We demonstrate this effect in a spin-discrimination problem for the ground state of the oxygen-evolving complex, where DME is misled by the noise-induced bias but EME is not. EME thus offers a noise-agnostic route to more accurate estimation of observable moments on both near-term and fault-tolerant quantum computers prone to residual logical errors and limited by the measurement-shot budget.",
-   "genre_ids": [
-    "nisq",
-    "sensing"
-   ]
-  },
-  {
-   "arxiv_id": "2612.15947",
-   "title": "Calibration-Based Noisy Simulators versus Real Quantum Hardware Across Sessions",
-   "authors": [
-    "Asif Mohammed Saad"
-   ],
-   "published_at": null,
-   "abstract": "Calibration-based noisy simulators are a common way to predict how a circuit will run on quantum hardware. We test that prediction on two IBM Heron processors and IQM Garnet, running twelve circuits from four families (GHZ, Bernstein-Vazirani, Grover, QFT round trip) in seven sessions over five weeks and simulating every job with the calibration captured at submission. The simulator over-predicts fidelity on all three devices, by 0.085 to 0.114 on average (95% confidence intervals exclude zero), and the gap grows with two-qubit gate count, reaching 0.30 on QFT circuits. The device ranking was the same in every session, while session-to-session variation was significant on both IBM devices and only weakly related to calibration values. The estimated success probability, computed from calibration alone, predicts held-out fidelity nearly as well as the simulator (mean absolute error 0.085 vs. 0.079), and rescaling two error rates per device, fitted on the first three sessions, roughly halves the simulator's error on the four later ones. Raw data and code are openly available.",
-   "genre_ids": [
-    "hardware",
-    "nisq"
-   ]
-  },
-  {
-   "arxiv_id": "2612.17060",
-   "title": "Exact Quadratic Functional Boosting for IQP Circuit Born Machines",
-   "authors": [
-    "Emiliano Tolotti",
-    "Oriol Ball\\'o-Gimbernat",
-    "Laia Domingo",
-    "Enrico Blanzieri",
-    "Fernando Vilari\\~no"
-   ],
-   "published_at": null,
-   "abstract": "Instantaneous quantum polynomial-time (IQP) circuits can be trained classically and then sampled on quantum hardware, while certain families are conjectured to be classically hard to sample. Shallow IQP circuits with hardware-native connectivity are therefore practical quantum circuit Born machines (QCBMs) for near-term processors, although a single shallow circuit often fails to model complex distributions. Ensembles of shallow circuits add expressivity without adding depth, but first-order Frank-Wolfe boosting is degenerate for the squared maximum mean discrepancy (MMD), since its linear minimization oracle is solved by a point mass. Here we show that the residual objective for a prescribed mixing weight has a closed form, because the squared MMD is exactly quadratic in distribution space. The resulting dual-MMD loss balances attraction to the data, repulsion from the current ensemble and a self-energy term that penalizes point-mass solutions. For IQP-QCBMs, every term reduces to classically estimable Pauli-Z moments, so training never samples the quantum circuit. On 20-qubit benchmarks, fully corrective ensembles of sparse shallow IQP-QCBMs reduce the exact total variation distance by up to 83% relative to compute-matched single-circuit baselines. On a 54-qubit quantum processor, the fully corrective ensemble keeps balanced mode coverage and nearly halves the mean Hamming distance to the nearest target mode relative to its first component. The residual objective is exact for any kernel, and classical training extends to any shift-invariant kernel and any circuit whose Pauli-Z moments can be estimated classically.",
-   "genre_ids": [
-    "nisq",
-    "qml"
    ]
   }
  ]

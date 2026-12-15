@@ -1,6 +1,63 @@
 {
- "generated_at": "2026-12-15T03:30:22Z",
+ "generated_at": "2026-12-15T20:28:47Z",
  "papers": [
+  {
+   "arxiv_id": "2612.22786",
+   "title": "The computational cost of learning quantum processes",
+   "authors": [
+    "Zi-Shen Li",
+    "Entong He",
+    "Yuxiang Yang"
+   ],
+   "published_at": null,
+   "abstract": "Query complexity in quantum learning and metrology tells us how many times an unknown process must be accessed, but says little about the computation required to learn from these accesses. We study the circuit complexity of preparing a probe, controlling its evolution between queries, and performing the final measurement and post-processing. Some of these costs can be amortized over the entire query budget, while others must be paid with every query. For phase estimation with local Hamiltonians, we show that constant-depth, polynomial-size quantum circuits with single-qubit and unbounded-fan-in Toffoli gates ($\\mathsf{QAC}^0$) cannot prepare probes that yield a polynomial quantum enhancement. At the readout stage, we show that learning can be no easier than breaking codes. Even when an instantaneous quantum polynomial-time (IQP) experiment admits an information-theoretically optimal measurement, estimating the phase from its outcomes can be at least as hard as Learning with Errors (LWE). An unamortizable cost arises in the control between queries, for which we derive a gate-query trade-off. For families of unitaries satisfying a structural condition we call signal cleaning, beating the standard quantum limit requires a nontrivial number of inter-query control gates. This trade-off applies to both Hamiltonian learning and the learning of encoded logical unitaries. Taken together, our results point toward a unified complexity-theoretic framework for quantum learning and metrology that accounts for both the statistical and computational costs of acquiring information.",
+   "genre_ids": [
+    "complexity",
+    "algo"
+   ]
+  },
+  {
+   "arxiv_id": "2612.21106",
+   "title": "Tight Quantum Query Bounds for Sparse Positive-Definite Linear Systems",
+   "authors": [
+    "Ziyuan Dong",
+    "Xiang Fan"
+   ],
+   "published_at": null,
+   "abstract": "We determine the worst-case number of matrix queries required to prepare the normalized state proportional to $A^{-1}b$ for a positive-definite matrix $A$ in the reversible sparse-access model. Assume $\\kappa^{-1}I\\preceq A\\preceq I$ and at most $s$ nonzero entries per row, including the diagonal. The algorithm must signal success with probability at least $1/2$, with conditional trace distance at most $\\varepsilon$ from the target state. For $\\kappa\\geq 2$, $0<\\varepsilon<1/10$ and sufficiently large dimension, the query complexity is $\\Theta(\\kappa)$ for $s=1,2$, $\\Theta(\\kappa+\\sqrt{\\kappa}\\log(1/\\varepsilon))$ for $s=3$, and $\\Theta(\\kappa\\sqrt{s}\\log(1/\\varepsilon))$ for $s\\geq 4$. For $s\\geq 4$, we prove that the joint lower bound for general linear systems holds for positive-definite matrices, answering a question of Patel. We construct a weighted Bethe Hessian whose Schur complement approximates a tridiagonal matrix uniformly over all inputs. A further Schur complement construction reduces the sparsity from nine to four. For $s=3$, we give an optimal algorithm combining local block encodings on paths and cycles, nested amplitude amplification and residual correction. For a prescribed basis vector $b$, the three-sparse heralded complexity is $\\Theta(\\sqrt{\\kappa}\\log(1/\\varepsilon))$. All three worst-case lower bounds hold for real symmetric matrices with known support and a fixed, known right-hand side. They remain valid without a success flag if the output admits a convex decomposition in which a state within trace distance $\\varepsilon$ of the target has weight at least $1/2$.",
+   "genre_ids": [
+    "algo",
+    "complexity"
+   ]
+  },
+  {
+   "arxiv_id": "2612.20597",
+   "title": "A Conditional Superlinear Gate Lower Bound for the Quantum Fourier Transform",
+   "authors": [
+    "Ziyuan Dong",
+    "Xiang Fan"
+   ],
+   "published_at": null,
+   "abstract": "Under the variable-count form of Weak \\#ETH, we prove that the exact quantum Fourier transform (QFT) on $n$ qubits requires $\\Omega(n\\sqrt{\\log n})$ two-qubit gates. This counting hypothesis follows from the decision version of Weak ETH. The bound holds for arbitrary two-qubit gates, free one-qubit gates, unrestricted connectivity and any number of clean ancillas. With unit-cost exact rotations, our lower bound and Zhou's upper bound give an optimal total gate count of $n(\\log n)^{1/2+o(1)}$. Thus the optimal exponent of $\\log n$ is $1/2$. We apply OpenAI's geometric methods in the asymptotic spectrum of tensors. Using three copies of a QFT tensor network, we realize every cyclic shift of $\\lfloor n/2\\rfloor$ bits by varying the tensor entries while keeping the wiring fixed. Our extension of the uniform destinations lemma allows the number of equally likely destinations to vary with the input bit. Under Weak \\#ETH, this gives a direct sum lower bound for joint circuits. Transforms of orders $N_i$ together require $\\Omega(\\sum_i d_i\\sqrt{\\log d_i})$ two-qubit gates, where $d_i=\\lceil\\log_2 N_i\\rceil$. The orders may share factors and gates may connect different registers. For the transform obtained by omitting rotations below $2\\pi/2^L$, we prove a conditional lower bound of $\\Omega(n\\sqrt{\\log L})$ two-qubit gates for exact synthesis and construct circuits of size $O_\\delta(n(1+\\log L)^{1/2+\\delta})$ for every fixed $\\delta>0$. For planar circuit graphs we prove a tight, unconditional bound of $\\Theta(nL)$ for $2\\le L\\le n$, including the full QFT at $L=n$, by expressing each cut rank in terms of a maximum matching.",
+   "genre_ids": [
+    "algo",
+    "complexity"
+   ]
+  },
+  {
+   "arxiv_id": "2612.17855",
+   "title": "Krylov Complexity and Quantum Geometry in Non-Inertial Systems",
+   "authors": [
+    "Lei-Hua Liu",
+    "Tao Li"
+   ],
+   "published_at": null,
+   "abstract": "We analyze Krylov complexity for bosonic and fermionic fields in non-inertial quantum systems by deriving generalized Bogoliubov coefficients from $SU(1,1)$ and $SU(2)$ Hamiltonians and establishing their matching condition with quantum field theory. Within the physical pair sector, the Krylov complexity reduces directly to the mean occupation number. From the modular gaps, we obtain the associated spectral temperatures; under acceleration calibration, the standard Unruh temperature is recovered at zero detuning, whereas population inversion in fermionic modes can yield negative spectral temperatures. For the state space, the Fubini Study metric yields hyperbolic and spherical geometries for bosonic and fermionic states, respectively. Despite this contrast, the corresponding volume satisfies $V_{\\rm FS}=\\pi C_K$ in both cases, and states with identical occupation can still be resolved through their relative phases. In the Bose-Boltzmann approximation and the collective Poisson limit, the $SU(1,1)$ algebra contracts to the Heisenberg Weyl algebra and the information geometry flattens. As a result, the collective Krylov complexity remains finite while the entanglement entropy grows logarithmically with the number of channels, linking particle statistics directly to Krylov complexity, modular spectra, and information geometry.",
+   "genre_ids": [
+    "complexity",
+    "foundations"
+   ]
+  },
   {
    "arxiv_id": "2612.20543",
    "title": "Linear-query unitary synthesis with a classically computable Boolean oracle",
@@ -55,24 +112,6 @@
    "published_at": null,
    "abstract": "There are many known oracle problems that provably separate BPP and BQP. There are also many kinds of interactive proof systems that have been developed over the last twenty years to make quantum computations done by a BQP machine verifiable by a BPP machine. Sadly, none of these techniques trivially relativise to oracle problems. This leads us to the following question: do these oracle problems also admit an interactive proof between a BQP prover and a BPP verifier, or is the existence of such an interactive proof provably impossible? We show that the complement of Simon's problem and the Forrelation problem, two of the very few known oracle problems for which the previous question was still unanswered, do admit interactive proofs, under the assumption that the verifier has small and limited quantum capabilities. To do so, we introduce the first ever known interactive proofs in that setting for these problems, as well as their corresponding proofs of security (completeness and soundness).",
    "genre_ids": [
-    "complexity"
-   ]
-  },
-  {
-   "arxiv_id": "2612.17208",
-   "title": "The Power of Depth in QAOA",
-   "authors": [
-    "Dylan Herman",
-    "Guneykan Ozgul",
-    "Sami Boulebnane",
-    "Junhyung Lyle Kim",
-    "Ruslan Shaydulin",
-    "Shouvanik Chakrabarti"
-   ],
-   "published_at": null,
-   "abstract": "We establish a query-complexity hierarchy for the quantum approximate optimization algorithm (QAOA). For every fixed $p\\geq1$, we construct a classically hard ensemble of oracle objectives $C$ on $N$-bit strings. Starting from the uniform superposition, a $p$-layer QAOA circuit with the standard transverse-field mixer and fixed, instance-independent angles finds an optimal solution on every instance in polynomial time with probability $1-2^{-\\Omega(N)}$. Under quantum evaluation access by coherent modular addition, every quantum algorithm fixed independently of the sampled instance and making fewer than $p$ total queries has success probability at most $2^{-\\Omega(N)}$ on average over the ensemble. The same bound holds for randomized adaptive classical algorithms making $2^{o(N)}$ evaluation queries. To our knowledge, this is the first constant-versus-exponential quantum-classical oracle-query separation for optimization using standard constant-depth QAOA. We further construct a single fixed oracle for which, at every fixed depth $p$, a $p$-layer QAOA solves a search problem outside the $(p-1)$-query level of bounded-error quantum polynomial-time search ($\\mathsf{FBQP}$). This yields strict total evaluation-query hierarchies for QAOA and $\\mathsf{FBQP}$. Additionally, we show that $(p-1)$-layer QAOA still fails to solve the $p$-th oracle problem even when provided angles that are optimized separately for each sampled objective, further solidifying the power of depth in QAOA.",
-   "genre_ids": [
-    "algo",
     "complexity"
    ]
   }

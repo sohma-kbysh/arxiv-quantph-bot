@@ -1,6 +1,48 @@
 {
- "generated_at": "2026-12-15T03:30:22Z",
+ "generated_at": "2026-12-15T20:28:47Z",
  "papers": [
+  {
+   "arxiv_id": "2612.21485",
+   "title": "AVXMIKE: Accelerating MIKE with AVX-512 on x86 Processors",
+   "authors": [
+    "Yunqi Wen",
+    "Zhi Hu",
+    "and Xuzhe Liu"
+   ],
+   "published_at": "2026-12-14T04:49:19Z",
+   "abstract": "Module Isogeny Key Exchange (MIKE) is an emerging post-quantum non-interactive key exchange proposal based on a Hermitian module action on supersingular elliptic curves. It combines compact public keys and efficient key agreement with a concise reference implementation, making it a promising candidate for practical use. AVX-512 has accelerated related cryptographic software on x86 by exploiting parallelism in multiprecision arithmetic. To exploit this parallelism in MIKE, we present AVXMIKE, a low-latency implementation designed for constant-time execution. It covers all six FastMIKE and RigorousMIKE parameter sets. We tailor field arithmetic to x86 processors using AVX-512 integer fused multiply-add instructions and apply a Montgomery bias to remove a conditional subtraction in extension-field multiplication. We simplify projective inversion in theta coordinates and reorganize multiplications in elliptic-curve and theta arithmetic to expose independent operations. Moreover, we use measured SIMD costs to select strategies for the elliptic-curve and four-dimensional theta isogeny chains by dynamic programming. Compared with the original C implementation using optimized 64-bit field assembly on the same processor, AVXMIKE accelerates complete Keygen and Exchange by $2.17$--$2.93\\times$ and $2.38$--$3.20\\times$ on the Intel Core i7-11800H, and by $2.14$--$2.84\\times$ and $2.92$--$3.97\\times$ on the AMD Ryzen~7~9700X, respectively.",
+   "genre_ids": [
+    "pqc"
+   ]
+  },
+  {
+   "arxiv_id": "2612.18453",
+   "title": "Removing the Last Trusted Server: Self-Hosted VPNs with Live Post-Quantum Rekeying Through NATs",
+   "authors": [
+    "Manuel Herrador"
+   ],
+   "published_at": "2026-12-11T12:51:53Z",
+   "abstract": "VPNs are among the most widely used privacy tools, yet they move trust rather than remove it: a commercial provider sees its customers' destinations and identity, and mesh VPNs depend on a coordination server that registers every device, distributes its keys and learns its addresses and online times. Providers now add post-quantum key exchange against \"harvest now, decrypt later\", but the trust model stays. We present PQP2P, a personal VPN between a user's own devices that needs no account, provider or coordination server. Two devices pair once through a 558-byte encrypted file on any untrusted web space, or a pasted code; the pairing transcript yields the first pre-shared key. The devices then traverse NATs on one UDP port, fall back to the user's own relay only when no direct path exists, and run unmodified WireGuard whose pre-shared key is replaced every two minutes by a hybrid ML-KEM-768/X25519 exchange in the tunnel's own socket, so the post-quantum exchange follows hole-punched and relayed paths alike. The tunnel starts only after the first exchange and fails closed when the key stops refreshing. A commit-reveal safety number bounds a man-in-the-middle's success to $10^{-6}$, opt-in remembered devices reconnect without codes, and the user's own server can be the exit, with IPv6 and (except on macOS) DNS leak protection. We evaluate PQP2P in a NAT laboratory, on six platforms and on real devices and networks, measure its costs (0.5 ms of CPU and 2.6 kB per rekeying), and report a NAT failure mode in which the order of the first probes decides whether a direct path exists.",
+   "genre_ids": [
+    "pqc"
+   ]
+  },
+  {
+   "arxiv_id": "2612.20304",
+   "title": "A Learning-Based Perspective on the Computational Cost of Post-Quantum Cryptanalysis",
+   "authors": [
+    "Soheil Zibakhsh",
+    "Pedram Aghazadeh",
+    "Gabrielle De Micheli",
+    "Farinaz Koushanfar"
+   ],
+   "published_at": "2026-12-12T23:30:10Z",
+   "abstract": "As the transition to post-quantum cryptography accelerates, recent advances in AI-assisted cryptanalysis have highlighted the importance of continually assessing its underlying mathematical assumptions and computational security. While recent efforts have investigated new theoretical attacks, we explore a complementary direction: using machine learning to improve established classical lattice-reduction algorithms. We study BKZ, a central lattice-reduction algorithm, whose enumeration-based implementation relies on pruning schedules traditionally optimized using analytical models of individual enumeration calls. Using policy-gradient optimization, we learn pruning schedules directly from measured BKZ runtime. On unseen Short Integer Solution (SIS) instances of dimensions 80, 100, and 120, the learned schedules achieve average speedups of 1.28, 1.14, and 1.06, respectively, over the best fplll configurations selected across pruning strategies and block sizes. Learned pruning also complements a recent BKZ variant, yielding a 2.98-fold speedup over its originally published unpruned configuration on the smallest instance family. Our runtime analysis shows that, in the experimental regime considered, basis maintenance can dominate enumeration costs, illustrating the limitations of optimizing enumeration in isolation. Although our experiments do not directly impact the security estimates of standardized cryptosystems, they demonstrate the potential of machine learning to uncover computational structure overlooked by analytical models and refine our understanding of the cost of classical cryptanalytic algorithms.",
+   "genre_ids": [
+    "pqc",
+    "qml"
+   ]
+  },
   {
    "arxiv_id": "2612.17500",
    "title": "Beyond Cryptographic Vulnerability: The Economic Limits of Quantum Attacks on Bitcoin",
@@ -56,50 +98,6 @@
    ],
    "published_at": "2026-12-08T15:29:07Z",
    "abstract": "A single observation of $cx\\bmod p$ at a known nonzero input $x$ reveals the multiplier $c$ by division in the prime field $\\mathbb F_p$. Suppose we observe products at many inputs, but each observation reveals only one bit, always in the same prescribed position. Can we find a multiplier consistent with all the observed bits? The problem deciding whether such a multiplier exists is called \\emph{Learning from Modular Bits} problem. For every efficiently chosen bit position $i$, we prove that $\\mathsf{Learning}$-$\\mathsf{from}$-$\\mathsf{Modular}$-$\\mathsf{Bits}_i$ is $\\mathsf{NP}$-hard in the worst case under randomized polynomial-time reductions. A randomized polynomial-time algorithm that recovers a consistent multiplier with a nonnegligible probability on every realizable list would imply $\\mathsf{NP}=\\mathsf{RP}$. We reduce a constant-gap promise version of directed simultaneous Diophantine approximation ($\\mathsf{DSDA}$) to $\\mathsf{Learning}$-$\\mathsf{from}$-$\\mathsf{Modular}$-$\\mathsf{Bits}_i$. We also construct a public-key encryption scheme whose public labels are the least significant bits of modular products with a private multiplier $c$. Recovering $c$ with nonnegligible probability, or predicting the message bit in a fresh ciphertext with nonnegligible advantage, would suffice to solve the worst-case gap shortest vector problem $\\mathsf{GapSVP}_\\gamma$. The reductions are classical and use the decision version of scalar learning with errors. For every sufficiently large $n$-bit public prime, the lattice dimension is $\\ell=\\lfloor\\sqrt{n-1}\\rfloor$ and the approximation factor is $\\gamma(\\ell)=\\widetilde O(\\ell^{11/2})$.",
-   "genre_ids": [
-    "pqc",
-    "qec"
-   ]
-  },
-  {
-   "arxiv_id": "2612.12393",
-   "title": "Topology-Induced Equilibrium-SAT-Based Post-Quantum Cryptography",
-   "authors": [
-    "Keum-Bae Cho"
-   ],
-   "published_at": "2026-12-08T03:27:23Z",
-   "abstract": "Current post-quantum public-key cryptography (PQC) establishes computational asymmetry by introducing noise or errors or by concealing algebraic or combinatorial structures. Noise-based schemes require careful parameter selection and implementation overhead, while structure-hiding approaches may leave residual information that provides clues for recovery attacks. Although many NP-hard problems have been studied as mathematical foundations for cryptography, worst-case hardness alone does not guarantee that cryptographically hard instances are consistently generated during public-key generation. In this work, we propose a new topology as a Hardness Filter designed to restrict the generation of easy instances by combining structures from two representative NP-complete problems, SAT and Hamiltonian Cycle (HC). This topology is constructed using a Toroidal Binomial Lattice (TBL) and Modular Stride Encapsulation (MSE). The proposed method structurally restricts the public-key generation distribution so that generated instances share a common Topology Invariant. We combine the Equilibrium-SAT-based cryptosystem introduced on arXiv in 2025 with this topology-based key-generation method to propose a noise-free cryptosystem termed Topology-Induced Equilibrium-SAT-Based Post-Quantum Cryptography. The proposed algorithm is designed to establish computational asymmetry between public and private keys and between plaintexts and ciphertexts through different mathematical structures. It uses topology instead of noise to control the structural properties of the public-key generation distribution and provides exact decryption for correctly generated keys and ciphertexts. The proposed structure also offers potential extensions to cooperative decryption, hierarchical encryption, and homomorphic encryption.",
-   "genre_ids": [
-    "pqc"
-   ]
-  },
-  {
-   "arxiv_id": "2612.06728",
-   "title": "Benchmarking Stateful Post-Quantum Signatures Under Failover in Redundant Industrial Controllers",
-   "authors": [
-    "Rishabh Das",
-    "Gerald Agendia",
-    "Douglas Bowie",
-    "Jibriel Adjei"
-   ],
-   "published_at": "2026-12-04T02:32:54Z",
-   "abstract": "Stateful hash-based signature (HBS) schemes such as LMS and XMSS require each one-time-signature (OTS) leaf to sign at most one message. Redundant industrial controllers complicate this requirement because failover and recovery can transfer signing authority to a controller with stale or overlapping state. This work examines stateful post-quantum signing as a redundancy, availability, and recovery problem in industrial controllers. We build a two-controller Raspberry Pi5 testbed running OpenPLC and evaluate runtime failures, state-management strategies, lifecycle recovery, and control-loop timing. The experiments produce four main findings. First, runtime failures cause OTS reuse when redundant controllers operate from overlapping signing state. Second, preventing overlap requires either coordination, reserved OTS capacity, or stateless signing. Each approach preserves safety through a different tradeoff. Third, lifecycle recovery can reintroduce previously consumed signing state unless the returning controller is restricted to capacity established as unspent. Finally, the evaluated signing failures and safeguards do not disrupt the PLC control task. These results show that stateful HBS can support redundant industrial controllers, but safe failover requires explicit management of signing authority across both runtime operation and recovery. We also show that preallocated disjoint capacity can preserve both OTS safety and partition-time signing availability, but only for a bounded signing horizon.",
-   "genre_ids": [
-    "pqc"
-   ]
-  },
-  {
-   "arxiv_id": "2612.06380",
-   "title": "Robust Post-Quantum Watermarking for Diffusion Models Using Tree-Ring Latent Embedding",
-   "authors": [
-    "Khushi Dixit",
-    "Siba Sundar Panda",
-    "Vishakha Bhandari",
-    "Vinsha Shaik",
-    "and Priyanka Singh"
-   ],
-   "published_at": "2026-12-03T11:34:45Z",
-   "abstract": "Generative AI models, particularly diffusion models, have made it possible to produce increasingly realistic images. However, determining the origin and authenticity of generated content remains a challenge. This paper presents a post-quantum secure in-generation watermarking framework for diffusion-based image synthesis. Unlike conventional watermarking methods that modify an image after generation, the proposed approach embeds watermark information directly into the generation process. The framework uses the Discrete Cosine Transform (DCT) to represent the watermark, while Reed-Solomon error correction coding (ECC) provides redundancy for payload recovery and integrity verification. The watermark payload is encrypted using ML-KEM-768 to protect it against potential attacks from both classical and quantum computers. The encrypted bits are embedded in the Fourier domain of the diffusion model latent using a differential tree-ring strategy. Each bit is represented through a comparison between frequency-domain signal groups and corresponding reference groups, allowing blind extraction using a secret key. Experimental evaluation shows a peak PSNR of 41.67 dB and an SSIM of 0.97. The framework also demonstrates low bit error rates and consistent error correction verification across different signal processing and geometric attacks, indicating its ability to preserve watermark information and support image ownership verification.",
    "genre_ids": [
     "pqc",
     "qec"

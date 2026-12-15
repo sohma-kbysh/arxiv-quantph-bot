@@ -1,6 +1,186 @@
 {
- "generated_at": "2026-12-15T03:30:22Z",
+ "generated_at": "2026-12-15T20:28:47Z",
  "papers": [
+  {
+   "arxiv_id": "2612.22336",
+   "title": "Complexity bounds for counterdiabatic Hamiltonian simulation with application to optimal-scaling quantum linear-system solving",
+   "authors": [
+    "Bento Montenegro",
+    "M. C. de Oliveira",
+    "F. F. Fanchini"
+   ],
+   "published_at": null,
+   "abstract": "Considerable performance gains from counterdiabatic driving in quantum optimization and quantum simulation have recently been demonstrated on IBM quantum processors. Addressing a gap in the literature, we provide complexity bounds for digital counterdiabatic Hamiltonian simulation in terms of the magnitude and the rate of change of the driving throughout a given adiabatic path. We then show that this procedure can be combined with subsequent eigenstate filtering to yield an alternative route toward high-precision state preparation. As an application, we construct a quantum linear system solver that achieves optimal query complexity, provided constant overlap with the target solution is attained.",
+   "genre_ids": [
+    "sim",
+    "algo"
+   ]
+  },
+  {
+   "arxiv_id": "2612.22202",
+   "title": "BloqSeed: a matched-control hardware test of a quantum seeding stage for low-autocorrelation binary sequences up to N = 67",
+   "authors": [
+    "Karthikeya Machiraju",
+    "Sreekuttan L S"
+   ],
+   "published_at": null,
+   "abstract": "BloqSeed is a hybrid method for the low-autocorrelation binary sequence (LABS) problem in which a shallow, problem-encoded quantum circuit supplies candidate sequences to a classical memetic tabu search. We test its quantum stage on two IBM Heron processors for odd lengths $N = 21$--$67$, using 10--33 qubits (one per free spin of a skew-symmetric encoding), and pair every encoded circuit with a gate-for-gate control whose coefficients carry random signs. The encoded circuit gives a lower mean energy than its control at all 13 lengths on both processors, with per-device $z$ of 2.5--23 at $N = 21$--$49$ and 3.3--6.7 at $N = 53$--$67$, and in all 98 interleaved repeats. A loss model fitted on the smaller sizes, about 0.47% of the signal per two-qubit gate, set the circuit size at $N = 53$--$67$, and the measured gains there matched values written down before the runs to within 0.005 standard deviations. The effect is small: at $N = 67$ the mean energy is 0.7--1.0% below random sampling, the best sampled energy (505--553) is far from the best known (241), and the experiment shows neither a speedup nor competitive solution quality. In noiseless simulation a deeper version of the quantum stage samples the optimum at a cost growing as about $1.40^N$ ($N = 12$--$28$), against $2.1^N$ for random sampling. With an earlier setting, seeding lowered the median search cost to $0.21\\times$ at $N = 16$--$24$; this gain comes from sampling the optimum directly, and where that fails, seeded and unseeded searches are indistinguishable.",
+   "genre_ids": [
+    "nisq",
+    "algo"
+   ]
+  },
+  {
+   "arxiv_id": "2612.21983",
+   "title": "When does stochastic resetting speed up a discrete-time quantum walk?",
+   "authors": [
+    "Jan W\\'ojcik"
+   ],
+   "published_at": null,
+   "abstract": "Recently it was shown that stochastic resetting can shorten the mean hitting time of a quantum walk even when the reset never brings the walker closer to the target. Here, we ask for which parameters this happens. We study a discrete-time quantum walk on a ring monitored by a single imperfect detector, which checks the walker after each step only with some probability. Analogously to classical restart, a weak reset lowers the mean hitting time if and only if the relative fluctuations of the hitting time exceed a threshold set by its mean. We compute the map of this criterion exactly in the plane of the coin angle and the detector efficiency, and we show that every edge of the map is a solvable limit. For the ballistic walk, reset always hurts. For rare checks, the walker dephases, the problem becomes a classical Markov chain, and nearly dark combinations of degenerate modes make reset helpful at every nonzero coin angle in all but the smallest ring. The two limits combine into a closed-form boundary of the region in which reset hurts. For the perfect detector this boundary is set by slow standing waves of a massive Dirac particle between absorbing ends, and near the reflecting coin the mean hitting time splits into a search cost and a Zeno cost, which separates two regions in which reset helps in small rings. Resetting thus helps whenever the hitting-time distribution is broader than an exponential, and the map tells which coins and detectors produce such a distribution.",
+   "genre_ids": [
+    "algo"
+   ]
+  },
+  {
+   "arxiv_id": "2612.21530",
+   "title": "HAL QCD method as a quantum-classical hybrid algorithm for nuclear scattering",
+   "authors": [
+    "Arata Yamamoto"
+   ],
+   "published_at": null,
+   "abstract": "Scattering problems are important targets of quantum simulation in lattice quantum chromodynamics (QCD). Direct simulation requires deep quantum circuits to prepare incoming wave packets and follow their collision in real time. We formulate the HAL QCD method as a quantum-classical hybrid algorithm for scattering problems. The algorithm avoids such deep circuits by measuring static amplitudes on a quantum computer. A classical computer uses these amplitudes to calculate an effective interaction and scattering phase shifts. For a system encoded in $N$ qubits, we estimate that the algorithm requires $O(N)$ circuit executions with $O(N^2)$ gates per circuit.",
+   "genre_ids": [
+    "sim",
+    "algo"
+   ]
+  },
+  {
+   "arxiv_id": "2612.20916",
+   "title": "Quantum Search With Polynomial Extensions Over Finite Fields",
+   "authors": [
+    "Isaac Barouch Essayag (Yohananov)",
+    "Aryeh Lev Zabokritskiy (Yohananov)"
+   ],
+   "published_at": null,
+   "abstract": "Aaronson and Wigderson asked whether quantum search still requires exponentially many queries when an algorithm can evaluate a polynomial extension outside the Boolean cube. For a Boolean table with one mark among $N=2^n$ entries, we prove a tight $\\Theta(\\sqrt N)$ bound even for learning the first bit of the marked address. The bound holds for every $c\\ge2$ when the algorithm must succeed for all extensions of degree at most $c$ in each variable, chosen separately over each finite field. We use the first bit to construct a computable Boolean oracle $A$ and a computable extension $\\tilde A$ of individual degree at most two over every finite field such that $\\mathrm{UP}^{A}\\cap\\mathrm{coUP}^{A}\\not\\subseteq\\mathrm{BQP}^{\\tilde A}$. Both proofs use a locality property of random extensions. For arbitrary tables, the same property lets us simulate $T$ extension queries with $O(T^2)$ standard queries. The simulation reproduces the final state averaged over independent uniform extensions of individual degree at most two.",
+   "genre_ids": [
+    "algo"
+   ]
+  },
+  {
+   "arxiv_id": "2612.20052",
+   "title": "Agentic AI Optimization of a Verifiable $1/\\sqrt{x}$ Quantum Circuit",
+   "authors": [
+    "Gianluca Longoni (Johns Hopkins University Whiting School of Engineering)"
+   ],
+   "published_at": "2026-12-12T15:36:47Z",
+   "abstract": "Google's Kaggle competition google-verifiable-quantum-circuit-compilation seeks better compilations of three bottleneck subroutines in fault-tolerant quantum algorithms. Benchmark I is a kickmix circuit applying the phase exp(2 pi i / sqrt(x)) for every x in [1, 3133452] (n_p = 10), the dominant primitive in first-quantized Coulomb simulations for inertial confinement fusion. Kickmix circuits are classically verifiable by fuzz testing, so the design space is searchable by an AI agent in a closed loop. I built a harness that closes this loop: an agent proposes a change, an exact fixed-point model screens it in milliseconds, and the competition's frozen verifier decides what survives. A seeded, model-aware proposer reduces the verified score from 1,629,315 to 1,449,681 (-11.0%) at n_p = 6 and from 2,076,774 to 1,941,281 (-6.5%) at competition scale (n_p = 10), every promoted candidate passing the frozen fuzz test. Search-based proposers (tabu, GA, annealing) then reduce the n_p = 6 score to 1,402,426 (-14.0% overall). An open-weight LLM identifies the same direction as the search proposers but fails to find the feasible combination at n_p = 6; at n_p = 10 it finds a different kind of win (fewer set bits in the coefficient constants). A hybrid proposer (LLM direction + search repair) promotes a further polynomial refit at n_p = 10, reaching 1,939,830 (-6.6% overall), the submission I reported. A tabu search run at n_p = 10 finds a substantially better candidate (1,819,124, -12.4% overall), not submitted (err/tol 0.952 vs 0.734). A self-reprompting proposer shows the LLM can diagnose its own mistakes but not yet beat the champion. I argue the two are complementary, and fine-tuning the LLM on quantum-circuit optimization traces is a promising direction. The n_p = 6 optimum does not transfer to n_p = 10, and the exact model is cheap enough (about 1.5 s) to run the loop at competition scale.",
+   "genre_ids": [
+    "algo"
+   ]
+  },
+  {
+   "arxiv_id": "2612.19632",
+   "title": "Efficient Quantum Hermite Transform via Circular Modes",
+   "authors": [
+    "Chaowen Guan",
+    "Akshit Katiyar",
+    "Shengqiao Luo"
+   ],
+   "published_at": "2026-12-12T04:28:41Z",
+   "abstract": "We use the circular modes of the two dimensional isotropic harmonic oscillator to construct a quantum Hermite transform (QHT). For \\(N\\ge2\\) and \\(0<\\epsilon\\le1/10\\), the circuit coherently synthesizes the sampled Hermite expansion of any normalized superposition of the first \\(N\\) degree labels. The joint output is within norm distance \\(\\epsilon\\) of the sampled expansion tensored with the all zero state of the auxiliary registers. A uniform grid with \\(M=2^m\\) points per coordinate suffices for \\(M=\\Theta(N+\\log(N/\\epsilon))\\). On this grid, the circuit uses \\(\\widetilde O((\\log N+\\log(1/\\epsilon))^3)\\) two qubit gates and \\(O((\\log N+\\log(1/\\epsilon))^2)\\) ancilla qubits. For \\(N>\\log(1/\\epsilon)\\) this sufficient grid is linear in \\(N\\), whereas the sufficient grid reported by Jain et al.\\ scales as \\(\\Theta(N^{9/4}\\epsilon^{-13/4})\\). An annular proposal and coherent rejection sampling prepare a circular mode on the Cartesian grid. Phase estimation of angular rotations erases the degree label coherently. A fixed mode mixer converts the circular mode to a Cartesian Hermite state and a ground state factor, which the circuit unprepares.",
+   "genre_ids": [
+    "algo"
+   ]
+  },
+  {
+   "arxiv_id": "2612.17633",
+   "title": "Connecting Nonstabilizerness to Problem Hardness in the Quantum Approximate Optimization Algorithm",
+   "authors": [
+    "Georgios Arapantonis",
+    "Ben Shalom Elhadad",
+    "Gregory Quiroz",
+    "Paraj Titum"
+   ],
+   "published_at": null,
+   "abstract": "The quantum approximate optimization algorithm (QAOA) is a leading approach to solving optimization problems on near-term devices. However, its applicability to large-scale problems depends on the scaling of quantum resource requirements. Here, we explore the relationship between classical problem hardness and nonstabilizerness -also known as magic- within QAOA. Using numerical simulations of the Maximum Satisfiability problem as a test case, we leverage clause density (the ratio of clauses to variables) to systematically tune problem hardness. Our results reveal that the dynamics and scaling of magic in QAOA depend strongly on clause density, demonstrating a clear link between magic growth and problem characteristics. We also investigate the statistics of the Pauli spectrum, which we define as the set of expectation values of all Pauli operators. Our analysis shows that the distribution expands and contracts depending on the problem's clause density, which we characterize with a phenomenological variational model. Together, these findings establish a direct connection between classical hardness and the quantum resources required by QAOA.",
+   "genre_ids": [
+    "nisq",
+    "algo"
+   ]
+  },
+  {
+   "arxiv_id": "2612.17573",
+   "title": "Quantum Differential Equation Learning with Applications to Neural ODEs",
+   "authors": [
+    "Abhinav Muraleedharan",
+    "Nathan Wiebe"
+   ],
+   "published_at": null,
+   "abstract": "We present efficient quantum algorithms for learning the parameters of an unknown differential equation from input-output data generated by a dynamical system. Our algorithms estimate the Pauli coefficients of the underlying generator for unitary, general linear, and nonlinear dynamics from a block encoding of the input data. Our first contribution is to derive a closed-form solution to the learning problem for each problem which eliminates the need for a hybrid quantum-classical optimization algorithm. Our second result provides the optimal propagator from the data and recovers the generator through its matrix logarithm for the case of a linear differential equation. Our third result generalizes this to nonlinear dynamics by imposing the Carleman consistency relations as constraints, which reduces learning to a single regularized regression. When the data are well conditioned, the cost of learning is polylogarithmic in the dimension $D$ and quadratic in the inverse precision $1/\\epsilon$ for unitary and linear dynamics. For nonlinear dynamics with a bounded generator, it is also polylogarithmic in the evolution time and polynomial in $1/\\epsilon$. Finally, we show that the decision version of the unitary learning problem is BQP-complete, so no efficient classical algorithm is expected to solve it efficiently unless BQP=BPP. Our algorithms can be used to certify quantum differential equation solvers and also have natural applications in machine learning, for training Neural ODEs. We apply these ideas to then give quantum inference algorithms that sample from the output distributions of certain class of Neural ODEs of width $D$ and depth $T$ in time $\\mathrm{poly}(T,1/\\epsilon,\\log D)$. Together, these results give an end-to-end quantum framework for Neural ODEs, covering both training and inference, that can in some settings offer an advantage over classical algorithms.",
+   "genre_ids": [
+    "algo",
+    "qml"
+   ]
+  },
+  {
+   "arxiv_id": "2612.22786",
+   "title": "The computational cost of learning quantum processes",
+   "authors": [
+    "Zi-Shen Li",
+    "Entong He",
+    "Yuxiang Yang"
+   ],
+   "published_at": null,
+   "abstract": "Query complexity in quantum learning and metrology tells us how many times an unknown process must be accessed, but says little about the computation required to learn from these accesses. We study the circuit complexity of preparing a probe, controlling its evolution between queries, and performing the final measurement and post-processing. Some of these costs can be amortized over the entire query budget, while others must be paid with every query. For phase estimation with local Hamiltonians, we show that constant-depth, polynomial-size quantum circuits with single-qubit and unbounded-fan-in Toffoli gates ($\\mathsf{QAC}^0$) cannot prepare probes that yield a polynomial quantum enhancement. At the readout stage, we show that learning can be no easier than breaking codes. Even when an instantaneous quantum polynomial-time (IQP) experiment admits an information-theoretically optimal measurement, estimating the phase from its outcomes can be at least as hard as Learning with Errors (LWE). An unamortizable cost arises in the control between queries, for which we derive a gate-query trade-off. For families of unitaries satisfying a structural condition we call signal cleaning, beating the standard quantum limit requires a nontrivial number of inter-query control gates. This trade-off applies to both Hamiltonian learning and the learning of encoded logical unitaries. Taken together, our results point toward a unified complexity-theoretic framework for quantum learning and metrology that accounts for both the statistical and computational costs of acquiring information.",
+   "genre_ids": [
+    "complexity",
+    "algo"
+   ]
+  },
+  {
+   "arxiv_id": "2612.21106",
+   "title": "Tight Quantum Query Bounds for Sparse Positive-Definite Linear Systems",
+   "authors": [
+    "Ziyuan Dong",
+    "Xiang Fan"
+   ],
+   "published_at": null,
+   "abstract": "We determine the worst-case number of matrix queries required to prepare the normalized state proportional to $A^{-1}b$ for a positive-definite matrix $A$ in the reversible sparse-access model. Assume $\\kappa^{-1}I\\preceq A\\preceq I$ and at most $s$ nonzero entries per row, including the diagonal. The algorithm must signal success with probability at least $1/2$, with conditional trace distance at most $\\varepsilon$ from the target state. For $\\kappa\\geq 2$, $0<\\varepsilon<1/10$ and sufficiently large dimension, the query complexity is $\\Theta(\\kappa)$ for $s=1,2$, $\\Theta(\\kappa+\\sqrt{\\kappa}\\log(1/\\varepsilon))$ for $s=3$, and $\\Theta(\\kappa\\sqrt{s}\\log(1/\\varepsilon))$ for $s\\geq 4$. For $s\\geq 4$, we prove that the joint lower bound for general linear systems holds for positive-definite matrices, answering a question of Patel. We construct a weighted Bethe Hessian whose Schur complement approximates a tridiagonal matrix uniformly over all inputs. A further Schur complement construction reduces the sparsity from nine to four. For $s=3$, we give an optimal algorithm combining local block encodings on paths and cycles, nested amplitude amplification and residual correction. For a prescribed basis vector $b$, the three-sparse heralded complexity is $\\Theta(\\sqrt{\\kappa}\\log(1/\\varepsilon))$. All three worst-case lower bounds hold for real symmetric matrices with known support and a fixed, known right-hand side. They remain valid without a success flag if the output admits a convex decomposition in which a state within trace distance $\\varepsilon$ of the target has weight at least $1/2$.",
+   "genre_ids": [
+    "algo",
+    "complexity"
+   ]
+  },
+  {
+   "arxiv_id": "2612.20597",
+   "title": "A Conditional Superlinear Gate Lower Bound for the Quantum Fourier Transform",
+   "authors": [
+    "Ziyuan Dong",
+    "Xiang Fan"
+   ],
+   "published_at": null,
+   "abstract": "Under the variable-count form of Weak \\#ETH, we prove that the exact quantum Fourier transform (QFT) on $n$ qubits requires $\\Omega(n\\sqrt{\\log n})$ two-qubit gates. This counting hypothesis follows from the decision version of Weak ETH. The bound holds for arbitrary two-qubit gates, free one-qubit gates, unrestricted connectivity and any number of clean ancillas. With unit-cost exact rotations, our lower bound and Zhou's upper bound give an optimal total gate count of $n(\\log n)^{1/2+o(1)}$. Thus the optimal exponent of $\\log n$ is $1/2$. We apply OpenAI's geometric methods in the asymptotic spectrum of tensors. Using three copies of a QFT tensor network, we realize every cyclic shift of $\\lfloor n/2\\rfloor$ bits by varying the tensor entries while keeping the wiring fixed. Our extension of the uniform destinations lemma allows the number of equally likely destinations to vary with the input bit. Under Weak \\#ETH, this gives a direct sum lower bound for joint circuits. Transforms of orders $N_i$ together require $\\Omega(\\sum_i d_i\\sqrt{\\log d_i})$ two-qubit gates, where $d_i=\\lceil\\log_2 N_i\\rceil$. The orders may share factors and gates may connect different registers. For the transform obtained by omitting rotations below $2\\pi/2^L$, we prove a conditional lower bound of $\\Omega(n\\sqrt{\\log L})$ two-qubit gates for exact synthesis and construct circuits of size $O_\\delta(n(1+\\log L)^{1/2+\\delta})$ for every fixed $\\delta>0$. For planar circuit graphs we prove a tight, unconditional bound of $\\Theta(nL)$ for $2\\le L\\le n$, including the full QFT at $L=n$, by expressing each cut rank in terms of a maximum matching.",
+   "genre_ids": [
+    "algo",
+    "complexity"
+   ]
+  },
+  {
+   "arxiv_id": "2612.21421",
+   "title": "Syndrome Representation Selection for Bit-Flipping in Decoded Quantum Interferometry",
+   "authors": [
+    "Yusheng Yang",
+    "Xuhong Song"
+   ],
+   "published_at": null,
+   "abstract": "In decoded quantum interferometry (DQI), the same bit-flipping rule can recover different errors when applied to equivalent parity-check matrices. For binary MAX-XORSAT, an invertible row transformation $H=UA$ preserves the code and the number of syndrome qubits. After measurement, $x=U^Tx'$ recovers an assignment to the original problem. If the decoder recovers the same errors on both graphs, the accepted output distributions agree in these coordinates. In a four-vertex Max-Cut example, one row addition changes which errors the all-neighbors bit-flipping decoder (BP1) recovers. Decoding succeeds with probability 75% on both graphs. The probability of accepting and sampling an optimum rises from 37.2% to 45.5%. In ideal simulations with 16-24 clauses, selecting by acceptance per logical gate raises the mean optimum-hit probability by a factor of 1.25-1.67 and the mean optimum-hit probability per gate by a factor of 1.45-2.14. At 128-512 clauses, we score an accepted sample by the fraction of clauses it satisfies minus one half, and a rejected sample by zero. With state-preparation gates excluded, the gain in mean score per logical gate falls from 6% to 2% as uniform random instances grow. It is roughly threefold on a synthetic family designed around repeated variable pairs. On three thresholds of one synthetic automotive program, selecting the sparsest candidate gives ratios of 0.97-1.07 on the same metric.",
+   "genre_ids": [
+    "qec",
+    "algo"
+   ]
+  },
   {
    "arxiv_id": "2612.20143",
    "title": "Quantum Estimation of Feynman-Kac Functionals",
@@ -82,37 +262,6 @@
    "genre_ids": [
     "algo",
     "sim"
-   ]
-  },
-  {
-   "arxiv_id": "2612.16941",
-   "title": "Hamiltonian Updates for Quantum Finance: Symmetric Option Bounds and Portfolio Selection",
-   "authors": [
-    "Reinaldo O. Vianna",
-    "Diego L. B. Ferreira"
-   ],
-   "published_at": null,
-   "abstract": "We formulate moment-based bounds for European best-of options within the Hamiltonian Updates (HU) framework, offering a quadratic speed-up over classical semidefinite programs (SDPs). Congruence and trace normalization connect the Boyle-Lin SDP to density-matrix feasibility, alongside support reduction for singular moments. We derive both a conservative recovery and a permutation-symmetric recovery that require four observables and a two-dimensional correction for any number of assets. Ideal-oracle simulations across five strikes agree with MOSEK to within one cent under symmetric recovery. Because the method uses highly sparse matrices and requires a number of qubits that scales logarithmically with the number of assets, our results suggest it is a strong candidate for quantum implementation. We also present a discrete portfolio example to illustrate the QUBO version of HU in quantum finance.",
-   "genre_ids": [
-    "algo"
-   ]
-  },
-  {
-   "arxiv_id": "2612.17208",
-   "title": "The Power of Depth in QAOA",
-   "authors": [
-    "Dylan Herman",
-    "Guneykan Ozgul",
-    "Sami Boulebnane",
-    "Junhyung Lyle Kim",
-    "Ruslan Shaydulin",
-    "Shouvanik Chakrabarti"
-   ],
-   "published_at": null,
-   "abstract": "We establish a query-complexity hierarchy for the quantum approximate optimization algorithm (QAOA). For every fixed $p\\geq1$, we construct a classically hard ensemble of oracle objectives $C$ on $N$-bit strings. Starting from the uniform superposition, a $p$-layer QAOA circuit with the standard transverse-field mixer and fixed, instance-independent angles finds an optimal solution on every instance in polynomial time with probability $1-2^{-\\Omega(N)}$. Under quantum evaluation access by coherent modular addition, every quantum algorithm fixed independently of the sampled instance and making fewer than $p$ total queries has success probability at most $2^{-\\Omega(N)}$ on average over the ensemble. The same bound holds for randomized adaptive classical algorithms making $2^{o(N)}$ evaluation queries. To our knowledge, this is the first constant-versus-exponential quantum-classical oracle-query separation for optimization using standard constant-depth QAOA. We further construct a single fixed oracle for which, at every fixed depth $p$, a $p$-layer QAOA solves a search problem outside the $(p-1)$-query level of bounded-error quantum polynomial-time search ($\\mathsf{FBQP}$). This yields strict total evaluation-query hierarchies for QAOA and $\\mathsf{FBQP}$. Additionally, we show that $(p-1)$-layer QAOA still fails to solve the $p$-th oracle problem even when provided angles that are optimized separately for each sampled objective, further solidifying the power of depth in QAOA.",
-   "genre_ids": [
-    "algo",
-    "complexity"
    ]
   }
  ]

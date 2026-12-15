@@ -1,6 +1,22 @@
 {
- "generated_at": "2026-12-14T20:33:03Z",
+ "generated_at": "2026-12-15T03:30:22Z",
  "papers": [
+  {
+   "arxiv_id": "2612.20543",
+   "title": "Linear-query unitary synthesis with a classically computable Boolean oracle",
+   "authors": [
+    "Dominic W. Berry",
+    "Abhishek S. Rawat",
+    "Sophia Simon",
+    "Guang Hao Low"
+   ],
+   "published_at": "2026-12-13T08:40:38Z",
+   "abstract": "Aaronson and Kuperberg asked whether a polynomial-time quantum algorithm can implement any $n$-qubit unitary to constant error given access to a suitably chosen oracle. After more than 20 years OpenAI solved this problem, proving that such a circuit exists. However, the choice of construction uses $\\mathcal{O}(n^{52})$ queries and $\\mathcal{O}(n^{10})$ qubits, which is impractically large. Moreover, they do not specify an efficient classical procedure for constructing the oracle. We solve these problems, giving a scheme that requires only $\\mathcal{O}(n)$ queries and $\\mathcal{\\widetilde O}(n^2)$ qubits, along with an efficient classical algorithm to construct the oracle. More specifically, for $N=2^n$ the classical complexity is $\\mathcal{O}(N^3 n^4)$ at fixed accuracy. For arbitrary accuracy there are moderate polynomial factors in $\\log(1/\\epsilon)$.",
+   "genre_ids": [
+    "algo",
+    "complexity"
+   ]
+  },
   {
    "arxiv_id": "2612.18993",
    "title": "Additive Combinatorics and Quantum Information Theory",
@@ -58,19 +74,6 @@
    "genre_ids": [
     "algo",
     "complexity"
-   ]
-  },
-  {
-   "arxiv_id": "2612.16258",
-   "title": "A superlinear quantum query lower bound for four-cycle detection",
-   "authors": [
-    "Troy Lee"
-   ],
-   "published_at": null,
-   "abstract": "We investigate how many quantum queries are needed to determine if a graph has a four-cycle in the adjacency-matrix model. In this model, one query reveals whether two vertices of the unknown $N$-vertex graph are adjacent. Childs and Kothari gave an algorithm with $\\tilde{O}(N^{5/4})$ queries. The best lower bound was the $\\Omega(N)$ bound from unstructured search. We prove that every bounded-error algorithm needs $\\Omega(N^{19/18})$ queries, even when the graph is bipartite with a known bipartition and contains at most one four-cycle. We also show that $O(N^{5/4})$ queries suffice, without logarithmic factors; more generally, $O(N\\sqrt{D})$ queries suffice when $D \\ge 1$ and every input without a four-cycle has root-mean-square degree at most $D$. For the lower bound we follow the method that Cornelissen, Gilani, and Zhou developed for triangle finding. We compare a random bipartite graph conditioned to have no four-cycle with one containing a single planted four-cycle, through a map on inputs that almost commutes with every query. The upper bound is a single dual adversary solution whose weights grow with the number of neighbors found so far. Both theorems are formalized in Lean 4.",
-   "genre_ids": [
-    "complexity",
-    "algo"
    ]
   }
  ]

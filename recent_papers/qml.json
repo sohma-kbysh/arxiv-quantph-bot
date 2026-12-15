@@ -1,6 +1,36 @@
 {
- "generated_at": "2026-12-14T20:33:03Z",
+ "generated_at": "2026-12-15T03:30:22Z",
  "papers": [
+  {
+   "arxiv_id": "2612.20056",
+   "title": "Hypergraph-phase quantum kernels with 3-body terms: a measured concentration window, a closed-form surrogate and a pre-specified benchmark on simulated mammograms",
+   "authors": [
+    "Achraf Toufah",
+    "Mohamed Achraf Kadim",
+    "Moulay Youssef El Hafidi"
+   ],
+   "published_at": "2026-12-12T15:41:19Z",
+   "abstract": "Hypergraph phase maps extend the pairwise ZZ feature map with higher-order interaction terms and give quantum kernels access to phase structure that no pairwise map can represent. Richer phase structure also drives fidelity kernels towards exponential concentration, so the operating window has to be measured. We define a family of fidelity kernels with singleton, pairwise and 3-body phase terms, prove that members with pairwise terms are non-stationary, that 3-body terms carry irreducible phase content and that the mean kernel never falls below $2^{-n}$ at any bandwidth or repetition count, and derive closed-form surrogates that match the kernel to second order in the bandwidth at one and two repetitions. Using exact classical statevector simulation on 1,200 simulated mammography patches (M-SYNTH) under a pre-specified protocol, we mapped three concentration criteria for the member with all pairs and all triples. At bandwidth $\\beta = 2\\pi$ its effective-rank fraction ranged from 0.657 to 0.857 for 8 to 20 qubits, above the bound of 0.50, whereas at 8 qubits all three criteria held at $\\beta = \\pi/8$ and $\\pi/4$; the pairwise member met them at every bandwidth tested. In the non-confirmatory analysis at 8 qubits, the kernel reached the highest test AUC of all evaluated arms, 0.733, ahead of the closed-form surrogate (+0.021) and the best classical learner, a random forest (+0.031), with no significant difference detected at the minimum detectable effect of 0.041; the entangling terms contributed +0.196 AUC over the product-state member. The measured window gives a design rule, that bandwidth should shrink as hyperedge order grows, and fixes the operating point for the next pre-specified test.",
+   "genre_ids": [
+    "qml"
+   ]
+  },
+  {
+   "arxiv_id": "2612.18274",
+   "title": "Revisiting Quantum Autoencoders: How Close Do Trained Circuits Get to the Compression Limit?",
+   "authors": [
+    "Sweta",
+    "Akanksha Chougule",
+    "Anurag K. S. V.",
+    "Raghavan Solium"
+   ],
+   "published_at": null,
+   "abstract": "Quantum autoencoders compress a family of quantum states into fewer qubits by training a parameterised circuit to move redundant information into trash qubits. We revisit the quantum autoencoder of Romero et al. on four systems: H$_2$ and H$_4$ molecules and the $2\\times1$ and $2\\times2$ Fermi-Hubbard models. Both original circuit families are trained with L-BFGS-B and evaluated on unseen test states using trash fidelity, reconstruction fidelity, and energy error. The eigenvalues of the ensemble density matrix of each dataset determine the highest trash fidelity that any encoder can reach, providing a theoretical reference for lossless compression. Our simulations improve upon the results reported by Romero et al. across all 18 configurations, with 15 reaching the lossless compression threshold. At higher compression rates, however, the trained circuits remain below the lossless compression threshold for H$_4$ and the $2\\times2$ Hubbard model even though the dataset spectra theoretically permit lossless compression.",
+   "genre_ids": [
+    "nisq",
+    "qml"
+   ]
+  },
   {
    "arxiv_id": "2612.18058",
    "title": "Holographic Quantum Recurrent Neural Networks for Single-Shot Generative Modeling",
@@ -92,68 +122,6 @@
    "published_at": null,
    "abstract": "Quantum systems can represent complex, multimodal probability distributions, making them promising candidates for use as priors in generative models. Among current quantum computing platforms, quantum annealing processors are particularly attractive for their large scale and demonstrated access to spin-glass distributions that are hard to reproduce classically. Here we use these distributions as a generative resource within an image autoencoder and demonstrate competitive performance. The priors are prepared over a wide range of annealing times on a 4096-qubit subgraph of an Advantage2 quantum annealer. Incorporating such a large-scale, non-Boltzmann prior into an advanced generative framework required several technical innovations, including Hamiltonian-informed bridges, distribution matching across mixed continuous and discrete spaces, and a projected discriminator. Our model achieves considerably lower Fr\\'echet Inception Distance (FID) than a Bernoulli-prior baseline and is competitive with the state-of-the-art across multiple image datasets. For the studied priors, performance is best at annealing times where coherent evolution dominates the generation of critical correlations, so the quantum prior behaves more like a Born machine than a Boltzmann machine. To explain this, we introduce the correlation capacity, a spectral measure of the structure and effective dimensionality of the correlations available for encoding information, and show that it captures the observed behavior of FID vs annealing time.",
    "genre_ids": [
-    "qml"
-   ]
-  },
-  {
-   "arxiv_id": "2612.16625",
-   "title": "Leveraging Quantum Game Readouts in Reservoir Computing for Robust Photovoltaic Output Forecasting",
-   "authors": [
-    "Georgios D. Varsamis",
-    "Ioannis Liliopoulos",
-    "Konstantinos Rallis",
-    "Evangelos Tsipas",
-    "Ioannis G. Karafyllidis",
-    "Georgios Ch. Sirakoulis",
-    "Panagiotis Dimitrakis"
-   ],
-   "published_at": null,
-   "abstract": "Accurate renewable energy forecasting is complicated by the unpredictable and complex dynamics of weather systems. While classical Reservoir Computing mitigates the computational costs associated with training standard recurrent neural networks, its predictive performance remains fundamentally bounded by the linear separability of the reservoir's temporal states. To address this limitation, this paper proposes a hybrid quantum-classical architecture that pairs dual, parallel classical reservoirs for temporal state extraction with a novel Quantum Kernel Ridge Regression readout. The quantum readout is driven by a Quantum Game-based feature map, where the classical temporal features are cast as independent players that apply data-driven strategy gates to a shared, entangled quantum state. By projecting the temporal dynamics into a high-dimensional quantum Hilbert space, the model naturally captures complex, non-linear interference patterns that both classical linear and standard non-linear kernel readouts struggle to map effectively. Empirical evaluations conducted on a real-world solar energy production dataset across multiple temporal distribution splits confirm that the proposed quantum-enhanced model delivers higher predictive accuracy compared to both standard linear and classical Radial Basis Function (RBF) baselines. Furthermore, the quantum framework successfully smooths out the chaotic initialization instability that typically hinders classical reservoir computing.",
-   "genre_ids": [
-    "qml"
-   ]
-  },
-  {
-   "arxiv_id": "2612.16842",
-   "title": "EnsembleCut: A Hierarchical Execution Framework for Resource-Constrained Heterogeneous Quantum Ensembles",
-   "authors": [
-    "Alberto Marchisio",
-    "Muhammad Kashif",
-    "Muhammad Shafique"
-   ],
-   "published_at": null,
-   "abstract": "Near-term noisy intermediate-scale quantum (NISQ) processors are constrained by limited qubit capacity, connectivity, and coherence, preventing the execution of large quantum neural networks (QNNs) on a single device. Meanwhile, chiplet-based quantum architectures are becoming practical, as exemplified by Rigetti's modular multi-chip quantum processors. This work presents EnsembleCut, a hierarchical execution framework for heterogeneous multi-chiplet quantum systems that combines ensemble learning, intra-model circuit cutting, and pipelined execution to scale QNN inference beyond the resource limits of individual quantum processors. The proposed framework maps each ensemble model to a dedicated quantum chiplet, partitions each model into resource-compliant subcircuits, and executes them through a pipelined workflow that improves throughput while preserving prediction accuracy. Experimental evaluation on the MNIST, Fashion-MNIST, and Digits (typical benchmarks for QNNs) using ideal simulation, hardware-calibrated IBM noisy backends, and real IBM Quantum hardware demonstrates that EnsembleCut executes larger logical QNNs under strict qubit constraints, achieves up to 8% higher classification accuracy, and achieves up to 8.9x speedup improvement over conventional sequential execution under our hardware-calibrated analytical timing model. These results demonstrate the feasibility and competitive performance of combining heterogeneous quantum resources, intra-model circuit cutting, and ensemble execution, motivating future system design research on distributed quantum system execution and resource partitioning.",
-   "genre_ids": [
-    "nisq",
-    "qml"
-   ]
-  },
-  {
-   "arxiv_id": "2612.16542",
-   "title": "What can a reservoir compute? Revealing computational structure from quantum dynamics",
-   "authors": [
-    "Maxime Jeanfavre",
-    "Danijela Markovi\\'c",
-    "G\\'eraldine Haack"
-   ],
-   "published_at": null,
-   "abstract": "Quantum reservoir computing harnesses the dynamics of quantum systems to process temporal information. Beyond task-specific benchmarks, information processing capacities offer a principled characterization of what a reservoir can compute. Yet, their evaluation generally relies on statistical estimates from long trajectories, limiting our understanding of how computational capabilities arise from physical dynamics. Here we develop a framework for deriving the computational capabilities of reservoirs directly and exactly from their dynamics. We introduce gradings, partitions of the space of functions of the input sequence into orthogonal sectors sharing a chosen property. Gradings probe, for instance, how far into the past a reservoir reaches, how many input times it combines, and how nonlinear it is. For state-affine systems driven by independent inputs, a class encompassing finite-dimensional quantum reservoirs with classical inputs, we show that capacities and their graded profiles are determined by covariance matrices satisfying Lyapunov equations, to all orders in the input and at all delays, without generating trajectories. Applied to dissipative quantum reservoirs, our framework distinguishes computational regimes invisible to the total capacity, reveals symmetry-imposed limits, and quantifies the impact of restricted observables and shot noise. These results establish a conceptual and mathematical foundation for understanding the intrinsic computational structure of physical reservoirs. They open a route towards elucidating how the laws of physics shape the computational capabilities of dynamical systems and how these capabilities can be engineered from first principles.",
-   "genre_ids": [
-    "qml"
-   ]
-  },
-  {
-   "arxiv_id": "2612.15679",
-   "title": "Speed limits for coherent quantum learning",
-   "authors": [
-    "Adam Weso{\\l}wski",
-    "Jens Eisert",
-    "Lirand\\\"e Pira"
-   ],
-   "published_at": null,
-   "abstract": "Coherent quantum learning trains a parameterized quantum model by letting a register of parameters evolve under a Hamiltonian whose potential encodes the loss. We ask how fast such a register can learn. The answer is governed by the loss action, the time integral of the strength of the loss potential, which counts coherent model evaluations and is invariant under any reparametrization of time. We prove that a barren plateau pins the register to its free evolution until the loss action reaches the inverse standard deviation of the loss, so coherent training inherits the exponential cost of hybrid training. On unrestricted black-box landscapes the gain over a classical optimization loop is at most quadratic, and coherent phase learning obeys the Heisenberg limit. We also derive speed limits for the process of learning. Locating a low-loss region that carries $k$ bits of information about an unstructured landscape requires a loss action exponential in $k/2$. Any larger advantage must therefore come from structure in the landscape. For a constant change in output probability and at fixed confidence, the inverse-standard-deviation action bound is the square root of the minimax shot complexity for resolving a Bernoulli loss at the same scale, making the coherent-sampling tradeoff explicit.",
-   "genre_ids": [
-    "nisq",
     "qml"
    ]
   }

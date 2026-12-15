@@ -1,6 +1,59 @@
 {
- "generated_at": "2026-12-14T20:33:03Z",
+ "generated_at": "2026-12-15T03:30:22Z",
  "papers": [
+  {
+   "arxiv_id": "2612.20143",
+   "title": "Quantum Estimation of Feynman-Kac Functionals",
+   "authors": [
+    "Eyal Neuman"
+   ],
+   "published_at": "2026-12-12T17:39:46Z",
+   "abstract": "We develop quantum algorithms for estimating normalized Feynman-Kac functionals of finite-state Markov chains when the normalizing constant is unknown. We derive an estimator that achieves an error of $\\epsilon$ using $\\widetilde O(\\epsilon^{-1})$ quantum queries, compared with the $O(\\epsilon^{-2})$ samples required by classical self-normalized importance sampling. For an explicit family of one-step chains, we remove the logarithmic factors from the quantum upper bound and prove matching lower bounds, establishing optimal query complexities of $\\Theta(\\epsilon^{-1})$ for quantum algorithms and $\\Theta(\\epsilon^{-2})$ for randomized classical algorithms. As a financial application, we combine quantum mean estimation with conditional Gaussian integration and multilevel Monte Carlo to price arithmetic Asian call options in the normal SABR model. For a pricing error of $\\epsilon$, the quantum algorithm uses $\\widetilde O(\\epsilon^{-1})$ gates, compared with $\\widetilde O(\\epsilon^{-2})$ operations for the corresponding classical multilevel algorithm.",
+   "genre_ids": [
+    "algo"
+   ]
+  },
+  {
+   "arxiv_id": "2612.19687",
+   "title": "Spatiotemporal dynamics and chiral wavefront of local out-of-time-ordered correlators in discrete-time quantum walks",
+   "authors": [
+    "Kaiyuan Cao",
+    "Jian Wang"
+   ],
+   "published_at": "2026-12-12T06:09:27Z",
+   "abstract": "We study the spatiotemporal dynamics of out-of-time-ordered correlators (OTOCs) in one-dimensional discrete-time quantum walks (DTQWs). Focusing on a local phase-flip perturbation, we show that the four-point correlator can be evaluated exactly from forward-evolved single-particle probabilities without backward time evolution. Inside the ballistic light cone, the genuine four point interference decays as $\\sim t^{-2}$, leaving an $\\sim t^{-1}$ bulk decay governed by single-particle dispersion. At the light-cone boundary, the signal forms an Airy caustic that broadens as $t^{1/3}$ and decays as $t^{-2/3}$. In addition, an initial coin state with transverse polarization breaks spatial reflection symmetry, yielding a chiral wavefront with an asymmetry ratio $(1+\\sin{\\theta})/(1-\\sin{\\theta})$. Beyond providing an exact spatiotemporal benchmark to distinguish genuine scrambling from coherent dispersion, our findings eliminate the long-standing need for backward time evolution, making out-of-time-ordered dynamics directly accessible in contemporary quantum-walk platforms.",
+   "genre_ids": [
+    "algo"
+   ]
+  },
+  {
+   "arxiv_id": "2612.18831",
+   "title": "A Size-precision Admissibility Criterion for Quantum Advantage in Quantum Linear Solvers",
+   "authors": [
+    "Julien Baglio"
+   ],
+   "published_at": null,
+   "abstract": "Quantum advantage for linear solvers is usually argued from query complexity, but the decisive quantities lie elsewhere. The quantum cost factorizes into shots, queries, and gates per query, and the shots, which read out the state, are not algorithmic. We prove that sampling $D$ components to accuracy $\\epsilon$ takes $\\Omega(D_{\\rm eff}/(p_{\\rm succ} f\\epsilon^2))$ repetitions, for post-selection probability $p_{\\rm succ}$, register share $f$ and effective length $D_{\\rm eff}\\le D$; with the solver's inverse, the best known readout costs $\\sqrt{D D_{\\rm eff}/(p_{\\rm succ} f)}/\\epsilon$. Against the classical cost, this gives a two-stage criterion for advantage, necessary but not sufficient, usable before any algorithm exists: an exponent gate, then a constant-factor test, reduced to one number, the break-even price $r^*$, the classical operations a logical gate may cost, to set against hardware roadmaps. It originates in AC power flow, where our Carleman lift removes the per-iteration readout seen as the main obstacle. Power flow still fails, structurally: on grids of up to 9,241 buses, readout and data access grow at least as fast as the classical solve, and much faster with conditioning. The criterion discriminates: a claimed exponential speedup for elastic waves is at most polynomial and fails, while the coupled oscillators it builds on pass, as does a 3D Poisson functional with linear elements and closed-form source. As consistency checks, it reproduces and sharpens three published verdicts by other groups. For the disputed nitrogenase (FeMoco) benchmark, the price alone decides: $r^*\\approx10^{10}$ per logical Toffoli lies between a gate's cost in qubit-cycles and in equivalent exascale operations, and, for a non-decaying initial-state overlap, we predict the quantum route beats an exascale machine at $N=404$ orbitals only if classical cost grows faster than $N^7$ to $N^8$.",
+   "genre_ids": [
+    "algo"
+   ]
+  },
+  {
+   "arxiv_id": "2612.20543",
+   "title": "Linear-query unitary synthesis with a classically computable Boolean oracle",
+   "authors": [
+    "Dominic W. Berry",
+    "Abhishek S. Rawat",
+    "Sophia Simon",
+    "Guang Hao Low"
+   ],
+   "published_at": "2026-12-13T08:40:38Z",
+   "abstract": "Aaronson and Kuperberg asked whether a polynomial-time quantum algorithm can implement any $n$-qubit unitary to constant error given access to a suitably chosen oracle. After more than 20 years OpenAI solved this problem, proving that such a circuit exists. However, the choice of construction uses $\\mathcal{O}(n^{52})$ queries and $\\mathcal{O}(n^{10})$ qubits, which is impractically large. Moreover, they do not specify an efficient classical procedure for constructing the oracle. We solve these problems, giving a scheme that requires only $\\mathcal{O}(n)$ queries and $\\mathcal{\\widetilde O}(n^2)$ qubits, along with an efficient classical algorithm to construct the oracle. More specifically, for $N=2^n$ the classical complexity is $\\mathcal{O}(N^3 n^4)$ at fixed accuracy. For arbitrary accuracy there are moderate polynomial factors in $\\log(1/\\epsilon)$.",
+   "genre_ids": [
+    "algo",
+    "complexity"
+   ]
+  },
   {
    "arxiv_id": "2612.18587",
    "title": "Loading mesh-based geometry via signed distance functions for quantum engineering simulations",
@@ -60,36 +113,6 @@
    "genre_ids": [
     "algo",
     "complexity"
-   ]
-  },
-  {
-   "arxiv_id": "2612.16714",
-   "title": "Benchmarking of Quantum Linear System Algorithms for Computational Fluid Dynamics in Aerospace Engineering",
-   "authors": [
-    "Mohammad Alhawwary",
-    "Andrew Gallo",
-    "Ishan Gore",
-    "Chao Lu",
-    "Kalyana Chakaravarthi Gottiparthi",
-    "Muralikrishnan Gopalakrishnan Meena"
-   ],
-   "published_at": null,
-   "abstract": "Quantum computing for computational fluid dynamics (CFD) has become an active research topic due to its potential to accelerate CFD simulations, especially of high-Reynolds-number (Re) turbulent flows that remain intractable classically. In particular, quantum linear system algorithms (QLSAs) have been projected to offer an exponential speed-up in comparison to linear or polynomial scaling for classical solvers. In this work, we benchmark QLSAs within a hybrid quantum classical CFD workflow in which the linear system arising from the implicit discretization of the Euler equations is solved at every iteration of a nonlinear (Newton) loop, with the goal of establishing a credible and reproducible benchmark of industrial utility. Two algorithms are considered: the canonical Harrow Hassidim Lloyd (HHL) algorithm and LuGo, an optimized quantum phase estimation (QPE) implementation that reduces the cost of constructing the QPE block of HHL. The benchmark is the supersonic flow in a 1D divergent nozzle, solved on ideal statevector and finite-shot simulators. HHL reproduces the classical solution, but about 100k shots are needed to reach 2% relative error, and the matrix condition number, which grows with the CFL number, governs circuit cost, accuracy, and trial-to-trial variability. LuGo delivers 28-56x end-to-end speed-ups over baseline HHL with no loss of accuracy or fidelity, and a structured rewrite of its QPE circuit reduces the depth by about another order of magnitude, yet the resulting circuits remain too deep for current quantum hardware. We also discuss how the evolving quantum software stack affects benchmark reproducibility and identify key improvements required before QLSAs can accelerate industrial CFD in the noisy intermediate-scale quantum (NISQ) era.",
-   "genre_ids": [
-    "algo"
-   ]
-  },
-  {
-   "arxiv_id": "2612.16258",
-   "title": "A superlinear quantum query lower bound for four-cycle detection",
-   "authors": [
-    "Troy Lee"
-   ],
-   "published_at": null,
-   "abstract": "We investigate how many quantum queries are needed to determine if a graph has a four-cycle in the adjacency-matrix model. In this model, one query reveals whether two vertices of the unknown $N$-vertex graph are adjacent. Childs and Kothari gave an algorithm with $\\tilde{O}(N^{5/4})$ queries. The best lower bound was the $\\Omega(N)$ bound from unstructured search. We prove that every bounded-error algorithm needs $\\Omega(N^{19/18})$ queries, even when the graph is bipartite with a known bipartition and contains at most one four-cycle. We also show that $O(N^{5/4})$ queries suffice, without logarithmic factors; more generally, $O(N\\sqrt{D})$ queries suffice when $D \\ge 1$ and every input without a four-cycle has root-mean-square degree at most $D$. For the lower bound we follow the method that Cornelissen, Gilani, and Zhou developed for triangle finding. We compare a random bipartite graph conditioned to have no four-cycle with one containing a single planted four-cycle, through a map on inputs that almost commutes with every query. The upper bound is a single dual adversary solution whose weights grow with the number of neighbors found so far. Both theorems are formalized in Lean 4.",
-   "genre_ids": [
-    "complexity",
-    "algo"
    ]
   }
  ]

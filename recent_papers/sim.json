@@ -1,6 +1,37 @@
 {
- "generated_at": "2026-12-14T20:33:03Z",
+ "generated_at": "2026-12-15T03:30:22Z",
  "papers": [
+  {
+   "arxiv_id": "2612.20042",
+   "title": "Neural-Network Backflow Resonating Valence Bond States for Frustrated Quantum Spin Systems",
+   "authors": [
+    "Luciano Loris Viteritti",
+    "Alessandro Sinibaldi",
+    "and Riccardo Rende"
+   ],
+   "published_at": "2026-12-12T15:27:07Z",
+   "abstract": "We introduce a new class of neural-network quantum states (NQS) that generalizes resonating valence bond (RVB) states, standard descriptions of quantum spin liquids, through a learned backflow transformation of the pairing matrix. The resulting ansatz reaches the exact ground state of two models on which traditional NQS, which map each spin configuration directly to its amplitude, typically fail, namely the Kitaev honeycomb model, which hosts a quantum spin liquid, and the rotated cluster model, whose long-range conditional correlations hinder the optimization. Moreover, this construction allows us to exploit physically motivated RVB states as a mean-field bias for the backflow pairing matrix, guiding the optimization toward an expected phase. Specifically, with the $\\mathbb{Z}_2$ Dirac spin liquid as bias, we obtain a new state-of-the-art variational energy for the $J_1$-$J_2$ Heisenberg model on the $10\\times10$ square lattice at $J_2/J_1=0.5$. Our construction extends naturally to other strongly correlated spin systems, such as the Kitaev-Heisenberg model, and, with a projector that only excludes doubly occupied sites, to doped Mott insulators.",
+   "genre_ids": [
+    "nisq",
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.19270",
+   "title": "Quantum algorithm for vibronic simulation of molecular aggregates",
+   "authors": [
+    "Fred Sun",
+    "Robert A. Lang",
+    "Alexandra Ram\\^oa",
+    "Matthew Pocrnic",
+    "Danial Motlagh"
+   ],
+   "published_at": "2026-12-11T19:02:17Z",
+   "abstract": "Coupled electronic and nuclear dynamics govern energy conversion and transport in molecular aggregates, but can become prohibitively expensive to simulate classically as system size increases. In this work, we develop a qubitization-based quantum algorithm for vibronic simulations of molecular aggregates with multiple electronic states and vibrational modes per molecule. The model includes coordinate-dependent on-site and nearest-neighbour electronic transitions, with extensions to nonlinear multimode couplings. The encoding retains all excitation manifolds supported by the local electronic basis, enabling simulations beyond the single- and few-excitation regimes. Our representative linear vibronic model contains $36$ monomers arranged on a $6 \\times 6$ lattice, with four electronic states and two vibrational modes per site, for which we use PennyLane to estimate that our algorithm requires $3.9 \\times 10^3$ Toffoli gates and $573$ qubits to block-encode the corresponding Hamiltonian. We outline prospective applications to triplet-pair dynamics in singlet-fission-enhanced photovoltaics, exciton transport in photocatalysts for hydrogen production, and singlet quenching in organic light-emitting diodes. Our algorithm provides a framework for investigating how molecular structure, packing, and excitation density influence vibronic dynamics of extended systems, with the aim of guiding the discovery of materials that support efficient exciton transport and conversion.",
+   "genre_ids": [
+    "sim"
+   ]
+  },
   {
    "arxiv_id": "2612.18740",
    "title": "Helical propagation of Lieb-Robinson correlations in the XY chain with a transverse field",
@@ -164,128 +195,6 @@
    "genre_ids": [
     "sim",
     "ft"
-   ]
-  },
-  {
-   "arxiv_id": "2612.17309",
-   "title": "Coherent-core simulation for quantum dynamics",
-   "authors": [
-    "Pablo Bermejo",
-    "M. Cerezo"
-   ],
-   "published_at": null,
-   "abstract": "The correlations generated during the evolution of a quantum system need not be equally important for all quantities of physical interest. Motivated by this observation, we introduce a general framework for simulating quantum dynamics called coherent-core simulation (CCS). In CCS, we exploit the structure of the evolution, possibly through a change of representation, to identify a subsystem, the coherent core, within which we retain the quantum dynamics. The rest of the system is treated as an environment whose influence on the core is described at a lower computational cost. In particular, we discuss how to couple the coherent core to effective fields, stochastic trajectories, and compressed quantum states, and how to account for additional quantum correlations by combining simulations on different coherent subsystems. CCS thus allows us to tailor the simulation of quantum dynamics to the physical quantities we wish to calculate.",
-   "genre_ids": [
-    "sim"
-   ]
-  },
-  {
-   "arxiv_id": "2612.15933",
-   "title": "QuantumBenchPhase: A quantum simulation and benchmarking library for generating phase diagrams",
-   "authors": [
-    "Adam Godel",
-    "Adrian Acosta",
-    "Maggie Bao",
-    "Connor Howe",
-    "Sarah Chehade",
-    "Vardaan Sahgal",
-    "Joan \\'Etude Arrow",
-    "Brian J. McDermott"
-   ],
-   "published_at": null,
-   "abstract": "Application-oriented quantum benchmarking increasingly centers on Hamiltonians rather than hardware metrics, but a Hamiltonian alone is not a benchmark: it must be mapped, swept across a parameter family, executed, and reduced to an observable. We argue that phase diagrams organize this workflow, asking whether a method reproduces the shape of an entire parameterized family, including any boundary where behavior changes, rather than a single circuit. We present QuantumBenchPhase (QBP), a modular open-source Python library that configures this workflow in one command. QBP provides built-in lattice models, the variational quantum eigensolver (VQE), iterative quantum phase estimation (IQPE), the density matrix renormalization group (DMRG), open and periodic boundaries, and parallel execution, and ingests any HamLib Hamiltonian. Its error mitigation (dynamical decoupling, zero-noise extrapolation, and M3 readout correction) shares a common interface, so new techniques plug in modularly. Because model, geometry, observable, method, backend, and mitigation are independent parameters of one specification, a single change isolates one variable, and quantum results are checked against classical or exact references. VQE reproduces the analytic Haldane energy landscape to a mean absolute error of 0.90 against DMRG's 0.011, and a noisy single-qubit band-structure run holds VQE's mean error to 0.013 against IQPE's 0.036. Hubbard spin structure factors recover paramagnetic, ferromagnetic, and antiferromagnetic phases, site densities separate hard-wall from soft-confinement boundaries, and on IQM Garnet our error mitigation cuts mean energy error from 2.08 to 0.79. HamLib's molecular hydrogen, transverse-field Ising, and 3-SAT Hamiltonians run through the same interface, resolving on hardware where a fixed 3-SAT instance family becomes unsatisfiable, to within 0.10 clauses.",
-   "genre_ids": [
-    "nisq",
-    "sim"
-   ]
-  },
-  {
-   "arxiv_id": "2612.17286",
-   "title": "Sampling Pauli-Propagated Operators with Neural Quantum States: Real-Time Correlations and Excitation Spectra of 2D Quantum Magnets",
-   "authors": [
-    "Arnab Bachhar",
-    "Tushar Kumar Jain",
-    "Raghav G. Jha",
-    "Alexander F. Kemper",
-    "Nicholas J. Mayhall"
-   ],
-   "published_at": null,
-   "abstract": "The excitation spectrum of a quantum magnet, which neutron scattering measures, follows from its real-time ground-state spin correlations. Computing these correlations in 2D is hard because it requires both an accurate correlated ground state and its time evolution. Quantum Monte Carlo (QMC) has a sign problem for frustrated magnets and yields only imaginary-time data, while matrix-product states (MPS) are limited by entanglement across the lattice width. Neural quantum states (NQS) describe frustrated ground states well but accumulate errors when evolved in time. We introduce PP-NQS, which splits the problem: Pauli propagation (PP), developed for quantum-circuit simulation, evolves the spin operator, while an NQS represents the ground state and is never evolved. The two are joined by a Monte Carlo average that needs only ratios of NQS amplitudes. Because Pauli strings that flip the same spins share one ratio, the network is evaluated once per group of strings rather than once per string, reducing the number of evaluations significantly. For the exact operator, the per-sample variance of this estimator is at most one at all times, however many strings the operator contains. Because the NQS is exactly translation invariant, one propagated operator yields every momentum. For sign-problem-free models (lattices of up to 900 spins for critical transverse field Ising model), PP-NQS follows published QMC and neural-network results, including the few-percent zone-boundary dip of the square Heisenberg lattice. For the frustrated J1-J2 model at J2/J1 = 0.5, it follows the exact real-time signal of the 6x6 lattice and recovers the known gap at M on 10x10 lattice beyond the reach of exact diagonalization and QMC.",
-   "genre_ids": [
-    "sim"
-   ]
-  },
-  {
-   "arxiv_id": "2612.16862",
-   "title": "Bath-induced locality in random projected entangled pair states: classical simulability, sampling, and the sign problem",
-   "authors": [
-    "Song Cheng"
-   ],
-   "published_at": null,
-   "abstract": "We give a deterministic classical algorithm for local observables and connected two-point correlations at arbitrary separation in random projected entangled pair states. On the $N$-site square torus with independent, identically distributed zero-mean complex Gaussian tensors of physical and bond dimensions $(p,D)$, for $p=2,D\\ge5$; $p=3,D\\ge3$; or $p\\ge4,D\\ge2$, any prescribed Hermitian $O$ on finitely many sites is estimated to additive error $\\epsilon\\|O\\|$ with probability $\\ge1-\\eta$ in $\\mathrm{poly}(N,\\epsilon^{-1},\\eta^{-1})$ arithmetic time. Through bath-induced locality, tracing unmeasured physical legs suppresses distant influence on local cavities, giving relative norm and local-weight estimates. On the same typical inputs, however, the paired virtual-index norm expansion retains an exponentially small average sign even under input-dependent invertible bond gauges and bounded-component contraction; unbiased importance sampling of these terms has exponential sample complexity at fixed relative root-mean-square (RMS) error. At $p=D=2$, a common mean $\\mu$ of magnitude at least six standard deviations also gives polynomial-time relative norm estimates. On even zero-mean tori ($p\\ge2$, $D\\ge6$), we adaptively sample a checkerboard color to total variation error $\\epsilon$, and at any fixed $p,D\\ge2$ we sample all sites on joined strips of density approaching $1$, with identity double tensors outside. Noiseless full projection removes all traces: under replica weighting, two-hole correlations then decay exponentially at $D=2$ and stay uniformly positive at $D\\ge3$, while under the original law their mean trace-norm correlation tends to its maximum $2$ as $D\\to\\infty$ for $N\\le D^h$ (fixed $h$). By contrast, binary readout noise ($0<q\\le1/2$) leaves a partial trace per qubit, restoring cavity locality at large fixed $D$ to sample all $N$ reported bits in polynomial time.",
-   "genre_ids": [
-    "sim"
-   ]
-  },
-  {
-   "arxiv_id": "2612.16047",
-   "title": "Benchmarking Quantum Algorithms for the Burgers' Equation based on the Lattice Boltzmann Method and the Cole-Hopf Linearization",
-   "authors": [
-    "Andrew Gallo",
-    "Melvina Quartey",
-    "Mohammad Alhawwary",
-    "Ishan Gore",
-    "Muralikrishnan Gopalakrishnan Meena"
-   ],
-   "published_at": null,
-   "abstract": "Quantum computing for solving partial differential equations at utility scale, either independently or as an assist to classical solvers, is an emerging field whose utility has not yet been fully demonstrated. Existing algorithms which suggest an advantage may not obtain practical utility until the advent of fault tolerant quantum computing. Until then, studies can begin to compare implementations using scalable cases and identify usefulness in a future engineering toolbox. Given the rapidly changing quantum computing landscape, some care needs to be taken in setting up and capturing those experiments and their environmental metadata for long-term comparison. Toward that end, we implement and compare two distinct approaches to solve the 1D viscous Burgers' equation: (1) a variation on the quantum lattice Boltzmann method which attempts to address the inherent nonlinearity, and (2) a case-applicable linearization proposed by Cole and Hopf followed by a quantum diffusion step. We report the errors in the quantum solutions, quantum resource utilization, and clock times and discuss suggestions for future comparisons.",
-   "genre_ids": [
-    "sim"
-   ]
-  },
-  {
-   "arxiv_id": "2612.15922",
-   "title": "Benchmarking Boundary-Driven Open-System Simulation with Optimized Circuits and Time Steps",
-   "authors": [
-    "Abhishek Shringi",
-    "Xiantao Li",
-    "Mahmut Taylan Kandemir"
-   ],
-   "published_at": null,
-   "abstract": "Open quantum systems govern dissipation, relaxation, and nonequilibrium transport, making their simulations a key computational primitive in quantum computing. Although quantum processors avoid exponential classical density-matrix scaling by realizing dissipation via ancilla coupling and reset, practical steady-state preparation is limited by entangling-gate overhead, circuit depth, ancilla control routing, and statistical sampling costs. Here, we benchmark and optimize digital quantum circuits for preparing stationary populations and transport currents in boundary-driven open spin chains. Comparing coherent shared-label dilations, dynamic feed-forward circuits, and rate-weighted randomized dissipation, we show that sampling one compensated boundary jump per step yields an endpoint-local, N+2-qubit Lie-Trotter circuit with markedly lower two-qubit gate and reset overhead.To further compress circuit depth, we introduce an offline warped-cosine time-step schedule validated by exact covariance propagation, which pairs coarse initial steps for fast relaxation with fine final steps to suppress stationary bias-cutting step counts by over 80% (up to 85.6% at N=100) for non-equilibrium steady states and transferring effectively to interacting XXZ chains. Combining resource scaling through N=100 with ten-site IBM-Phoenix experiments, we demonstrate the trade-offs between per circuit compression, sampling overhead, and observable-dependent error mitigation.",
-   "genre_ids": [
-    "sim"
-   ]
-  },
-  {
-   "arxiv_id": "2612.15682",
-   "title": "Programmable non-Hermitian relaxation in unitary circuits",
-   "authors": [
-    "M. Buchhold"
-   ],
-   "published_at": null,
-   "abstract": "We construct fermionic unitary circuits with programmable non-Hermitian relaxation in physical correlations. We combine coherent hopping with phase gates of random sign to obtain an exact closed sector of two-point coherences at arbitrary filling. Local unitary gates realize any real target propagator for these coherences up to a uniform decay factor, without particle loss or postselection. We give explicit gate constructions for standard models of non-Hermitian band theory, including the non-Hermitian SSH chain, coupled Hatano--Nelson ladders, and two-dimensional models with geometry-dependent and second-order skin effects. We demonstrate the construction by working out coherence and density relaxation in a nearest-neighbor chain, where averaging over the random signs dephases two-site orbitals. Combined with coherent hopping, this dephasing makes coherence propagation nonreciprocal. Changing the sign of the orbital mixing reverses the point-gap winding and switches the localization edge; a sign change across an interior bond localizes the coherence modes there. When the two sites have equal weight in the orbital, the same circuit can protect a moving dark mode at nonzero momentum. Slow scattering near this mode gives current relaxation proportional to $t^{-1/2}$ and superdiffusive growth of the density second moment proportional to $t^{3/2}$ with evolution time $t$. We give measurement protocols for coherence localization and chiral density transport. The asymmetric propagation of coherences persists at short times with density interactions comparable to hopping. On an open chain, the nearest-neighbor fermion gates map directly to local qubit gates, providing a route to implementation on quantum processors.",
-   "genre_ids": [
-    "sim"
-   ]
-  },
-  {
-   "arxiv_id": "2612.16840",
-   "title": "Glutathione Reactivity of Covalent Warheads: Laying the Groundwork for Fault-Tolerant Quantum Computing in Drug Discovery",
-   "authors": [
-    "Borna Zandkarimi",
-    "Christopher Malbon",
-    "Abhishek Mitra",
-    "Buu Pham",
-    "Cristian Cortes",
-    "Paola Bisignano",
-    "Arpan Kundu"
-   ],
-   "published_at": null,
-   "abstract": "Fault-tolerant quantum computing (FTQC) could improve molecular electronic-structure predictions, but its near-term value for drug discovery requires experimentally grounded targets. We develop a quantum-classical workflow for predicting glutathione (GSH) reactivity of covalent warheads and benchmark activation free energies against measurements for 50 compounds. Density functional theory (DFT) gives a mean absolute error (MAE) of 6.0 kcal/mol and systematically underestimates reaction barriers. Coupled-cluster singles and doubles with complete-basis-set correction (CCSD/CBS) lowers the MAE to 1.9 kcal/mol and gives a Spearman rank correlation of 0.70. For four diverse warheads, density matrix renormalization group (DMRG) calculations extrapolated to infinite bond dimension reveal coupled-cluster correlation-energy errors of up to 7 kcal/mol. Nevertheless, reactant and transition-state errors largely cancel, keeping barrier errors at or below 0.6 kcal/mol across these cases. Thus, accurate barriers alone do not establish that coupled-cluster correlation energies are accurate, and the extent of cancellation cannot be known in advance. We use these results to define an Additive-Subtractive Composite Reaction-Energy (A-SCORE) workflow that combines full-system coupled-cluster energies, complete-basis-set corrections, active-space corrections, and DFT thermal and entropic contributions. The active-space correction maps to quantum phase estimation. Resource estimates for four transition states span 247-1224 logical qubits, depending on the space-time tradeoff; even the largest active space (84 electrons in 59 orbitals) requires 426 logical qubits at maximum batching, suggesting that all targets may fall within the logical-qubit budgets projected for near-term FTQC hardware. These results establish GSH reactivity as an experimentally validated benchmark for FTQC in drug discovery.",
-   "genre_ids": [
-    "ft",
-    "sim"
    ]
   }
  ]

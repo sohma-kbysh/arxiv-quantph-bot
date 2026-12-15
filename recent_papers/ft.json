@@ -1,6 +1,54 @@
 {
- "generated_at": "2026-12-14T20:33:03Z",
+ "generated_at": "2026-12-15T03:30:22Z",
  "papers": [
+  {
+   "arxiv_id": "2612.20063",
+   "title": "Growth rates of catalytic gate sets and the cost of Clifford+T rotation synthesis",
+   "authors": [
+    "Yevgen Kotukh"
+   ],
+   "published_at": "2026-12-12T15:50:01Z",
+   "abstract": "Motlagh and Azad recently showed that three reusable catalyst qubits roughly halve the expected T-count of mixed-fallback synthesis of single-qubit rotations. We ask what fixes the size of this gain and how far it can be pushed. First, we classify single-qubit phase-kickback catalysts by exact enumeration of all 294840 single-qubit Clifford+T operators with T-count at most 12: the three known catalysts realise every kickback phase available with at most four T gates, and the first new phases cost five. Second, we treat a catalyst bank $B$ as a weighted gate set and give a normal form for the group it generates, an upper bound on the number of exactly implementable operators of a given T-cost, and its exponential growth rate $\\rho_B$. Third, we test the hypothesis that the cost of synthesis scales as $1/\\log_2\\rho_B$, which extends the $\\log_b(1/\\varepsilon)$ scaling of Bocharov, Roetteler and Svore to catalytic gate sets. With no fitted parameter it reproduces the three published slope ratios to within 2%. In our own optimiser of mixed-fallback protocols, run on seven banks including three not studied before, the fitted slopes equal $\\kappa/(2\\log_2\\rho_B)$ with $\\kappa$ between 1.28 and 1.36 while the slopes vary by a factor of 2.2; the measured slope ratios lie 1.6 to 5.5% below the prediction, a small but statistically significant deviation. Fourth, the hypothesis fails for deterministic, measurement-free catalytic synthesis, where the measured ratios deviate by between -26% and +46%; catalysts nevertheless reduce the mean deterministic T-count at $\\varepsilon=2^{-9}$ by 37 to 71%. Finally, the growth rate implies that single-qubit kickback catalysis is nearly saturated by the three known catalysts, and we show that the catalysts cannot be prepared exactly in Clifford+T but that their preparation error enters the error budget only once.",
+   "genre_ids": [
+    "ft"
+   ]
+  },
+  {
+   "arxiv_id": "2612.19504",
+   "title": "The Leakage Cost of Tailored Traps in Verifiable Blind Quantum Computation",
+   "authors": [
+    "Noureldin Mohamed",
+    "Saif Al-Kuwari"
+   ],
+   "published_at": "2026-12-12T00:02:45Z",
+   "abstract": "In trap-based verification of blind quantum computation, traps can be placed where an undetected deviation would cause the most damage. Because the damage depends on the client's secret computation, such a tailored placement leaks information and tells the server where to aim. We quantify this leakage cost by comparing an informed server, which knows the computation, with a leak-limited server, which sees only the placement label and chooses the deviation position and its Pauli type as a best response. Under simulation-based blindness, which label-indexed trappified schemes provide, the leak-limited cost depends only on the server's posteriors through a function G, and tailoring helps only where G is not convex. We give a computable regret certificate and weak- and strong-detection limits that explain when tailoring helps, and we extend the value-of-information results to realizable trap configurations. In four classes of delegated circuits, water-filling on the class-average profile outperforms full tailoring against a leak-limited server with eight test rounds and detection probability one half, and no announced rule improves on it by more than 4.1%.",
+   "genre_ids": [
+    "ft",
+    "qit",
+    "crypto"
+   ]
+  },
+  {
+   "arxiv_id": "2612.17841",
+   "title": "Logical Encoding, Error Mitigation, and Optimization in Variational Eigensolvers: A Two-Qubit H$_2$ Case Study of the NISQ-to-Early-Fault-Tolerant Transition",
+   "authors": [
+    "Yu Gan",
+    "Yuqing Li",
+    "Yue Yu",
+    "Jinglei Cheng",
+    "Guangyi Li",
+    "Zeguan Wu",
+    "Zolt\\'an Zimbor\\'as",
+    "Victor S. Batista",
+    "Junyu Liu"
+   ],
+   "published_at": null,
+   "abstract": "Moving variational quantum algorithms from noisy intermediate-scale quantum (NISQ) hardware to early fault-tolerant devices changes both how a circuit executes and how its parameters are optimized. We separate these two effects for the variational quantum eigensolver (VQE) on H$_2$ in a minimal basis, an exact two-qubit problem, protected by the [[5, 1, 3]] code using paired training and frozen-parameter evaluation. Under ideal syndrome extraction and single-fault recovery, protected Clifford errors in the energy and exact gradient fall from first to second order in the physical Clifford noise strength $\\lambda_C$, while pre-encoding noise on injected rotation states stays first order. In an exact logical-level simulation of the 19-qubit encoded protocol, encoding lowers the final energy error up to $\\lambda_C = 0.15$, cutting it by 195 mHa at $\\lambda_C = 0.05$ (176 mHa from execution bias and 19 mHa from a better learned state that proves sensitive to optimizer tuning), before reversing near the decoder fixed point $\\lambda_C \\simeq 0.19$. At a fixed qubit-shot budget, a second concatenation level helps only above a break-even shot count, located within a factor of two to four by a two-parameter semi-empirical rule. With hardware-rate molecular noise, full protection under ideal recovery leaves a second-order bias (0.24 mHa at $20\\times$ nominal rates) roughly four times below the 800-sample standard error of probabilistic error cancellation (PEC) despite a squared one-norm overhead of 1.002, showing that estimator variance, not one-norm overhead, decides whether mitigation after correction is worthwhile. Conversely, pre-encoding rotation noise or first-order recovery faults restore a first-order residual where PEC pays off at 103-104 accepted samples.",
+   "genre_ids": [
+    "ft",
+    "qec"
+   ]
+  },
   {
    "arxiv_id": "2612.18976",
    "title": "Universal logic with the toric code",
@@ -100,129 +148,6 @@
    ],
    "published_at": null,
    "abstract": "Processors built on high-rate quantum low-density parity-check codes typically require magic states transferred from a separate magic state factory. In this work, we instead cultivate a magic state in a small code and grow it in place into any odd-degree lift of that code. Growth into a larger code can lower the fault distance in general. We give an explicit protocol and prove that growing along a lift does not. A processor code can therefore prepare its own magic states whenever one of its quotients supports cultivation. This gives a general recipe for checking when a processor code is cultivatable, and searching for cultivatable codes otherwise. As an instance of delivery into a processor code, we directly cultivate a magic state into the Gross code, which we validate via the full non-Clifford simulation. We give further examples in mitten codes and two-block codes.",
-   "genre_ids": [
-    "qec",
-    "ft"
-   ]
-  },
-  {
-   "arxiv_id": "2612.17014",
-   "title": "Learning Atom Loss with Scalable Neural Decoders for Quantum Error Correction",
-   "authors": [
-    "J. Chen",
-    "Y. Jing",
-    "D. Niu",
-    "E. Xiong",
-    "W. Geng",
-    "C. Zhu",
-    "J. Liu",
-    "X. Lv"
-   ],
-   "published_at": null,
-   "abstract": "Neutral-atom quantum processors provide a scalable platform for fault-tolerant quantum computing, with atom loss representing a primary physical error mechanism. Lost atoms complicate syndrome decoding and must be actively replaced before vacancies accumulate. We address both challenges on surface codes with a single causal, multi-scale convolutional architecture, ASCEND. Progressively grown from distance 3 to 19 with favorable depth scaling, ASCEND reduces the logical error rate at distance 19 to 0.15 times that of envelope matching and 0.44 times that of its correlated variant under circuit-level noise. With final-readout loss flags, its effective loss distance scales nearly as $d$. Using only feed-forward convolutions without recurrent state, ASCEND decodes continuously in a streaming mode by evaluating each round once and maintains a stable logical error per round over 1,025 rounds at distance 9. We further explore using ASCEND for closed-loop atom replacement by adding an output head that estimates per-site loss probabilities. At $d=7$ under a projected rubidium noise model with a one-round feedback delay, this approach nearly halves the logical error per round compared with the best periodic schedule, while requiring only about one-sixth as many replacements. A single neural architecture therefore has the potential to unify scalable decoding and closed-loop control for neutral-atom qubits.",
-   "genre_ids": [
-    "qec",
-    "ft"
-   ]
-  },
-  {
-   "arxiv_id": "2612.16200",
-   "title": "Optimizing Quantum Error Correction Codes for Biased Noise with Spatial Non-Uniformity and Correlations",
-   "authors": [
-    "Remmy Zen",
-    "Giacomo Pantaleoni",
-    "Omprakash Chandra",
-    "John F. Kam",
-    "Fazeleh S. Kazemian",
-    "Thomas M. Stace",
-    "Gavin K. Brennen",
-    "Kavan Modi",
-    "Angus Southwell"
-   ],
-   "published_at": null,
-   "abstract": "Quantum error correction (QEC) codes are often designed and evaluated using independent and identically distributed noise. In physical devices, however, the noise is often biased toward one Pauli error, varies across the device, and can be correlated between qubits. We introduce a framework that tailors QEC codes to such noise in both the code-capacity and circuit-level settings. It combines three approaches of increasing cost: patch Clifford deformation, which optimizes a small repeating unit of qubits; global Clifford deformation; and direct code search. We test our framework on the surface, color, and bivariate bicycle codes. First, we find that the optimization needs an accurate model of the target noise. Deformations optimized in the code-capacity setting transfer poorly to the circuit-level setting, the code size matters, and the bias strength need not be known exactly but should not be underestimated. Second, the more costly approaches can give larger gains, but the cheapest one still gives a large gain. Direct code search often finds the best small codes, while patch deformation comes close to global deformation with a search space that does not grow with the code size. The patch improves the logical performance of the largest codes we study by 30-90$\\times$ under strong bias. These results suggest that tailoring codes to a characterized device, at least with a patch, is a low-cost way to improve QEC experiments.",
-   "genre_ids": [
-    "qec",
-    "ft"
-   ]
-  },
-  {
-   "arxiv_id": "2612.17243",
-   "title": "Parallel embedding for efficient magic in high-rate qLDPC codes",
-   "authors": [
-    "Friederike Butt",
-    "Kaavya Sahay",
-    "Gefen Baranes",
-    "Rohan Mehta",
-    "Mikhail D. Lukin"
-   ],
-   "published_at": null,
-   "abstract": "High-rate quantum low-density parity-check (qLDPC) codes have the potential to significantly reduce the overhead required to protect quantum information by storing many logical qubits within a single block of physical qubits. However, performing universal operations on selected logical qubits in these qLDPC codes without losing their encoding advantage is challenging. We introduce a new framework for efficient addressable non-Clifford magic operations on high-rate codes. Our approach is based on embedding small codes into larger qLDPC code blocks. By first reliably preparing small codes in specific resource states using magic-state cultivation, we can, under certain conditions, assign the qubits of the cultivated small codes to positions in a larger host code, enabling postselected code switching while preserving logical information. Selected logical gates on an identical data qLDPC code can then be implemented by transversal entanglement of the host code followed by its measurement. We use our approach to design high-fidelity addressable $\\mathrm{T}$, $\\sqrt{\\mathrm{T}}$, $\\mathrm{CS}$ and $\\mathrm{CC}Z$ gates on a range of code families including bicycle, tricycle, and ultra-high-rate codes, demonstrating savings of up to a factor of 8 in spacetime volume and up to a factor of 40 in logical error rate compared to state-of-the-art protocols. Further, these components can be integrated into arithmetic and quantum-simulation circuits, resulting in significant reductions in algorithmic spacetime overhead and accumulated logical error. Our results establish a new route towards spacetime efficient fault-tolerant quantum computation with high-rate qLDPC codes.",
-   "genre_ids": [
-    "qec",
-    "ft"
-   ]
-  },
-  {
-   "arxiv_id": "2612.16840",
-   "title": "Glutathione Reactivity of Covalent Warheads: Laying the Groundwork for Fault-Tolerant Quantum Computing in Drug Discovery",
-   "authors": [
-    "Borna Zandkarimi",
-    "Christopher Malbon",
-    "Abhishek Mitra",
-    "Buu Pham",
-    "Cristian Cortes",
-    "Paola Bisignano",
-    "Arpan Kundu"
-   ],
-   "published_at": null,
-   "abstract": "Fault-tolerant quantum computing (FTQC) could improve molecular electronic-structure predictions, but its near-term value for drug discovery requires experimentally grounded targets. We develop a quantum-classical workflow for predicting glutathione (GSH) reactivity of covalent warheads and benchmark activation free energies against measurements for 50 compounds. Density functional theory (DFT) gives a mean absolute error (MAE) of 6.0 kcal/mol and systematically underestimates reaction barriers. Coupled-cluster singles and doubles with complete-basis-set correction (CCSD/CBS) lowers the MAE to 1.9 kcal/mol and gives a Spearman rank correlation of 0.70. For four diverse warheads, density matrix renormalization group (DMRG) calculations extrapolated to infinite bond dimension reveal coupled-cluster correlation-energy errors of up to 7 kcal/mol. Nevertheless, reactant and transition-state errors largely cancel, keeping barrier errors at or below 0.6 kcal/mol across these cases. Thus, accurate barriers alone do not establish that coupled-cluster correlation energies are accurate, and the extent of cancellation cannot be known in advance. We use these results to define an Additive-Subtractive Composite Reaction-Energy (A-SCORE) workflow that combines full-system coupled-cluster energies, complete-basis-set corrections, active-space corrections, and DFT thermal and entropic contributions. The active-space correction maps to quantum phase estimation. Resource estimates for four transition states span 247-1224 logical qubits, depending on the space-time tradeoff; even the largest active space (84 electrons in 59 orbitals) requires 426 logical qubits at maximum batching, suggesting that all targets may fall within the logical-qubit budgets projected for near-term FTQC hardware. These results establish GSH reactivity as an experimentally validated benchmark for FTQC in drug discovery.",
-   "genre_ids": [
-    "ft",
-    "sim"
-   ]
-  },
-  {
-   "arxiv_id": "2612.16538",
-   "title": "Banana codes: High-Rate Planar Quantum Error Correction",
-   "authors": [
-    "Yosi Atia",
-    "Dorit Aharonov",
-    "Zvika Brakerski",
-    "Maor Shutman",
-    "Oded Kenneth",
-    "Netanel Lindner",
-    "Omri Golan"
-   ],
-   "published_at": null,
-   "abstract": "We introduce Banana codes, a family of non-CSS $[[5\\ell,2\\ell,3]]$ ($\\ell\\geq 3$) quantum error-correcting codes, exhibiting favorable qubit overhead and connectivity requirements for near-term implementations. The codes admit a highly local block-like structure, where a pair of logical qubits is supported around each of $\\ell$ five-qubit banana-shaped unit cells of a heavy-hexagonal lattice. Accordingly, the codes have a local distance 3: any number of sufficiently separated errors can be corrected with a local decoder, and the marginal probability for a logical error on any specified logical qubit is independent of the code size $\\ell$. With weight-5 stabilizers, the $40\\%$ encoding rate of Banana codes nearly saturates an asymptotic upper bound of $\\approx42.9\\%$, and exceeds the $1/3$ upper bound on weight-5, distance-3 CSS codes. Globally, the codes are defined on tori (or 1-dimensional strips or M\\\"obius strips), which can be cut to obtain a planar code with asymptotically unchanged rate. We construct two fault-tolerant syndrome extraction circuits that preserve the high rate and locality of the codes. The first circuit has a net rate $2/11$, including syndrome and flag qubits, and a (bulk) planar connectivity graph with maximal degree four, suited for existing super-conducting qubit platforms. The second circuit uses mutual-flagging to achieve a higher net rate $1/4$, at the cost of a thickness-2 connectivity graph with maximal degree six. This circuit is suited for trapped ion and neutral atom platforms, as well as upcoming super-conducting qubit devices with top and bottom couplers. Both circuits are benchmarked in memory simulations at physical error rate $p=10^{-3}$ and different idle error rates, showing logical error rates per logical qubit per round close to those of the distance-3 surface code, while maintaining $3.1\\times$ and $4.3\\times$ improvements in net rate.",
-   "genre_ids": [
-    "qec",
-    "ft"
-   ]
-  },
-  {
-   "arxiv_id": "2612.16341",
-   "title": "Structure theorem and angle bound for transversal gates of quantum codes",
-   "authors": [
-    "Koki Ehara",
-    "Junichi Haruna"
-   ],
-   "published_at": null,
-   "abstract": "For every quantum code on a finite-dimensional Hilbert space, we show that the group of logical actions of the transversal diagonal gates is the Pontryagin dual of a quotient of two integer lattices determined by the code projector. The logical actions of all transversal gates form a finite group exactly when every sum of single-qudit Hermitian operators preserving the code is detectable, which strengthens the Eastin-Knill theorem. We derive a tight lower bound on the total rotation angle of a transversal diagonal gate in terms of its logical phase difference and the diagonal distance.",
-   "genre_ids": [
-    "qec",
-    "ft"
-   ]
-  },
-  {
-   "arxiv_id": "2612.16049",
-   "title": "Practical Streaming Decoding of Surface Codes on a Single CPU",
-   "authors": [
-    "Riling Li"
-   ],
-   "published_at": null,
-   "abstract": "When a gate depends on a logical measurement, the controller must wait for the decoded outcome. We study this delay for two streaming decoders built on the Beyond Blossom matching engine. Exact fusion can revise earlier matches to recover a global minimum-weight correction. A sliding window commits corrections after one block of lookahead. On a single CPU, we decode $X$- and $Z$-check syndromes from rotated surface-code $X$-memory circuits at distances 13, 15 and 17. At a circuit noise rate of $p$ = 0.1%, both decoders averaged less than 1 $\\mu$s per round on one core at all three distances, fast enough to keep pace with a 1 MHz syndrome stream. With two decoder cores at distance 15, the mean delay from the scheduled final round to result delivery was below 8 $\\mu$s for both methods. Across 100 million 10,000-round trajectories at $p$ = 0.1% circuit noise, both decoders and a full-graph reference using the same engine agreed on every logical bit and matching weight.",
    "genre_ids": [
     "qec",
     "ft"

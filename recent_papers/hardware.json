@@ -1,6 +1,49 @@
 {
- "generated_at": "2026-12-14T20:33:03Z",
+ "generated_at": "2026-12-15T03:30:22Z",
  "papers": [
+  {
+   "arxiv_id": "2612.20125",
+   "title": "Quantum Information Advantage in Store-and-Query Problems on Superconducting Quantum Processors",
+   "authors": [
+    "Burhan G\\\"ulbahar"
+   ],
+   "published_at": "2026-12-12T17:05:02Z",
+   "abstract": "Store-and-query problems arise when a receiver must keep data until a later input selects the computation. A trapped-ion experiment recently certified quantum information advantage: classical protocols reaching a quantum memory's score provably need more bits than its qubits. We present, to our knowledge, the first quantum information advantage on superconducting IBM processors, certified under trusted isolation and stated loopholes in a proof-of-concept store-and-query task. Its 10 qubits amplitude-encode $2^{10}$ unstructured Gaussian records. A query names a random stabilizer basis; the score rates the records' energy at the reported graph frequency. We prove that a herald set before the query, with acceptance probability $\\alpha$, costs the certificate at most $\\log_2(1/\\alpha)$ bits. Two runs without storage certify 24.69 and 22.68 bits at 5 standard errors. Two heralded runs certify 11.84 and 18.16 bits after 16.64 and 8.32 $\\mu$s, only the second above its 12 stored qubits. A calibration-based noise model deviates from the mean scores by about 17%. A simulated heralded 20-qubit register would certify 9435 and 96 bits at assumed loading fidelities 1 and 0.1. The design points to exponentially larger memory advantages for receivers in massive communication networks if challenges of fault-tolerant hardware, loading, and storage times are solved.",
+   "genre_ids": [
+    "hardware"
+   ]
+  },
+  {
+   "arxiv_id": "2612.19089",
+   "title": "Topological parity protection and Anderson orthogonality catastrophe in the Fermi Polaron",
+   "authors": [
+    "Hugo Catala",
+    "Germ\\'an Rodrigo"
+   ],
+   "published_at": "2026-11-12T10:23:44Z",
+   "abstract": "We demonstrate a parity-protected topological crossover in the Fermi polaron with up to $N=24$ qubits on a quantum processor, where $N-2$ qubits represent the Fermi sea, one the impurity, and an ancilla implements Ramsey interferometry. Above a critical threshold at $N=12$, multi-branch spectral analysis reveals a universal Cooper-pair parity bifurcation as direct evidence of the Anderson orthogonality catastrophe. Analyzing fundamental and higher-order spectral excitations uncovers well-defined asymptotic susceptibility splittings, confirming that polaron renormalization is protected by bath parity.",
+   "genre_ids": [
+    "hardware"
+   ]
+  },
+  {
+   "arxiv_id": "2612.17961",
+   "title": "Deep Generative Optimization for Quantum Control",
+   "authors": [
+    "Shunsuke Daimon",
+    "Genko Genov",
+    "Ressa S. Said",
+    "Yu-ichiro Matsushita",
+    "Fedor Jelezko",
+    "Takeshi Ohshima",
+    "Takayuki Iwasaki"
+   ],
+   "published_at": null,
+   "abstract": "High-fidelity qubit control requires optimizing control pulses in a high-dimensional waveform space. Conventional methods, such as a gradient-free dressed chopped random basis (dCRAB) method, restrict waveforms to a linear combination of a limited set of basis functions, limiting expressivity and requiring many costly evaluations. We propose a deep generative optimization protocol using a variational autoencoder (VAE) that compresses 500-dimensional pulse waveforms into an 8-dimensional latent vector. The trained VAE decoder serves as an expressive waveform generator, enabling direct optimization in the low-dimensional latent space without relying on any predefined basis. Because the number of optimization variables is reduced, a direct-search optimizer can find high-fidelity pulses with fewer cost-function evaluations than conventional methods. Applied to a spin qubit under Ornstein--Uhlenbeck noise, our method reduces the average infidelity from 1.2% (best dCRAB waveform) to 0.9% at a noise correlation time of 100 us, a 25% reduction. Consistent improvement is observed across correlation times from 100 us to 0.01 us. Our approach is platform-agnostic and readily extensible to other qubit platforms, providing a scalable path to high-performance quantum control.",
+   "genre_ids": [
+    "hardware"
+   ]
+  },
   {
    "arxiv_id": "2612.18517",
    "title": "A Model-Free, Data-Driven Causal Graph Framework for Characterization and Calibration of Superconducting Quantum Chips",
@@ -217,55 +260,6 @@
    "genre_ids": [
     "hardware",
     "nisq"
-   ]
-  },
-  {
-   "arxiv_id": "2612.15901",
-   "title": "Optimal regulation of quantum gate fidelity with linear-quadratic-Gaussian control",
-   "authors": [
-    "J. P. Marceaux",
-    "Akel Hashim",
-    "Neelay Fruitwala",
-    "Kenneth Rudinger",
-    "K. Birgitta Whaley",
-    "Kevin Young"
-   ],
-   "published_at": null,
-   "abstract": "We introduce and experimentally demonstrate an optimal control strategy to regulate quantum gate fidelity over long time periods in the presence of controllable drift. In the small-coherent-error regime, gate infidelity is well approximated by a quadratic function of the error state, so minimizing this cost with linear-quadratic-Gaussian (LQG) control is equivalent to directly optimizing gate fidelity. Because LQG is the optimal solution to quadratic-cost problems with linear dynamics and Gaussian noise, our framework yields a theoretically optimal controller for regulating quantum gate fidelity under these assumptions. We experimentally implement a variant of LQG control on a superconducting quantum processor at the Advanced Quantum Testbed to regulate single- and two-qubit gates with intermittent observations over a week. Our results show that LQG control using errors estimated by robust phase estimation (RPE) maintains high-fidelity operation while substantially reducing calibration overhead relative to standard procedures, establishing our approach as a highly efficient and broadly applicable method for long-term quantum gate stabilization.",
-   "genre_ids": [
-    "hardware"
-   ]
-  },
-  {
-   "arxiv_id": "2612.16927",
-   "title": "Braiding eigenvalues around a third-order exceptional point on superconducting quantum computers",
-   "authors": [
-    "Karol Bartkiewicz",
-    "Adam Miranowicz",
-    "Andrzej Gnatowski",
-    "Krzysztof \\'Swi\\k{e}cicki",
-    "Jaros{\\l}aw Rudy"
-   ],
-   "published_at": null,
-   "abstract": "Exceptional points (EPs) are degeneracies of non-Hermitian systems where eigenvalues and eigenvectors coalesce. Their hallmark is topological: Encircle an EP and the eigenvalues are permuted, in a way fixed solely by the topology of the loop. Such braids have so far been measured in purpose-built devices and, more recently, simulated digitally on a superconducting processor. Unfortunately, braids of this kind are very difficult to realize on a gate-based processor, since it has neither native non-reciprocal couplings nor controlled loss. Here we show that both can be programmed by letting the modes interact with ancilla qubits, which are reset in the middle of the circuit. With this tool, we implement a non-reciprocal ring of three bosonic modes and sweep the phase of its feedback link around a third-order EP on two superconducting quantum processors: the five-qubit IQM Spark processor Odra and the 156-qubit IBM Heron processor. Our experimental results confirm the predictions of our noise model. We note the braid does not always survive: it disappears (i) when the circuit is long compared with the coherence time, and (ii) at short steps, where the reconstruction amplifies noise until it swamps the signal.",
-   "genre_ids": [
-    "hardware"
-   ]
-  },
-  {
-   "arxiv_id": "2612.16600",
-   "title": "Spectrally pure frequency-comb photon pairs through superlattice engineering",
-   "authors": [
-    "Muskan Arora",
-    "Romain Dalidet",
-    "Sebastien Tanzilli",
-    "Laurent Labonte",
-    "Jasleen Lugani"
-   ],
-   "published_at": null,
-   "abstract": "In this work, we numerically exploit superlattice engineering in lithium niobate on insulator waveguides for generating spectrally pure photon-pair states in a frequency comb structure spanning telecommunication band. Considering type II phase matched spontaneous parametric down conversion process in a superlattice waveguide, we examine the influence of waveguide design parameters on the output biphoton spectra, thus providing a strategy for frequency domain quantum state engineering. Based on this analysis, we propose an optimized superlattice waveguide design that supports multiple high purity, spectrally factorable photon pair states arranged in a frequency comb pattern, spanning 124 nm with a channel spacing of 7 to 8 nm. The proposed source holds a strong potential for frequency domain quantum technologies, including wavelength multiplexed quantum communication and quantum spectroscopy.",
-   "genre_ids": [
-    "hardware"
    ]
   }
  ]

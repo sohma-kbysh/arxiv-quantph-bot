@@ -1,6 +1,96 @@
 {
- "generated_at": "2026-12-16T02:57:35Z",
+ "generated_at": "2026-12-16T12:23:13Z",
  "papers": [
+  {
+   "arxiv_id": "2612.25098",
+   "title": "Quantum computing of scalar field cosmology",
+   "authors": [
+    "Babak Vakili"
+   ],
+   "published_at": null,
+   "abstract": "We explore the use of quantum computing methods in minisuperspace models of scalar field cosmology within a flat FRW background. Starting from the Wheeler-DeWitt constraint, we construct truncated Hamiltonians mapped onto Pauli operators and simulate them with the Variational Quantum Eigensolver. Both massless and massive scalar fields are analyzed for small cutoffs (N = 1, 2, 3), allowing us to compute spectra and expectation values of basic observables. Comparison with exact diagonalization shows that shallow variational circuits reproduce ground-state energies with good accuracy, while deviations appear in more sensitive observables such as the scale factor. These results demonstrate the feasibility of implementing quantum cosmological dynamics on near-term quantum devices and provide a proof of principle for encoding Wheeler-DeWitt models within quantum computational frameworks.",
+   "genre_ids": [
+    "nisq",
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.24372",
+   "title": "Efficient quantum circuits for spin-adapted fermionic double excitation operators",
+   "authors": [
+    "Oskar Graulund Lentz Rasmussen",
+    "Irfansha Shaik",
+    "Erik Kjellgren"
+   ],
+   "published_at": null,
+   "abstract": "We present efficient and exact quantum circuits for spin-adapted fermionic double excitation operators. The circuits are based on a sector decomposition of the spin-adapted operators unlike previous approaches and use no ancilla qubits. We explain the principles of the sector decomposition and the construction of the new circuits. We also describe how agentic tools were used to accelerate the circuit discovery and optimization process. The new circuits use up to 80% fewer two-qubit gates compared to previous circuits, significantly improving their viability in near-term quantum computing applications.",
+   "genre_ids": [
+    "nisq",
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.24567",
+   "title": "Near-term quantum computing using photons: boson sampling and emerging paradigms",
+   "authors": [
+    "Alexander Makarovskiy",
+    "Daniel J. Brod",
+    "Ulysse Chabaud",
+    "Ernesto F. Galv\\~ao",
+    "Ra\\'ul Garc\\'ia-Patr\\'on",
+    "L\\'eo Monbroussou",
+    "Samo Nov\\'ak",
+    "Changhun Oh",
+    "Nicol\\'as Quesada",
+    "Fabio Sciarrino",
+    "Nicol\\`o Spagnolo",
+    "Hugo Thomas",
+    "Ian Walmsley",
+    "Alex E. Jones",
+    "William R. Clements"
+   ],
+   "published_at": null,
+   "abstract": "Recent experimental progress has brought photonic quantum computing into a regime where large-scale implementations of the non-universal boson sampling model can arguably exceed state-of-the-art classical simulation for sampling tasks. However, translating this capability into useful applications has proved uneven, with some early proposals overtaken by classical methods while new directions continue to emerge. At the same time, improvements in adaptive and nonlinear photonic technologies are pushing near-term photonic computing beyond linear optics, into a regime between sampling and universal quantum computation, broadening the range of applications and opening new paths to practical quantum advantage. In this review, we cover the theory and experimental implementation of boson sampling with linear optics, together with the classical simulation and verification methods against which claims of quantum advantage have been tested. We also assess proposed applications in chemistry, machine learning, optimisation and graph theory. We then turn to the emerging paradigms of adaptive and nonlinear boson sampling, reviewing their simulation complexity, application potential and experimental progress, and how they provide routes towards universal, fault-tolerant photonic quantum computing. We conclude by discussing the lessons from over a decade of research into photonic boson sampling, and the open questions that remain as photonic systems scale through intermediate regimes towards universality.",
+   "genre_ids": [
+    "nisq",
+    "algo"
+   ]
+  },
+  {
+   "arxiv_id": "2612.23165",
+   "title": "Trained classically, deployed on 100-qubit processors: quantum generative models for spin-ensemble thermometry",
+   "authors": [
+    "Oleksandr Kyriienko"
+   ],
+   "published_at": "2026-12-14T19:00:40Z",
+   "abstract": "We propose a quantum generative model that is trained efficiently in total variation distance on probability distributions of interacting spin ensembles. We consider the thermal state of an effective Hamiltonian dressed by a dynamical sequence that corresponds to an instantaneous quantum polynomial-time (IQP) circuit. We show that all spin occupations are learned to high accuracy through a closed-form relation, with guarantees for the full distribution. We demonstrate that datasets can be augmented by deploying the learned model on quantum processors at scale. Running circuits with up to $102$ superconducting qubits, we generate $10^6$ samples within about ten seconds of cloud runtime and recover all $102$ occupations to within $0.004$ in the root mean square. From the dynamics of $100$ interacting qubits we also learn $153$ couplings with a median error of $5\\%$. Classical samplers do not keep up at larger scale. For IQP graphs of degree $20$ on $100$ qubits we estimate that exact sampling of $10^4$ bitstrings takes $16$ years on an exascale computer, and spoofers fitted to low-order correlations stay at a total variation distance of $0.3$ from a $24$-qubit model at occupations of one percent. We propose applications in which a model learned with few shots from real molecular or spin ensembles generates larger synthetic datasets and predicts unmeasured correlations and rare collective events, from nuclear-spin thermometry to the characterization of defects.",
+   "genre_ids": [
+    "nisq",
+    "qml"
+   ]
+  },
+  {
+   "arxiv_id": "2612.22530",
+   "title": "ArcQML: A Rust-native Quantum Machine Learning Framework",
+   "authors": [
+    "Songtao Liu",
+    "Xiangzhen Zhou",
+    "Fanxu Meng",
+    "Zhengyi Liu",
+    "Mingyu Huang",
+    "Xianglong Liu",
+    "Shenggang Ying",
+    "Guolong Cui",
+    "Zihao Liu",
+    "Jinlong Chen"
+   ],
+   "published_at": null,
+   "abstract": "Variational Quantum Algorithms (VQAs) combine a quantum ansatz with classical optimization of a task-dependent loss function. To simplify their implementation, we present ArcQML, a quantum machine learning framework implemented natively in Rust. ArcQML provides core capabilities for quantum circuit construction, state vector simulation, observable expectation evaluation, automatic differentiation, and parameter optimization. ArcQML supports single-state and batched-state vector simulation and represents observables as real linear combinations of Pauli strings. During gradient-based optimization, expectation values are returned as differentiable tensors that can be directly composed with classical operations and loss functions. Reverse-mode automatic differentiation propagates the derivatives of loss function through the classical operations, while a customized adjoint backward rule computes the gradients of circuit parameters. ArcQML supports applications including Variational Quantum Eigensolver (VQE), Quantum Neural Network (QNN), quantum state analysis, unitary synthesis, etc. We benchmark ArcQML against four baseline quantum machine learning frameworks: MindQuantum, PennyLane, TensorCircuit, and TensorFlow Quantum. Across 27 shared VQE benchmark configurations covering six molecular systems with 4-14 qubits and 6-134 circuit layers, ArcQML achieves average speedups of up to 4.17x and uses as little as approximately 1/90 of the peak resident memory required by the selected baseline quantum frameworks. For ten-qubit QNN across 25 configurations with 1-40 circuit layers and 4-64 CPU workers, ArcQML achieves average training speedups of up to 51.89x. These results demonstrate ArcQML's high computational efficiency across the evaluated workloads. The source code is available at https://quantumquill.arclightquantum.com/en/modules/arcqml/index.html.",
+   "genre_ids": [
+    "nisq",
+    "qml"
+   ]
+  },
   {
    "arxiv_id": "2612.24008",
    "title": "A Hybrid QAOA-Rodeo Algorithm Framework for Solving Combinatorial Optimization Problems",

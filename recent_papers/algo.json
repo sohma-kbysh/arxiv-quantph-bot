@@ -1,6 +1,81 @@
 {
- "generated_at": "2026-12-16T00:07:14Z",
+ "generated_at": "2026-12-16T02:57:35Z",
  "papers": [
+  {
+   "arxiv_id": "2612.24008",
+   "title": "A Hybrid QAOA-Rodeo Algorithm Framework for Solving Combinatorial Optimization Problems",
+   "authors": [
+    "Christopher I. Timms"
+   ],
+   "published_at": "2026-12-15T08:35:54Z",
+   "abstract": "This article proposes a hybrid quantum algorithm that combines Multi-Angle QAOA (MA-QAOA) with the Rodeo Algorithm (RA) to yield high fidelity solutions to combinatorial optimization problems in the presence of simulated noise. MA-QAOA serves to steer the initial wave function towards the solution state and the Rodeo Algorithm then amplifies this state exponentially. The hybrid approach allows for reduced exposure of the MA-QAOA algorithm to noise by limiting the number of layers required and for the Rodeo Algorithm to work efficiently by filtering a wave function with an already strengthened fidelity with the target state. The precise eigenvalues, which are required for the Rodeo Algorithm to amplify the target state consistently, can be determined by a proposed extension of the Rodeo Algorithm that uses additional control qubits as well as interference to exponentially suppress fluctuations in the cost function that hide the signal. This extended version enables an exponential increase in eigenvalue precision given a linear increase in quantum resources when cost Hamiltonians are examined due to the ease with which modular angles can be computed from very large ones. Both versions of the Rodeo Algorithm can be employed together to minimize the number of shots needed to acquire information about eigenvalues and also correct for readout errors that corrupt the solution being searched for on a qubit by qubit basis. If the problem's cost Hamiltonian involves relatively few eigenvalues, such as for the Max-Cut problem involving unweighted, 3-Regular graphs, the eigenvalue tomography techniques can be bypassed altogether by simply observing the behavior of the traditional Rodeo Algorithm for each of the relevant eigenvalues. The outcomes imply the possibility of solving combinatorial optimization problems with substantially elevated logical error rates compared with competing approaches.",
+   "genre_ids": [
+    "nisq",
+    "algo"
+   ]
+  },
+  {
+   "arxiv_id": "2612.23397",
+   "title": "Quantum Finite Element Method for the 3D Heterogeneous Poisson Equation Applied to Fracture Flow",
+   "authors": [
+    "John Kath",
+    "Austin Pechan",
+    "Daniel O'Malley"
+   ],
+   "published_at": "2026-12-14T22:31:59Z",
+   "abstract": "Predicting flow in fractured geologic networks requires resolving fracture structures across many length scales, because large fractures enable large fluid fluxes while small and intermediate fractures can alter connected pathways and strongly affect quantities of interest (QoI) such as percolation thresholds, leakage risk and effective permeability. These multiscale discretizations lead to large, ill-conditioned linear systems that are difficult to solve with classical methods at the resolutions needed for high fidelity hydrological modeling. Quantum linear system algorithms open a promising avenue to more scalable simulation, but their advantage depends critically on effective quantum preconditioning. In this work, we study a Bramble--Pasciak--Xu (BPX) frame quantum preconditioner for the 3D heterogeneous Poisson equation with fractal fracture permeability coefficients. For high contrast coefficients, combining a finite element method with a quantum adapted BPX preconditioner reduces the system size dependence of the quantum solver conditioning from $O(N^{1/3})$ to $O(\\log N)$, enabling a potential exponential improvement in the linear system solve complexity. We compare preconditioned and unconditioned quantum singular value transformation (QSVT) approaches, demonstrating that preconditioning substantially reduces the mesh dependent QSVT step count, while high coefficient contrast remains a key obstacle for resource efficient quantum simulation of highly heterogeneous fracture networks.",
+   "genre_ids": [
+    "algo",
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.23172",
+   "title": "Ancilla-Free Log-Depth Circuits for Mutually Unbiased Bases and Classical Shadows",
+   "authors": [
+    "Zhiyao Yang",
+    "Huangjun Zhu"
+   ],
+   "published_at": "2026-12-14T19:01:20Z",
+   "abstract": "Mutually unbiased bases (MUBs) are powerful tools for quantum information, but their efficient measurement on many qubits remains challenging. Using reversible finite-field Fourier transforms on the input register, we construct exact ancilla-free Clifford circuits for measuring in a complete set of $n$-qubit MUBs with optimal worst-case logarithmic depth and $\\mathcal{O}(n\\log n)$ gates under all-to-all connectivity. On $10^6$ qubits, we guarantee measurement circuit depth at most $614$, with classical processing of the measurement outcomes. We further construct a classical-shadow protocol based on pair-superposition measurements within MUBs, with the same asymptotic circuit resources. Its single-shot variance is at most $3\\|O\\|_2^2$ for any state and traceless Hermitian observable $O$, in contrast to the exponential worst-case variance of canonical MUB shadows. To reduce hardware reconfiguration, we reuse the basis-dependent circuit across a block of copies while varying only a final circuit of depth at most $\\lceil\\log_2 n\\rceil+1$. Sharing the basis adds at most $2^{-n}\\|O\\|_2^2$ to the variance of the block average.",
+   "genre_ids": [
+    "algo"
+   ]
+  },
+  {
+   "arxiv_id": "2612.22263",
+   "title": "Hybrid qudit-qubit implementation of Shor's algorithm",
+   "authors": [
+    "Andreas Lichtenstein",
+    "Kapil Goswami",
+    "Peter Schmelcher"
+   ],
+   "published_at": null,
+   "abstract": "Shor's algorithm factors an integer by finding the period of a modular function. Its qubit implementation requires a control register large enough to resolve the phases that encode this period. In this work, we investigate whether higher-dimensional quantum systems (qudits) can reduce the size of the register while retaining the probability of finding the period. Exact simulations show that the target encoding leaves the ideal measurement probabilities unchanged once the register can store all possible remainders. This motivates a hybrid implementation with qudits in the control register and qubits in the target register. In one of the instances studied, the smaller qudit control register represents all the phases exactly, while the qubit control register represents only a subset exactly. For the same instance, the hybrid implementation requires one ninth as many controlled-phase gates in the inverse quantum Fourier transform as the qubit-only implementation. Across the instances studied, the hybrid implementation gives comparable order-finding probabilities with a smaller control register. A separate analysis examines the effect of coherent logical gate errors on both implementations. These results identify the control register as a practical starting point for using qudits in Shor's algorithm, with the physical resource reduction depending on the cost of the higher-dimensional gates and modular arithmetic.",
+   "genre_ids": [
+    "algo"
+   ]
+  },
+  {
+   "arxiv_id": "2612.21426",
+   "title": "A unified quantum framework for the reducible Korteweg-de Vries equations via inverse scattering",
+   "authors": [
+    "Leyu Chen",
+    "Jiaming Sun",
+    "Jinhao Yuan",
+    "Yuyan Ye",
+    "Tiegang Liu",
+    "Jin-Peng Liu",
+    "Zhen Wang",
+    "Kun Wang"
+   ],
+   "published_at": null,
+   "abstract": "This paper develops a unified quantum framework for reducible variable-coefficient Korteweg--de Vries (KdV) equations via inverse scattering. A change of variables reduces these equations to the standard KdV equation, whose solution can be mapped back to the original physical field. For the standard KdV equation, the reference field is mapped to scattering data by solving a Lippmann--Schwinger equation via the quantum singular value transformation (QSVT). After decoupled linear time evolution, the field is reconstructed by solving a differentiated Marchenko equation via QSVT. This exact spectral evolution avoids iterative time marching and offers a potential advantage for long-time simulations. We establish a finite-grid error bound and estimate the computational complexity of the quantum algorithm. Numerical results from small-scale circuit tests to large-grid simulations confirm the accuracy of the framework. The framework combines inverse scattering with quantum linear solvers and offers a route to quantum simulation of nonlinear waves in other integrable systems.",
+   "genre_ids": [
+    "sim",
+    "algo"
+   ]
+  },
   {
    "arxiv_id": "2612.22172",
    "title": "Structure-Aware Exact Peeling for the Minimum Birkhoff Decomposition, with a Controlled Test of QAOA Proposals",

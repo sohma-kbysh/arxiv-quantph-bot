@@ -1,6 +1,38 @@
 {
- "generated_at": "2026-12-16T00:07:14Z",
+ "generated_at": "2026-12-16T02:57:35Z",
  "papers": [
+  {
+   "arxiv_id": "2612.24008",
+   "title": "A Hybrid QAOA-Rodeo Algorithm Framework for Solving Combinatorial Optimization Problems",
+   "authors": [
+    "Christopher I. Timms"
+   ],
+   "published_at": "2026-12-15T08:35:54Z",
+   "abstract": "This article proposes a hybrid quantum algorithm that combines Multi-Angle QAOA (MA-QAOA) with the Rodeo Algorithm (RA) to yield high fidelity solutions to combinatorial optimization problems in the presence of simulated noise. MA-QAOA serves to steer the initial wave function towards the solution state and the Rodeo Algorithm then amplifies this state exponentially. The hybrid approach allows for reduced exposure of the MA-QAOA algorithm to noise by limiting the number of layers required and for the Rodeo Algorithm to work efficiently by filtering a wave function with an already strengthened fidelity with the target state. The precise eigenvalues, which are required for the Rodeo Algorithm to amplify the target state consistently, can be determined by a proposed extension of the Rodeo Algorithm that uses additional control qubits as well as interference to exponentially suppress fluctuations in the cost function that hide the signal. This extended version enables an exponential increase in eigenvalue precision given a linear increase in quantum resources when cost Hamiltonians are examined due to the ease with which modular angles can be computed from very large ones. Both versions of the Rodeo Algorithm can be employed together to minimize the number of shots needed to acquire information about eigenvalues and also correct for readout errors that corrupt the solution being searched for on a qubit by qubit basis. If the problem's cost Hamiltonian involves relatively few eigenvalues, such as for the Max-Cut problem involving unweighted, 3-Regular graphs, the eigenvalue tomography techniques can be bypassed altogether by simply observing the behavior of the traditional Rodeo Algorithm for each of the relevant eigenvalues. The outcomes imply the possibility of solving combinatorial optimization problems with substantially elevated logical error rates compared with competing approaches.",
+   "genre_ids": [
+    "nisq",
+    "algo"
+   ]
+  },
+  {
+   "arxiv_id": "2612.22968",
+   "title": "A Fermionic Gaussian Solver for Quadratic Constrained Optimisation Problems",
+   "authors": [
+    "Utso Bhattacharya",
+    "Filip Marijanovic",
+    "Yi-Fan Qu",
+    "Lorenzo Fioroni",
+    "Vincenzo Savona",
+    "Manfred Sigrist",
+    "and Eugene Demler"
+   ],
+   "published_at": "2026-09-30T16:57:42Z",
+   "abstract": "Quadratic constrained binary optimization (QCBO) is central to combinatorial decision-making, yet binary variables and feasibility constraints make such problems computationally hard. We introduce Constrained Fermionic Gaussian Annealing (C-FGA), which maps binary variables to fermionic occupations and linear inequalities to continuous slack variables. A hybrid projected imaginary-time flow jointly optimizes both within a fermionic Gaussian ansatz with the number of parameters scaling quadratically in system size. Benchmarked against Gurobi, C-FGA achieves favorable quality-runtime trade-offs.",
+   "genre_ids": [
+    "nisq",
+    "qml"
+   ]
+  },
   {
    "arxiv_id": "2612.19771",
    "title": "Hardware-Aware Quantum Compilation for Mixed-Sign Multilevel Retail Pricing",

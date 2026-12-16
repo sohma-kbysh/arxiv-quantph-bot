@@ -1,6 +1,123 @@
 {
- "generated_at": "2026-12-16T00:07:14Z",
+ "generated_at": "2026-12-16T02:57:35Z",
  "papers": [
+  {
+   "arxiv_id": "2612.23667",
+   "title": "Quantum simulation of chemistry with polylogarithmic scaling in basis size",
+   "authors": [
+    "Di Fang"
+   ],
+   "published_at": "2026-12-15T03:43:28Z",
+   "abstract": "Nonrelativistic quantum chemistry is governed by many-body systems with Coulomb interactions. In first quantization, the Coulomb singularity causes the gate counts of prior state-of-the-art circuits for both dynamics and ground-state energy estimation to scale at least polynomially with the number $M$ of one-particle basis functions, as does the operator norm of the Coulomb interaction. Despite the difficulties, can we nevertheless achieve a polylogarithmic dependence on $M$ in the gate count? In this work, we construct a first-quantized interaction-picture circuit for Hamiltonian simulation whose gate count scales only as $\\operatorname{polylog}(M)$, an exponential improvement over the $\\widetilde{O}(M^{1/3})$ scaling of prior state-of-the-art algorithms. This improvement in basis-size dependence carries over directly to ground-state energy estimation. The key idea is to directly block-encode the time integral of the interaction-picture Hamiltonian instead of the instantaneous Hamiltonian itself. Our circuit exploits destructive interference inspired by continuum structure. Including spatial discretization errors, we obtain gate complexities that scale polylogarithmically with inverse precision for dynamics and nearly linearly for ground-state energy estimation, improving upon all prior end-to-end complexity bounds for both tasks.",
+   "genre_ids": [
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.23548",
+   "title": "Dynamical Symmetries: From Spin Chains to NMR Spectra of Molecules",
+   "authors": [
+    "Jakub Paw{\\l}owski",
+    "Nicolas Loizeau",
+    "Marcin Mierzejewski",
+    "and Berislav Bu\\v{c}a"
+   ],
+   "published_at": "2026-12-02T11:41:32Z",
+   "abstract": "Most numerical approaches to quantum dynamics propagate in time either a state or an observable. In this work, we adopt a different approach. We derive and implement a numerical algorithm for finding the operators that generate the dynamics, i.e., the dynamical symmetries of the Hamiltonian. Utilizing this concept, we then build a computational framework that provides an accurate description of both short-time and infinite-time dynamics of local operators, in integrable as well as chaotic systems. Describing the dynamics in the regime of long but finite times is more challenging, as it requires dynamical symmetries with progressively increasing spatial support. To address this regime, we develop a numerical method that yields approximate results. We apply this approach to study quantum dynamics across a diverse range of problems, including integrable and chaotic one-dimensional spin chains, the two-dimensional transverse-field Ising model, and NMR spectra of complex molecules.",
+   "genre_ids": [
+    "sim",
+    "other"
+   ]
+  },
+  {
+   "arxiv_id": "2612.23537",
+   "title": "Subspace Enrichment for Distributed-Memory Real-Space Parallel DMRG",
+   "authors": [
+    "Matthew Blomquist",
+    "Gregor Dai\\ss{}",
+    "Alec Dektor",
+    "Elijah Pelofske",
+    "Philip Fackler",
+    "William Godoy",
+    "Abhijith Jayakumar",
+    "Katherine Klymko",
+    "Neil Mehta",
+    "Pedro Valero-Lara",
+    "Patrick Diehl",
+    "Ermal Rrapaj"
+   ],
+   "published_at": "2026-12-15T01:27:58Z",
+   "abstract": "The density-matrix renormalization group (DMRG) is a leading numerical method for computing ground states of strongly correlated quantum systems, but its inherently sequential sweep structure limits the system sizes and bond dimensions accessible in practice. Real-space parallel DMRG alleviates this bottleneck by partitioning the matrix product state across processors and updating partitions concurrently, distributing both computation and memory. However, increasing the number of partitions slows per-sweep convergence relative to serial DMRG and, in systems with periodic or long-range couplings, two-site updates can stall in local minima. In this work, we extend real-space parallel DMRG with subspace-enrichment methods-including single-site DMRG with density-matrix correction (DMRG1c), strictly single-site DMRG (DMRG3s), controlled bond expansion (CBE), and alternating minimum energy (AMEn)-as well as hybrid variants. We benchmark these algorithms on a 100-site periodic spin-1 Heisenberg chain and a frustrated 12x12 triangular-lattice Heisenberg cylinder up to a bond dimension of 7516, examining stability, per-sweep convergence, and strong scaling. While local subspace enrichment improves convergence in serial and low-rank runs, global-residual methods such as AMEn can oscillate or stagnate at higher partition counts. To mitigate rank dependent convergence degradation on periodic systems, we introduce a global Ritz correction that fits a low-rank approximation of the global residual and combines it with the distributed state via a Rayleigh-Ritz step. Overall, we find the single-site methods with subspace enrichment, particularly DMRG1c, DMRG3s, and CBE, deliver a substantially better mix of parallel scalability and convergence behavior than the distributed two-site DMRG and that our global Ritz correction approach achieves the lowest, nearly rank-independent, error on the periodic chain.",
+   "genre_ids": [
+    "sim",
+    "other"
+   ]
+  },
+  {
+   "arxiv_id": "2612.23226",
+   "title": "Forecasting Local Quantum Dynamics with Quantum Simulators",
+   "authors": [
+    "Ruojing Peng",
+    "Andrew Zhao",
+    "Lachlan P. Lindoy",
+    "Michael T. Solomon",
+    "Eliott Rosenberg",
+    "Joonho Lee"
+   ],
+   "published_at": "2026-12-14T19:26:17Z",
+   "abstract": "Quantum systems inherently exchange energy and information with their environment. The resulting open quantum dynamics are hard to simulate with classical computers, especially at long times and in complex environments. With advances in quantum technology, quantum simulators can realize such dynamics directly, but noise limits their reliability to short evolution times. Here, we propose learning environmental memory from short-time quantum-simulator data, then using it to classically forecast local dynamics to much longer times. We establish rigorous guarantees on the accuracy and efficiency of our method, and we show that regimes in which our algorithm succeeds remain hard for classical computers. We demonstrate the method using one- and two-site measurements from an 85-qubit quantum simulation of a two-dimensional XY model and numerical simulations of prototypical open quantum systems. This hybrid quantum-classical approach extends quantum simulations of open systems beyond readily accessible evolution times, which may remain limited even in the fault-tolerant era.",
+   "genre_ids": [
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.21570",
+   "title": "Free-Reflection Quantum Signal Processing",
+   "authors": [
+    "Minbo Gao",
+    "Zhengfeng Ji"
+   ],
+   "published_at": null,
+   "abstract": "Quantum signal processing (QSP) reduces single-operator quantum algorithm design to univariate polynomial approximation, yet many quantum tasks require ordered transformations of noncommuting operators. To realize such ordered noncommutative transformations, we introduce free-reflection quantum signal processing (FQSP), which extends QSP to noncommutative polynomials in free Hermitian reflections under indexed oracle access. Specifically, every universally contractive degree-$d$ reflection polynomial admits a degree-preserving isometric completion. Every degree-$d$ polynomial isometry can then be synthesized in at most $2d$ queries without enlarging its ancilla dimension, characterizing query complexity up to a factor of two. In the two-reflection case, FQSP recovers standard QSP and quantum singular value transformation (QSVT), providing a natural noncommutative generalization of both frameworks. While general completions can have exponential ancilla dimension, for ordered product polynomials we show that the universal reflection norm over arbitrary dimensions is already attained by traceless single-qubit reflections, yielding a $(K+2)\\times(K+2)$ Hankel SDP and a completion using only $O(\\log K)$ ancilla qubits at minimum subnormalization. As applications, we obtain unified algorithms for ordered operator products and quantum dynamics. First, we establish noncommutative quantum fast-forwarding, showing that any ordered product $P_K \\cdots P_1$ of $K$ noncommuting projectors can be block-encoded with worst-case optimal query complexity $\\Theta(\\min\\{K,\\sqrt{K\\log(1/\\varepsilon)}\\})$, polylogarithmic gate overhead, and $O(\\log K)$ ancilla qubits. FQSP also achieves optimal query complexity for time-dependent Hamiltonian simulation and time-dependent Lindbladian simulation, and optimal square-root time scaling for shifted-access imaginary-time evolution.",
+   "genre_ids": [
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.23397",
+   "title": "Quantum Finite Element Method for the 3D Heterogeneous Poisson Equation Applied to Fracture Flow",
+   "authors": [
+    "John Kath",
+    "Austin Pechan",
+    "Daniel O'Malley"
+   ],
+   "published_at": "2026-12-14T22:31:59Z",
+   "abstract": "Predicting flow in fractured geologic networks requires resolving fracture structures across many length scales, because large fractures enable large fluid fluxes while small and intermediate fractures can alter connected pathways and strongly affect quantities of interest (QoI) such as percolation thresholds, leakage risk and effective permeability. These multiscale discretizations lead to large, ill-conditioned linear systems that are difficult to solve with classical methods at the resolutions needed for high fidelity hydrological modeling. Quantum linear system algorithms open a promising avenue to more scalable simulation, but their advantage depends critically on effective quantum preconditioning. In this work, we study a Bramble--Pasciak--Xu (BPX) frame quantum preconditioner for the 3D heterogeneous Poisson equation with fractal fracture permeability coefficients. For high contrast coefficients, combining a finite element method with a quantum adapted BPX preconditioner reduces the system size dependence of the quantum solver conditioning from $O(N^{1/3})$ to $O(\\log N)$, enabling a potential exponential improvement in the linear system solve complexity. We compare preconditioned and unconditioned quantum singular value transformation (QSVT) approaches, demonstrating that preconditioning substantially reduces the mesh dependent QSVT step count, while high coefficient contrast remains a key obstacle for resource efficient quantum simulation of highly heterogeneous fracture networks.",
+   "genre_ids": [
+    "algo",
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.21426",
+   "title": "A unified quantum framework for the reducible Korteweg-de Vries equations via inverse scattering",
+   "authors": [
+    "Leyu Chen",
+    "Jiaming Sun",
+    "Jinhao Yuan",
+    "Yuyan Ye",
+    "Tiegang Liu",
+    "Jin-Peng Liu",
+    "Zhen Wang",
+    "Kun Wang"
+   ],
+   "published_at": null,
+   "abstract": "This paper develops a unified quantum framework for reducible variable-coefficient Korteweg--de Vries (KdV) equations via inverse scattering. A change of variables reduces these equations to the standard KdV equation, whose solution can be mapped back to the original physical field. For the standard KdV equation, the reference field is mapped to scattering data by solving a Lippmann--Schwinger equation via the quantum singular value transformation (QSVT). After decoupled linear time evolution, the field is reconstructed by solving a differentiated Marchenko equation via QSVT. This exact spectral evolution avoids iterative time marching and offers a potential advantage for long-time simulations. We establish a finite-grid error bound and estimate the computational complexity of the quantum algorithm. Numerical results from small-scale circuit tests to large-grid simulations confirm the accuracy of the framework. The framework combines inverse scattering with quantum linear solvers and offers a route to quantum simulation of nonlinear waves in other integrable systems.",
+   "genre_ids": [
+    "sim",
+    "algo"
+   ]
+  },
   {
    "arxiv_id": "2612.22596",
    "title": "Local noise induces ultraslow-spreading probability plateaus in localized chains",

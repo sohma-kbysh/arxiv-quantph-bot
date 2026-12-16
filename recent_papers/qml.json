@@ -1,6 +1,54 @@
 {
- "generated_at": "2026-12-16T00:07:14Z",
+ "generated_at": "2026-12-16T02:57:35Z",
  "papers": [
+  {
+   "arxiv_id": "2612.23556",
+   "title": "Hybrid Quantum Machine Learning for Passive OS Fingerprinting",
+   "authors": [
+    "Jae Sung Kim",
+    "La Alsulaim",
+    "Daniel Justice"
+   ],
+   "published_at": "2026-12-15T01:45:15Z",
+   "abstract": "We apply a hybrid quantum-classical classifier to passive operating system fingerprinting, a task well solved by classical machine learning but not previously attempted with variational quantum circuits. Packets from the CIC-IDS 2017 capture are converted to nPrint bit vectors, stripped of label-leaking columns, and reduced to 20 features by XGBoost gain ranking. The circuit assigns one feature per qubit under a ternary angle encoding, then applies four variational layers, each re-uploading the input and combining trainable $R_Y$ and $R_Z$ rotations with a CNOT ring augmented by fixed long-range shortcuts at offsets 5 and 10. Over 12 OS versions on a stratified held-out split, the model reaches parity with a feature-matched XGBoost baseline (0.365 against 0.348 macro F1; 48.8 against 49.8 percent accuracy). We claim no quantum advantage: the margin is single-seed, and a residual path to the classifier head means the circuit's own contribution is not isolated. Under a random packet split, 20 inputs recover only 52 percent of the macro F1 this data supports, so the binding constraint is register width rather than ansatz design. Beyond the scores, the paper is a worked path from packet captures to qubits, a use of quantum computing in security other than cryptography and an evaluation protocol for testing whether such a layer earns its cost.",
+   "genre_ids": [
+    "qml"
+   ]
+  },
+  {
+   "arxiv_id": "2612.22968",
+   "title": "A Fermionic Gaussian Solver for Quadratic Constrained Optimisation Problems",
+   "authors": [
+    "Utso Bhattacharya",
+    "Filip Marijanovic",
+    "Yi-Fan Qu",
+    "Lorenzo Fioroni",
+    "Vincenzo Savona",
+    "Manfred Sigrist",
+    "and Eugene Demler"
+   ],
+   "published_at": "2026-09-30T16:57:42Z",
+   "abstract": "Quadratic constrained binary optimization (QCBO) is central to combinatorial decision-making, yet binary variables and feasibility constraints make such problems computationally hard. We introduce Constrained Fermionic Gaussian Annealing (C-FGA), which maps binary variables to fermionic occupations and linear inequalities to continuous slack variables. A hybrid projected imaginary-time flow jointly optimizes both within a fermionic Gaussian ansatz with the number of parameters scaling quadratically in system size. Benchmarked against Gurobi, C-FGA achieves favorable quality-runtime trade-offs.",
+   "genre_ids": [
+    "nisq",
+    "qml"
+   ]
+  },
+  {
+   "arxiv_id": "2612.21577",
+   "title": "Efficient property learning via continuous-variable quantum reservoirs",
+   "authors": [
+    "Junjie Yi",
+    "Yinfei Li",
+    "Sanjib Ghosh",
+    "Jiangwei Shang"
+   ],
+   "published_at": null,
+   "abstract": "Quantum reservoir computing (QRC), as an extension of reservoir computing to the quantum regime, provides a promising machine learning paradigm for complex learning tasks due to its simple training procedure and flexible physical implementation. In this work, we propose an efficient continuous-variable quantum reservoir framework, in which the inputs interact with a continuous-variable reservoir and the measurement data are used as features for linear regression. Specifically, the framework is applied to estimate expectation values of local and global observables, as well as to identify entanglement witnesses for multipartite states. The influence of different internal connection structures within the reservoir on task performance is systematically investigated. The results indicate that reservoirs with more complex internal connections exhibit enhanced learning capability. Furthermore, the predictive performance of the proposed framework is evaluated in a time-series prediction task, demonstrating its versatility beyond quantum property learning. Overall, these results demonstrate that the continuous-variable quantum reservoir framework enables efficient property learning, and its performance can be further improved through appropriate optimization of the internal connections, measurement strategies, and input protocols.",
+   "genre_ids": [
+    "qml"
+   ]
+  },
   {
    "arxiv_id": "2612.21188",
    "title": "Signal In, Denoised Signal Out: Quantum Wavelet Hard Thresholding with a Data-Generated Kraus Mask",

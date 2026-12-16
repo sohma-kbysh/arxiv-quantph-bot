@@ -1,6 +1,129 @@
 {
- "generated_at": "2026-12-16T00:07:14Z",
+ "generated_at": "2026-12-16T02:57:35Z",
  "papers": [
+  {
+   "arxiv_id": "2612.23769",
+   "title": "Pure three-qubit entanglement already needs infinitely many currencies",
+   "authors": [
+    "Seth Douglas",
+    "Nidhal Mghirbi"
+   ],
+   "published_at": "2026-12-15T05:33:26Z",
+   "abstract": "Two parties can reversibly convert pure entanglement to Bell pairs at the entropy rate. In 1999 Bennett, Popescu, Rohrlich, Smolin and Thapliyal asked whether finitely many currencies suffice for more parties. We prove that no finite list suffices even for pure three-qubit states. A list of k pure states of arbitrary finite dimensions can reversibly generate at most k members of an explicit one-parameter family of Rohrlich states studied by Groisman, Linden and Popescu. We allow collective local operations with unlimited classical and sublinear quantum communication. Generators may appear on both sides at bounded rates. Only net rates must match, with vanishing trace distance on the whole output. We prove the existence of fully additive, asymptotically continuous measures monotone on average under local operations and classical communication. Their explicit values on distinct family members are linearly independent functions of a real parameter. The bound and these properties of the measures are formally verified in Lean. Their values on the three Bell pairs sum to more than two, answering a question of Vrana. The three Bell pairs, GHZ and W together cannot generate even one member reversibly. In larger dimensions we bound the loss on a round trip through any fixed list.",
+   "genre_ids": [
+    "qit"
+   ]
+  },
+  {
+   "arxiv_id": "2612.23385",
+   "title": "An autoformalization of Haar measure tools in quantum information using Lean",
+   "authors": [
+    "Melody Lee",
+    "Yanting Teng"
+   ],
+   "published_at": "2026-12-14T22:20:25Z",
+   "abstract": "We present a Lean 4 library that formalizes the framework for performing integrals over Haar random unitaries. We formalize the core mathematical foundation of Schur-Weyl duality and its application to Weingarten calculus. In particular, Haar averages under conjugation by tensor powers of random unitaries admit an expansion in terms of permutation operators. These calculations involve $k!$ permutation operators acting on a tensor product space of dimension $d^k$, making higher-order calculations increasingly cumbersome to verify manually. We verify the associated trace equations for arbitrary tensor order and dimension, the standard inverse-Gram formula for $k\\leq d$, and explicit expressions for the first, second, and fourth Haar moments. We demonstrate their use in quantum machine learning, classical shadows, and random quantum circuits. More broadly, lean-haar is a step toward a community Lean codebase for quantum information theory involving Haar averaging.",
+   "genre_ids": [
+    "qit"
+   ]
+  },
+  {
+   "arxiv_id": "2612.23230",
+   "title": "Entanglement formation under local operations and restricted communication in infinite dimension",
+   "authors": [
+    "Kohdai Kuroiwa"
+   ],
+   "published_at": "2026-12-14T19:33:12Z",
+   "abstract": "We prove that the entanglement formation cost under local operations and negligible communication equals the regularized entanglement of purification for any infinite-dimensional bipartite state with finite entropy on at least one subsystem. In entanglement formation, two parties use Bell pairs to prepare many copies of a target bipartite state. The standard framework of local operations and classical communication (LOCC) assumes free and unrestricted classical communication, which can be unrealistic in practice. In finite dimensions, Terhal, Horodecki, Leung, and DiVincenzo (2002) studied this task when communication per copy vanishes in the many-copy limit. They characterized the optimal cost in terms of the entanglement of purification, which quantifies the minimum pure-state entanglement needed to account for a state's classical and quantum correlations. Many physical systems used to store and transmit quantum information have infinitely many energy levels, and even a bound on mean energy need not confine their states to a finite-dimensional subspace. However, the counting arguments and continuity bounds in the finite-dimensional proof do not extend directly to this setting. Here, we first extend Lo and Popescu's entanglement dilution protocol to infinite dimensions by introducing a refined notion of weak typicality. The resulting protocol achieves the stated cost using only local operations and one-way classical communication at a vanishing rate. We then prove optimality even when two-way quantum communication is allowed at a vanishing rate. To this end, we establish one-sided asymptotic continuity of the entanglement of purification under the same entropy condition. Our results thus establish the fundamental limits of entanglement formation in infinite-dimensional physical systems under stringent communication constraints.",
+   "genre_ids": [
+    "qit"
+   ]
+  },
+  {
+   "arxiv_id": "2612.23130",
+   "title": "Lattice Anomalies: Magical and Nonfactorizable",
+   "authors": [
+    "Shunta Takahashi",
+    "Zhi Li",
+    "Beni Yoshida"
+   ],
+   "published_at": "2026-12-14T19:00:01Z",
+   "abstract": "Lattice anomalies can obstruct onsiteability of symmetry operators while admitting symmetric short-range entangled (SRE) states. Such anomalies exhibit fractional information flow along the boundary, even though this is forbidden for ordinary one-dimensional quantum cellular automata (QCAs). We argue that this apparent puzzle can be resolved by emergent nonfactorizable Hilbert space structures on the boundary associated with symmetric SRE bulk states. For Clifford lattice-anomalous symmetries, we prove that no symmetric stabilizer SRE state can exist and that any symmetric SRE state must carry extensive magic. This obstruction follows from the fact that local Pauli stabilizer constraints lead to a Hilbert space that is factorizable up to local Clifford transformations and therefore cannot support fractional information flow. We then investigate a non-Clifford lattice anomaly admitting a symmetric product state and identify the emergent nonfactorizable structure underlying its fractional boundary flow. We introduce a matrix-valued index of the sector-dependent information flow and generalize the construction to realize fractional flow of $1/m$ for arbitrary integers $m\\geq 2$. Our results highlight the central role of emergent boundary constraints in understanding lattice anomalies and their implications for quantum entanglement and magic.",
+   "genre_ids": [
+    "qit"
+   ]
+  },
+  {
+   "arxiv_id": "2612.22836",
+   "title": "Attaining the limits of quantum hypothesis testing: Optimal errors up to constant factors",
+   "authors": [
+    "Arick Grootveld",
+    "Mark Wilde"
+   ],
+   "published_at": null,
+   "abstract": "Quantum Stein's lemma concerns distinguishing two quantum states by making use of many identical copies of them. One constrains the probability of rejecting the first state when it was prepared and minimizes the probability of accepting it when the second was prepared. The negative logarithm of this minimum has a leading term linear in the number of copies and a known square-root correction. For every fixed error tolerance in $(0,1)$, we prove that the next term in the negative logarithm of the minimized error probability is one-half the logarithm of the number of copies, with a bounded remainder. Our achievable bound matches the known converse for every fixed finite-dimensional pair of quantum states with finite relative entropy and positive relative entropy variance. For noncommuting states, the measurement resolves the shared permutation symmetry and then performs one binary test. The proof uses Schur--Weyl duality, a spectral shift for the second state, and elementary trace inequalities. The key estimate holds uniformly over the decision threshold and is sharp enough to determine the error probability up to constant factors.",
+   "genre_ids": [
+    "qit"
+   ]
+  },
+  {
+   "arxiv_id": "2612.22054",
+   "title": "Sufficiency and Limits of Bargmann-Invariant Tests for Set Imaginarity",
+   "authors": [
+    "Yuqin Wang",
+    "Yu Guo"
+   ],
+   "published_at": null,
+   "abstract": "Set imaginarity characterizes whether a family of quantum states can be made simultaneously real under a common unitary transformation, extending the resource theory of imaginarity to a basis-independent setting. Bargmann invariants provide a fundamental tool for detecting set imaginarity, but existing completeness results are essentially restricted to qubits. Here we determine when the reality of all Bargmann invariants (trace words) guarantees simultaneous realification. For pure-state families in dimension $d$, the optimal uniform detection length is $d+1$. For mixed-state families, the criterion is complete precisely for two states in dimensions $d\\leq7$, three states in dimensions $d\\leq5$, and four or more states in dimensions $d\\leq3$. Beyond these regimes, we construct families with set imaginarity whose Bargmann invariants are real at every order. Completeness is restored whenever the real linear span of the states contains a Hermitian operator with a nondegenerate spectrum, a condition that holds generically. Under this condition, the optimal detection length for $d\\geq3$ lies between $2d$ and $d^2$ and coincides with that for two states, independently of the family size.",
+   "genre_ids": [
+    "qit"
+   ]
+  },
+  {
+   "arxiv_id": "2612.21041",
+   "title": "Symmetric-Side Channels, Fisher Informations and Dimensionality",
+   "authors": [
+    "Shreyas Iyer",
+    "Sukanya Ghosal",
+    "Rabsan Galib Ahmed",
+    "Alexander Meiburg",
+    "Graeme Smith"
+   ],
+   "published_at": null,
+   "abstract": "The optimal rate of quantum communication over a channel is captured by its quantum capacity, $Q$. It is given by a formula that maximizes the coherent information over arbitrarily many copies of the channel, but it is unknown whether a finite number of copies always suffices. The symmetric-side channel-assisted quantum capacity, $Q_{ss}$, is the capacity of a channel augmented by an arbitrarily large symmetric quantum channel. It has a single-letter formula, but again it was unknown whether a finite-dimensional symmetric channel suffices for the optimisation problem. In this work, we show that in many cases it does not suffice. Namely, for full Kraus rank quantum channels with a positive $Q_{ss}$, it is not attained. Moreover, it can take an arbitrarily large symmetric-side channel even to achieve some positive coherent information. This happens as one approaches a full Kraus rank channel on the anti-degradable boundary. As a result, determining whether the $Q_{ss}$ of a channel is positive can be quite challenging. Nevertheless, we show that $Q_{ss}>0$ for a surprising range of channels: any qubit to qubit channel that is not anti-degradable has positive $Q_{ss}$, as does any non-anti-degradable depolarising channel in any finite dimensions. In fact, for depolarising channels near the anti-degradable boundary, we can make a reasonable estimate for the size of the symmetric-side channel required for a positive coherent information. We also discuss some implications for the (unassisted) quantum capacity, and provide a quantum channel on countably infinite dimensions that does have a non-attainable finite quantum capacity.",
+   "genre_ids": [
+    "qit"
+   ]
+  },
+  {
+   "arxiv_id": "2612.22511",
+   "title": "Characteristic-function framework for arbitrary ladder-operator operations in continuous-variable teleportation",
+   "authors": [
+    "Mingjian He",
+    "Shouyin Liu"
+   ],
+   "published_at": null,
+   "abstract": "Continuous-variable teleportation over long-distance links is limited by loss accumulated during distribution. We develop a characteristic-function framework for general non-Gaussian operations, that is, arbitrary polynomials in the ladder operators applied to a zero-mean Gaussian state. The operated state is a Gaussian multiplied by a polynomial, and the fidelity becomes a finite sum of Gaussian moments, without numerical quadrature or Fock-space truncation. Applied to the Vaidman--Braunstein--Kimble protocol with a lossy two-mode squeezed vacuum resource, the framework shows that adding more ladder operations raises the mean photon number but scales the photon-number distribution suboptimally, so the fidelity gain is limited. The same framework makes the truncated noiseless linear amplifier analyzable. A small order saturates at small gain while a larger gain needs a higher order, and under loss the optimal squeezing decreases with the gain. Notably, the fidelity gain is not determined by the mean photon number alone. In the families examined, operations that retain the vacuum component perform better.",
+   "genre_ids": [
+    "qit",
+    "network"
+   ]
+  },
+  {
+   "arxiv_id": "2612.22902",
+   "title": "A Quantum de Finetti Theorem for Full LOCC",
+   "authors": [
+    "Fernando Granha Jeronimo",
+    "Pei Wu",
+    "Haochen Xu"
+   ],
+   "published_at": null,
+   "abstract": "We prove a quantum de Finetti theorem for fully interactive LOCC measurements, in which the parties may keep quantum memory and communicate for any number of rounds. For every $N$-extendible state $\\rho_{AB}$ there is a separable state $\\sigma_{AB}$ such that $\\|\\rho_{AB}-\\sigma_{AB}\\|_{\\mathsf{LOCC}} \\le O(\\sqrt{\\log d_A/N})$, where $d_A$ is the dimension of $A$. This extends the bound of Brand\\~ao, Christandl and Yard for $N$-extendible states from one-way to fully interactive LOCC. More generally, if a state on $AB_1\\cdots B_N$ is invariant under permutations of the $B$ systems, then its marginal on $AB_1\\cdots B_k$ is within LOCC distance $O(\\sqrt{k\\log(d_Ad_B^{k-1})/N})$ of a mixture of product states $\\sigma^A\\otimes(\\sigma^B)^{\\otimes k}$, where $d_B$ is the dimension of each $B$ system. The same bounds hold for separable measurements and, more generally, for measurements with positive partial transpose (PPT). We also prove a two-sided version for states with a joint extension that is separately exchangeable. Our main tool is a forging lemma. For every state $\\omega_{ABC}$, a channel acting on $C$ alone produces a substitute for $B$ that such measurements, up to a partial transpose, cannot distinguish from $B$ by more than $I(A:B\\mid C)$ in relative entropy. As an application, polynomially many unentangled proofs do not help a verifier whose two-outcome measurement is LOCC, separable, or PPT. For every polynomially bounded $k\\ge2$, $\\mathsf{QMA}^{\\mathsf{LOCC}}(k)=\\mathsf{QMA}^{\\mathsf{SEP}}(k)=\\mathsf{QMA}^{\\mathsf{PPT}}(k)=\\mathsf{QMA}$.",
+   "genre_ids": [
+    "qit",
+    "complexity"
+   ]
+  },
   {
    "arxiv_id": "2612.22293",
    "title": "No Finite Reversible Entanglement-Generating Set for Three-Qubit Pure States",

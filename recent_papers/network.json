@@ -1,6 +1,69 @@
 {
- "generated_at": "2026-12-15T20:28:47Z",
+ "generated_at": "2026-12-16T00:07:14Z",
  "papers": [
+  {
+   "arxiv_id": "2612.22277",
+   "title": "Sample Complexity of Distributed Quantum Verification With Noisy Entanglement",
+   "authors": [
+    "Kyoungho Cho",
+    "Minsu Kim",
+    "Wooyeong Song",
+    "Ilkwon Sohn",
+    "Yongsoo Hwang",
+    "Jeongho Bang"
+   ],
+   "published_at": null,
+   "abstract": "Quantum networks connect separate processors into larger computing platforms, but their usefulness also depends on efficiently verifying distributed outputs. Yet, complete knowledge of every individual link can still miss what makes verification efficient. We establish an excess-purity law for distinguishing symmetric and antisymmetric Werner states with calibrated Bell-diagonal resources and local Bell readout. Matching upper and lower bounds identify a single governing quantity: the purity of the entire block above its maximally mixed value. Whenever this excess is nonzero, its inverse determines the optimal fixed-error data-copy cost, even after optimizing all classical processing of the complete records. We further prove an exponential separation that no individual-link characterization can reveal. Two sources supply exactly the same maximally mixed pair states, yet their optimal costs under unrestricted local operations and classical communication grow exponentially or remain bounded as the registers grow. Independent uniform Bell errors give the former; one uniform error shared across the block gives the latter, achieved directly without entanglement distillation. Correlations can therefore remove an exponential repetition cost without improving a single link. These results provide a practical design principle: select and characterize whole resource blocks according to the information they preserve for the intended measurement, alongside supply and calibration costs. They point toward quantum computing networks whose resources and verification procedures are designed together.",
+   "genre_ids": [
+    "network"
+   ]
+  },
+  {
+   "arxiv_id": "2612.19476",
+   "title": "Optimal Discarding and Swapping Policies in Quantum Repeater Chains",
+   "authors": [
+    "Christos Chalkias",
+    "Jan A. Krzywda",
+    "Evert van Nieuwenburg"
+   ],
+   "published_at": "2026-12-11T23:12:18Z",
+   "abstract": "The quality and speed of establishing long-range entanglement in a quantum repeater chain are ultimately limited by hardware imperfections. How close a chain gets to that hardware limit is decided by its control policy: when to swap stored links and when to discard the old ones. Optimizing the joint control of swapping and discarding for multi-repeater networks is crucial for practical implementation. We examine hardware-optimal policies in homogeneous chains of $N = 4$ to $9$ nodes and compare them with swap-ASAP, the standard policy in practice. We find three regimes that are distinguished by the swap probability $p_s$ and the product of the cutoff time $c$ and the entanglement generation probability $p_e$. When swaps are deterministic ($p_s = 1$) or memory is short ($c\\,p_e \\le 1$), always swapping and optimizing only the discards is within 5% of the optimal end-to-end delivery time. If swaps are unreliable ($p_s \\le 0.5$) and memories are long-lived ($c\\,p_e > 3.5$), swap scheduling alone can recover most of the gain over swap-ASAP. In between ($c\\,p_e = 2.0$-$3.5$), controlling only one of the two is more than 5% slower than the optimum in most cases, and swaps and discards must be optimized jointly.",
+   "genre_ids": [
+    "network"
+   ]
+  },
+  {
+   "arxiv_id": "2612.19836",
+   "title": "QFedSGD: A Quantum Federated SGD with Bounded Latency",
+   "authors": [
+    "Saurav Awasthi",
+    "Debajyoti Bera",
+    "Bapi Chatterjee"
+   ],
+   "published_at": "2026-12-12T10:27:17Z",
+   "abstract": "Federated optimisation enables training machine learning models over distributed and heterogeneous clients while preserving data locality and privacy. Recent works in quantum computing have demonstrated provable speedup for stochastic gradient-based optimisation in an oracle-based setting using quantum variance reduction techniques. In this work, we study whether such quantum advantages extend to the federated settings. We present QFedSGD, a quantum federated stochastic gradient descent algorithm for a distributed network of a quantum server and quantum clients. Our algorithm retains the quantum speedup over classical federated SGD, does not use quantum communication channels, and guarantees a worst-case latency bound. QFedSGD is powered by a QME++, a quantum algorithm to reduce the mean and variance of a multi-dimensional output of a quantum process. We also present a pluggable secure aggregation module that preserves client privacy but at the cost of pre-shared entangled qubits. Our results suggest that quantum resources may offer attractive advantages in distributed optimisation.",
+   "genre_ids": [
+    "qml",
+    "network"
+   ]
+  },
+  {
+   "arxiv_id": "2612.19602",
+   "title": "Multiplexing requirements for entanglement distribution in distributed quantum computing",
+   "authors": [
+    "Ada Warren",
+    "Y. Batuhan Yilmaz",
+    "Johannes Borregaard",
+    "Hans-Arno Jacobsen",
+    "Aharon Brodutch"
+   ],
+   "published_at": "2026-12-12T03:29:14Z",
+   "abstract": "Fault-tolerant distributed quantum computers will require a steady supply of high-fidelity Bell pairs between quantum processing units, but hardware constraints limit the number of parallel interconnects. A central design question is how many interconnects a given entanglement distribution protocol and hardware configuration requires to produce distilled Bell pairs at a target rate and fidelity. Evaluating this across protocols with different generation and error rates typically requires detailed distillation simulations, which are computationally expensive. We show that Rains' bound, an upper bound on distillable entanglement, provides a useful, computationally inexpensive metric for comparing multiplexing requirements. We apply it to compare the double-click protocol, which relies on coincident photon pair detection, with a memory-assisted variant that allows for asynchronous photon detection to increase the generation rate at the cost of a higher error rate. Rains' bound predicts the parameter regimes where the rate gain outweighs the error penalty, leading to lower multiplexing requirements for the memory-assisted protocol. Gate-level simulations using the DEJMPS entanglement distillation protocol confirm this prediction, with the Rains-bound estimate of the relative multiplexing gain agreeing with the simulated ratio to within a factor of about 3. For a target rate of 10 kHz and final Bell pair infidelity below 1%, the simulations show more than an order-of-magnitude reduction in the number of interconnects required for the memory-assisted protocol at low photon arrival probabilities and low photon storage errors.",
+   "genre_ids": [
+    "network",
+    "ft"
+   ]
+  },
   {
    "arxiv_id": "2612.22886",
    "title": "Enhancing the Versatility of Controlled Remote Operations on Qudits with a Single Sender and Multiple Receivers",

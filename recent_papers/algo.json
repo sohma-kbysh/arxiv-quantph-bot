@@ -1,6 +1,95 @@
 {
- "generated_at": "2026-12-15T20:28:47Z",
+ "generated_at": "2026-12-16T00:07:14Z",
  "papers": [
+  {
+   "arxiv_id": "2612.22172",
+   "title": "Structure-Aware Exact Peeling for the Minimum Birkhoff Decomposition, with a Controlled Test of QAOA Proposals",
+   "authors": [
+    "Karthikeya Machiraju",
+    "Sreekuttan L S"
+   ],
+   "published_at": null,
+   "abstract": "We study the Minimum Birkhoff Decomposition problem: writing a doubly stochastic matrix as a convex combination of the fewest permutation matrices. Our solver builds every decomposition by exact peeling: for sparse matrices, a frequent-value rule that infers likely weights from repeated residual values, with a consistency cost and an ownership penalty that excludes cells belonging to other terms; for dense matrices, a max-min rule with a residual tie-break. Large neighbourhood search and exact MILP and CP-SAT models then improve the result. All 375 QOBLIB-03 decompositions are accepted as exact by the official checker. Against the best published exact entry for each instance on the QOBLIB record as of 10 December 2026, the solver improves on 206, ties 160 and is worse on 9. On large sparse families it reaches K = N, up to 65% fewer permutations than the best exact entry (100 against 279.9 on B100_100). These families are built from N weighted permutations, and the frequent-value rule recovers this planted structure from the matrix values alone, so K = N matches the generator size. 23 results are proven optimal, and 77 are proven optimal among integer-weight decompositions. We also test a QAOA sampler that proposes permutations for the small block of rows each peel step leaves ambiguous. Exhaustive enumeration of the same blocks (at most 12 qubits), the ceiling for any sampler, does not improve the solver, so sampling is not the bottleneck at this size, even with a one-step lookahead scorer. At equal CPU time, QAOA in every peel step against no block proposals is better on 21 instances, worse on 42 and tied on 312 (Wilcoxon p = 0.025); against the board it scores 191/175/9 better/tied/worse. At block level, an XY mixer makes QAOA far more accurate than the X mixer, but simulated annealing is more accurate and faster.",
+   "genre_ids": [
+    "nisq",
+    "algo"
+   ]
+  },
+  {
+   "arxiv_id": "2612.20863",
+   "title": "Structural Resource Laws for Quantum Block Encoding",
+   "authors": [
+    "Xi-Ning Zhuang",
+    "Chao Wang",
+    "Meng-Han Dou",
+    "Zhao-Yun Chen",
+    "Yu-Chun Wu",
+    "Guo-Ping Guo"
+   ],
+   "published_at": null,
+   "abstract": "Fault-tolerant quantum algorithms promise exponential speedups for scientific computing, but the cost of block encoding their input operators can erase these gains. Quantum block-encoding complexity can vary from polylogarithmic to polynomial in the matrix dimension $N$, even among matrices with identical row-sparsity distributions. Here we establish a structural framework for quantum operator access through information-theoretic lower bounds and explicit Clifford+$T$ constructions. Circuit complexity is constrained by the information a computational task must resolve and the cost of routing it, while subnormalization reflects the strength and organization of operator couplings. For discrete connectivity, we uncover a hierarchy of distinguishable structures separating coordinate-dependent complexity from intrinsic topological and measurement-dependent barriers. For the same family of bounded-degree quantum walks, changing only the measurement resolution increases the optimal worst-case sampling cost from $\\Theta(\\log N)$ to $\\Theta(N)$ gates at fixed evolution time and accuracy with unrestricted workspace. For analytic continuum operators, information saturation under grid refinement enables polylogarithmic block-encoding complexity even for dense quadrature kernels. For coupled operators, Perron--Frobenius assembly attains the optimal worst-case subnormalization permitted by blockwise norm bounds, yielding a $\\Theta(q)$ improvement over grouped Fourier LCU in a distinct-harmonic $q$-field diffusion benchmark. We further establish that efficient operator access can coexist with BQP-complete kinetic-energy estimation in coupled oscillators with nonuniform analytic masses. Together, these results provide a systematic approach to designing quantum operator access at the resolution required by physical applications, guiding the search for practical quantum advantage.",
+   "genre_ids": [
+    "algo",
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.20026",
+   "title": "QPSVT: Quantum Pairwise Singular Value Transformation",
+   "authors": [
+    "Mejbah Ahammad"
+   ],
+   "published_at": "2026-12-12T15:12:18Z",
+   "abstract": "Many ways of comparing two quantum states $\\rho$ and $\\sigma$ depend only on the generalized eigenvalues of the pair: the max-relative entropy, the Hilbert projective metric and the maximal $f$-divergences, including the geometric R\\'enyi divergences. Existing quantum algorithms for these measures invert $\\sigma$, so they need full-rank, well-conditioned states. We prove three main results. First, these measures reduce exactly to the generalized singular values of stacked factors of $\\rho$ and $\\sigma$, giving estimators that invert neither state and allow singular $\\sigma$ and different supports; the geometric R\\'enyi estimator uses $\\tilde O(\\kappa_{\\rm eff}(\\Lambda+\\Lambda')/\\epsilon)$ queries, and with square-root factors or copies its cost is dimension-independent. Second, this cost is optimal in $\\kappa_{\\rm eff}$ and $\\epsilon$ for small purifying registers, and with copies $\\Omega(1/(\\lambda_+\\epsilon^2))$ are necessary, so some price for conditioning is unavoidable; conversely, on $n$-qubit instances where our copy-based estimator needs $O(1)$ copies, any strategy that measures the two states separately needs $\\Omega(2^{n/2})$. Third, for any matrix pair $(A,B)$, with $B$ possibly singular or rectangular, a degree-$d$ polynomial of the generalized singular values costs $\\tilde\\Theta(\\kappa_M d)$ queries and estimating them to precision $\\eta$ costs $\\tilde\\Theta(\\kappa_M/\\eta)$, where $\\kappa_M$ is the condition number of $M=[A;B]$. The upper bounds use a quantum pairwise singular value transformation (QPSVT): generalized singular values are cotangents of principal angles, so QSVT on a pair of projectors transforms them. The lower bounds and all results for states are new. Exact simulations check every reduction and bound; in three diagnostic tasks QPSVT matched a dedicated baseline once and lost twice, and we claim no practical quantum advantage.",
+   "genre_ids": [
+    "algo"
+   ]
+  },
+  {
+   "arxiv_id": "2612.19592",
+   "title": "Generalized Rooted Products Approximate Base Graph at Any Layer",
+   "authors": [
+    "Addison Ballif",
+    "Ada Chan"
+   ],
+   "published_at": "2026-12-12T03:05:30Z",
+   "abstract": "We study the continuous-time quantum walks on the generalized Cartesian product of graphs, viewed as a generalization of the rooted product that allows multiple base graphs. We give sufficient conditions on the generalized Cartesian product for layer-wise approximation of the quantum walk using any linear combination of the adjacency matrices of the base graphs as Hamiltonian. Finally, we construct an infinite family of graphs that achieve layer-wise universal pretty good state transfer, layer-wise universal pretty good fractional revival, and layer-wise $\\epsilon$-uniform mixing.",
+   "genre_ids": [
+    "algo"
+   ]
+  },
+  {
+   "arxiv_id": "2612.21188",
+   "title": "Signal In, Denoised Signal Out: Quantum Wavelet Hard Thresholding with a Data-Generated Kraus Mask",
+   "authors": [
+    "Brani Vidakovic"
+   ],
+   "published_at": null,
+   "abstract": "Under amplitude encoding, wavelet coefficients are the amplitudes of a single quantum state, so coordinatewise shrinkage, a function of their magnitudes, is nonlinear in that state. We perform hard thresholding with a data-estimated threshold entirely inside a quantum circuit. The noisy signal enters as a reusable state-preparation unitary and leaves denoised as a heralded state; no coefficient, noise estimate, threshold or keep/kill decision is measured or supplied classically, and the data norm $|y|_2$ is needed only to report the readout in data units. The construction rests on a Hermitian, involutory threshold block using one loading and one inverse-loading call. Its diagonal is the signed gap $(|a_i|^2-\\kappa_{\\ell(i)}p_F)/L$ between a coefficient energy and a cutoff proportional to the finest-band energy $p_F$; the level constants $\\kappa_\\ell$ give global or levelwise thresholds at the same cost. A data-independent sign polynomial, applied by quantum singular value transformation, turns the block into a Kraus mask. We prove that among masks that depend on a coefficient through its ratio to the estimated threshold, hard thresholding is the only function of this single comparison, so smooth shrinkage rules do not admit this construction. We also prove that no fixed single-copy instrument realizes the rule, bound the reconstruction error, and give an unbiased signed readout with explicit variance. The circuit uses $2\\log_2N+5$ logical qubits, and the polynomial degree is $O(N/\\log N)$ for the global cutoff and $O(N)$ for levelwise cutoffs. A degree-five Aer check at $N=8$ verifies the success vector. At $N=1024$, the levelwise rule lowers RMSE for Doppler, Blocks and Bumps and raises it for HeaviSine, and the median absolute deviation, computed by a further coherent circuit we specify, recovers most of the loss when the finest band carries signal.",
+   "genre_ids": [
+    "algo",
+    "qml"
+   ]
+  },
+  {
+   "arxiv_id": "2612.20798",
+   "title": "Towards Provable Quantum Advantage In Equivariant Homology",
+   "authors": [
+    "Nhat A. Nghiem",
+    "Caleb S. Khaemba",
+    "Guo-Wei Wei",
+    "Stephany M. Rodriguez",
+    "Trung V. Phan",
+    "Min-Hsiu Hsieh",
+    "Ryu Hayakawa"
+   ],
+   "published_at": null,
+   "abstract": "Betti numbers count independent homology classes but do not capture how these classes transform under symmetries. We extend quantum topological data analysis to \\textit{equivariant homology} by studying the representation of a finite simplicial symmetry group on homology. Combining character projectors, quantum spectral filtering, and amplitude estimation, we develop an algorithm to detect individual symmetry sectors. We prove that deciding whether a given pure state has high or low overlap with the harmonic subspace of a specified sector is $\\mathsf{BQP}$-complete. A classical randomized polynomial-time algorithm for this promise problem would therefore imply $\\mathsf{BPP}=\\mathsf{BQP}$. Given efficient access to the maximally mixed state on the harmonic subspace, we can estimate the relative dimension of a specified symmetry sector within the harmonic subspace to inverse-polynomial additive error in polynomial time. When the homology dimension is known, this fraction yields an estimate of the multiplicity of the corresponding irreducible representation. The mixed-state overlap problem lies in $\\mathsf{BQP}$ given an efficient circuit that prepares a purification of the maximally mixed harmonic state. We extend our methods to persistent equivariant homology and to testing whether a symmetry acts trivially on homology. We also propose a method for estimating Betti numbers from symmetry-resolved data and discuss applications to quantum systems with symmetries, hard-core lattice fermions, swarm behavior, and molecular systems.",
+   "genre_ids": [
+    "algo",
+    "complexity"
+   ]
+  },
   {
    "arxiv_id": "2612.22336",
    "title": "Complexity bounds for counterdiabatic Hamiltonian simulation with application to optimal-scaling quantum linear-system solving",

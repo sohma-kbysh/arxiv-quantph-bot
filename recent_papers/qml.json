@@ -1,6 +1,34 @@
 {
- "generated_at": "2026-12-15T20:28:47Z",
+ "generated_at": "2026-12-16T00:07:14Z",
  "papers": [
+  {
+   "arxiv_id": "2612.21188",
+   "title": "Signal In, Denoised Signal Out: Quantum Wavelet Hard Thresholding with a Data-Generated Kraus Mask",
+   "authors": [
+    "Brani Vidakovic"
+   ],
+   "published_at": null,
+   "abstract": "Under amplitude encoding, wavelet coefficients are the amplitudes of a single quantum state, so coordinatewise shrinkage, a function of their magnitudes, is nonlinear in that state. We perform hard thresholding with a data-estimated threshold entirely inside a quantum circuit. The noisy signal enters as a reusable state-preparation unitary and leaves denoised as a heralded state; no coefficient, noise estimate, threshold or keep/kill decision is measured or supplied classically, and the data norm $|y|_2$ is needed only to report the readout in data units. The construction rests on a Hermitian, involutory threshold block using one loading and one inverse-loading call. Its diagonal is the signed gap $(|a_i|^2-\\kappa_{\\ell(i)}p_F)/L$ between a coefficient energy and a cutoff proportional to the finest-band energy $p_F$; the level constants $\\kappa_\\ell$ give global or levelwise thresholds at the same cost. A data-independent sign polynomial, applied by quantum singular value transformation, turns the block into a Kraus mask. We prove that among masks that depend on a coefficient through its ratio to the estimated threshold, hard thresholding is the only function of this single comparison, so smooth shrinkage rules do not admit this construction. We also prove that no fixed single-copy instrument realizes the rule, bound the reconstruction error, and give an unbiased signed readout with explicit variance. The circuit uses $2\\log_2N+5$ logical qubits, and the polynomial degree is $O(N/\\log N)$ for the global cutoff and $O(N)$ for levelwise cutoffs. A degree-five Aer check at $N=8$ verifies the success vector. At $N=1024$, the levelwise rule lowers RMSE for Doppler, Blocks and Bumps and raises it for HeaviSine, and the median absolute deviation, computed by a further coherent circuit we specify, recovers most of the loss when the finest band carries signal.",
+   "genre_ids": [
+    "algo",
+    "qml"
+   ]
+  },
+  {
+   "arxiv_id": "2612.19836",
+   "title": "QFedSGD: A Quantum Federated SGD with Bounded Latency",
+   "authors": [
+    "Saurav Awasthi",
+    "Debajyoti Bera",
+    "Bapi Chatterjee"
+   ],
+   "published_at": "2026-12-12T10:27:17Z",
+   "abstract": "Federated optimisation enables training machine learning models over distributed and heterogeneous clients while preserving data locality and privacy. Recent works in quantum computing have demonstrated provable speedup for stochastic gradient-based optimisation in an oracle-based setting using quantum variance reduction techniques. In this work, we study whether such quantum advantages extend to the federated settings. We present QFedSGD, a quantum federated stochastic gradient descent algorithm for a distributed network of a quantum server and quantum clients. Our algorithm retains the quantum speedup over classical federated SGD, does not use quantum communication channels, and guarantees a worst-case latency bound. QFedSGD is powered by a QME++, a quantum algorithm to reduce the mean and variance of a multi-dimensional output of a quantum process. We also present a pluggable secure aggregation module that preserves client privacy but at the cost of pre-shared entangled qubits. Our results suggest that quantum resources may offer attractive advantages in distributed optimisation.",
+   "genre_ids": [
+    "qml",
+    "network"
+   ]
+  },
   {
    "arxiv_id": "2612.20304",
    "title": "A Learning-Based Perspective on the Computational Cost of Post-Quantum Cryptanalysis",

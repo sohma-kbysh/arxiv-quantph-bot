@@ -1,6 +1,34 @@
 {
- "generated_at": "2026-12-15T20:28:47Z",
+ "generated_at": "2026-12-16T00:07:14Z",
  "papers": [
+  {
+   "arxiv_id": "2612.21855",
+   "title": "Benchmarking Hybrid Signatures: Resource Costs, Security Applicability, and Deployment Trade-offs",
+   "authors": [
+    "Mengqi Feng",
+    "Runze Zhao",
+    "Fanqi Kong",
+    "Zhaoxuan Li",
+    "Ziming Zhao"
+   ],
+   "published_at": "2026-12-14T09:49:46Z",
+   "abstract": "A sufficiently powerful quantum computer would undermine the assumptions behind widely deployed RSA and elliptic-curve signatures, motivating a transition to post-quantum authentication. Hybrid signatures support this transition by com?bining traditional and post-quantum components. The way they are combined affects both the security guarantees and the cost of signing and verification. We benchmark 19 configurations of concatenation, nesting, and fusion across six component pairings and five message lengths. We measure CPU time and encoded lengths and compare the requirements of five deployment cases with the guarantees of the tested constructions. Averaged over the five message lengths, strong nesting had a higher combined CPU cost than concatenation in all six pairings, with the same encoded key and signature lengths. Fusion shortened signatures by 32 bytes in four pairings, and its timing depended on how the components were bound and what input each processed. The case analysis shows how the security requirements change when a deployment authorizes a distinct signed object, shares a component key, or retains a legacy verification path.",
+   "genre_ids": [
+    "pqc"
+   ]
+  },
+  {
+   "arxiv_id": "2612.20473",
+   "title": "Chinese NGCC Algorithms: The First Week of AI Cryptanalysis",
+   "authors": [
+    "Markku-Juhani O. Saarinen"
+   ],
+   "published_at": "2026-12-13T06:34:18Z",
+   "abstract": "On September 20, 2026, the Chinese Institute of Commercial Cryptography Standards published the 119 first-round candidates of its Next-generation Commercial Cryptographic Algorithms (NGCC) program: 34 signature schemes, 41 key encapsulation mechanisms, 9 key exchange protocols, and 35 hash functions. The program follows the template of the open NIST competitions for AES, SHA-3, and post-quantum cryptography. It opened just after cryptographers' ``Lee Sedol moment'' in the summer of 2026, when AI analysis overtook humans in analyzing the HAWK signature scheme. During the first 7 days of the NGCC competition, according to our harvested sources, 191 active findings were published for 89 candidates, 78 of them rated Critical: universal forgeries, signing-key recovery, trivial hash collisions, broken implicit rejection, and seeds too short for the claimed security level. Our independent evaluation effort discovered, verified, and disclosed 110 of those issues (47 Critical) using the agentic workflow described in this work; outside researchers, some AI-assisted, found the rest. Early AI-assisted findings mostly concerned implementations; by the end of the week, reproduced AI-assisted attacks also included new design-level key recovery. We describe the workflow, review loop, classification ruleset, and observed failure modes. As part of the evaluation, we also benchmarked all algorithm candidates and found that NGCC hash selection may significantly affect final public-key performance, as candidate implementations spend a large share of their cycles on ``placeholder'' hashes.",
+   "genre_ids": [
+    "pqc"
+   ]
+  },
   {
    "arxiv_id": "2612.21485",
    "title": "AVXMIKE: Accelerating MIKE with AVX-512 on x86 Processors",

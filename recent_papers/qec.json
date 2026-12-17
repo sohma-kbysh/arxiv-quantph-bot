@@ -1,6 +1,93 @@
 {
- "generated_at": "2026-12-16T17:51:13Z",
+ "generated_at": "2026-12-17T07:17:51Z",
  "papers": [
+  {
+   "arxiv_id": "2612.26769",
+   "title": "Rethinking $\\mathsf{r}\\text{-}\\mathsf{PKP}$: a New Formulation for the Relaxed Permuted Kernel Problem",
+   "authors": [
+    "Giuseppe D'Alconzo",
+    "Andrea Gangemi",
+    "Lorenzo Romano",
+    "Giuliano Romeo"
+   ],
+   "published_at": "2026-12-16T15:19:06Z",
+   "abstract": "The Permuted Kernel Problem (PKP) asks, on input three matrices $\\boldsymbol{H}, \\boldsymbol{X}, \\boldsymbol{Y}$, to find a permutation matrix $\\boldsymbol{P}$ such that $\\boldsymbol{H} \\boldsymbol{P} \\boldsymbol{X} = \\boldsymbol{Y}$. It underlies several post-quantum signature schemes, most notably PERK, a former candidate in the second round of NIST's additional call for digital signatures. To achieve better performance and smaller signatures, the first version of PERK based its security on a relaxed assumption: given a PKP instance, $\\boldsymbol{P}$ only has to satisfy $(\\boldsymbol{H} \\boldsymbol{P} \\boldsymbol{X})\\boldsymbol{v} = \\boldsymbol{Y} \\boldsymbol{v}$ for some non-null vector $\\boldsymbol{v}$. In this work, we rephrase the relaxed problem so that it depends neither on the PKP instance nor on the vector $\\boldsymbol{v}$. We show that it suffices to find $\\boldsymbol{P}$ such that $\\boldsymbol{H} \\boldsymbol{P} \\boldsymbol{X} - \\boldsymbol{Y}$ has a rank deficiency. This generalized formulation is easier to model and allows us to design an algebraic attack inspired by those of MinRank and Rank Syndrome Decoding, writing a polynomial system in the entries of $\\boldsymbol{P}$. Moreover, we can consider it as linear in the minors of $\\boldsymbol{P}$ and provide some results on them, which may be of independent interest.",
+   "genre_ids": [
+    "pqc",
+    "qec"
+   ]
+  },
+  {
+   "arxiv_id": "2612.26713",
+   "title": "A Geometric Approach to Spatially Coupled Quantum Low-Density Parity-Check Codes",
+   "authors": [
+    "Tefjol Pllaha",
+    "Diego Romero"
+   ],
+   "published_at": null,
+   "abstract": "We develop a geometric approach to spatially coupled quantum low-density parity-check codes, complementing existing algebraic constructions. We first show that periodic local stabilizer check patterns on tessellations of $\\R^d$ admit $d$-dimensional tail-biting spatially coupled representations, with coupling memory at most one in each coordinate after a suitable choice of period cell. Motivated by this geometric construction, we establish a general characterization: a finite Pauli parity-check matrix admits a multidimensional tail-biting spatially coupled representation if and only if a nontrivial finite abelian group acts freely on both its check and qubit labels while preserving the Pauli entries. This criterion extends the geometric framework beyond Euclidean lattices, yielding spatially coupled representations for stabilizer codes on finite quotients of hyperbolic tessellations. We illustrate the approach using toric and color codes, the X-cube model, bivariate bicycle codes, and hyperbolic surface codes. Finally, we show that paired puncturing and shortening of Calderbank-Shor-Steane codes preserve a spatially coupled representation when the removed qubits are invariant under a suitable subgroup of the original symmetry group. Our framework provides a geometric interpretation of spatial coupling and a structural foundation for investigating its potential applications to quantum code optimization and decoding.",
+   "genre_ids": [
+    "qec"
+   ]
+  },
+  {
+   "arxiv_id": "2612.27134",
+   "title": "Magic gates below the color code threshold",
+   "authors": [
+    "Sivaprasad Omanakuttan",
+    "Anthony Alexiades Armenakas",
+    "Joseph Sullivan",
+    "Yuwei Jin",
+    "Zichang He",
+    "Tianyi Hao",
+    "Pragna Subrahmanya",
+    "Diego Forlivesi",
+    "Natalie C. Brown",
+    "Karl Mayer",
+    "Chris N. Self",
+    "Ciar\\'an Ryan-Anderson",
+    "Tzvetan S. Metodi",
+    "David Hayes",
+    "David Amaro",
+    "Michael A. Perlin",
+    "Ruslan Shaydulin"
+   ],
+   "published_at": null,
+   "abstract": "Large-scale quantum computation requires suppressing logical error rates, which can be done by increasing the distance of an error correcting code as long as physical error rates are below a certain threshold. Universal quantum computation further requires suppressing logical errors across a universal gate set, which includes non-Clifford (magic) gates with real-time feedback. We study the performance of the distance-3 and the distance-5 color codes on the 4.8.8 and 6.6.6 lattices for both Steane-style memory cycles and $T$ gates on the Quantinuum Helios device. For memory, we observe a logical error rate per error correction cycle of $\\approx 8\\times 10^{-5}$ for both distance-5 codes, with an error suppression factor of $\\Lambda_{3/5}^{\\text{mem}}\\approx 2$ over the distance-3 color code. For $T$ gates, we observe an entanglement infidelity of $3.5^{+0.5}_{-0.5}\\times 10^{-4}$ for the 4.8.8 code and $4.1^{+0.6}_{-0.5}\\times 10^{-4}$ for the 6.6.6 code at distance 5, with respective error suppression factors of $\\Lambda_{3/5}^{T}=1.8^{+0.4}_{-0.3}$ and $\\Lambda_{3/5}^{T}=1.6^{+0.3}_{-0.2}$. We execute sequences of up to 1000 $T$ gates, demonstrating coherent logical information processing and the stable operation of a quantum computer for up to six minutes and 200,000 physical two-qubit gates. Our $T$-gate data implies the ability to synthesize arbitrary logical single-qubit rotations to an expected error of $\\approx 4\\times10^{-3}$, which includes both gate and synthesis error. Together with recent Clifford-gate experiments (arXiv:2610.24077), our results show that larger color codes can suppress errors across a universal gate set.",
+   "genre_ids": [
+    "qec",
+    "ft"
+   ]
+  },
+  {
+   "arxiv_id": "2612.26879",
+   "title": "Depth-Optimal Coherent Encoding of Good Quantum LDPC Codes",
+   "authors": [
+    "Lin Zhu",
+    "Tongyin Lin",
+    "Shenggen Zheng",
+    "Xin Wang"
+   ],
+   "published_at": null,
+   "abstract": "Asymptotically good quantum low-density parity-check (qLDPC) codes offer a promising route toward low-overhead quantum error correction. However, achieving efficient coherent encoding while preserving sparse parity checks, constant rate, and linear distance remains a fundamental challenge. In this work, we explicitly construct a family of qLDPC codes with arbitrarily high constant rates and linear distance that admit exact coherent encoding with $N(\\log N)^{1/2+o(1)}$ gates, optimal logarithmic depth, and no additional ancilla qubits. A key ingredient of our construction is a near-linear-size reversible circuit for implementing quadratically dense matrix inverses, obtained by exploiting the algebraic structure of quantum Tanner codes over finite $2$-groups. Our codes also admit single-shot decoding with asymptotically optimal linear sequential time or logarithmic parallel depth, even in the presence of noisy syndromes. Beyond quantum error correction, we show that the same algebraic structure enables exact preparation of Gibbs states of the associated Hamiltonians at arbitrary temperatures with near-linear gate complexity and logarithmic depth. At sufficiently low temperatures, we prove that this depth is optimal even when a sufficiently small constant error in trace distance is allowed.",
+   "genre_ids": [
+    "qec",
+    "ft"
+   ]
+  },
+  {
+   "arxiv_id": "2612.26673",
+   "title": "Efficient spatial access to the surface code Hadamard and Y basis",
+   "authors": [
+    "Yiming Zhang"
+   ],
+   "published_at": null,
+   "abstract": "In topological spacetime diagrams, surface-code Clifford computations can be rotated freely between space and time to trade circuit depth for qubit footprint. At the physical circuit level, however, this symmetry has been obstructed by the lack of efficient circuit constructions for spatial Hadamard pipes and spatial $Y$-basis blocks. At code distance $d$, we construct circuits that implement the spatial Hadamard pipe in place without additional overhead and realize the spatial $Y$-basis block in a $d \\times d \\times d$ spacetime volume. We use Monte Carlo sampling to benchmark the performance of both constructions under circuit-level noise. Together, these primitives make full Clifford spacetime symmetry practical in physical surface-code circuits at low overhead, giving lattice-surgery compilers more freedom to orient operations across space and time.",
+   "genre_ids": [
+    "ft",
+    "qec"
+   ]
+  },
   {
    "arxiv_id": "2612.24801",
    "title": "Codes from $n$-adic Matrices: Structure and Operations",

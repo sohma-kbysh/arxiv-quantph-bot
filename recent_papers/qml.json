@@ -1,6 +1,52 @@
 {
- "generated_at": "2026-12-16T17:51:13Z",
+ "generated_at": "2026-12-17T07:17:51Z",
  "papers": [
+  {
+   "arxiv_id": "2612.26842",
+   "title": "Improving Shot Efficiency of a Perceptron-inspired Quantum Neural Network",
+   "authors": [
+    "Emiliano Tolotti",
+    "Sebastian Nagies",
+    "Enrico Blanzieri"
+   ],
+   "published_at": null,
+   "abstract": "The output of a quantum neural network (QNN) is typically an expectation value estimated from a finite number of measurement repetitions, or shots, making the required shot count a central practical cost. How this cost depends on the architecture has received far less attention than expressivity or trainability. We study it for perceptron-like QNNs that use the SWAP test to measure the similarity between an encoded input and trainable weights on a single auxiliary qubit. We show that their poor low-shot performance stems not from limited expressivity but from a built-in signal-to-noise problem: the measured probability never drops below one half, so weakly overlapping inputs, the typical case, land where shot noise is largest. We remove this bottleneck by entangling the input and weight states before readout, which unlocks the full output range, and by adding a structured circuit layer that exposes phase and population information the standard SWAP test discards. On spiral and Iris classification benchmarks, the modified architecture reaches the original's accuracy with up to two orders of magnitude fewer shots, and its best configurations match or exceed standard variational quantum circuits, at the cost of additional circuit depth. More broadly, our results show that shot efficiency can be built into QNN architectures and should be weighed alongside expressivity in their design.",
+   "genre_ids": [
+    "qml"
+   ]
+  },
+  {
+   "arxiv_id": "2612.25424",
+   "title": "Auditing Backdoors in Quantum Learning Models with Queries and State Copies",
+   "authors": [
+    "Hassan Khodaiemehr",
+    "Chen Feng"
+   ],
+   "published_at": null,
+   "abstract": "Quantum learning models will for some time be trained by the few providers that own quantum hardware, and a buyer cannot see how a model was trained. We ask when a buyer can detect a planted backdoor, either by querying the model or by measuring copies of the quantum state that the model uses. We find that the answer depends on the phases of the delivered state, which the model itself never uses. In a quantum Fourier-feature model, if the provider applies one shared pseudorandom phase function to all copies, a lattice backdoor based on continuous learning with errors is undetectable. If the specification fixes a public reference state, projecting onto it rejects backdoored copies with probability at least $1-2\\beta$ per copy up to explicit errors, where $\\beta$ is the pancake width, whatever phases were delivered. Behind the first case is a general symmetry criterion: under invariant training and a shared pseudorandom group element, the auditor's view is computationally equivalent to the training transcript together with copies averaged over the group. We give two applications. For the feature map of Havl\\'i\\v{c}ek et al., a public fiducial state certifies any shipped state that changes the model's outputs. For a discrete-logarithm kernel with a classically hard learning task, the same cell-mass states are undetectable with randomized phases and are rejected with probability at least $1-2\\beta-o(1)$ per copy against a fixed reference. For query access, signature-based backdoors stay undetectable. For models with quantum inputs, BB84 trigger states give statistically undetectable backdoors, and an adversary holding one activated input produces two triggering inputs with probability at most $2^q(3/4)^\\lambda$ after $q$ queries. Classical simulations confirm the predicted detection rates.",
+   "genre_ids": [
+    "qml",
+    "crypto"
+   ]
+  },
+  {
+   "arxiv_id": "2612.25171",
+   "title": "Local Cost Observable Circuits for Loss Signal Supervision in Quantum Siamese Networks",
+   "authors": [
+    "Soham Pawar",
+    "Madhav Patil",
+    "Parthsarathi Samanta",
+    "Aryan Sujay",
+    "Abhirath Adamane",
+    "Ved Savjani",
+    "Aryan Bansal"
+   ],
+   "published_at": null,
+   "abstract": "Quantum siamese networks provide a parameter-efficient way to learn pairwise similarity, but switch-multiplexed designs trained only with final global measurements can lose useful VQC-dependent signal or rely on post-quantum classical heads. We propose a local-cost-supervised quantum siamese architecture. The method introduces switch-controlled local observable blocks for intermediate quantum embeddings distance/overlap supervision and a weighted aggregation circuit that estimates a combined local-global cost term using a single circuit run. This would otherwise have required multiple circuit runs for each of the local cost terms as the state of the circuit collapses after each measurement for the local cost terms. On the BindingDB drug-protein interaction benchmark using the Gao/BridgeDPI split, our method improves unseen-protein generalization without a post-quantum classical head, achieving 89.99 ACC and 94.54 AUROC as compared to 87.71 ACC and 93.11 AUROC for the best Qiamese with post-quantum classical head baseline. We also conduct testing on the PneumoniaMNIST dataset and achieve best metrics of 86.80 ACC and 90.24 AUROC. The results suggest that local observable supervision can improve trainability and reduce dependence on classical post-processing in quantum siamese models.",
+   "genre_ids": [
+    "qml"
+   ]
+  },
   {
    "arxiv_id": "2612.24948",
    "title": "Engineered Physical Memory in Quantum Neuromorphic Hardware: Photonic Quantum Memristors, Non-Markovian Dynamics and an Environmental Time-Series Benchmark",

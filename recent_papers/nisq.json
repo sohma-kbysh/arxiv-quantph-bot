@@ -1,6 +1,56 @@
 {
- "generated_at": "2026-12-16T17:51:13Z",
+ "generated_at": "2026-12-17T07:17:51Z",
  "papers": [
+  {
+   "arxiv_id": "2612.27102",
+   "title": "SimplexFlow: Efficient Quantum Measurements at Scale",
+   "authors": [
+    "Qi Camm Huang",
+    "Tianyi Li",
+    "Bujiao Wu",
+    "Xiao Yuan"
+   ],
+   "published_at": null,
+   "abstract": "Efficient extraction of physical information from quantum systems is essential for realizing quantum advantage, yet estimating complex observables, such as molecular Hamiltonians, can incur prohibitive sampling costs. Despite substantial progress in reducing these costs, the required quantum resources remain considerable, while the classical optimization of measurement strategies can become challenging even for systems of a few tens of qubits. Here, we develop a scalable framework that addresses this dual challenge by formulating observable estimation as a resource allocation problem. Exploiting the structure of an estimation error bound and the information shared among compatible observables, we introduce SimplexFlow, an algorithm that determines how to allocate a fixed measurement budget to improve estimation precision. Our framework further provides a rigorous state-agnostic certificate quantifying the deviation from optimality within a given collection of measurement settings. Numerical benchmarks on molecular Hamiltonians demonstrate improved sampling efficiency over state-of-the-art approaches and, importantly, establish the scalability of our method to a system of 100 qubits involving 8.7 million Pauli terms. By simultaneously addressing quantum sampling costs and classical optimization challenges, our work provides a scalable route toward efficient information extraction and the realization of practical quantum advantage.",
+   "genre_ids": [
+    "nisq"
+   ]
+  },
+  {
+   "arxiv_id": "2612.26494",
+   "title": "Q-MORBO-Mix: A Hybrid Quantum-Classical, GPU-Accelerated Framework for High-Dimensional, Low-Data, Mixed-Variable Multi-Objective Bayesian Optimization",
+   "authors": [
+    "Shang-Chih Lin",
+    "Ray-Bing Chen",
+    "Chih-Yung Wu"
+   ],
+   "published_at": null,
+   "abstract": "Expensive engineering simulations in aerospace, turbomachinery, and computer experiments frequently combine heterogeneous mixed variables (continuous, ordinal integer, unordered categorical, and binary), non-convex multi-objective Pareto fronts, dimensionalities D = 2-200+, and tight budgets (N = 10-100). Existing Bayesian optimization (BO) and QUBO methods fail when all six demands coexist due to high-dimensional distance concentration, bit explosion from binary-expanding continuous coordinates, O(2^n) statevector QAOA memory walls, and non-convex Pareto omission under linear scalarization. We introduce Q-MORBO-Mix, a unified PyTorch CUDA framework integrating: (i) a four-type variable space with a Mercer-PSD three-scale mixed kernel under dimension-scaled LogNormal priors (DSP-MixedGP) and an automatic Bayesian Factorization Machine (BFM-QUBO) branch for D_disc >= 100; (ii) parallel dual-space (Euclidean + Hamming) trust regions; (iii) two-stage decoupled acquisition pairing normalized Augmented Tchebycheff batch QUBO solving with GPU projected Adam continuous refinement, feasibility repair, and exact qLogNEHVI/qLogNParEGO screening with Phase-I recovery; and (iv) a ComputeRouter spanning CPU small-sample GP fitting (N <= 128), GPU Exact Enumeration (n <= 16), CUDA Simulated Bifurcation (16 < n <= 4096), and VRAM-guarded QAOA/Sub-QUBO plugins. Across a B1-B9 suite (14 benchmarks, 8 seeds) on an NVIDIA GeForce RTX 3090, Q-MORBO-Mix passes 9/9 gates (0 crashes, 0% duplicates), outperforms BoTorch on 4D ZDT1/ZDT2 (+5.0%/+9.1%) and ctGP on 5D mixed design (+3.7%), boosts HV by +46.1% (200D) and +21.3% (80D 4M mixed), cuts evaluations by 61.9% vs random search (ratio 0.381), and delivers up to 21.3x GPU-SB speedup (0.00% median gap to exact/best-found; up to 2.13% over CPU-SA) within 24.0 MB default B1-B9 peak VRAM (1316 MB / 1.29 GiB under 8192-cand. stress).",
+   "genre_ids": [
+    "nisq"
+   ]
+  },
+  {
+   "arxiv_id": "2612.27010",
+   "title": "ASQCI: Accumulated Sample Quantum Configuration Interaction",
+   "authors": [
+    "Jeremiah Rowland",
+    "Mafalda Ramoa",
+    "J. Wayne Mullinax",
+    "Stefan Leichenauer",
+    "Grant M. Rotskoff",
+    "Norm M. Tubman",
+    "Sophia E. Economou",
+    "Brenda Rubenstein",
+    "Ryan LaRose"
+   ],
+   "published_at": null,
+   "abstract": "We introduce Accumulated Sample Quantum Configuration Interaction (ASQCI), a hybrid quantum-classical algorithm for ground-state energy estimation. Building on Quantum Selected Configuration Interaction (QSCI), our algorithm accumulates bitstrings from successive iterations of a depth-increasing variational ansatz, such as ADAPT, and uses them to define the subspace in which the Hamiltonian is classically diagonalized. Unlike Krylov sample-based quantum diagonalization, which accumulates samples from states generated through Hamiltonian time evolution, our algorithm avoids potentially deep Trotter circuits and takes a more direct path to the ground state. Leveraging the compactness of ADAPT circuits and retaining configurations sampled at shallower depths, ASQCI exploits the increased expressivity of deeper circuits while mitigating the impact of hardware noise. We establish sufficient conditions under which the ASQCI energy estimate converges to the ground-state energy with probability one, with the expected error after $p$ ADAPT iterations scaling as $O(e^{-cp} + 1 / p)$ for a constant $c>0$. We further establish conditions under which ASQCI achieves a lower expected energy error than QSCI applied to any individual circuit in the sequence under the same total shot budget. We identify two Hamiltonian families satisfying these conditions: a spin-1/2 model on a star network and a chain of weakly coupled H$_2$ molecules. Further, we prove that with depolarizing noise, there exists a minimum iteration $p$ beyond which ASQCI produces a lower expected energy error than QSCI under the same shot budget, and we illustrate this advantage in noisy simulations for a variety of molecules.",
+   "genre_ids": [
+    "nisq",
+    "algo"
+   ]
+  },
   {
    "arxiv_id": "2612.25098",
    "title": "Quantum computing of scalar field cosmology",

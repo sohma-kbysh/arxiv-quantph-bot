@@ -1,6 +1,51 @@
 {
- "generated_at": "2026-12-16T17:51:13Z",
+ "generated_at": "2026-12-17T07:17:51Z",
  "papers": [
+  {
+   "arxiv_id": "2612.26734",
+   "title": "An outdoor entanglement-based quantum link to a moving ground receiver",
+   "authors": [
+    "Subhra Dey",
+    "Saumya Ranjan Behera",
+    "M. Ibrahim",
+    "S. Sujatha",
+    "Urbasi Sinha"
+   ],
+   "published_at": null,
+   "abstract": "Extending entanglement-based quantum key distribution to moving platforms requires maintaining an optical link along a continuously changing line of sight while preserving the polarization correlations between spatially separated photons. Although active pointing can compensate for the motion of the receiver, an important question is whether a polarization calibration performed at rest remains effective during motion. We investigate this question experimentally using a stationary source of polarization-entangled photon pairs and a self-contained moving receiver operating outdoors. One photon of each pair is measured locally, while its partner is transmitted over a free-space link to the receiver. A bidirectional beacon-assisted pointing system maintains optical alignment using motorised gimbal mirrors without the need for a separate fast-steering mirror. The receiver's polarization measurement bases are determined through two-photon quantum state tomography prior to motion and remain fixed throughout each pass. Across 160 acquisitions at eight mean receiver speeds ranging from 3.49 to 15.86 mm/s, we recorded 88.6 million sifted bits over 3,200 s of acquisition time. The mean sifted-key rates ranged from 20.69 to 34.74 kbit/s, with pooled quantum bit error rates (QBERs) between 6.95% and 8.54%. Despite appreciable short-term fluctuations in photon collection, the median sifted-key rate measured over 100 ms intervals remained within 6.6% of the corresponding mean at every speed. Interestingly, in 18 of the 24 passes comprising multiple acquisitions, both the sifted-key rate and the QBER increased from the first to the last acquisition. These observations highlight the importance of independently assessing photon collection and polarization agreement in quantum communication links involving moving receivers.",
+   "genre_ids": [
+    "crypto",
+    "network"
+   ]
+  },
+  {
+   "arxiv_id": "2612.25737",
+   "title": "Quantum-Assisted Session Authentication in Quantum-Augmented Networks",
+   "authors": [
+    "Nitin Jha",
+    "Prateek Paudel",
+    "Abhishek Parakh"
+   ],
+   "published_at": null,
+   "abstract": "Quantum communication protocols are commonly studied for key distribution, secure direct communication, quantum signatures, and identity authentication. Just as classical networks rely on session tokens, quantum-augmented networks will need lightweight session-layer mechanisms that provide freshness, transcript binding, replay resistance, and confirmation that two parties derived the same session material. This paper introduces the Quantum Secret Session Token (QSST) framework for this intermediate layer. QSST takes quantum-derived raw bit-strings and applies information reconciliation, error verification, privacy amplification with a two-universal hash family, and MAC-based confirmation. The result is a transcript-bound session token and directional confirmation keys. The construction is a wrapper around an underlying quantum entropy-generation primitive. We show that if the quantum phase and reconciliation procedure produce a reconciled string with sufficient smooth conditional min-entropy after public leakage, then QSST extracts session material that is close to uniform from the adversary's perspective. The probability that both parties accept unequal session material is at most 2^(-{\\nu}), where {\\nu} is the verification-hash length. We analyze token secrecy using the quantum leftover hash lemma and transcript binding under MAC unforgeability. For sequential sessions, we bound the probability that a receiver accepts a previously recorded tag, assuming its verification key is close to uniform and independent of the adversary's view before confirmation. The secrecy guarantee requires an independently established bound on the entropy remaining after public disclosures. The Ping-Pong and three-stage exchanges illustrate how two protocols can supply the raw bits.",
+   "genre_ids": [
+    "crypto"
+   ]
+  },
+  {
+   "arxiv_id": "2612.25424",
+   "title": "Auditing Backdoors in Quantum Learning Models with Queries and State Copies",
+   "authors": [
+    "Hassan Khodaiemehr",
+    "Chen Feng"
+   ],
+   "published_at": null,
+   "abstract": "Quantum learning models will for some time be trained by the few providers that own quantum hardware, and a buyer cannot see how a model was trained. We ask when a buyer can detect a planted backdoor, either by querying the model or by measuring copies of the quantum state that the model uses. We find that the answer depends on the phases of the delivered state, which the model itself never uses. In a quantum Fourier-feature model, if the provider applies one shared pseudorandom phase function to all copies, a lattice backdoor based on continuous learning with errors is undetectable. If the specification fixes a public reference state, projecting onto it rejects backdoored copies with probability at least $1-2\\beta$ per copy up to explicit errors, where $\\beta$ is the pancake width, whatever phases were delivered. Behind the first case is a general symmetry criterion: under invariant training and a shared pseudorandom group element, the auditor's view is computationally equivalent to the training transcript together with copies averaged over the group. We give two applications. For the feature map of Havl\\'i\\v{c}ek et al., a public fiducial state certifies any shipped state that changes the model's outputs. For a discrete-logarithm kernel with a classically hard learning task, the same cell-mass states are undetectable with randomized phases and are rejected with probability at least $1-2\\beta-o(1)$ per copy against a fixed reference. For query access, signature-based backdoors stay undetectable. For models with quantum inputs, BB84 trigger states give statistically undetectable backdoors, and an adversary holding one activated input produces two triggering inputs with probability at most $2^q(3/4)^\\lambda$ after $q$ queries. Classical simulations confirm the predicted detection rates.",
+   "genre_ids": [
+    "qml",
+    "crypto"
+   ]
+  },
   {
    "arxiv_id": "2612.24964",
    "title": "Tight Analytical Bounds for Decoy-State Quantum Key Distribution",

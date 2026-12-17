@@ -1,6 +1,53 @@
 {
- "generated_at": "2026-12-16T17:51:13Z",
+ "generated_at": "2026-12-17T07:17:51Z",
  "papers": [
+  {
+   "arxiv_id": "2612.27010",
+   "title": "ASQCI: Accumulated Sample Quantum Configuration Interaction",
+   "authors": [
+    "Jeremiah Rowland",
+    "Mafalda Ramoa",
+    "J. Wayne Mullinax",
+    "Stefan Leichenauer",
+    "Grant M. Rotskoff",
+    "Norm M. Tubman",
+    "Sophia E. Economou",
+    "Brenda Rubenstein",
+    "Ryan LaRose"
+   ],
+   "published_at": null,
+   "abstract": "We introduce Accumulated Sample Quantum Configuration Interaction (ASQCI), a hybrid quantum-classical algorithm for ground-state energy estimation. Building on Quantum Selected Configuration Interaction (QSCI), our algorithm accumulates bitstrings from successive iterations of a depth-increasing variational ansatz, such as ADAPT, and uses them to define the subspace in which the Hamiltonian is classically diagonalized. Unlike Krylov sample-based quantum diagonalization, which accumulates samples from states generated through Hamiltonian time evolution, our algorithm avoids potentially deep Trotter circuits and takes a more direct path to the ground state. Leveraging the compactness of ADAPT circuits and retaining configurations sampled at shallower depths, ASQCI exploits the increased expressivity of deeper circuits while mitigating the impact of hardware noise. We establish sufficient conditions under which the ASQCI energy estimate converges to the ground-state energy with probability one, with the expected error after $p$ ADAPT iterations scaling as $O(e^{-cp} + 1 / p)$ for a constant $c>0$. We further establish conditions under which ASQCI achieves a lower expected energy error than QSCI applied to any individual circuit in the sequence under the same total shot budget. We identify two Hamiltonian families satisfying these conditions: a spin-1/2 model on a star network and a chain of weakly coupled H$_2$ molecules. Further, we prove that with depolarizing noise, there exists a minimum iteration $p$ beyond which ASQCI produces a lower expected energy error than QSCI under the same shot budget, and we illustrate this advantage in noisy simulations for a variety of molecules.",
+   "genre_ids": [
+    "nisq",
+    "algo"
+   ]
+  },
+  {
+   "arxiv_id": "2612.26402",
+   "title": "Quantum HiPPO State-Space Memory via Schr\\\"odingerization, LCHS, and QSVT: Exact Block-Encodings, Interaction-Picture Fast-Forwarding, and Honest Resource Limits",
+   "authors": [
+    "Amin Ebrahimi"
+   ],
+   "published_at": null,
+   "abstract": "Structured State Space Models (SSMs) built on High-order Polynomial Projection Operators (HiPPO) compress long sequential histories via linear ordinary differential equations (ODEs), yet existing quantum SSM proposals wrap variational circuits around classical layers without dynamics-level complexity guarantees. We formulate the HiPPO memory ODE directly as a quantum linear-dynamics problem combining Schr\\\"odingerization, Linear Combination of Hamiltonian Simulation (LCHS), and Quantum Singular Value Transformation (QSVT). We prove that the scaled Legendre generator satisfies $A = V\\Theta V - \\hat{N} = \\frac{1}{2}(I + K + vv^\\top)$, guaranteeing strict dissipativity ($A + A^\\top \\succeq I$) while revealing strong non-normality: $\\rho(A) = N$ whereas $\\|A\\|_2 = \\Theta(N^2)$. Using a Cuccaro ripple-carry adder and linear combination of unitaries (LCU), we construct and verify at the gate level an explicit block-encoding $U_A$ on $2n + O(1)$ qubits with normalization $\\alpha_A = 2N^2 - 1$ ($\\alpha_A/\\|A\\|_2 \\to \\pi$), and prove a log-time reduction requiring evolution time $\\ln L$. For the Fourier variant (HiPPO-FouT), we resolve a $0.30$-error closure pitfall via Dirichlet endpoint averaging ($A_F = 2qq^\\top + D$), prove linear norm $\\|A_F\\|_2 \\approx 3.43\\,N$, and fast-forward $e^{-D\\tau}$ in $O(n)$ gates. Finally, we establish an end-to-end resource ledger incorporating Holevo readout bounds, energy-capture post-selection ceilings $p^\\star$, classical $\\ell_2$-sampling dequantization, memory capacity vs.\\ variational QRNNs, and genomic fingerprint benchmarks.",
+   "genre_ids": [
+    "algo",
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.25279",
+   "title": "Quantum Query Complexity of Minimum Weight Cycles",
+   "authors": [
+    "Naman Goyal"
+   ],
+   "published_at": null,
+   "abstract": "We study the minimum weight cycle problem on undirected $n$-vertex graphs with integer edge weights in $\\{1,\\dots,M\\}$, given by quantum queries to the adjacency matrix. Classical algorithms need $\\Theta(n^2)$ queries, already for unit weights, and the best lower bound is $\\Omega(n^{3/2})$, from the acyclicity bound of Childs and Kothari. Known tools give $\\tilde O(n^{7/4})$ queries: learn the lightest edges, so that the Moore bound leaves at most three heavier edges on a lightest cycle, and search for them. We give a quantum algorithm that finds a minimum weight cycle with $n^{833/528}\\,\\mathrm{polylog}(nM)$ queries for every $M$, where $833/528\\approx1.578$. Most of the gain comes from one idea, counting the heavier weight classes instead of learning them, which alone gives $n^{19/12}$. Minimum weight triangles cost $\\tilde O(n^{9/7})$ queries by the learning graphs of Lee, Magniez and Santha, so the two problems are polynomially separated in this model, although they are equivalent for classical running time. For directed graphs, where the Moore bound fails, we extend the lower-bound method of Belovs and Rosmanis from triangles to cycles of a prescribed total weight.",
+   "genre_ids": [
+    "algo",
+    "complexity"
+   ]
+  },
   {
    "arxiv_id": "2612.25005",
    "title": "Connectivity-Aware Synthesis for Low-Depth Generation of All Two-Body Parities",

@@ -1,6 +1,38 @@
 {
- "generated_at": "2026-12-17T11:35:01Z",
+ "generated_at": "2026-12-17T14:37:00Z",
  "papers": [
+  {
+   "arxiv_id": "2612.25784",
+   "title": "Trained IQP Born machines are classically sampleable at their training precision",
+   "authors": [
+    "Jian Xu",
+    "Chao Li",
+    "Delu Zeng",
+    "Qibin Zhao"
+   ],
+   "published_at": null,
+   "abstract": "Classically trained, quantum deployed generative models built on instantaneous quantum polynomial (IQP) circuits now reach a thousand qubits, on the premise that quantum hardware is needed to sample from the trained circuit. For circuits with one- and two-body gates we give a closed-form classical sampler that reads only the trained parameters and needs neither data nor training. It matches every parity moment up to $4\\sum_{i<j\\in S}\\theta_{ij}^2$, and for dense couplings of order $n^{-1/2}$, the regime trained models occupy, its kernel discrepancy decays as $n^{-2}$, with an exact prefactor for random couplings. Every marginal on $k$ qubits agrees with the circuit's in total variation up to $O(k^2/n)$, so every training objective that is Lipschitz in few-qubit marginals is reproduced, while a global parity can tell the two apart. On four public models with 484 to 1000 qubits it reaches MMD$^2$ between $10^{-7}$ and $4\\times10^{-6}$.",
+   "genre_ids": [
+    "qml",
+    "algo"
+   ]
+  },
+  {
+   "arxiv_id": "2612.25409",
+   "title": "The power of fractional IQP circuits",
+   "authors": [
+    "Bence Bak\\'o",
+    "Zolt\\'an Kolarovszki",
+    "Zs\\'ofia Kallus",
+    "Zolt\\'an Zimbor\\'as"
+   ],
+   "published_at": null,
+   "abstract": "Instantaneous quantum polynomial-time (IQP) circuits are a well-understood family of non-universal quantum circuits built from commuting gates. While sampling from them is believed to be hard, their expectation values can be estimated efficiently classically, which enables applications such as generative modeling and the validation of devices. In this work, we study how a continuous generalization of the IQP circuit class affects its most important properties. Namely, we replace the simple Hadamard transform by its fractional counterpart, whose orders interpolate between trivial and ordinary IQP circuits, opening up a natural resource-theoretic perspective. We show that the hardness of computing output probabilities carries over to every fixed nonzero order, and that for circuits of $Z$ and $CZ$ gates, which are classically simulable at the IQP order, approximating output probabilities becomes $\\#\\mathsf P$-hard. Consequently, these circuits admit no efficient classical sampler with constant multiplicative error, unless the polynomial hierarchy collapses. Fractional orders also make the circuits strictly more expressive, a separation that persists for one- and two-qubit gates with any number of hidden qubits. This comes at a cost in classical estimation: at generic orders, the natural generalization of the IQP estimator for the Fourier coefficients of the output distribution requires a number of samples that grows exponentially with the support of the observable, and thus remains efficient only for observables of logarithmic support. Marginal probabilities, however, can be estimated as efficiently as for ordinary IQP circuits at every order, which gives polynomial-time classical estimates of the squared maximum mean discrepancy with a Gaussian kernel, and thereby enables the classical training of the associated generative models and the validation of imperfect devices.",
+   "genre_ids": [
+    "algo",
+    "qml"
+   ]
+  },
   {
    "arxiv_id": "2612.26948",
    "title": "Gutzwiller Projected Fermionic Neural Quantum States for Quantum Spin Liquid candidates",

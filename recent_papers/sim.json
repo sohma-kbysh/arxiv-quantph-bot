@@ -1,6 +1,53 @@
 {
- "generated_at": "2026-12-17T11:35:01Z",
+ "generated_at": "2026-12-17T14:37:00Z",
  "papers": [
+  {
+   "arxiv_id": "2612.26973",
+   "title": "Classical algorithm for Hamiltonian dynamics with Long-Range interactions",
+   "authors": [
+    "Junxiang Huang",
+    "Chuan Wang",
+    "Yusen Wu"
+   ],
+   "published_at": null,
+   "abstract": "Long-range interactions are ubiquitous in quantum many-body systems, and characterizing their global properties--such as return probabilities and excitation-number generating functions--provides essential insight into the underlying quantum dynamics. Yet simulating these quantities poses a fundamental challenge: long-range interactions induce dense interaction graphs that degrade the efficiency of standard locality-based methods, such as cluster expansions and Lieb-Robinson bounds. Moreover, because these global observables often decay exponentially with system size, estimating them requires relative-precision guarantees, which is substantially more demanding than achieving additive error. To probe the boundary between classical simulability and potential quantum advantage, we present the first efficient classical algorithm for global quantum mean values driven by short-time Hamiltonian dynamics with long-range interactions. The fundamental idea is to decompose the logarithm of the global expectation value into connected local dynamical contributions, and the resulting spanning-tree structure enables efficient sampling. Our classical simulation framework naturally incorporates interleaved product quantum channels and, given a uniform positive lower bound on zero-time local outcome probabilities, supports polynomial-time approximate sampling via next-bit conditional log-ratios. This broadens short-time classical relative estimation to summable long-range models and generalizes tree-based cumulant estimation from thermal states to noncommuting dynamics, with numerical benchmarks on quantum systems up to 128 qubits.",
+   "genre_ids": [
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.25459",
+   "title": "Preparation of $L$-qubit TFIM ground states can be done in $L/2$ layers of VQCS",
+   "authors": [
+    "Edward Jiang"
+   ],
+   "published_at": null,
+   "abstract": "We show that the ground state of a transverse-field Ising model (TFIM) on even $L$ qubits and arbitrary field strength can always be prepared by a variational quantum-classical simulation (VQCS) circuit ansatz containing $L/2$ layers, thus proving the weak form of a conjecture originally posed by Ho and Hsieh. The strong form of the conjecture regarding the saturation of the expressivity of the ansatz at $L/2$ layers was recently disproved. Our proof uses recent techniques in quantum signal processing (QSP) to reduce the problem to the existence of two polynomials satisfying certain conditions, which we then explicitly construct. Consequently, the rotation angles can be found numerically without simulating the quantum circuit.",
+   "genre_ids": [
+    "nisq",
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.25299",
+   "title": "Observing many-body dynamics of a $3+1$D lattice gauge theory on a quantum computer",
+   "authors": [
+    "Umberto Borla",
+    "Na\\\"im E. Mackel",
+    "Kaidi Xu",
+    "Sheng-Hsuan Lin",
+    "Kevin H\\'emery",
+    "Henrik Dreyer",
+    "Enrico Rinaldi",
+    "Jad C. Halimeh"
+   ],
+   "published_at": null,
+   "abstract": "Spatial dimensionality determines which excitations can emerge in quantum many-body systems and how extended objects decay. Advancing large-scale quantum simulations of real-time lattice gauge dynamics from $1{+}1$D and $2{+}1$D to $3{+}1$D, however, has remained a major challenge. Here we simulate a $3{+}1$D $\\mathbb{Z}_2$ lattice gauge theory with dynamical matter on the \\texttt{Quantinuum Helios} trapped-ion processor. We encode a periodic lattice of $4\\times4\\times2$ matter sites in $96$ link qubits. By parallelizing four- and six-body interactions, we schedule $512$ two-qubit gates in $16$ layers per additional time step, a depth independent of lattice volume. In this theory, electric strings can end on point charges, whereas magnetic flux forms loops that bound surfaces called membranes. To probe the role of excitation geometry, we quench a toric-code ground state, matching the energies and local amplitudes for creating charge pairs and elementary flux loops. We observe that electric strings partly regain the length they initially lose while magnetic membranes do not recover, a fundamentally $3{+}1$D asymmetry. In our $2{+}1$D control, where both charges and fluxes are pointlike, electric and magnetic strings shrink and regrow together. In separate quenches exploring the confined and Higgs regimes, we observe signatures of string breaking by charge-pair creation and of membrane puncturing by flux-loop nucleation, a decay channel absent in $2{+}1$D. These experiments set a new benchmark for digital quantum simulation in the full $3{+}1$ dimensions of spacetime, opening a route to studying the thermal stability of topological order in quantum matter and providing lattice analogues of proposed decay mechanisms for cosmic strings and domain walls.",
+   "genre_ids": [
+    "sim",
+    "hardware"
+   ]
+  },
   {
    "arxiv_id": "2612.26737",
    "title": "A Variational Quantum Eigensolver for Electromagnetic Modes in Cold-Plasma-Filled Waveguides",

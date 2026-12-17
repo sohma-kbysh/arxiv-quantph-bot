@@ -1,6 +1,62 @@
 {
- "generated_at": "2026-12-17T11:35:01Z",
+ "generated_at": "2026-12-17T14:37:00Z",
  "papers": [
+  {
+   "arxiv_id": "2612.26042",
+   "title": "Euclidean and Symplectic Self-Orthogonality of Multi-twisted Codes and Applications to Quantum Stabilizer Codes",
+   "authors": [
+    "Kislaya Tiwari",
+    "Ritumoni Sarma"
+   ],
+   "published_at": "2026-12-16T07:22:39Z",
+   "abstract": "Multi-twisted (MT) codes were introduced as a generalization of quasi-cyclic (QC) and quasi-twisted (QT) codes, which are well-known sources of good classical ingredients for the construction of quantum stabilizer codes. In this article, we establish an improved necessary and sufficient criterion for Euclidean self-orthogonality using $\\mathbb F_q$-linear maps between the spaces corresponding to constituents of an MT-code and its Euclidean dual. Further we present a constituent decomposition of the symplectic dual $(\\mathcal{C}^{\\perp_s})$ of an MT code $(\\mathcal{C})$ and provide a relation between the constituents of $\\mathcal{C}$ and those of $\\mathcal{C}^{\\perp_s}$ and we also derive a necessary and sufficient condition, at the constituent level, for $\\mathcal{C}$ to be symplectic self-orthogonal. As an application, we use this characterization to control the dimension of the symplectic hull, and we exploit this control to find a record-breaking ternary quantum code with parameters $[[34,5,10]]_3$, obtained from a nearly symplectic self-orthogonal MT code through the symplectic Construction X. Besides, there are numerous ternary symplectic self-orthogonal and nearly self-orthogonal MT codes whose associated quantum codes match the best known parameters in Grassl's online table.",
+   "genre_ids": [
+    "qec"
+   ]
+  },
+  {
+   "arxiv_id": "2612.26041",
+   "title": "Complete Local Degeneracy Aggregation for Surface-Code Decoding via Constraint-Preserving Simulated Bifurcation",
+   "authors": [
+    "Jiapei Zhuang",
+    "Yaocheng Chen"
+   ],
+   "published_at": null,
+   "abstract": "Degeneracy in quantum error correction means the most probable physical error does not generally maximize logical-class probability. We combine constraint-preserving simulated bifurcation (CP-SB) with complete stabilizer-orbit expansion (SOE) to bridge low-energy search and maximum-likelihood decoding. Bifurcation dynamics in independent stabilizer-generator coordinates enforce feasibility without penalty terms. Around each class's lowest-energy candidate, SOE sums exact Boltzmann weights over a complete generator-space Hamming ball, incorporating unvisited degenerate errors. At radius two, overlap-corrected histogram counting evaluates this local mass in linear time under bounded locality. On rotated surface codes under code-capacity depolarizing noise, fixed-budget CP-SB with radius-two SOE outperforms matching and correlated belief propagation with ordered-statistics post-processing in all 54 held-out conditions and stays within 1.1513 times the exact or matrix-product-state reference up to distance 9. At distance 13, histogram counting accelerates radius-two aggregation (14,197 class configurations) roughly 4,300-fold to 0.816 ms, improving over candidate-only inference while clarifying work-depth tradeoffs against simulated annealing.",
+   "genre_ids": [
+    "qec"
+   ]
+  },
+  {
+   "arxiv_id": "2612.26838",
+   "title": "Clifford simulator for quantum error correction under non-Pauli device noise",
+   "authors": [
+    "Manav Seksaria",
+    "Anil Prabhakar"
+   ],
+   "published_at": null,
+   "abstract": "Quantum error correction workflows face two persistent bottlenecks: a physics gap, where fast Pauli-frame simulators rely on distorting Pauli twirls to approximate realistic non-Pauli device noise, and a fragmentation gap across separate simulators, detector error model (DEM) builders, decoders, and noise-calibration tools. We present \\texttt{qliff}, a library that compiles a Clifford circuit and its physical noise model once into a unified program. Without twirling, its frame sampler tracks reset branches (amplitude damping), leakage, atom loss, hidden-state correlated noise, and coherent over-rotations up to fourth order, falling back to a stratified quasi-probability tableau sampler for signed-weight channels. The same program drives twirl-free DEM generation with reusable structure across parameter updates, multiple integrated decoders, rare-event estimators, fault analysis and circuit rewriting, and we use it to fit noise models to the shots of devices. On single-threaded benchmarks for a distance-11, 11-round surface-code memory, \\texttt{qliff} outperforms reference implementations across every stage: frame sampling is $7.3\\times$ faster than \\texttt{Stim}; matching decoders are up to $2\\times$ faster than \\texttt{PyMatching}; BP+OSD is $39\\times$ faster than \\texttt{ldpc}; and $A^*$ search is $35\\times$ faster than \\texttt{tesseract-decoder}. At distance 7, its fault-distance search is $180\\times$ faster than \\texttt{Stim}, establishing a unified, high-throughput foundation for realistic fault-tolerance studies.",
+   "genre_ids": [
+    "qec",
+    "ft"
+   ]
+  },
+  {
+   "arxiv_id": "2612.26230",
+   "title": "Measurement-Free Quantum Error Correction of Erasure Errors",
+   "authors": [
+    "Gina Warttmann",
+    "Katharina Brechtelsbauer",
+    "Markus M\\\"uller",
+    "Hans Peter B\\\"uchler"
+   ],
+   "published_at": null,
+   "abstract": "In this work, we derive a fault-tolerant and measurement-free framework for quantum error correction of erasure errors. It is based on the [[4, 1, 2]] code, combined with detection units flagging erasures and transformation units converting them into Pauli errors. We construct an explicit quantum error correction circuit, an encoding circuit preparing an arbitrary logical state, and a universal gate set and verify their fault tolerance. Using numerical simulations, we characterize their logical noise model via Kraus channels, and find break-even points within the range of experimentally relevant error rates. The erasure-free logical qubits can serve as the lowest level of a concatenated architecture, with a standard error correction scheme correcting remaining Pauli errors on higher levels.",
+   "genre_ids": [
+    "qec",
+    "ft"
+   ]
+  },
   {
    "arxiv_id": "2612.26797",
    "title": "Predicting Bivariate Bicycle Code Performance",

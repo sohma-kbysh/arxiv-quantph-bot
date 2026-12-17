@@ -1,6 +1,51 @@
 {
- "generated_at": "2026-12-17T11:35:01Z",
+ "generated_at": "2026-12-17T14:37:00Z",
  "papers": [
+  {
+   "arxiv_id": "2612.26983",
+   "title": "Recursive Stabilizer Decompositions for Faster Classical Simulation of Quantum Circuits",
+   "authors": [
+    "Ziao Tang",
+    "Chengkai Zhu",
+    "Ge Bai",
+    "Xin Wang"
+   ],
+   "published_at": null,
+   "abstract": "Magic states are a fundamental resource for fault-tolerant quantum computation, and their stabilizer rank plays a central role in determining the efficiency of classical simulation of quantum circuits. In this work, we develop recursive stabilizer decompositions that yield improved upper bounds on the exact stabilizer rank of qubit and qutrit magic states. In particular, we construct a common set of $O(2^{(0.39-\\delta)n})$ stabilizer states whose span contains the entire symmetric subspace of $n$ qubits, for some constant $\\delta>0$. This improves the upper bound on the generic qubit stabilizer-rank exponent from $1/2$ to below $0.39$, surpassing even the previous bound of $(\\log_2 3)/4\\approx 0.3962$ for the qubit $T$ state. For the qutrit $T$ state, we further improve the upper bound on the base-three exponent from $1/2$ to below $0.471$. Our approach exploits polynomial interpolation for qubits and Fourier analysis of ternary carries for qutrits. Furthermore, we establish deterministic polynomial-space algorithms for computing exact amplitudes of Clifford+$T$ circuits with the corresponding exponential rates in the number of $T$ gates. For qubit circuits, our algorithm computes the entire amplitude polynomial in a shared phase parameter in a single run.",
+   "genre_ids": [
+    "ft"
+   ]
+  },
+  {
+   "arxiv_id": "2612.26838",
+   "title": "Clifford simulator for quantum error correction under non-Pauli device noise",
+   "authors": [
+    "Manav Seksaria",
+    "Anil Prabhakar"
+   ],
+   "published_at": null,
+   "abstract": "Quantum error correction workflows face two persistent bottlenecks: a physics gap, where fast Pauli-frame simulators rely on distorting Pauli twirls to approximate realistic non-Pauli device noise, and a fragmentation gap across separate simulators, detector error model (DEM) builders, decoders, and noise-calibration tools. We present \\texttt{qliff}, a library that compiles a Clifford circuit and its physical noise model once into a unified program. Without twirling, its frame sampler tracks reset branches (amplitude damping), leakage, atom loss, hidden-state correlated noise, and coherent over-rotations up to fourth order, falling back to a stratified quasi-probability tableau sampler for signed-weight channels. The same program drives twirl-free DEM generation with reusable structure across parameter updates, multiple integrated decoders, rare-event estimators, fault analysis and circuit rewriting, and we use it to fit noise models to the shots of devices. On single-threaded benchmarks for a distance-11, 11-round surface-code memory, \\texttt{qliff} outperforms reference implementations across every stage: frame sampling is $7.3\\times$ faster than \\texttt{Stim}; matching decoders are up to $2\\times$ faster than \\texttt{PyMatching}; BP+OSD is $39\\times$ faster than \\texttt{ldpc}; and $A^*$ search is $35\\times$ faster than \\texttt{tesseract-decoder}. At distance 7, its fault-distance search is $180\\times$ faster than \\texttt{Stim}, establishing a unified, high-throughput foundation for realistic fault-tolerance studies.",
+   "genre_ids": [
+    "qec",
+    "ft"
+   ]
+  },
+  {
+   "arxiv_id": "2612.26230",
+   "title": "Measurement-Free Quantum Error Correction of Erasure Errors",
+   "authors": [
+    "Gina Warttmann",
+    "Katharina Brechtelsbauer",
+    "Markus M\\\"uller",
+    "Hans Peter B\\\"uchler"
+   ],
+   "published_at": null,
+   "abstract": "In this work, we derive a fault-tolerant and measurement-free framework for quantum error correction of erasure errors. It is based on the [[4, 1, 2]] code, combined with detection units flagging erasures and transformation units converting them into Pauli errors. We construct an explicit quantum error correction circuit, an encoding circuit preparing an arbitrary logical state, and a universal gate set and verify their fault tolerance. Using numerical simulations, we characterize their logical noise model via Kraus channels, and find break-even points within the range of experimentally relevant error rates. The erasure-free logical qubits can serve as the lowest level of a concatenated architecture, with a standard error correction scheme correcting remaining Pauli errors on higher levels.",
+   "genre_ids": [
+    "qec",
+    "ft"
+   ]
+  },
   {
    "arxiv_id": "2612.27216",
    "title": "Experimental advantages from tunable space-time tradeoffs in quantum circuits",

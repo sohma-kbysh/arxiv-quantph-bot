@@ -1,6 +1,113 @@
 {
- "generated_at": "2026-12-17T07:17:51Z",
+ "generated_at": "2026-12-17T11:35:01Z",
  "papers": [
+  {
+   "arxiv_id": "2612.26575",
+   "title": "An Absorbing Problem: Second-Order Key Recovery from the Masked Keccak Absorption of a Unified ML-KEM/ML-DSA FPGA Implementation",
+   "authors": [
+    "Peio Urrutibeaskoa",
+    "Diego Munuera",
+    "Patrik Dobias",
+    "Lukas Malina",
+    "Unai Rioja"
+   ],
+   "published_at": "2026-12-16T13:39:00Z",
+   "abstract": "The transition to post-quantum cryptography has moved from standardization to deployment, and hardware accelerators for the NIST standards FIPS 203 (ML-KEM) and FIPS 204 (ML-DSA) are now becoming available. To resist side-channel analysis, these designs usually adopt the masking countermeasure, which splits every sensitive value into shares so that no single share depends on the secret. In hardware, however, a first-order masked implementation may update both shares of a value in the same clock cycle. When it does, a second-order dependency can collapse into a single univariate sample, so a design that is secure at first order may still admit a far cheaper attack than its masking order suggests. We study this effect on a recently proposed unified first-order masked ML-DSA/ML-KEM FPGA architecture. We find no exploitable first-order leakage, but identify a second-order leakage in the masked Keccak absorption during the Fujisaki-Okamoto re-encryption of ML-KEM decapsulation, where this same-cycle share update exposes the Hamming weight of the unmasked message in the variance of the leakage. Using chosen ciphertexts that reduce each message bit to a single secret coefficient, a univariate second-order CPA recovers the full ML-KEM-768 secret key from 9M traces and key enumeration. We further propose a low-cost countermeasure that randomises the pre-absorption state without modifying the masking scheme and we validate it experimentally and observe no exploitable second-order leakage. Our findings indicate that, for masked post-quantum hardware, first-order masking is necessary but not sufficient, and motivate second-order evaluation in order to know the actual security level of an implementation.",
+   "genre_ids": [
+    "pqc",
+    "hardware"
+   ]
+  },
+  {
+   "arxiv_id": "2612.26790",
+   "title": "An optically pumped spin hexadecapole in diamond",
+   "authors": [
+    "S. J. Smith",
+    "B. G. Breeze",
+    "J. Zhao",
+    "S. Onoda",
+    "M. L. Markham",
+    "T. Ohshima",
+    "M. E. Newton",
+    "B. L. Green"
+   ],
+   "published_at": null,
+   "abstract": "Optical pumping of solid-state spins typically produces polarization (rank 1) or alignment (rank 2) referenced to the defect's principal symmetry axis. For a spin $S = 2$ in full cubic symmetry both are forbidden, leaving the rank-4 hexadecapole as the only spin alignment optical pumping can create. We observe this hexadecapolar alignment in the $^5\\mathrm{A}_2$ state of the neutral vacancy in diamond. Its EPR intensity follows the cubic harmonic $K_4$, vanishing at $31.7^\\circ$ from $\\langle 100\\rangle$ in a $(001)$ plane; its Rabi nutation contains only components which oscillate at $2\\omega_1$ and $4\\omega_1$, where $\\omega_1$ is the nutation frequency of a thermally-polarized spin. We observe an increase in spin echo intensity as the $a=16~\\mathrm{kHz}$ cubic zero-field splitting converts the hexadecapole into observable rank-1 magnetization. The spin alignment is ascribed to preferential population of the $T_2$ zero-field sublevels.",
+   "genre_ids": [
+    "hardware"
+   ]
+  },
+  {
+   "arxiv_id": "2612.26437",
+   "title": "Structuring Entanglement with Spectral Vector Photons",
+   "authors": [
+    "Niladri Modak",
+    "Thu Hoang",
+    "Tayyab Yahya",
+    "Lea Kopf",
+    "Rafael F. Barros",
+    "Robert Fickler"
+   ],
+   "published_at": null,
+   "abstract": "Quantum entanglement lies at the heart of quantum theory and is one of the most important resources for quantum technologies. Over the last years, photonic entanglement has been explored for increasingly complex light fields, e.g., photons that have a spatially varying polarization structure with applications in imaging, sensing, and high-dimensional quantum information. Here, we extend the concept to the spectral domain by introducing spectral vector photons (SVPs), which are single photons with a spectrally varying polarization structure. We demonstrate a simple approach to generate SVPs using only readily available birefringent crystals. We further show that SVPs can be entangled with the polarization of another photon enabling the remote preparation of different polarization patterns and spectrally distributed entanglement patterns. Moreover, we reveal that by extending the concept of SVPs to both photons, more complex entanglement structures are formed where all polarization Bell states are found across their joint spectral distribution. Similar to their spatial counterparts, SVPs are expected to serve as a powerful tool for quantum technologies, with spectroscopy being the most predictable application along with quantum communication due to their natural compatibility with standard fiber infrastructure.",
+   "genre_ids": [
+    "hardware"
+   ]
+  },
+  {
+   "arxiv_id": "2612.25526",
+   "title": "Kibble-Zurek-like defect scaling at a weak first-order transition on a Rydberg quantum simulator",
+   "authors": [
+    "Ammar Ali",
+    "C. -C. Joseph Wang",
+    "Mao Lin",
+    "Amit Jamadagni",
+    "Arnab Banerjee",
+    "Phillip C. Lotshaw"
+   ],
+   "published_at": null,
+   "abstract": "The Kibble-Zurek mechanism (KZM) provides a universal framework for understanding non-equilibrium defect formation across continuous phase transitions, but the extent to which similar physics is present in weak first-order transitions remains theoretically unsettled and experimentally elusive. Here, we investigate the quench dynamics of a 180-atom geometrically frustrated triangular lattice using a programmable Rydberg atom quantum processor. Linearly driving the system from a disordered state into the 1/3-filling ordered phase across a weak first-order transition, we track zero-dimensional vortices, one-dimensional domain walls, and the correlations for various sweep rates and final detunings. Within a time window comparable to the coherence time, both defect densities follow power laws in the quench time that collapse independently of the final quench depth, as expected from freeze-out. The two defect densities yield mutually consistent effective exponents. An independent correlation length, extracted from the order-parameter correlations on the dual lattice, also collapses but grows with a markedly larger exponent, while the conventional estimate from the structure factor is strongly affected by the finite size of the array. This suggests that the physics of this transition goes beyond the standard KZM picture, in which all observables share the same length scale. Our results demonstrate how programmable quantum simulators can test non-equilibrium scaling theories in regimes that are challenging for classical simulation.",
+   "genre_ids": [
+    "hardware"
+   ]
+  },
+  {
+   "arxiv_id": "2612.27216",
+   "title": "Experimental advantages from tunable space-time tradeoffs in quantum circuits",
+   "authors": [
+    "David T. Stephen",
+    "Oliver Hart",
+    "Daniel Mills",
+    "Alexey V. Gorshkov",
+    "Dominik Hangleiter",
+    "Michael J. Gullans",
+    "Andrew C. Potter",
+    "Michael Foss-Feig"
+   ],
+   "published_at": null,
+   "abstract": "Adaptive quantum circuits use ancilla qubits, mid-circuit measurements, and classical feedforward to reshape quantum logic. However, the additional qubits and operations required to implement adaptive circuits can outweigh their benefits at experimentally relevant scales. Building on the principles of measurement-based quantum computation, we introduce Quantum Universal Adaptive Circuits (QUACs), a unifying framework for compiling arbitrary unitary circuits into logically equivalent adaptive circuits with a specified number of ancilla qubits. By adjusting the number of ancilla qubits, QUACs enable tunable space-depth tradeoffs, and we use a mapping to matrix product states to prove that entangling gate depth scales inversely with ancilla count. We apply QUACs to a suite of real-world algorithms, observing a universal scaling law for space-depth tradeoffs and identifying simple circuit parameters that predict the performance of QUACs. We then demonstrate the experimental advantages of QUACs on a 98-qubit trapped-ion quantum processor. On benchmark circuits representing digitized time evolution on 64 qubits, we observe that QUACs can simultaneously halve the circuit runtime and error per time-evolution step using only 8 ancilla qubits. By combining QUACs with hybrid quantum-classical circuit compression techniques, we also sample from deep 500-qubit circuits with up to 100 T gates with high fidelity [estimated $\\overline{\\text{XEB}} = 0.36(7)$]. Finally, we use QUACs to rederive and extend existing low-depth adaptive circuit constructions, prove new bounds on the space and depth requirements of measurement-based quantum computation, and identify opportunities for more flexible compilation in fault-tolerant architectures.",
+   "genre_ids": [
+    "hardware",
+    "ft"
+   ]
+  },
+  {
+   "arxiv_id": "2612.26888",
+   "title": "A trapped-ion simulation stack driven by timing-accurate ARTIQ emulation",
+   "authors": [
+    "Duanyang Wang",
+    "Lu Qi",
+    "Yuanheng Xie",
+    "Norbert M. Linke",
+    "Kenneth R. Brown"
+   ],
+   "published_at": null,
+   "abstract": "Predicting the behavior of a trapped-ion quantum processor requires modeling not only the atomic dynamics, but also the timing and internal state evolution of the control system. While ARTIQ (Advanced Real-Time Infrastructure for Quantum physics) is a widely used control system, existing simulators of its programs treat control sequences functionally and omit real-time device-level states that can alter the fields delivered to the ions. Here, we present a hardware-accurate trapped-ion simulation stack that combines cycle-level emulation of compiled ARTIQ control programs with reusable physical models parameterized by independent apparatus calibrations. We validate this framework against hardware logic records and the signals from a single $^{171}$Yb$^{+}$ ion, reproducing Ramsey phase shifts across synthesizer frequency steps and resets, multilevel off-resonant light shifts, coherent rotation errors, and photon-count statistics in measurement-based feedback loops. We extend this program to sequence design on a simulated $^{40}$Ca$^{+}$ system, by using a detailed description of joint internal-motional gate dynamics to diagnose and compensate coherent light-shift errors in a M{\\o}lmer-S{\\o}rensen gate and simulate a complete seven-qubit Steane code error-correction round. We show that control decoherence channels and shelving errors dominate the logical failure probability over entangling-gate infidelities, and that a stochastic Pauli approximation underestimates the cost of omitting the program's phase corrections. Finally, by deploying large-language-model agents on the stack, we demonstrate a workflow for parallel, hardware-free experimental development and protocol verification.",
+   "genre_ids": [
+    "hardware",
+    "ft"
+   ]
+  },
   {
    "arxiv_id": "2612.27013",
    "title": "A Low-Anisotropy Optically Polarizable Vacancy Defect in Diamond for Nuclear Hyperpolarization",

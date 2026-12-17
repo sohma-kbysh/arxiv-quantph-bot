@@ -1,6 +1,103 @@
 {
- "generated_at": "2026-12-17T07:17:51Z",
+ "generated_at": "2026-12-17T11:35:01Z",
  "papers": [
+  {
+   "arxiv_id": "2612.27204",
+   "title": "Per-event quantum state tomography at particle colliders",
+   "authors": [
+    "Radoslaw Piotr Grabarczyk",
+    "Christopher Gorham Lester"
+   ],
+   "published_at": null,
+   "abstract": "We introduce a new method for inferring the spin-density matrix of a set of decaying particles produced at particle colliders without binning production kinematics. The method allows for a per-event spin-density matrix extraction from data with fiducial cuts and detection inefficiencies. Using a neural-network-based approach, we introduce a loss function capable of fitting the spin-density matrix directly from the sample at hand without the need for calibration curves or extrapolation to full phase space. The method is based on previous work of one of the authors on finding broken symmetries in collider data; in our case, the relevant symmetry consists of spatial rotations in the parent particle's rest frame. We demonstrate our method on simulated $pp \\rightarrow Z jj$ and dileptonic $pp\\rightarrow t\\bar{t}$ events. In both cases, a single fit permits changes of spin basis and the extraction of linear and nonlinear spin observables without retraining.",
+   "genre_ids": [
+    "other"
+   ]
+  },
+  {
+   "arxiv_id": "2612.27007",
+   "title": "Parallelizing cascades of multicontrolled single qubit unitaries; implications for 2D cascades",
+   "authors": [
+    "Adam Bene Watts",
+    "Charles R. Chen",
+    "J. William Helton"
+   ],
+   "published_at": null,
+   "abstract": "This paper shows that an $n$-qubit circuit which is a cascade (a staircase) of $m$ multicontrolled single qubit gates can be highly parallelized. To wit: there is an equivalent circuit consisting of multicontrolled single qubit gates with depth $\\mathcal{O}(\\log m)$ and no ancilla; and an equivalent circuit formed from arbitrary one- and two-qubit gates with depth $\\mathcal{O}(\\log(n-m+1)\\log m)$ and fewer than $n-m$ ancilla. These results generalize prior work (arXiv:2510.04411) which proved depth $\\mathcal{O}(\\log n)$ with no ancilla for singly-controlled one-qubit cascades. They are also more explicit than that work, giving formulas for each gate in the parallelization in terms of the controlled unitaries in the original cascade. While the above treats cascades whose wires are indexed by the interval $(1, 2, ..., n)$, namely, a 1D grid, this paper also applies the above result to a 2D cascade, one whose wires are indexed by an $n \\times c$ grid. We parallelize 2D cascades to depth $\\mathcal{O}(n \\log c)$ by a circuit of multicontrolled single qubit gates with no ancilla. This is effective for 2D cascades which are short and wide ($c \\to \\infty$).",
+   "genre_ids": [
+    "other"
+   ]
+  },
+  {
+   "arxiv_id": "2612.26378",
+   "title": "Probing hairy black hole-soliton transitions via Krylov Complexity",
+   "authors": [
+    "Aritra Banerjee",
+    "Adrita Chakraborty",
+    "Sanjay Pant",
+    "Balbeer Singh"
+   ],
+   "published_at": null,
+   "abstract": "Krylov space operator growth can distinguish discrete thermal measures from continuous ones, leading to sensitivity towards confinement at large $N$. In this work, we test this in a family of Einstein--scalar theories admitting exact hairy black branes and hairy AdS solitons, which exchange dominance at $\\beta=L_\\theta$ for every value of the hair coupling. We specialise to the transverse stress-tensor component at zero momentum as our probe operator, whose bulk dual decouples exactly from the scalar hair. On the black brane, the associated Lanczos coefficients grow as $\\pi n/\\beta$ and the complexity grows at the rate $2\\pi/\\beta$, while on the soliton the tensor glueball modes produce alternating Lanczos coefficients and a complexity that remains bounded over the resolved times. We further show that the size of the resulting jump between the two saddles grows with the glueball spacing, and hence as the geometry becomes balder.",
+   "genre_ids": [
+    "other"
+   ]
+  },
+  {
+   "arxiv_id": "2612.26233",
+   "title": "QoolQit: a Python library for algorithm development in the Rydberg analog model",
+   "authors": [
+    "Alessandro Santini",
+    "Stefano Grava",
+    "Francesco Ferrulli",
+    "Vittorio Vitale"
+   ],
+   "published_at": null,
+   "abstract": "Arrays of neutral atoms excited to Rydberg states can realize programmable quantum spin models and can be operated as both digital and analog quantum processors. We present QoolQit, an open-source Python library for writing, compiling and executing analog quantum algorithms on such processors. A QoolQit program consists of a register containing the atomic positions and a global time-dependent drive with an optional local detuning, both expressed in dimensionless units. A compilation step then maps the program to physical units for a given target device, so that the same program can run on different backends, including emulators and quantum processing units. The library is aimed at algorithm and software developers working at the level of the Hamiltonian. We illustrate it with a complete example and two applications to many-body physics, run on neutral-atom quantum processors.",
+   "genre_ids": [
+    "other"
+   ]
+  },
+  {
+   "arxiv_id": "2612.26070",
+   "title": "Ising Hamiltonian calculus: A general approach to discrete and mixed-variable optimization",
+   "authors": [
+    "Alexander M. Semenov",
+    "Sergey R. Usmanov",
+    "Nadezhda A. Lutovinova",
+    "Evgeniy O. Kiktenko",
+    "Aleksey K. Fedorov"
+   ],
+   "published_at": null,
+   "abstract": "An application-oriented formalism (Ising Hamiltonian calculus) is developed based on the Walsh--Fourier representation of pseudo-Boolean functions for the compositional construction of sparse polynomial Ising models for mixed-variable optimization. The suggested formalism provides a unified representation of variables with finite value sets (binary, integer, real, and complex) and approximation of continuous variables as polynomials in spin variables. The key tool is the discrete Walsh--Hadamard transform, which establishes a one-to-one correspondence between the values of a variable and the coefficients of its spin Hamiltonian. Basic algebraic operations on Hamiltonians and procedures for evaluating their energy and gradient are defined, which allows Hamiltonians of arbitrary polynomial expressions to be constructed naturally. Besides the general approach, a new heuristic algorithm for finding the minimum of a Hamiltonian is proposed and tested on the maximum cut problem (Max-Cut). For problems with continuous variables, an iterative procedure is developed that successively contracts and translates the search region for the optimal solution. The procedure is illustrated by solving a mixed project selection problem with semi-continuous variables. The applicability of the method is demonstrated by synthesizing a $5\\times5$ unitary matrix for Bell-state generation in a linear-optical scheme with postselection: After projection onto the nearest unitary matrix, a fidelity of $F\\approx 0.999955$ is achieved at a success probability of $P\\approx 0.111067$, close to $1/9$ for the class of static five-mode schemes with one measured mode considered here. The proposed formalism paves the way towards for representing and solving mixed-variable optimization problems.",
+   "genre_ids": [
+    "other"
+   ]
+  },
+  {
+   "arxiv_id": "2612.25807",
+   "title": "Critical charges and zero-energy level crossings of the Coulomb--Dirac problem with an anomalous magnetic moment",
+   "authors": [
+    "C. A. S. Almeida"
+   ],
+   "published_at": null,
+   "abstract": "Thaller conjectured in 1992 that, for an electron with an anomalous magnetic moment in the Coulomb field of a point nucleus of charge $Z$, levels with opposite Dirac quantum numbers $k$ and $-k$ cross exactly at zero energy. Combining a reflection of the radial variable with the Stokes structure of the radial equations, we prove that the radial operators with $k$ and $-k$ have a zero eigenvalue at the same charge whenever the monodromy around the origin has trace different from 2. For the physical anomaly, $a=\\alpha/2\\pi$, we certify this condition with interval arithmetic in the charge ranges that contain the crossings, and we identify the crossing levels by their radial quantum numbers. For $|k|=1$ they are the pairs predicted by Thaller. For $|k|=2$ a level with $k=+2$ crosses zero energy without a partner near $Z\\alpha=\\sqrt{3}$, and Thaller's labeling holds only in order of energy. We also derive a leading-order matching condition that reproduces the computed critical charges to within $0.34\\%$ and explains why the $2p_{1/2}$ level reaches the lower continuum at $Z=147.17$, before the $1s_{1/2}$ level at $Z=159.32$. We find numerically that the levels reach the threshold with finite slopes given by the Hellmann--Feynman formula, and that the Uehling correction shifts the crossing away from zero energy.",
+   "genre_ids": [
+    "other"
+   ]
+  },
+  {
+   "arxiv_id": "2612.25337",
+   "title": "Long-range column order and spectral quasi-degeneracy in the quantum compass model",
+   "authors": [
+    "Kirill Shtengel"
+   ],
+   "published_at": null,
+   "abstract": "We prove that for $J_z>2J_x$ every column of the two-dimensional quantum compass model carries long-range order of $\\sigma^z$ in its ground state, with $\\langle\\sigma^z_{i,j}\\sigma^z_{i,j'}\\rangle\\geq\\left(1-4J_x^2/J_z^2\\right)^{1/4}$ in the thermodynamic limit. The proof combines Griffiths--Ginibre correlation inequalities with an exactly solvable comparison model, an Ising chain in a static transverse field of strength $2J_x$. From the column order we deduce, by a tower-of-states argument, that the lowest energy in any symmetry sector differing from the homogeneous ground sector in $k$ of its $L_x$ column parities exceeds the ground-state energy by at most $C J_x k/L_z$. Hence for $L_x\\ll L_z$ the lowest states of all $2^{L_x}$ symmetry sectors become asymptotically degenerate with the ground state, while on $L\\times L$ lattices this holds for all sectors differing from the ground sector in $o(L)$ column parities. In particular, the ground state cannot be both finitely degenerate and gapped: either its exact degeneracy grows with the system size or the gap above it closes in the thermodynamic limit. We discuss what is missing for the full $2^{L}$-fold degeneracy on lattices of aspect ratio of order one.",
+   "genre_ids": [
+    "other"
+   ]
+  },
   {
    "arxiv_id": "2612.27165",
    "title": "Spin coherent eigenstates in anisotropic Heisenberg models",

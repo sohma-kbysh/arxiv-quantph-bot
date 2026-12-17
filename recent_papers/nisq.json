@@ -1,6 +1,63 @@
 {
- "generated_at": "2026-12-17T07:17:51Z",
+ "generated_at": "2026-12-17T11:35:01Z",
  "papers": [
+  {
+   "arxiv_id": "2612.27128",
+   "title": "Learning Gaussian boson sampling experiments from their samples",
+   "authors": [
+    "Leonardo Banchi",
+    "Ulrik L. Andersen"
+   ],
+   "published_at": null,
+   "abstract": "Gaussian boson sampling (GBS) distributions are hard to compute and, at low loss, are believed to be hard to sample from classically, which makes it difficult to assess what an experiment has actually implemented. We show that the underlying Gaussian state can be learnt classically from the samples: the maximum mean discrepancy has a closed form for any covariance matrix, is trainable for any number of modes and photons, and bounds the errors on a broad class of expectation values. For Borealis data with up to 288 modes, the learnt states match the samples over ten times better than the calibrated model, in most cases close to the shot-noise limit. GBS is thus hard to sample from yet easy to train. Our results offer a scalable way to characterize and validate GBS devices directly from their samples.",
+   "genre_ids": [
+    "nisq"
+   ]
+  },
+  {
+   "arxiv_id": "2612.26572",
+   "title": "Early measurement and truncation of QAOA light cones: exact rules and worst-case error bounds",
+   "authors": [
+    "Quoc Chuong Nguyen"
+   ],
+   "published_at": null,
+   "abstract": "In the quantum approximate optimization algorithm (QAOA) for Max-Cut, the probability that an edge is cut depends only on its light cone, the nodes within distance $p$, where $p$ is the depth. We study the error made when nodes of the light cone are replaced by classical bits too early. Our main results are worst-case error bounds with explicit constants for two such rules, for nodes at any distance and for weighted graphs. The first rule replaces a node by a classical Markov chain and is a form of Pauli-path truncation; the second deletes the later links of the node. The bounds show a simple mechanism: at fixed angles, every neighbour in the outer shell that has no other link into the light cone records the bit of the node and multiplies the Markov error by $|\\cos\\gamma_1|$, where $\\gamma_1$ is the first cost angle. Explicit examples on three and four nodes attain both bounds at $p=2$. The exact rule behind the truncation is known: a node at distance $r$ can be measured right after mixer layer $p-r$. At $p=2$ the register then depends on how the neighbours of the edge are linked to each other, not on their degrees, and our schedule needs at most 7 qubits per edge on four of five test graphs and 21 on the fifth. At $p=3$ it needs far more on a graph with hubs. The bounds are often loose, rarely certify a useful truncation, and should not be used to choose between the two rules. All theorems, propositions and corollaries are formally verified in the proof assistant Lean.",
+   "genre_ids": [
+    "nisq"
+   ]
+  },
+  {
+   "arxiv_id": "2612.25327",
+   "title": "Learning and mitigating non-Markovian noise in quantum processors",
+   "authors": [
+    "Antoine Brillant",
+    "Ewout van den Berg",
+    "Kevin C. Smith",
+    "Alireza Seif",
+    "Moein Malekakhlagh"
+   ],
+   "published_at": null,
+   "abstract": "Noise in current quantum processors often exhibits temporal correlations, posing challenges for benchmarking, error correction, and error mitigation protocols that typically rely on Markovian noise models. Here, we introduce a framework for characterizing and mitigating non-Markovian noise based on a generalized Pauli-Lindblad model that incorporates quasistatic fluctuators associated with individual qubits and their couplings. These fluctuators capture noise sources, such as two-level systems or leakage, whose states remain fixed during a circuit execution but vary from shot to shot. We show that the model can be learned from the decay of Pauli expectation values under repeated gate layers through a scalable fitting procedure. Experiments on the \\texttt{ibm\\_aachen} processor demonstrate that our model predicts expectation values of observables in noisy quantum circuits more accurately than conventional Markovian models. To further demonstrate the utility of the model, we develop a probabilistic error cancellation protocol based on Neumann series inversion of individual noise sources, achieving improved mitigation accuracy over conventional approaches with only modest additional sampling overhead. Our results establish a practical framework for incorporating temporal noise correlations into the modeling and management of errors in quantum processors.",
+   "genre_ids": [
+    "nisq"
+   ]
+  },
+  {
+   "arxiv_id": "2612.26737",
+   "title": "A Variational Quantum Eigensolver for Electromagnetic Modes in Cold-Plasma-Filled Waveguides",
+   "authors": [
+    "J. M. S\\'anchez Meli\\'an",
+    "G. Amor Roca",
+    "M. J. Mantsinen",
+    "E. Cabrera"
+   ],
+   "published_at": null,
+   "abstract": "We develop a variational quantum eigensolver (VQE) formulation for electromagnetic cutoff modes in cold, magnetized, inhomogeneous plasmas: the eigenmodes at which the propagation constant along the guide vanishes, marking the transition from propagating to evanescent waves. For ordinary (O) modes the electron density enters as a position-diagonal potential. For extraordinary (X) modes we keep the full inverse transverse dielectric tensor, derive the boundary condition at a conducting wall, and obtain a Hermitian operator whose frequency-dependent coefficients make the eigenproblem nonlinear. Because the X-mode operator depends on the frequency being sought, we guess a frequency, compute the corresponding eigenvalue with VQE, and repeatedly halve an interval known to contain the solution until the eigenvalue and the guessed frequency agree. In noiseless statevector simulations with a Gaussian density profile, VQE frequencies match the discrete classical references to within 6x10^-4 % for the first three O and X modes. Field residuals for those modes are at most 0.93% and 0.75%, respectively, and at most 1.9% throughout the scans. The results establish the accuracy and convergence requirements of the formulation in ideal statevector simulations, while finite-shot measurement costs, hardware noise and computational resource scaling remain to be assessed.",
+   "genre_ids": [
+    "nisq",
+    "sim"
+   ]
+  },
   {
    "arxiv_id": "2612.27102",
    "title": "SimplexFlow: Efficient Quantum Measurements at Scale",

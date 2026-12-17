@@ -1,6 +1,84 @@
 {
- "generated_at": "2026-12-17T07:17:51Z",
+ "generated_at": "2026-12-17T11:35:01Z",
  "papers": [
+  {
+   "arxiv_id": "2612.26737",
+   "title": "A Variational Quantum Eigensolver for Electromagnetic Modes in Cold-Plasma-Filled Waveguides",
+   "authors": [
+    "J. M. S\\'anchez Meli\\'an",
+    "G. Amor Roca",
+    "M. J. Mantsinen",
+    "E. Cabrera"
+   ],
+   "published_at": null,
+   "abstract": "We develop a variational quantum eigensolver (VQE) formulation for electromagnetic cutoff modes in cold, magnetized, inhomogeneous plasmas: the eigenmodes at which the propagation constant along the guide vanishes, marking the transition from propagating to evanescent waves. For ordinary (O) modes the electron density enters as a position-diagonal potential. For extraordinary (X) modes we keep the full inverse transverse dielectric tensor, derive the boundary condition at a conducting wall, and obtain a Hermitian operator whose frequency-dependent coefficients make the eigenproblem nonlinear. Because the X-mode operator depends on the frequency being sought, we guess a frequency, compute the corresponding eigenvalue with VQE, and repeatedly halve an interval known to contain the solution until the eigenvalue and the guessed frequency agree. In noiseless statevector simulations with a Gaussian density profile, VQE frequencies match the discrete classical references to within 6x10^-4 % for the first three O and X modes. Field residuals for those modes are at most 0.93% and 0.75%, respectively, and at most 1.9% throughout the scans. The results establish the accuracy and convergence requirements of the formulation in ideal statevector simulations, while finite-shot measurement costs, hardware noise and computational resource scaling remain to be assessed.",
+   "genre_ids": [
+    "nisq",
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.25315",
+   "title": "Analytical and adaptive variational dynamics of open quantum systems in phase space",
+   "authors": [
+    "Leo Goutte",
+    "Vincenzo Savona"
+   ],
+   "published_at": null,
+   "abstract": "We derive fully analytical equations of motion for the variational multi-Gaussian dynamics of open bosonic systems in phase space, building on the work of Tosca et al. [Phys. Rev. X 16, 031077 (2026)]. Exploiting the Gaussian structure of the ansatz, the quantum geometric tensor and the Liouvillian gradient reduce to closed-form pair overlaps and multidimensional Hermite polynomials, removing the need for automatic differentiation. Compared to automatic differentiation, the computational cost of the analytical gradients is up to two orders of magnitude cheaper, and they allow a significantly more expressive ansatz at comparable cost. We use them to simulate the stabilization, bit-flip rates, and a CNOT gate of two-mode cat qubits far from the adiabatic regime, where non-Gaussian correlations between memory and buffer require a multi-Gaussian representation of the state including up to $256$ Gaussians. Finally, we introduce an adaptive scheme in which the number of Gaussians is dynamically varied to keep the variational residual constant, further improving the efficiency of the variational dynamics.",
+   "genre_ids": [
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.25298",
+   "title": "UV/Vis Absorption Spectra from Short Quantum Circuits via a Dual-Measurement Scheme",
+   "authors": [
+    "Ludwig N\\\"utzel",
+    "Nina Stockinger",
+    "Michael K\\\"uhn",
+    "Michael J. Hartmann"
+   ],
+   "published_at": null,
+   "abstract": "Accurate prediction of ultraviolet-visible absorption spectra is crucial for developing photocatalysts and light-harvesting materials, yet classical computational approaches fail to scale efficiently or maintain accuracy for strongly correlated molecular systems. We introduce Autocorrelation and Transition Hadamard tests for ENergies and Absorption (ATHENA), a dual-measurement quantum algorithm that simultaneously determines both excitation energies and transition dipole moments required for constructing such spectra, reducing circuit depths by up to 2 orders of magnitude compared to phase estimation. Our protocol separates the measurement of vertical excitation energies from those of transition dipole moments by time-evolving specific trial states. First, we extract excitation energies and eigenbasis expansion coefficients through autocorrelation function measurements. Second, we measure unitarily evolved dipole operator components using the same trial states to determine transition dipole moments that are scaled by eigenbasis expansion coefficients. By combining amplitudes from both measurement channels, the a priori unknown expansion coefficients cancel out, isolating the transition dipole moments. Classical simulations confirm the approach's viability by successfully reconstructing absorption spectra of azulene in active spaces up to 20 qubits. The algorithm is thus a promising candidate for early fault-tolerant quantum computers, which can execute only a limited number of logical gates per circuit at sufficiently low logical error rates.",
+   "genre_ids": [
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.26948",
+   "title": "Gutzwiller Projected Fermionic Neural Quantum States for Quantum Spin Liquid candidates",
+   "authors": [
+    "Fabian D\\\"oschl",
+    "Francesco Conoscenti",
+    "Hannah Lange",
+    "Juan Carrasquilla",
+    "Ashvin Vishwanath",
+    "Clemens Kuhlenkamp",
+    "Annabelle Bohrdt"
+   ],
+   "published_at": null,
+   "abstract": "Quantum spin liquids lack conventional magnetic order, and are instead characterized by long range entanglement, emergent gauge structure and, in gapped phases, topological order. Capturing these non local properties with numerical methods remains difficult, since a low variational energy alone does not guarantee a correct representation. Here, we introduce Gutzwiller projected hidden fermion determinant states (G-HFDS) for spin $1/2$ systems. On exactly diagonalizable $J_1$-$J_2$ square lattice Heisenberg models, the G-HFDS matches the variational energies of a vision transformer with about half the number of parameters, while learning the non-trivial sign structure more accurately and reaching a lower infidelity. It shows entanglement consistent with a volume-law scaling already at random initialization and reproduces the entanglement spectrum of the ground state with almost uniform accuracy. Finally, its quantum geometric tensor is less affected by sampling noise, which allows for weaker regularization during optimization. We apply the G-HFDS to the chiral spin liquid phase of the triangular lattice $J_1$-$J_\\chi$ model. On a $9\\times6$ torus, we obtain both quasi degenerate ground states and follow them under flux insertion, finding a quantized spin quantum Hall response $\\sigma^s_{xy}$. Using Bennett's acceptance ratio estimator, we evaluate the entanglement of arbitrary superpositions within the ground state manifold from a single set of samples. The resulting minimally entangled states show semionic statistics, consistent with a Kalmeyer-Laughlin state. Our work paves the way for accurate large scale simulations of quantum spin liquid states and their characterization.",
+   "genre_ids": [
+    "qml",
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.25270",
+   "title": "Calibrating Rydberg atom quantum simulator from many-body dynamics using diffusion transformer",
+   "authors": [
+    "Tianyi Yan",
+    "Feng-Yuan Kuang",
+    "Weibin Li"
+   ],
+   "published_at": null,
+   "abstract": "The interatomic distances of a programmable Rydberg atom array fix the interaction strengths in its many-body Hamiltonian, yet verifying them by imaging becomes increasingly demanding as array size grows. Here we show that the geometry of a one-dimensional Rydberg atom chain can instead be read out from the many-body dynamics that the geometry itself generates. A conditional diffusion transformer (DiT) infers all nearest-neighbor bond lengths from site-resolved occupation time series following a quench from the all-ground state $|\\mathbf{0}\\rangle$, assuming only the known form of the Hamiltonian. The interaction strength $C_6$ is never supplied, even though training spans more than two orders of magnitude in $C_6$. A model trained on chains of $L=3$-$7$ recovers bond lengths for displacements as small as $0.5~\\mu$m ($\\approx6\\%$ of the nominal lattice spacing), including multiple simultaneous defects. For single-defect tests, median absolute errors over distorted bonds at $L=5,6,7$ are $0.059$, $0.069$, $0.066~\\mu\\mathrm{m}$ (weak) and $0.058$, $0.301$, $0.050~\\mu\\mathrm{m}$ (intermediate). Temporal rotary positional embeddings (RoPE) and spatial attention with linear biases (ALiBi) enable inference at $L=8$-$11$ without retraining; at weak interactions the single-defect error rises from $0.069~\\mu\\mathrm{m}$ at $L=8$ to $0.152~\\mu\\mathrm{m}$ at $L=11$. Blockade-subspace leakage is crucial and distortion-dependent at weak and intermediate $C_6$ (where recovery is good) but strongly suppressed under strong blockade, where kinetically constrained dynamics become insensitive to bond length. Success and failure of the inference are thus set by how much geometric information the dynamics retain. These results identify the dynamical window between strong blockade and the interaction-free regime in which a neutral-atom array can calibrate its own geometry.",
+   "genre_ids": [
+    "sim",
+    "qml"
+   ]
+  },
   {
    "arxiv_id": "2612.27222",
    "title": "Quantum simulation of monopole dynamics in three-dimensional spin ice",

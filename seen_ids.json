@@ -16905,40 +16905,49 @@
     ],
     "postprocess": []
    }
-  }
- },
- "external_pending": {
+  },
   "cs.CR:2612.25886": {
-   "id": "2612.25886",
-   "title": "Pre-Q-Day Watch: A Daily Web Tracker for the Post-Quantum Transition After Early AI-Driven Cryptographic Warnings",
-   "link": "https://arxiv.org/abs/2612.25886",
-   "authors": "Mengxiao Wang, Nitesh Saxena",
-   "categories": [
-    "cs.CR"
+   "genre_ids": [
+    "pqc"
    ],
-   "primary": "cs.CR",
-   "abstract": "Websites protect their visitors with two uses of classical public-key cryptography (e.g., RSA or discrete-logarithm-based schemes). For confidentiality, a key exchange feeds into the symmetric-key encryption that hides the traffic, and for authentication, certificate authority (CA) signatures establish the server's identity. An attacker can record this traffic today and, if equipped with a powerful quantum computer in the future, will decrypt it later, and an attacker who breaks one CA key that browsers trust can impersonate any website. After reports of AI-assisted advances in cryptanalysis, the U.S. National Security Agency (NSA) urged an immediate move to post-quantum cryptography. We call this day Pre-Q-Day, a precursor to Q-Day, when quantum computers break classical cryptography. Chrome, Edge and Safari then decided to distrust every chain with a CA key on the P-256 curve from 15 March 2027. However, public post-quantum trackers and measurement studies follow only the key exchange, and on-demand checkers test one site at a time, so no public source counts how many websites are on such chains. In this paper, we present Pre-Q-Day Watch, the first academic web tracker of both exposures. Unlike other trackers, it builds each chain as a browser does, examines every CA key on it, and tests the same 15,103 websites daily. This brief reports its design, implementation and validation against headless Chrome, and a preliminary analysis of its data from 7 December to 14 December. By then, 32.3% of reachable sites still used a classical key exchange, and 3,307 sites, including www.google.com, were still on such chains, a number that fell by only 4 in the first week. Site owners, CAs and browser vendors can now follow both exposures.",
-   "published": "2026-12-16T04:46:26Z",
-   "updated": "2026-12-16T04:46:26Z",
-   "source_feed": "cs.CR",
-   "announce_type": "external"
+   "classifier": "gemini-decision-1",
+   "skip_votes": [],
+   "reviewed_at": "2026-12-17T11:33:00Z",
+   "policy": "fd2c562c07888784fcf6",
+   "classification": {
+    "policy": "fd2c562c07888784fcf6",
+    "base_genre_ids": [
+     "pqc"
+    ],
+    "final_genre_ids": [
+     "pqc"
+    ],
+    "postprocess": []
+   }
   },
   "cs.CR:2612.26891": {
-   "id": "2612.26891",
-   "title": "Do Bitcoin Holders Move Quantum-Exposed Coins? Evidence from Key-Level Exposure and Flows, 2009-2026",
-   "link": "https://arxiv.org/abs/2612.26891",
-   "authors": "Saurabh Kumar, Marisha Sahay",
-   "categories": [
-    "cs.CR"
+   "genre_ids": [
+    "pqc"
    ],
-   "primary": "cs.CR",
-   "abstract": "A large quantum computer could derive a Bitcoin private key from its public key, and coins whose key is already on the ledger would be the first at risk. Counts of those coins exist as snapshots and address-level series, but none separates the flows into and out of the exposed stock or tests whether holders moved as the threat drew closer. We assign every output an exposure height under the draft standard BIP 362, matching keys rather than addresses, and follow the exposed stock month by month from 2009 to November 2026. Our count is within 0.009% of an independent key-level count. Through 30 November 2026, most exposed value had not moved, and the stock was growing. It held 7.24 million BTC (35.96% of supply), up from 29.0% in January 2021, mostly in reused SegWit outputs exposed in place by other spends. Across 12 pre-registered milestone tests from 2024 to 2026, no increase in moves to fresh keys survives multiple-testing correction, and dormant early P2PK coins almost never moved. In a post-cut check through 13 December 2026, after a U.S. government advisory and developer statements, the exposed stock fell by 878,277 BTC to 6.36 million BTC (31.59%). Outputs of at least 100 BTC (92.2% of that drop) and reused hash-based formats (92.2%) drove the decline, while 98.8% of P2PK stayed unspent. Stopping address reuse shrinks most current exposure without a soft fork, yet roughly a third of supply stays in dormant coins.",
-   "published": "2026-12-16T16:23:45Z",
-   "updated": "2026-12-16T16:23:45Z",
-   "source_feed": "cs.CR",
-   "announce_type": "external"
+   "classifier": "gemini-3.5-flash-lite",
+   "skip_votes": [
+    "gemini-decision-1"
+   ],
+   "reviewed_at": "2026-12-17T11:33:00Z",
+   "policy": "fd2c562c07888784fcf6",
+   "classification": {
+    "policy": "fd2c562c07888784fcf6",
+    "base_genre_ids": [
+     "pqc"
+    ],
+    "final_genre_ids": [
+     "pqc"
+    ],
+    "postprocess": []
+   }
   }
  },
+ "external_pending": {},
  "schema_version": 2,
  "completed_ids": [
   "0506038",
@@ -33295,6 +33304,116 @@
     }
    },
    "queued_at": "2026-12-17T07:10:24Z"
+  },
+  "2612.25886": {
+   "paper": {
+    "id": "2612.25886",
+    "title": "Pre-Q-Day Watch: A Daily Web Tracker for the Post-Quantum Transition After Early AI-Driven Cryptographic Warnings",
+    "link": "https://arxiv.org/abs/2612.25886",
+    "authors": "Mengxiao Wang, Nitesh Saxena",
+    "categories": [
+     "cs.CR"
+    ],
+    "primary": "cs.CR",
+    "abstract": "Websites protect their visitors with two uses of classical public-key cryptography (e.g., RSA or discrete-logarithm-based schemes). For confidentiality, a key exchange feeds into the symmetric-key encryption that hides the traffic, and for authentication, certificate authority (CA) signatures establish the server's identity. An attacker can record this traffic today and, if equipped with a powerful quantum computer in the future, will decrypt it later, and an attacker who breaks one CA key that browsers trust can impersonate any website. After reports of AI-assisted advances in cryptanalysis, the U.S. National Security Agency (NSA) urged an immediate move to post-quantum cryptography. We call this day Pre-Q-Day, a precursor to Q-Day, when quantum computers break classical cryptography. Chrome, Edge and Safari then decided to distrust every chain with a CA key on the P-256 curve from 15 March 2027. However, public post-quantum trackers and measurement studies follow only the key exchange, and on-demand checkers test one site at a time, so no public source counts how many websites are on such chains. In this paper, we present Pre-Q-Day Watch, the first academic web tracker of both exposures. Unlike other trackers, it builds each chain as a browser does, examines every CA key on it, and tests the same 15,103 websites daily. This brief reports its design, implementation and validation against headless Chrome, and a preliminary analysis of its data from 7 December to 14 December. By then, 32.3% of reachable sites still used a classical key exchange, and 3,307 sites, including www.google.com, were still on such chains, a number that fell by only 4 in the first week. Site owners, CAs and browser vendors can now follow both exposures.",
+    "published": "2026-12-16T04:46:26Z",
+    "updated": "2026-12-16T04:46:26Z",
+    "source_feed": "cs.CR",
+    "announce_type": "external",
+    "external_genre_ids": [
+     "pqc"
+    ],
+    "external_classifier": "gemini-decision-1",
+    "external_classification": {
+     "policy": "fd2c562c07888784fcf6",
+     "base_genre_ids": [
+      "pqc"
+     ],
+     "final_genre_ids": [
+      "pqc"
+     ],
+     "postprocess": []
+    }
+   },
+   "genre_ids": [
+    "pqc"
+   ],
+   "classifier": "gemini-decision-1",
+   "classification": {
+    "policy": "fd2c562c07888784fcf6",
+    "base_genre_ids": [
+     "pqc"
+    ],
+    "final_genre_ids": [
+     "pqc"
+    ],
+    "postprocess": []
+   },
+   "abstract_translated": null,
+   "title_translated": null,
+   "need_translation": true,
+   "allow_untranslated": false,
+   "channels": {
+    "pqc": {
+     "status": "pending"
+    }
+   },
+   "queued_at": "2026-12-17T11:33:00Z"
+  },
+  "2612.26891": {
+   "paper": {
+    "id": "2612.26891",
+    "title": "Do Bitcoin Holders Move Quantum-Exposed Coins? Evidence from Key-Level Exposure and Flows, 2009-2026",
+    "link": "https://arxiv.org/abs/2612.26891",
+    "authors": "Saurabh Kumar, Marisha Sahay",
+    "categories": [
+     "cs.CR"
+    ],
+    "primary": "cs.CR",
+    "abstract": "A large quantum computer could derive a Bitcoin private key from its public key, and coins whose key is already on the ledger would be the first at risk. Counts of those coins exist as snapshots and address-level series, but none separates the flows into and out of the exposed stock or tests whether holders moved as the threat drew closer. We assign every output an exposure height under the draft standard BIP 362, matching keys rather than addresses, and follow the exposed stock month by month from 2009 to November 2026. Our count is within 0.009% of an independent key-level count. Through 30 November 2026, most exposed value had not moved, and the stock was growing. It held 7.24 million BTC (35.96% of supply), up from 29.0% in January 2021, mostly in reused SegWit outputs exposed in place by other spends. Across 12 pre-registered milestone tests from 2024 to 2026, no increase in moves to fresh keys survives multiple-testing correction, and dormant early P2PK coins almost never moved. In a post-cut check through 13 December 2026, after a U.S. government advisory and developer statements, the exposed stock fell by 878,277 BTC to 6.36 million BTC (31.59%). Outputs of at least 100 BTC (92.2% of that drop) and reused hash-based formats (92.2%) drove the decline, while 98.8% of P2PK stayed unspent. Stopping address reuse shrinks most current exposure without a soft fork, yet roughly a third of supply stays in dormant coins.",
+    "published": "2026-12-16T16:23:45Z",
+    "updated": "2026-12-16T16:23:45Z",
+    "source_feed": "cs.CR",
+    "announce_type": "external",
+    "external_genre_ids": [
+     "pqc"
+    ],
+    "external_classifier": "gemini-3.5-flash-lite",
+    "external_classification": {
+     "policy": "fd2c562c07888784fcf6",
+     "base_genre_ids": [
+      "pqc"
+     ],
+     "final_genre_ids": [
+      "pqc"
+     ],
+     "postprocess": []
+    }
+   },
+   "genre_ids": [
+    "pqc"
+   ],
+   "classifier": "gemini-3.5-flash-lite",
+   "classification": {
+    "policy": "fd2c562c07888784fcf6",
+    "base_genre_ids": [
+     "pqc"
+    ],
+    "final_genre_ids": [
+     "pqc"
+    ],
+    "postprocess": []
+   },
+   "abstract_translated": null,
+   "title_translated": null,
+   "need_translation": true,
+   "allow_untranslated": false,
+   "channels": {
+    "pqc": {
+     "status": "pending"
+    }
+   },
+   "queued_at": "2026-12-17T11:33:00Z"
   }
  },
  "external_cursors": {
@@ -33349,7 +33468,12 @@
    "limit": 100
   }
  },
- "source_failure_streaks": {},
+ "source_failure_streaks": {
+  "arXiv OAI-PMH:physics:quant-ph": 1,
+  "arXiv OAI-PMH:cs:cs:CR": 1,
+  "arXiv OAI-PMH:cs:cs:CC": 1,
+  "arXiv OAI-PMH:cs:cs:IT": 1
+ },
  "delivery_spread": {
   "date": "2026-12-17",
   "runs": 1

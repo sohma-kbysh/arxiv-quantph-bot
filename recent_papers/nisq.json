@@ -1,6 +1,73 @@
 {
- "generated_at": "2026-12-18T07:03:31Z",
+ "generated_at": "2026-12-18T10:49:51Z",
  "papers": [
+  {
+   "arxiv_id": "2612.27536",
+   "title": "Application of gate-based quantum computing for site energy dispatch optimization",
+   "authors": [
+    "Karen Wintersperger",
+    "Hila Safi",
+    "David Almagro Cabrera",
+    "Jeremy Wiles",
+    "Brian Schmidly"
+   ],
+   "published_at": null,
+   "abstract": "The growing penetration of distributed and renewable generation increases the need for flexible and efficient microgrid operation. Quantum optimization offers a potential approach for solving such problems, but realistic scheduling formulations typically require more qubits than are available on current hardware. This work investigates how a realistic microgrid scheduling problem can be adapted and executed on current gate-based quantum hardware using the Quantum Approximate Optimization Algorithm (QAOA) and a variant without parameter optimization, highlighting practical considerations. To reduce the problem size, the scheduling horizon is represented through averaged time-step data, enabling smaller instances that preserve the main characteristics of the original problem. Particular attention is given to reducing the number of quantum processing unit (QPU) evaluations while maintaining solution quality under hardware noise. We introduce a hybrid classical optimizer combining features of ADAM and SPSA for noisy variational optimization. In addition, parameters obtained from a smaller averaged instance are used to initialize larger problem instances, reducing the required optimization effort. The resulting quantum solutions are evaluated on real quantum hardware from Rigetti and IQM and compared with noiseless simulation and a classical mixed-integer linear programming (MILP) benchmark. While the results from the quantum hardware are not yet sufficient, the developed parameter and optimizer settings will be useful for future applications of quantum computers.",
+   "genre_ids": [
+    "nisq"
+   ]
+  },
+  {
+   "arxiv_id": "2612.29370",
+   "title": "False vacuum decay near a tricritical point on quantum hardware",
+   "authors": [
+    "Joana Fraxanet",
+    "James Ingoldby",
+    "Michael Spannowsky",
+    "Simon Williams",
+    "Matthew Wingate"
+   ],
+   "published_at": null,
+   "abstract": "False-vacuum decay is a paradigmatic non-perturbative phenomenon whose real-time dynamics remain challenging to simulate classically. Quantum computers offer a promising alternative, but resolving these dynamics on noisy hardware requires careful validation. The O'Brien-Fendley spin chain provides a controlled setting to test semiclassical predictions and assess the capabilities of present-day quantum processors. The model supports a phase with three coexisting vacua, near to its tricritical point, whose degeneracy is lifted by a longitudinal symmetry-breaking magnetic field to produce metastable states. We show using tensor-network simulations that the decay rates exhibit the expected semiclassical scaling, consistent with predictions based on an independently calculated kink mass. We implement the corresponding Trotterised dynamics on an IBM quantum processor using 80 qubits. Benchmarking the hardware results against TDVP and noiseless Trotterised tensor-network simulations distinguishes Trotterisation errors from hardware noise and identifies the limitations imposed by circuit depth. Among the error-mitigation techniques tested, operator decoherence renormalisation substantially improves agreement with noiseless circuit simulations, enabling the hardware measurements to resolve how false-vacuum dynamics depends on the magnetic field strength.",
+   "genre_ids": [
+    "sim",
+    "nisq"
+   ]
+  },
+  {
+   "arxiv_id": "2612.28270",
+   "title": "Krylov-based Quantum Sampling for Combinatorial Optimization",
+   "authors": [
+    "Changjae Im",
+    "Daniel K. Park"
+   ],
+   "published_at": null,
+   "abstract": "Combinatorial optimization underpins a wide range of scientific and industrial applications, yet finding high-quality solutions remains computationally challenging. Quantum computing has been explored to address these problems, but variational approaches such as the quantum approximate optimization algorithm (QAOA) face costly parameter optimization and trainability challenges. Quantum Krylov subspace methods offer a non-variational approach with rigorous convergence bounds under suitable conditions, but their direct use for combinatorial optimization is ineffective, as evolution under a diagonal cost Hamiltonian leaves computational-basis measurement probabilities unchanged. Here, we introduce Iterative Krylov-based Quantum Sampling (IKQS). By generating Krylov states with a problem-informed non-diagonal Hamiltonian and iteratively updating the reference state, IKQS biases sampling toward high-quality solutions without iterative variational parameter optimization. We derive a conditional theoretical guarantee on the probability of sampling near-optimal solutions. We further combine classically optimized instantaneous quantum polynomial-time circuits with Krylov dynamics, improving solution quality under fixed sampling budgets. Experiments on weighted MaxCut, MIS, and Max-$2$-SAT problems using IBM quantum processors with up to 154 qubits demonstrate competitive optimization performance, with IKQS outperforming the evaluated QAOA baselines in most tested settings.",
+   "genre_ids": [
+    "nisq",
+    "algo"
+   ]
+  },
+  {
+   "arxiv_id": "2612.27779",
+   "title": "Interactive Quantum Machine Learning with Recurrence-Regulated Entanglement",
+   "authors": [
+    "Tailong Xiao",
+    "Xiaoyang Deng",
+    "Jingkun Liu",
+    "Yiwei Sun",
+    "Yi Yang",
+    "5Hao Xiong",
+    "Jianping Fan",
+    "Guihua Zeng"
+   ],
+   "published_at": null,
+   "abstract": "Quantum machine learning offers a route to learning models that exploit quantum superposition and entanglement, but its practical scalability is hindered by barren plateaus, limited coherence times, and the high training cost of parameterized quantum circuits. Here we introduce an interactive quantum machine learning framework that couples recurrent neural networks with parameterized quantum circuits through data encoding, circuit control, and objective design. Multimodal classical inputs are serialized and processed by recurrent networks to generate latent control variables, which are then mapped to the parameters of consecutive quantum layers. This recurrent control transfers temporal memory correlations into the quantum circuit and regulates entanglement growth without imposing a predefined control rule. We quantify this mechanism using two physical diagnostics: the adjacent-layer parameter correlation approaches unity under recurrent control, while the half-chain entanglement entropy grows in a regulated rather than saturated manner. The framework supports both classical data and quantum-state inputs, and we demonstrate its applicability to nonlinear forecasting, sequence-to-sequence translation, and quantum groundstate estimation. These results establish recurrent quantum control as a trainability-aware route to programmable quantum feature maps for hybrid learning.",
+   "genre_ids": [
+    "qml",
+    "nisq"
+   ]
+  },
   {
    "arxiv_id": "2502.15742",
    "title": "Currency Arbitrage Optimization using Quantum Annealing, QAOA and Constraint Mapping",

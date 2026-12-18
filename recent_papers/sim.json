@@ -1,6 +1,92 @@
 {
- "generated_at": "2026-12-18T07:03:31Z",
+ "generated_at": "2026-12-18T10:49:51Z",
  "papers": [
+  {
+   "arxiv_id": "2612.29370",
+   "title": "False vacuum decay near a tricritical point on quantum hardware",
+   "authors": [
+    "Joana Fraxanet",
+    "James Ingoldby",
+    "Michael Spannowsky",
+    "Simon Williams",
+    "Matthew Wingate"
+   ],
+   "published_at": null,
+   "abstract": "False-vacuum decay is a paradigmatic non-perturbative phenomenon whose real-time dynamics remain challenging to simulate classically. Quantum computers offer a promising alternative, but resolving these dynamics on noisy hardware requires careful validation. The O'Brien-Fendley spin chain provides a controlled setting to test semiclassical predictions and assess the capabilities of present-day quantum processors. The model supports a phase with three coexisting vacua, near to its tricritical point, whose degeneracy is lifted by a longitudinal symmetry-breaking magnetic field to produce metastable states. We show using tensor-network simulations that the decay rates exhibit the expected semiclassical scaling, consistent with predictions based on an independently calculated kink mass. We implement the corresponding Trotterised dynamics on an IBM quantum processor using 80 qubits. Benchmarking the hardware results against TDVP and noiseless Trotterised tensor-network simulations distinguishes Trotterisation errors from hardware noise and identifies the limitations imposed by circuit depth. Among the error-mitigation techniques tested, operator decoherence renormalisation substantially improves agreement with noiseless circuit simulations, enabling the hardware measurements to resolve how false-vacuum dynamics depends on the magnetic field strength.",
+   "genre_ids": [
+    "sim",
+    "nisq"
+   ]
+  },
+  {
+   "arxiv_id": "2612.29316",
+   "title": "Optimal learning of quantum spin chains at any temperature",
+   "authors": [
+    "Leeseok Kim",
+    "Luis Pedro Garc\\'ia-Pintos"
+   ],
+   "published_at": null,
+   "abstract": "Learning the parameters of a many-body Hamiltonian from its Gibbs states is a fundamental task in quantum science. Despite substantial effort, whether optimal protocols exist across all temperature regimes has remained open even for one-dimensional (1D) systems. We close this gap by proposing a sample- and time-optimal protocol that learns unknown 1D finite-range Hamiltonians from their Gibbs states at any temperature $\\beta^{-1}$, using only local Pauli measurements. Building on the framework of Anshu et al. [\\href{https://www.nature.com/articles/s41567-021-01232-0}{Nature Physics \\textbf{17}, 931-935 (2021)}], we achieve optimal sample complexity by exploiting the spatial locality of thermal correlations to bound the propagation of errors from local expectation values to Hamiltonian parameters independently of the system size. Optimal time complexity follows from a new classical algorithm that computes all required local expectation values of $n$-qubit 1D Gibbs states to accuracy $\\zeta$ in time $\\mathcal O(ne^{\\mathcal O(\\beta)}\\zeta^{-p})$ for any fixed $p>0$. The same construction yields a classical algorithm for approximating the full Gibbs state in time $e^{\\mathcal O(\\beta)}\\operatorname{poly}(n,1/\\varepsilon)$, yielding, to our knowledge, the first polynomial-time guarantee for $\\beta=\\mathcal O(\\log n)$.",
+   "genre_ids": [
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.29058",
+   "title": "Coherent-core simulation of interacting fermionic dynamics",
+   "authors": [
+    "Pablo Bermejo",
+    "M. Cerezo"
+   ],
+   "published_at": null,
+   "abstract": "We use our coherent-core simulation (CCS) framework to simulate the dynamics of one- and two-dimensional Fermi-Hubbard models studied on IBM and Google's Willow quantum processors, respectively, with up to 120 qubits. Rather than evolving the entire lattice, we exploit its geometry and the conservation of particle number to perform calculations on different coherent subsystems and combine their predictions to account for correlations between them. For the 120-mode chain, we calculate all one- and two-mode occupation correlators in approximately 4.97-6.56 seconds on a laptop GPU, over 5400 and 490 times faster than matrix product operator and temporal matrix product state simulations, respectively, and 25-33 times faster than the reported IBM quantum device execution time. For the two-dimensional model, we calculate all one- and two-mode occupation correlators for lattices of up to 72 fermionic modes. On the 32-mode benchmark, CCS reduces the error in the staggered magnetization by factors of approximately 114 and 6 relative to Majorana propagation and Patchwork Propagation, respectively, while using substantially less reported memory. Interestingly, for the one-dimensional chain CCS reproduces a late-time increase in the magnetization observed experimentally but missed by lower-bond-dimension tensor-network simulations. Conversely, for the two-dimensional lattice both CCS and Patchwork Propagation predict an increase absent from the experimental data. Our results demonstrate the potential of CCS for studying interacting fermionic dynamics and assessing the accuracy of large quantum simulations.",
+   "genre_ids": [
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.28672",
+   "title": "Simulating (3+1)D SU(2) Hamiltonian lattice gauge theory with a topological $\\theta$-term",
+   "authors": [
+    "Giovanni Cataldi",
+    "Emil Otis Rosanowski",
+    "Pietro Silvi",
+    "Lena Funcke"
+   ],
+   "published_at": null,
+   "abstract": "We numerically study the topological $\\theta$-term in (3+1)D pure SU(2) Yang-Mills theory using a sign-problem-free Hamiltonian lattice formulation, exact diagonalization on a single periodic cube, and minimal field truncation. At strong coupling, the ground state changes from the electric vacuum to winding flux loops at a truncation-dependent level crossing, followed by further crossings, all visible in the electric flux, magnetic energy, and topological charge. We also analyze the entanglement entropy to assess prospects for tensor-network and quantum-computing studies at larger volumes.",
+   "genre_ids": [
+    "sim",
+    "other"
+   ]
+  },
+  {
+   "arxiv_id": "2612.27778",
+   "title": "A Multi-GPU Study of 2D Operator Dynamics: Timing, Autocorrelation, and Pauli Weight",
+   "authors": [
+    "Paolo D'Alberto"
+   ],
+   "published_at": null,
+   "abstract": "Simulating the dynamics of an operator on a two-dimensional lattice is a compromise among memory, speed, and the accuracy of the observables we want to compute and, eventually, measure in practice. We use tensor networks and our own GPU-native implementation to investigate three things: the performance available from the several GPUs of a single node, the role of the precision of the linear-algebra routines, and the numerical quirks and pitfalls that appear as the lattice grows toward the scale of today's largest quantum processors, about a thousand qubits. A mixed-precision SVD and QR make a step about 5x faster on one card and closer to double precision; two and three cards add about 1.7x and 2.5x. We follow lattices of up to 21x21 sites for tens of Trotter steps (epsilon=0.1), and 1024 qubits for a short perturbed-coupling scan. Where the estimate of the Pauli weight fails, the simulation shows it from the inside: the weight map jumps in one step while the autocorrelation stays smooth. Exact contractions on strips of two to five rows show that the exact weight of the stored state has no jump, and we trace ours to two causes: a shortcut of the estimate, which keeps only the diagonal terms of the sum and whose exact value goes wrong on a lattice with loops, and our restart of a few messages, which moved the belief propagation onto it. With the messages kept the jump is gone. What remains is a quiet difference between the belief propagation with vector messages and the one with matrix messages, which we measure and leave open.",
+   "genre_ids": [
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.29264",
+   "title": "Estimating molecular ground state energies using a quantum Gaussian-filtered search",
+   "authors": [
+    "Wendy M. Billings",
+    "Martin Head-Gordon",
+    "K. Birgitta Whaley"
+   ],
+   "published_at": null,
+   "abstract": "Estimating the ground state energy of molecular systems in the clamped nucleus approximation is a promising application of fault-tolerant quantum computers. However, approaches such as standard quantum phase estimation (QPE) have rigorous demands in terms of circuit depth and number of logical qubits required. In this work we explore the application of the quantum multiple eigenvalue Gaussian-filtered search (QMEGS) to molecular ground state energy estimation. Using several small molecular systems we empirically validate its Heisenberg-limited scaling and demonstrate that it can achieve similar accuracy to QPE using much shallower circuits. We investigate the dependence of QMEGS performance on the overlap of the trial state with the ground eigenstate and propose strategies to enable energy estimation even for trial states with very small overlaps. Throughout this work we make extensive use of the classical filter function signal that comes from processing the quantum data and show that its inspection can provide additional qualitative and quantitative insights. Finally, we consider the application of QMEGS in a blind situation where the true molecular solutions are not classically known, corresponding to the desired future use case of the algorithm. We propose and demonstrate an improved protocol for estimating ground state energies in this realistic application.",
+   "genre_ids": [
+    "algo",
+    "sim"
+   ]
+  },
   {
    "arxiv_id": "2612.29365",
    "title": "Toward scalable quantum-classical auxiliary-field quantum Monte Carlo: The role of trial state quality",

@@ -1,6 +1,76 @@
 {
- "generated_at": "2026-12-18T07:03:31Z",
+ "generated_at": "2026-12-18T10:49:51Z",
  "papers": [
+  {
+   "arxiv_id": "2612.29389",
+   "title": "High-fidelity in-place preparation of logical states in qLDPC codes for universal computation",
+   "authors": [
+    "Boren Gu",
+    "Yanyan Chen",
+    "Xinyang Yu",
+    "Zhihao Zhang",
+    "Jens Eisert",
+    "Arthur Pesah",
+    "Xiaopeng Li"
+   ],
+   "published_at": null,
+   "abstract": "Gate teleportation offers a route to addressable universal computation in high-rate quantum low-density parity-check codes, but it requires suitable logical resource states within a single resource block. Preparing and transferring these inhomogeneous states can incur substantial overhead, creating a bottleneck for logical computation even when the code provides an efficient quantum memory. In this work, we introduce in-place escape, which addresses this bottleneck by transferring an arbitrary logical state from separate code patches into a shared block by measuring the target stabilisers on the same data qubits. We establish conditions for this transfer to preserve logical information in general stabiliser codes and derive an exact expression for the escape distance against incoming data errors under ideal measurements. These conditions guide the construction of Abelian and non-Abelian two-block group-algebra codes whose clustered logical $X$ and $Z$ operators are inherited from the patches, allowing resources prepared by different methods to be combined while preserving entanglement between them. Ten distance-five colour-code patches yield a $[[170,10,17]]$ code, while four distance-seven quantum Golay patches yield a $[[92,4,13]]$ code, in both cases retaining the full patch distance during escape. These resource blocks enable $T$, $S$ and controlled-$Z$ layers with one or two transversal CNOTs and logical $Z$ readouts. Three transversal CNOT layers with stabiliser resources suffice for Hadamard gates, completing an addressable universal gate set. Exact end-to-end non-Clifford simulations of preparation and in-place escape into a $[[170,10,17]]$ block yield logical error rates near $10^{-10}$ per logical $|T\\rangle$ state under circuit-level depolarising noise at $p=10^{-3}$, with spacetime costs as low as $1.89\\times10^4$ qubit$\\cdot$layers per output.",
+   "genre_ids": [
+    "qec",
+    "ft"
+   ]
+  },
+  {
+   "arxiv_id": "2612.29199",
+   "title": "Symplectic Group-Algebra Quantum LDPC Codes Beyond the CSS Barrier",
+   "authors": [
+    "Xinyang Yu",
+    "Yanyan Chen",
+    "Shuaifan Cao",
+    "Zhihao Zhang",
+    "Siyuan Wang",
+    "Dong Chen",
+    "Xiangdong Zeng",
+    "Yueyang Min",
+    "Shaoyu Yin",
+    "Xiaopeng Li"
+   ],
+   "published_at": null,
+   "abstract": "Reducing the qubit overhead of quantum error correction is a central challenge for fault-tolerant quantum computation. While structured high-rate quantum low-density parity-check (qLDPC) codes promise substantial savings, previous studies mainly focus on Calderbank-Shor-Steane (CSS) codes that separate checks into pure $X$ and pure $Z$ operators. Here, we show that omitting $Y$ operators imposes an intrinsic check-overhead barrier. In contrast, balanced $X$, $Y$, and $Z$ checks reduce the number of checks per qubit by up to 25% for the same single-qubit syndrome weight $\\sigma$, opening a high-rate regime inaccessible to CSS or two-Pauli constructions. To reach this regime, we construct symplectic group-algebra (SGA) codes by lifting compact base matrices over finite group algebras into commuting mixed-Pauli check matrices. We establish a sharp algebraic separation: fixed-base-shape abelian lifts are capped at code distance $d = O(1)$, whereas non-abelian lifts achieve constant rate and linear distance $k, d = \\Theta(n)$ strictly inside the CSS-inaccessible regime. Pairing symmetry-guided search with our exact binary-symplectic distance certifier (PauliVise), we discover finite-length non-CSS codes that shrink block lengths by up to 58% relative to CSS baselines (e.g., weight-6 [[72,12,8]], weight-10 [[236,61,22]], and weight-12 [[294,148,12]]) and reach design rates up to 2/3. Finally, time-reversed bare-ancilla schedules exploit three-Pauli mixing to suppress hook errors, preserving full circuit distance up to $d = 12$. In circuit-level memory simulations decoded with our all-GPU three-stage decoder (PauliSieve), the weight-8 [[124,32,12]] code achieves a logical error rate of $3.4 \\times 10^{-12}$ at physical error rate $p = 10^{-3}$. These results establish native non-CSS group-algebra codes as a practical framework for ultra-compact fault-tolerant quantum computing.",
+   "genre_ids": [
+    "qec",
+    "ft"
+   ]
+  },
+  {
+   "arxiv_id": "2612.28728",
+   "title": "Efficient Symbolic Execution of Dynamic and Static Quantum Circuits in the Phase Domain",
+   "authors": [
+    "Karl Aaron Rudkowski",
+    "Abhoy Kole",
+    "Rolf Drechsler"
+   ],
+   "published_at": null,
+   "abstract": "In recent years, quantum hardware and algorithms are continuously increasing in complexity, possibly involving hundreds of qubits, or even interweaving quantum and classic states in dynamic circuits. For modern quantum systems, relying on an intuitive understanding or exhaustive testing of the complete state space is not sufficient to ensure that the system's observed behavior is as desired. Towards an efficient and complete verification, symbolic methods are a promising approach, but their current application to quantum circuits, and especially dynamic ones, is limited. We propose a framework for the symbolic execution of static and dynamic quantum circuits targeting the phase domain. Our framework is based on symbolic representations of states in computational basis or phase domain, as well as transformations between these states. With this, we can prove desired intermediate and final algorithm states, as well as equivalence between static or dynamic implementations. Our experimental evaluations show that abstracting to the phase domain enables an efficient verification of static Quantum Fourier Transformation (QFT) circuits with up to 80 qubits, and static or dynamic inverse QFT circuits with up to 120 qubits. Additionally, over 2000 mutants across multiple common fault types can be efficiently detected.",
+   "genre_ids": [
+    "ft"
+   ]
+  },
+  {
+   "arxiv_id": "2612.27477",
+   "title": "Quantum Finite Element Analysis of Linear Elasticity on Unstructured Meshes: Emulated Accuracy and Fault-Tolerant Resource Estimates",
+   "authors": [
+    "Tillman Philo",
+    "Abhishek Arora",
+    "Caglar Oskay"
+   ],
+   "published_at": null,
+   "abstract": "Quantum linear system algorithms prepare a state proportional to the solution at a cost polylogarithmic in the system size, but for finite element problems their benefit depends on access to the stiffness operator and on the growth of its condition number. This work presents RAQC-FEM, a framework that connects a finite element discretization to a randomized adiabatic quantum linear solver (RAQC), and evaluates it for two-dimensional elasticity on unstructured meshes. The PHASE algorithm represents the stiffness matrix as a linear combination of Pauli operators, from which the block encoding of the RAQC Hamiltonian and its gate cost per call are derived. The accuracy of the randomized eigenpath traversal is assessed by classical emulation with exact evaluation of each evolution step, and logical-level resources for fault-tolerant execution are estimated. The traversal reproduces the displacement field to within a few percent, with an error set by the number of interpolation steps, which must grow with mesh refinement. Both factors of the fault-tolerant cost grow with the mesh size: the number of calls with the ratio of the 1-norm of the Pauli coefficients to the smallest eigenvalue, and the cost per call with the number of Pauli terms, which grows approximately quadratically with the number of degrees of freedom. Over the meshes considered, the T-count of one solution state grows approximately as the fourth power of the number of degrees of freedom. These results indicate that the representation of the stiffness operator, rather than the condition number alone, determines the cost, and structured block encodings of finite element operators are critical to reducing the cost.",
+   "genre_ids": [
+    "algo",
+    "ft"
+   ]
+  },
   {
    "arxiv_id": "2612.29357",
    "title": "Automorphism Finding and Logical Clifford Analysis for Quantum and Classical Codes",

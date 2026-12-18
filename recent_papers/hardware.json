@@ -1,6 +1,71 @@
 {
- "generated_at": "2026-12-18T07:03:31Z",
+ "generated_at": "2026-12-18T10:49:51Z",
  "papers": [
+  {
+   "arxiv_id": "2612.29320",
+   "title": "Shift-Invert Matrix-Product-State Branch Analysis for Superconducting Quantum Processors",
+   "authors": [
+    "Baptiste Hoyau",
+    "Alexander McDonald",
+    "Benjamin Levitan",
+    "Alexandre Blais"
+   ],
+   "published_at": null,
+   "abstract": "As superconducting quantum processors grow in size, modelling large (sub)systems becomes essential to device design and calibration, since residual couplings between nearby modes produce effects that models of small subsystems cannot capture. Such modelling is intrinsically challenging. The Hilbert space grows exponentially with the number of modes, which restricts exact diagonalization to small subsystems. Further, the relevant states (such as computational basis states) are excited dressed states that must often be identified with the bare states from which they originate, in a spectrum that becomes denser with system size. Here, we introduce the shift-invert matrix-product-state branch analysis (SIMBA), which tracks the dressed eigenstate from a chosen bare product state as interactions are gradually turned on. At every step, the state and energy obtained at the previous step serve as the initial state and target energy of a shift-invert calculation on matrix product states. Expressing the Floquet problem in Shirley space extends the method to driven systems. We illustrate SIMBA on two-dimensional arrays of transmon qubits connected by tunable transmon couplers. We compute all single-excitation dressed states of an array of 77 qubits and 136 couplers, with a Hilbert space of dimension $\\sim10^{111}$, and identify which of them delocalize. In a $5\\times5$ array, we resolve the shifts of the residual ZZ interaction induced by two excited couplers with an estimated error of at most 10 Hz. In the same array under readout drive, with a Hilbert space of dimension $\\sim10^{36}$, we locate a measurement-induced transition in which the excitation of the measured qubit is transferred to two couplers. These examples illustrate the kind of information that SIMBA gives access to for devices beyond the reach of exact diagonalization.",
+   "genre_ids": [
+    "hardware"
+   ]
+  },
+  {
+   "arxiv_id": "2612.28659",
+   "title": "Intrinsic Error Suppression of Two-Qubit Gates between Mobile Spins",
+   "authors": [
+    "Daniel Q. L. Nguyen",
+    "{\\L}ukasz Cywi\\'nski",
+    "Stefano Bosco",
+    "Maximilian Rimbach-Russ"
+   ],
+   "published_at": null,
+   "abstract": "Exchange-based two-qubit gates in semiconductor spin-qubit processors are particularly susceptible to local charge noise. Here, we show that shuttling an exchange-coupled double quantum dot during the gate can intrinsically suppress the resulting phase errors. We develop a linear-response theory of the exchange interaction to spatially and temporally fluctuating electrostatic potentials and identify two complementary mechanisms of error suppression. First, motion averages exchange fluctuations from spatially separated noise sources through motional narrowing. Second, the exchange response to a local perturbation changes sign as the perturbation passes from a dot to the interdot barrier. Shuttling along the interdot axis therefore intrinsically refocuses slowly varying perturbations, allowing the resulting over- and under-rotations to cancel within a single passage. For realistic $1/f$ charge noise, we predict a tenfold reduction in the exchange phase variance relative to a stationary gate after a shuttled distance of less than $1~\\mu$m in parallel lanes. Shuttling along the interdot axis yields an additional order of magnitude over the same distance and up to three orders of magnitude at longer but realistic shuttling distances. Significant suppression persists in the presence of substantial static charge disorder. We further propose a discrete implementation compatible with sparse qubit arrays. Our results establish qubit motion as a resource for suppressing exchange noise during entangling operations.",
+   "genre_ids": [
+    "hardware"
+   ]
+  },
+  {
+   "arxiv_id": "2612.27781",
+   "title": "Polarization-Resolved Photophysics of Single Silicon Vacancies in 4H-SiC: Photoexcitation Dynamics and All-Optical Thermometry",
+   "authors": [
+    "Tetsuri Nishikawa",
+    "Hiroshi Abe",
+    "Takeshi Ohshima",
+    "Naoya Morioka",
+    "Norikazu Mizuochi"
+   ],
+   "published_at": null,
+   "abstract": "4H polytype silicon carbide (4H-SiC) hosts two types of silicon vacancies, V1 and V2 centers, and V2 has been identified as a spin-active color center of particular interest in quantum technologies owing to its room-temperature spin initialization and readout capabilities and its maintained optical coherence up to 20 K. V1 and V2 have two electronic excited-state configurations, which are associated with orthogonal polarization with each other, as the photoluminescence of the V1 center exhibits two orthogonally polarized zero-phonon lines. While the second excited state of the V2 center has been demonstrated by absorption spectroscopy, its contribution to the photoluminescence is not yet fully understood. To address this issue, we investigate the polarization properties of V2 centers at room temperature, where the population in the second excited state is more significant compared to low-temperature characterization. We find that the fluorescence from the V2 center is preferentially polarized along the c-axis, and the fluorescence detection from the c-plane, a configuration usually used for room-temperature applications, collects photons from the second excited state. Also, we find the excitation polarization dependence of the fluorescence intensity and the saturation power for the V2 center, suggesting polarization-dependent deshelving and re-excitation from the metastable state to the excited state. Furthermore, we propose and evaluate an all-optical thermometry scheme based on the fluorescence polarization ratio of V2 centers without external magnetic fields, RF irradiation, or spectral analysis. Our findings deepen the understanding of the excited state structure and photophysics of V2 centers toward quantum applications.",
+   "genre_ids": [
+    "hardware",
+    "sensing"
+   ]
+  },
+  {
+   "arxiv_id": "2612.27392",
+   "title": "Strong Andreev spin-photon coupling in planar germanium",
+   "authors": [
+    "Devashish Shah",
+    "Giorgio Fabris",
+    "Kristen W. L\\'eonard",
+    "Kevin Roux",
+    "Afonso De Cerdeira Oliveira",
+    "Giovanni Isella",
+    "Georgios Katsaros"
+   ],
+   "published_at": null,
+   "abstract": "In the presence of spin-orbit interaction (SOI), an Andreev bound state with odd occupancy can carry a spin-dependent supercurrent, enabling fast readout and long-range coupling of Andreev spins. A promising platform for Andreev spin physics is germanium (Ge) as it combines weak hyperfine interaction, which favours long spin coherence times, with proximity-induced superconductivity. However, the spin-dependent supercurrent on which both readout and coupling rely has so far not been observed in planar Ge, and theoretical studies suggest that strain strongly suppresses it. To overcome this challenge, we define a proximitized quantum dot in an ultra-shallow Ge quantum well and embed it in a high-impedance granular aluminum resonator. Microwave spectroscopy resolves spin-split Andreev levels whose flux and magnetic-field dependence reveal an effective SOI comparable to that of state-of-the-art III-V devices. Tuning the spin transition into resonance with the resonator, we demonstrate strong, tunable coupling between a hole Andreev spin in a single quantum dot and a microwave photon, with $g/2\\pi$ = 38 MHz exceeding both the resonator and spin linewidths. These results lay the groundwork for the realization of Andreev spin qubits in Ge and their long-distance coupling.",
+   "genre_ids": [
+    "hardware"
+   ]
+  },
   {
    "arxiv_id": "2612.29201",
    "title": "Andreev Hole Spin Qubit",

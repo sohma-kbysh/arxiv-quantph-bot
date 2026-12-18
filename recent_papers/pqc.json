@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T14:37:00Z",
+ "generated_at": "2026-12-18T07:03:31Z",
  "papers": [
   {
    "arxiv_id": "2612.26891",
@@ -142,66 +142,6 @@
    "genre_ids": [
     "pqc",
     "qml"
-   ]
-  },
-  {
-   "arxiv_id": "2612.17500",
-   "title": "Beyond Cryptographic Vulnerability: The Economic Limits of Quantum Attacks on Bitcoin",
-   "authors": [
-    "Yan Tao",
-    "Xiaoran Cai",
-    "Yunyu He",
-    "Claudio J. Tessone"
-   ],
-   "published_at": "2026-12-10T03:29:31Z",
-   "abstract": "Quantum computers capable of breaking elliptic-curve signatures of Bitcoin are often viewed as a major security threat. However, cryptographic capability does not necessarily translate into economic incentives to attack. This paper develops an economic model of quantum on-spend attacks to examine how computation costs, transaction values, and network confirmation delays shape attack profitability. We demonstrate that, even when the Bitcoin supply is treated as the potential prize, the profitability window on an honest network remains limited to approximately three to five and a half hours across a range of machine costs. Network-level transaction withholding can extend this window, while payment splitting can reduce profitable attack opportunities. These findings highlight the distinction between cryptographic vulnerability and economic exploitability: the ability to break signatures of Bitcoin does not necessarily make attacking the network economically worthwhile.",
-   "genre_ids": [
-    "pqc"
-   ]
-  },
-  {
-   "arxiv_id": "2612.18118",
-   "title": "PQ-DNS over QUIC: An Empirical Analysis",
-   "authors": [
-    "Fokke Heikamp",
-    "Syed W. Shah",
-    "Je Sen Teh",
-    "Zubair Baig",
-    "Robin Doss",
-    "Dongxi Liu",
-    "Warren Armstrong"
-   ],
-   "published_at": "2026-12-11T08:00:20Z",
-   "abstract": "DNSSEC, the security extension of DNS, will suffer from a `maximum message size issue' once NIST's newly selected post-quantum digital signature algorithms are adopted. This could slow resolution when the standard DNS protocol with TCP fallback is used and significantly increase the proportion of queries over TCP. Additionally, unlike conventional DNS, the Internet community is increasingly leaning toward encrypted DNS, especially between resolvers and authoritative servers. In light of these two issues, we investigate DNS over QUIC (DoQ) as a solution for the post-quantum era. To do this, we built a custom testbed with QUIC support while ensuring a quantum-safe state. We then deployed our testbed on AWS across different geographic locations, simulating a real-world DNS infrastructure, and conducted comprehensive data collection and analysis under different settings and modes. Our investigation shows that DoQ with 0-RTT offers benefits over standard DNS with TCP fallback and leads to 43-57\\% faster resolution when hybrid signatures are used in DNSSEC. Similarly, with UDP-DoQ, the resolution time with hybrid signatures stays within 4 - 5 ms of what was observed with classical signatures or vanilla DNS (i.e., without DNSSEC). This demonstrates DoQ's efficacy for the post-quantum era in terms of resolution time. However, this advantage comes with CPU overhead that may be partly due to faster resolution over QUIC. Further investigation is needed to pinpoint the exact cause and devise an appropriate remedy for optimising the CPU usage.",
-   "genre_ids": [
-    "pqc"
-   ]
-  },
-  {
-   "arxiv_id": "2612.17780",
-   "title": "Localizing Post-Quantum TLS Authentication Overhead in TLS 1.3: An Empirical Study for Migration Readiness",
-   "authors": [
-    "Md Tareq Hasan",
-    "Asif Alif",
-    "Khondokar Fida Hasan"
-   ],
-   "published_at": "2026-12-10T23:34:14Z",
-   "abstract": "Over the past few years, post-quantum cryptography has moved from a research agenda into a standardization reality, and the discussion has shifted from whether migration is necessary to how deployed systems will absorb it. Because the replacement signatures are larger by orders of magnitude, migrating TLS authentication is widely assumed to be expensive. But where does that expense actually fall, on cryptographic computation, on baseline network latency, or on carrying the enlarged material across a constrained link? To answer this, this paper presents a measurement study spanning seven signature schemes across a 557-fold single-signature size range, from 64 B for ECDSA P-256 to 35,664 B for SLH-DSA-192f, over 802.11ac Wi-Fi and Classic Bluetooth BR/EDR, with 30 repetitions per configuration and per-handshake packet capture. Client and server CPU stay within 10 ms per handshake except for SLH-DSA-192f (48 ms); over Bluetooth, handshake duration rises from 0.12 s to 1.25 s and the non-client-CPU residual grows from 71% to 95% of the total. Baseline round-trip time cannot account for this, being a fixed property of a path. Instead, the time spent waiting inside the handshake grows by 7.65 ms per kilobyte carried ($R^2 = 0.999$ over all 48 signature-KEM pairings, SLH-DSA-192f included), matching the link's measured 0.75 Mb/s capacity rather than its 2.1 Mb/s nominal rate: the path is limited by serializing the enlarged material. On this testbed, a device can therefore pass a CPU-only readiness benchmark while substantial overhead still appears on its constrained path.",
-   "genre_ids": [
-    "pqc"
-   ]
-  },
-  {
-   "arxiv_id": "2612.17488",
-   "title": "Learning from Modular Bits with an Application to Post-Quantum Encryption",
-   "authors": [
-    "Rustem Takhanov"
-   ],
-   "published_at": "2026-12-08T15:29:07Z",
-   "abstract": "A single observation of $cx\\bmod p$ at a known nonzero input $x$ reveals the multiplier $c$ by division in the prime field $\\mathbb F_p$. Suppose we observe products at many inputs, but each observation reveals only one bit, always in the same prescribed position. Can we find a multiplier consistent with all the observed bits? The problem deciding whether such a multiplier exists is called \\emph{Learning from Modular Bits} problem. For every efficiently chosen bit position $i$, we prove that $\\mathsf{Learning}$-$\\mathsf{from}$-$\\mathsf{Modular}$-$\\mathsf{Bits}_i$ is $\\mathsf{NP}$-hard in the worst case under randomized polynomial-time reductions. A randomized polynomial-time algorithm that recovers a consistent multiplier with a nonnegligible probability on every realizable list would imply $\\mathsf{NP}=\\mathsf{RP}$. We reduce a constant-gap promise version of directed simultaneous Diophantine approximation ($\\mathsf{DSDA}$) to $\\mathsf{Learning}$-$\\mathsf{from}$-$\\mathsf{Modular}$-$\\mathsf{Bits}_i$. We also construct a public-key encryption scheme whose public labels are the least significant bits of modular products with a private multiplier $c$. Recovering $c$ with nonnegligible probability, or predicting the message bit in a fresh ciphertext with nonnegligible advantage, would suffice to solve the worst-case gap shortest vector problem $\\mathsf{GapSVP}_\\gamma$. The reductions are classical and use the decision version of scalar learning with errors. For every sufficiently large $n$-bit public prime, the lattice dimension is $\\ell=\\lfloor\\sqrt{n-1}\\rfloor$ and the approximation factor is $\\gamma(\\ell)=\\widetilde O(\\ell^{11/2})$.",
-   "genre_ids": [
-    "pqc",
-    "qec"
    ]
   }
  ]

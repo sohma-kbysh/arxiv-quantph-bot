@@ -1,6 +1,86 @@
 {
- "generated_at": "2026-12-17T14:37:00Z",
+ "generated_at": "2026-12-18T07:03:31Z",
  "papers": [
+  {
+   "arxiv_id": "2612.29365",
+   "title": "Toward scalable quantum-classical auxiliary-field quantum Monte Carlo: The role of trial state quality",
+   "authors": [
+    "Yu-Ping Lin",
+    "Joshua J. Goings",
+    "Evgeny Epifanovsky",
+    "Martin Roetteler",
+    "Luning Zhao",
+    "Arseny Kovyrshin",
+    "Lars Tornberg",
+    "Anders Broo"
+   ],
+   "published_at": null,
+   "abstract": "The quantum-classical auxiliary-field quantum Monte Carlo method (QC-AFQMC) combines the advantages of quantum-computer-generated trial states with the capacity of classical phaseless AFQMC for treating strongly correlated electronic problems. With high-quality trial states prepared on a quantum computer within a selected active space, classical postprocessing efficiently approaches the full-space ground state through stochastic imaginary-time evolution. Recent developments have significantly reduced per-step costs in classical postprocessing. However, repeating these evaluations throughout a long imaginary-time propagation can still be expensive. In this work, we investigate how improving the quality of trial states reduces the number of steps in classical propagation in AFQMC. Using hydrogen chains with various sizes and correlation strengths, we find that increasing the trial state quality generally improves the AFQMC energy accuracy and lowers the estimated length of imaginary-time propagation for a target statistical uncertainty. In particular, rapid cost reduction occurs in the high-quality regime, where the trial state has close-to-unity overlap with the ground state within the selected active space. Our benchmark suggests that QC-AFQMC with high-quality trial states, potentially prepared on quantum computers, is a promising approach to scalable, high-accuracy computations of large, strongly correlated systems.",
+   "genre_ids": [
+    "sim",
+    "nisq"
+   ]
+  },
+  {
+   "arxiv_id": "2612.29228",
+   "title": "Out-of-equilibrium entanglement Hamiltonian for free fermions with self-similar dynamics",
+   "authors": [
+    "Riccarda Bonsignori",
+    "Viktor Eisler",
+    "Stefano Scopa"
+   ],
+   "published_at": null,
+   "abstract": "We study the entanglement Hamiltonian of a class of one-dimensional hard-core particle systems exhibiting self-similar dynamics under time-dependent external potentials. Our main example is a free-fermion chain subject to a driven linear potential, featuring an interface region with a time-dependent width. In this setting, the two-point correlations retain their equilibrium form only up to a unitary transformation, which nevertheless modifies the entanglement Hamiltonian. In the hydrodynamic scaling limit, this is due to a nontrivial drift of the Fermi points. Using a low-energy description in terms of Dirac fermions in curved spacetime, we show that, despite this drift, the continuum limit of the entanglement Hamiltonian retains a Bisognano-Wichmann form in terms of the comoving energy density. On the lattice, we further show that the entanglement Hamiltonian commutes exactly with a tridiagonal operator, obtained by a linear deformation of a dynamical invariant. Finally, we discuss the analogous construction for a Tonks-Girardeau gas in a time-dependent harmonic trap, thus extending the equilibrium setup to arbitrary driving protocols.",
+   "genre_ids": [
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.28782",
+   "title": "Perfect Quantum State Transfer from a Krylov-Space Perspective",
+   "authors": [
+    "Parsa Kafashi",
+    "Niloofar Vardian"
+   ],
+   "published_at": null,
+   "abstract": "We formulate quantum state transfer as a localization problem in Krylov space and use this perspective to engineer transfer Hamiltonians from auxiliary generators with saturating complexity. A reference state or operator selects a dynamically accessible subspace. When the generator on this subspace has a chain representation aligned with the relevant physical states or operators, the auxiliary Lanczos coefficients can be matched to physical couplings and onsite terms. For an endpoint-seeded, excitation-preserving XY chain, the state Krylov basis coincides with the single-excitation site basis, making perfect endpoint transfer equivalent to maximal spread complexity. A fictitious-spin generator then recovers the established square-root coupling profile. Extending the construction to driven spins yields time-dependent couplings and fields, including exact resonant pulse protocols, while more general driving is assessed numerically through a piecewise Magnus expansion. In operator space, a closed Majorana Krylov chain similarly recovers the engineered Ising interactions and transverse fields for measurement-assisted transfer through an uninitialized medium. The full operator evolution supplies the endpoint identities required for decoding, clarifying the distinction between operator localization and qubit transfer. Together, these constructions provide a common framework for coupling design and transfer certification in state and operator Krylov spaces.",
+   "genre_ids": [
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.28592",
+   "title": "Updated Results of 3+1D Hamiltonian Lattice Gauge Theories with a $\\theta$-Term",
+   "authors": [
+    "Emil Otis Rosanowski",
+    "Giovanni Cataldi",
+    "M. Cristina Diamantini",
+    "Lena Funcke",
+    "Karl Jansen",
+    "Pietro Silvi",
+    "Carlo A. Trugenberger"
+   ],
+   "published_at": null,
+   "abstract": "Simulating the topological $\\theta$-term of (3+1)D lattice gauge theories is difficult for Monte Carlo methods due to the sign problem, but can be performed using Hamiltonian approaches such as tensor networks, neural quantum states, and quantum simulations. We revisit the Hamiltonian formulation of the (3+1)D lattice $\\theta$-term derived in [PRD 104, 034504 (2021)] via the transfer-matrix method and correct it by including a previously omitted term proportional to $\\theta^{2}$. We compare the resulting lattice Hamiltonian with the one obtained by directly discretizing the continuum Hamiltonian and show that both agree in the naive continuum limit. For a pure compact U(1) lattice gauge theory on a single cube, we exactly diagonalize both Hamiltonians and compute observables, including the topological charge and susceptibility. Finally, we discuss a recent proposal that, in the presence of a $\\theta$-term, compact QED admits a strong-coupling continuum limit described by a string theory.",
+   "genre_ids": [
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.27389",
+   "title": "Open collective light-matter and phonon interactions on hybrid CV-DV quantum simulator",
+   "authors": [
+    "Jaber I. Taher",
+    "Muhammad Asaduzzaman",
+    "Isaac Svedberg",
+    "Alexander F. Kemper"
+   ],
+   "published_at": null,
+   "abstract": "Collective light-matter interactions can give rise to extraordinary many-body phenomena, such as superfluorescence. However, simulating their open-system dynamics classically becomes increasingly challenging as the Hilbert-space dimension grows exponentially with the number of emitters. A hybrid continuous-variable-discrete-variable (CV-DV) quantum architecture, in which photons and phonons are encoded in bosonic modes and emitters in qubits, offers a native platform for light-matter interactions. Gate-level circuits are developed for collective emitters coupled to single-mode and multimode environments, with dissipation implemented through a reset-ancilla collision model and with position-dependent couplings. Starting from the Wigner-Weisskopf model, a hierarchy of increasingly realistic models is used to approach free-space collective emission. A finite set of closed modes reproduces the superfluorescent burst but exhibits recurrences. Introducing a lossy mode removes these recurrences, while several damped directional modes capture the reduction in collective emission as the spatial extent of the ensemble increases. Applied to exciton-phonon-photon interactions in lead-halide perovskites, the full quantum simulation reveals exciton-lattice correlations that persist long after the emission burst and are absent in mean-field treatments, and shows how linear and quadratic exciton-phonon couplings enhance or suppress superfluorescence. The results highlight the potential of hybrid architectures for simulating correlated light-matter dynamics.",
+   "genre_ids": [
+    "sim"
+   ]
+  },
   {
    "arxiv_id": "2612.26973",
    "title": "Classical algorithm for Hamiltonian dynamics with Long-Range interactions",
@@ -746,129 +826,6 @@
    "genre_ids": [
     "sim",
     "ft"
-   ]
-  },
-  {
-   "arxiv_id": "2612.20042",
-   "title": "Neural-Network Backflow Resonating Valence Bond States for Frustrated Quantum Spin Systems",
-   "authors": [
-    "Luciano Loris Viteritti",
-    "Alessandro Sinibaldi",
-    "and Riccardo Rende"
-   ],
-   "published_at": "2026-12-12T15:27:07Z",
-   "abstract": "We introduce a new class of neural-network quantum states (NQS) that generalizes resonating valence bond (RVB) states, standard descriptions of quantum spin liquids, through a learned backflow transformation of the pairing matrix. The resulting ansatz reaches the exact ground state of two models on which traditional NQS, which map each spin configuration directly to its amplitude, typically fail, namely the Kitaev honeycomb model, which hosts a quantum spin liquid, and the rotated cluster model, whose long-range conditional correlations hinder the optimization. Moreover, this construction allows us to exploit physically motivated RVB states as a mean-field bias for the backflow pairing matrix, guiding the optimization toward an expected phase. Specifically, with the $\\mathbb{Z}_2$ Dirac spin liquid as bias, we obtain a new state-of-the-art variational energy for the $J_1$-$J_2$ Heisenberg model on the $10\\times10$ square lattice at $J_2/J_1=0.5$. Our construction extends naturally to other strongly correlated spin systems, such as the Kitaev-Heisenberg model, and, with a projector that only excludes doubly occupied sites, to doped Mott insulators.",
-   "genre_ids": [
-    "nisq",
-    "sim"
-   ]
-  },
-  {
-   "arxiv_id": "2612.19270",
-   "title": "Quantum algorithm for vibronic simulation of molecular aggregates",
-   "authors": [
-    "Fred Sun",
-    "Robert A. Lang",
-    "Alexandra Ram\\^oa",
-    "Matthew Pocrnic",
-    "Danial Motlagh"
-   ],
-   "published_at": "2026-12-11T19:02:17Z",
-   "abstract": "Coupled electronic and nuclear dynamics govern energy conversion and transport in molecular aggregates, but can become prohibitively expensive to simulate classically as system size increases. In this work, we develop a qubitization-based quantum algorithm for vibronic simulations of molecular aggregates with multiple electronic states and vibrational modes per molecule. The model includes coordinate-dependent on-site and nearest-neighbour electronic transitions, with extensions to nonlinear multimode couplings. The encoding retains all excitation manifolds supported by the local electronic basis, enabling simulations beyond the single- and few-excitation regimes. Our representative linear vibronic model contains $36$ monomers arranged on a $6 \\times 6$ lattice, with four electronic states and two vibrational modes per site, for which we use PennyLane to estimate that our algorithm requires $3.9 \\times 10^3$ Toffoli gates and $573$ qubits to block-encode the corresponding Hamiltonian. We outline prospective applications to triplet-pair dynamics in singlet-fission-enhanced photovoltaics, exciton transport in photocatalysts for hydrogen production, and singlet quenching in organic light-emitting diodes. Our algorithm provides a framework for investigating how molecular structure, packing, and excitation density influence vibronic dynamics of extended systems, with the aim of guiding the discovery of materials that support efficient exciton transport and conversion.",
-   "genre_ids": [
-    "sim"
-   ]
-  },
-  {
-   "arxiv_id": "2612.18740",
-   "title": "Helical propagation of Lieb-Robinson correlations in the XY chain with a transverse field",
-   "authors": [
-    "Brendan J. Mahoney",
-    "Craig S. Lent"
-   ],
-   "published_at": null,
-   "abstract": "The Lieb-Robinson (LR) correlation function is the norm of the commutator of operators acting on separate subsystems. It quantifies in a state-independent way the transport of specifically quantum correlations through a composite system such as a qubit array. Using a newly developed method, we calculate the LR correlation function for linear XY chains with a transverse field. The method enables calculation of long qubit chains. A helical correlation front moves down the chain at a speed given by the fastest quasiparticle group velocity. Behind the moving front, the correlations saturate to values dependent on the inter-qubit coupling and anisotropy. We can understand and predict these saturation values by mapping the many-body XY model onto a single-particle tight-binding model. The trapping of single-particle probability in a Majorana zero mode provides a qualitative explanation and a quantitative expression for the asymptotic values of the LR correlation.",
-   "genre_ids": [
-    "sim"
-   ]
-  },
-  {
-   "arxiv_id": "2612.17406",
-   "title": "Pairing Quantum Algorithms with Hardware Platforms for Nonlinear Rotating Machinery",
-   "authors": [
-    "Muhammad Umar",
-    "Nasren Azad",
-    "Azeem Akbar",
-    "Arif Ali Khan"
-   ],
-   "published_at": null,
-   "abstract": "In classical physics and engineering, structural dynamics in particular, nonlinear differential equations tend to govern a wide range of problems that typically require highperformance state of the art computing platforms. With the classical computing infrastructure approaching the atomic scale, technological development towards increased computing power has slowed considerably over the past decade. This transition potentially demonstrates an end to Moore's law, with quantum computing emerging as a candidate paradigm for accelerating nonlinear engineering simulations. In this research work, we examine the applicability of quantum algorithms in tandem with current challenges to the governing nonlinear differential equations in structural dynamics. We present an overview of recent progress in quantum algorithms for nonlinear systems solving as well as advancements in quantum hardware technologies. Furthermore, we identify potential pairings between algorithmic approaches and hardware platforms that may enhance computational performance. These developments offer new prospects for the simulation of complex nonlinear structural dynamics.",
-   "genre_ids": [
-    "sim"
-   ]
-  },
-  {
-   "arxiv_id": "2612.18587",
-   "title": "Loading mesh-based geometry via signed distance functions for quantum engineering simulations",
-   "authors": [
-    "Yuki Sato",
-    "Hiroshi Yano"
-   ],
-   "published_at": null,
-   "abstract": "Quantum algorithms for solving partial differential equations offer the potential to accelerate large-scale scientific and engineering simulations. However, their practical application requires efficient techniques for loading geometric information into quantum computers. In this work, we propose a framework for converting three-dimensional mesh-based geometries into block-encodings for quantum computation. The framework approximates a signed distance function using multivariate Chebyshev polynomials, constructs the corresponding diagonal operator as a matrix product operator (MPO), and converts it into a block-encoding through local unitary dilations. We establish a sufficient bound on the bond dimensions of an MPO that is independent of grid resolution for fixed polynomial degrees and patch decomposition of a computational domain. Furthermore, we formulate gauge optimization for an MPO as an equivalent semidefinite program, enabling global optimization of the subnormalization factor within the gauge family considered, with quantifiable optimality gaps. Numerical experiments demonstrate accurate geometric representations with moderate bond dimensions, substantial reductions in subnormalization factors through gauge optimization, and improved geometric fidelity through multipatch approximation. Our framework provides an interface between conventional engineering geometry data and quantum algorithms for partial differential equations.",
-   "genre_ids": [
-    "sim",
-    "algo"
-   ]
-  },
-  {
-   "arxiv_id": "2612.18015",
-   "title": "Hybrid quantum simulation of ultraweak bond-quadrupolar anisotropy in a spin-1/2 antiferromagnet",
-   "authors": [
-    "Ki Won Jeong",
-    "Jae Yeon Seo",
-    "Sunghyun Lim",
-    "Jae Min Hong",
-    "Hyeonjun Ryu",
-    "Jongseok Byeon",
-    "Kyungsun Moon",
-    "Nara Lee",
-    "Young Jai Choi"
-   ],
-   "published_at": null,
-   "abstract": "Simulating an ordered magnet on quantum hardware with only a few qubits requires accounting for both local spin correlations and long-range magnetic order. In the quasi-one-dimensional spin-1/2 antiferromagnet CuSb2O6, we combine pair-correlated states on the dominant exchange bonds with self-consistent magnetic embedding through boundary moments representing the surrounding order. At matched internal couplings, isolated and embedded clusters of up to twelve spins exhibit strong pair correlations, but only the embedded clusters retain appreciable zero-field local moments. We encode the ultraweak magnetocrystalline anisotropy that selects spin orientation on the same qubits through three bond-quadrupolar operators allowed by monoclinic symmetry within a uniform bond model. With an easy-axis anisotropy coefficient only 0.0065% of the dominant exchange, the four-spin model reproduces the 90{\\deg} spin flop. Calibrated to easy-axis magnetization, the same Hamiltonian reproduces the angular torque profile without refitting. Despite the large reorientation, the moments remain nearly antiparallel, leaving only a small net magnetization. In finite-shot simulations, maximum-likelihood quantum amplitude estimation resolves this signal more accurately than direct sampling at the budgets tested. To reduce circuit depth, we prepare selected amplified states without sequential Grover operations using a recurrence informed by known expectation values. Four-qubit measurements on a superconducting processor recover the rise in magnetization across the spin flop. This framework connects material symmetry, quantum correlations, and magnetic embedding to experimentally accessible responses in spin-1/2 magnets.",
-   "genre_ids": [
-    "sim"
-   ]
-  },
-  {
-   "arxiv_id": "2612.17359",
-   "title": "Walking the Hypercube: Unbiased Quantum Partition Functions Without the Matrix",
-   "authors": [
-    "Avinava Dubey",
-    "Arijit Sehanobish",
-    "Krzysztof Choromanski"
-   ],
-   "published_at": null,
-   "abstract": "Computing the partition function $Z = \\mathrm{tr}(e^{-\\beta H})$ of a quantum spin Hamiltonian $H$ on $n$ sites is a fundamental problem in statistical physics and quantum chemistry. However exact evaluation requires $O(8^n)$ time and $O(4^n)$ memory making it intractable for all but the smallest systems. We propose an unbiased stochastic estimator of $Z$, and more generally of $\\mathrm{tr}(f(H))$ for any function $f$ admitting a convergent power series over exponentially large, implicitly defined operators using only local random walks, avoiding both matrix materialization and matrix-vector products. Our approach combines Graph Random Features with the Hutchinson's stochastic trace estimator, and exploits the algebraic structure of quantum spin Hamiltonians to reduce the per-step computational cost to $O(n + d)$, where $d$ is the mean degree of the spin coupling graph, independent of the Hilbert space dimension $N = 2^n$. We validate the estimator empirically against exact matrix exponentiation for small system sizes, and demonstrate its applicability to system sizes where exact methods are infeasible.",
-   "genre_ids": [
-    "sim"
-   ]
-  },
-  {
-   "arxiv_id": "2612.17727",
-   "title": "An efficient quantum Fourier transform over $SU(2)$",
-   "authors": [
-    "Anupam Prakash",
-    "Shree Hari Sureshbabu",
-    "Alexander Buts",
-    "Shouvanik Chakrabarti"
-   ],
-   "published_at": null,
-   "abstract": "We give a quantum Fourier transform over $SU(2)$ whose gate count is polylogarithmic in the degree cutoff and in the inverse error. The input is a function on $SU(2)\\cong S^3$ of degree at most $D$, sampled on a grid, and the output is the state $\\sum_{j,m,n}c^j_{mn}|2j,2m,2n\\rangle$ of its coefficients in the normalized Wigner $D$-functions. For error $\\epsilon$, the circuit uses $\\text{poly}(\\log(D),\\log(1/\\epsilon))$ quantum gates. As applications of this construction, we obtain circuits with polylogarithmic gate counts for the quantum Jacobi and Hahn transforms with integer parameters, for evolution under the trigonometric P\\\"oschl--Teller Hamiltonians, for the Clebsch--Gordan transform and Schur transforms with polylogarithmic depth, and for spherical harmonic transforms on spheres of every dimension. These results substantially further the study of quantum algorithms for orthogonal polynomial transforms, and resolve open questions posed by Low (2007) and by Prakash, Sureshbabu, Herman, and Chakrabarti (2026). Using the hydrogen atom as an intermediate system, we map normalized Wigner $D$-function to a single number state of four harmonic oscillators, with occupation numbers $j\\pm m$ and $j\\pm n$, which are then read out using quantum Hermite transform.",
-   "genre_ids": [
-    "algo",
-    "sim"
    ]
   }
  ]

@@ -1,6 +1,22 @@
 {
- "generated_at": "2026-12-17T14:37:00Z",
+ "generated_at": "2026-12-18T07:03:31Z",
  "papers": [
+  {
+   "arxiv_id": "2612.29381",
+   "title": "3+1d SU(3) Yang-Mills with the theta-term using neural-network quantum states",
+   "authors": [
+    "Joshua Lin",
+    "Jane Kim",
+    "Alessandro Lovato",
+    "Yong Zhao"
+   ],
+   "published_at": null,
+   "abstract": "Understanding the $\\theta$-dependence of QCD is crucial for QCD axion phenomenology. Including the $\\theta$-term in conventional Euclidean lattice QCD calculations leads to a sign problem, making calculations at nonzero $\\theta$ challenging. An alternative is provided by the Hamiltonian formulation. However, existing approaches based on exact diagonalisation and quantum computing have been limited to small volumes and severe truncations of the Hilbert space. We instead employ variational Monte Carlo methods, which circumvent the sign problem associated with the complex Euclidean action, to study $\\mathrm{SU}(3)$ Yang--Mills theory directly at nonzero $\\theta$. We parametrise the wave function using neural-network quantum states (NQS), replacing an explicit linear Hilbert-space truncation with a nonlinear variational manifold over continuous $\\mathrm{SU}(3)$ gauge degrees of freedom. We demonstrate for the first time systematically controlled NQS parametrisations of $3+1$d $\\mathrm{SU}(3)$ lattice gauge theory and present a pathway towards Hamiltonian calculations of $\\theta$-dependent physical quantities.",
+   "genre_ids": [
+    "other",
+    "qml"
+   ]
+  },
   {
    "arxiv_id": "2612.25784",
    "title": "Trained IQP Born machines are classically sampleable at their training precision",
@@ -378,88 +394,6 @@
    "genre_ids": [
     "qml",
     "nisq"
-   ]
-  },
-  {
-   "arxiv_id": "2612.20056",
-   "title": "Hypergraph-phase quantum kernels with 3-body terms: a measured concentration window, a closed-form surrogate and a pre-specified benchmark on simulated mammograms",
-   "authors": [
-    "Achraf Toufah",
-    "Mohamed Achraf Kadim",
-    "Moulay Youssef El Hafidi"
-   ],
-   "published_at": "2026-12-12T15:41:19Z",
-   "abstract": "Hypergraph phase maps extend the pairwise ZZ feature map with higher-order interaction terms and give quantum kernels access to phase structure that no pairwise map can represent. Richer phase structure also drives fidelity kernels towards exponential concentration, so the operating window has to be measured. We define a family of fidelity kernels with singleton, pairwise and 3-body phase terms, prove that members with pairwise terms are non-stationary, that 3-body terms carry irreducible phase content and that the mean kernel never falls below $2^{-n}$ at any bandwidth or repetition count, and derive closed-form surrogates that match the kernel to second order in the bandwidth at one and two repetitions. Using exact classical statevector simulation on 1,200 simulated mammography patches (M-SYNTH) under a pre-specified protocol, we mapped three concentration criteria for the member with all pairs and all triples. At bandwidth $\\beta = 2\\pi$ its effective-rank fraction ranged from 0.657 to 0.857 for 8 to 20 qubits, above the bound of 0.50, whereas at 8 qubits all three criteria held at $\\beta = \\pi/8$ and $\\pi/4$; the pairwise member met them at every bandwidth tested. In the non-confirmatory analysis at 8 qubits, the kernel reached the highest test AUC of all evaluated arms, 0.733, ahead of the closed-form surrogate (+0.021) and the best classical learner, a random forest (+0.031), with no significant difference detected at the minimum detectable effect of 0.041; the entangling terms contributed +0.196 AUC over the product-state member. The measured window gives a design rule, that bandwidth should shrink as hyperedge order grows, and fixes the operating point for the next pre-specified test.",
-   "genre_ids": [
-    "qml"
-   ]
-  },
-  {
-   "arxiv_id": "2612.18274",
-   "title": "Revisiting Quantum Autoencoders: How Close Do Trained Circuits Get to the Compression Limit?",
-   "authors": [
-    "Sweta",
-    "Akanksha Chougule",
-    "Anurag K. S. V.",
-    "Raghavan Solium"
-   ],
-   "published_at": null,
-   "abstract": "Quantum autoencoders compress a family of quantum states into fewer qubits by training a parameterised circuit to move redundant information into trash qubits. We revisit the quantum autoencoder of Romero et al. on four systems: H$_2$ and H$_4$ molecules and the $2\\times1$ and $2\\times2$ Fermi-Hubbard models. Both original circuit families are trained with L-BFGS-B and evaluated on unseen test states using trash fidelity, reconstruction fidelity, and energy error. The eigenvalues of the ensemble density matrix of each dataset determine the highest trash fidelity that any encoder can reach, providing a theoretical reference for lossless compression. Our simulations improve upon the results reported by Romero et al. across all 18 configurations, with 15 reaching the lossless compression threshold. At higher compression rates, however, the trained circuits remain below the lossless compression threshold for H$_4$ and the $2\\times2$ Hubbard model even though the dataset spectra theoretically permit lossless compression.",
-   "genre_ids": [
-    "nisq",
-    "qml"
-   ]
-  },
-  {
-   "arxiv_id": "2612.18058",
-   "title": "Holographic Quantum Recurrent Neural Networks for Single-Shot Generative Modeling",
-   "authors": [
-    "Jiwon Choi",
-    "Chae-Yeun Park"
-   ],
-   "published_at": null,
-   "abstract": "We introduce the holographic quantum recurrent neural network (HQRNN), a parameterized quantum circuit architecture for generative modeling and sequential forecasting. The HQRNN partitions qubits into data and hidden registers coupled via cross-register Ising-$ZZ$ interactions. Partial measurement of the data register induces a non-unitary update of the unmeasured hidden register, establishing an intrinsic recurrent memory mechanism even without explicit time-encoding or measurement-feedback loops. Such an architecture enables modeling a classically intractable probability distribution even in a short-depth limit. In noiseless simulation, the HQRNN attains the best balance between novelty and coverage of the data distribution among six classical generative models with matched parameter budgets. Trained on real IBM hardware, it generates human-recognizable, downsampled MNIST images of the digits 0 and 1 using only 14 qubits, without any classical post-processing. We further extend our model to time-series forecasting by encoding binary representations of the rates of change into computational basis states. Such an encoding enables single-shot inference: with a depth-1 circuit of only 78 trainable parameters, the HQRNN attains the highest total return and directional accuracy on two financial time series among classical statistical baselines.",
-   "genre_ids": [
-    "qml"
-   ]
-  },
-  {
-   "arxiv_id": "2612.17508",
-   "title": "Memory Performance of an Open Quantum System for Single-Time and Two-Time Machine Learning Tasks",
-   "authors": [
-    "Abbas Chimeh",
-    "Arash Mousavi"
-   ],
-   "published_at": null,
-   "abstract": "Quantum reservoir computing (QRC) is a recurrent machine-learning framework in which a fixed quantum dynamical system maps an input sequence into a temporal feature representation that a trained readout uses to perform a task. We investigate how an open quantum reservoir supports two distinct sequence-reconstruction tasks: recovery of an individual input sample (single-time memory) and recovery of a selected product involving current and delayed samples (two-time memory). The comparison is carried out in a coherently driven, dissipative network of three coupled qubits, using time-multiplexed observables and matched linear-readout evaluations for Legendre orders one to three. We scan ten coherent-exchange strengths over a broad range of dissipation rates. Single-time memory generally yields higher peak and logarithmic-range-averaged capacities, whereas two-time memory exhibits distinct dissipation profiles and, for third-order targets, exceeds single-time memory over two separated dissipation intervals. Across the coupling sweep, first-order two-time peak capacity shows the larger relative endpoint gain, while higher-order single-time capacities respond more strongly to coupling. The results show that reconstruction of individual samples and representation of pairwise temporal relations are distinct computational properties; single-time benchmarks alone therefore provide an incomplete assessment of a reservoir's sequence-processing capability.",
-   "genre_ids": [
-    "qml"
-   ]
-  },
-  {
-   "arxiv_id": "2612.17792",
-   "title": "QCeNN-Laya: Towards Quantum-Native Decision Intelligence",
-   "authors": [
-    "Vahid Tavakkoli",
-    "Kabeh Mohsenzadegan",
-    "Kyandoghere Kyamakya"
-   ],
-   "published_at": null,
-   "abstract": "Deploying pretrained intelligence on near-term quantum processors calls for interfaces whose outputs can be recovered from a small measured register. We introduce , a schema-aware quantum decision architecture combining deterministic lexical encoding, local parity cells and coherent prefix routing to support binary, categorical and ordinal decisions. Its conditional Born law enables closed-form probability-to-angle inversion, weighted ridge distillation without dense statevector training, and explicit guarantees on legal outputs and reachable distributions; a new analytical characterization identifies the best attainable target distribution for fixed cell visibilities. In simulator experiments, a 24-qubit student with 513 classical angle-map coefficients achieved 70/300 correct multiple-choice decisions (23.3%) versus 84/300 (28.0%) for the 421M-parameter Laya teacher and 66/300 (22.0%) for a matched logistic student (paired $p=0.523$); separate typed-decision pilots achieved 64.4% and 65.0% teacher agreement, below their quality gate. The fixed-gate supervised variant provides a second, more restrictive implementation with weaker preliminary accuracy. Together, these results establish a simulator-level construction and resource-accounting framework for teacher-independent quantum decision circuits, not yet practical deployment or quantum advantage.",
-   "genre_ids": [
-    "qml"
-   ]
-  },
-  {
-   "arxiv_id": "2612.17507",
-   "title": "Investigation of Short- and Long-Term Memory Distribution in Optically Driven Non-Markovian Quantum Reservoirs",
-   "authors": [
-    "Abbas Chimeh"
-   ],
-   "published_at": null,
-   "abstract": "Memory of past inputs is a central resource in quantum reservoir computing (QRC). Here, we investigate how delayed optical residual feedback shapes the temporal distribution of linear memory in an optically driven quantum reservoir. The system is an interacting network of two-level emitters driven coherently and subject to local amplitude damping. In the feedback mechanism, a weighted contribution from a previously stored reservoir state is reintroduced after a controlled delay, adding a second timescale to the dynamics. We evaluate the linear memory capacity as a function of the input-recall lag and distinguish the short-term response from the delayed long-term contribution that emerges around the feedback delay. We then examine how the integrated capacities of these two contributions depend on the local dissipation and residual-feedback rates. Our results show that delayed optical feedback can redistribute accessible memory across timescales, providing a means to control the temporal memory profile of an open quantum reservoir.",
-   "genre_ids": [
-    "qml"
    ]
   }
  ]

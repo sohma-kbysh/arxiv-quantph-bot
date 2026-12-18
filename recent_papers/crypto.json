@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T14:37:00Z",
+ "generated_at": "2026-12-18T07:03:31Z",
  "papers": [
   {
    "arxiv_id": "2612.26590",
@@ -347,61 +347,6 @@
    "abstract": "High-dimensional quantum states are a promising resource for quantum key distribution (QKD), offering increased secure key rates and reliable low error rates in telecom networks when encoding in the temporal degree-of-freedom. While the practical security of two-dimensional systems against an idealized eavesdropper has been extensively studied, the practical implementation issues in high-dimensional systems are far less explored. Here, we experimentally explore postprocessing strategies available to an eavesdropper to maximize the extraction of secure bits from the back-reflected light in a Trojan-horse attack on parts of a QKD system employing four-dimensional time-bin states. We find that the amount of information the eavesdropper recovers depends on the relation between the time it takes the probe light to reach the reflection point after exiting the intensity modulator and the temporal bin width. Furthermore, we find that systems employing four-dimensional time-bin states consistently leak less information to this attack than systems employing two-dimensional states. We propose countermeasures to mitigate Trojan-horse attacks in time-bin setups. Our results provide insights into Trojan-horse vulnerabilities in high-dimensional time-bin QKD implementations and highlight the importance of system-specific practical security analyses.",
    "genre_ids": [
     "crypto"
-   ]
-  },
-  {
-   "arxiv_id": "2612.19372",
-   "title": "Finite-key security of Gaussian-modulated CVQKD without active symmetrisation",
-   "authors": [
-    "Anthony Leverrier"
-   ],
-   "published_at": "2026-12-11T20:50:00Z",
-   "abstract": "We establish composable finite-key security against general attacks for Gaussian-modulated continuous-variable quantum key distribution with heterodyne detection, without active symmetrisation. The proof builds on the Gaussian de Finetti theorem and a new operator inequality for continuous-variable states that bounds Eve's information before classical postprocessing. The security proof is formalised in Lean.",
-   "genre_ids": [
-    "crypto"
-   ]
-  },
-  {
-   "arxiv_id": "2612.19504",
-   "title": "The Leakage Cost of Tailored Traps in Verifiable Blind Quantum Computation",
-   "authors": [
-    "Noureldin Mohamed",
-    "Saif Al-Kuwari"
-   ],
-   "published_at": "2026-12-12T00:02:45Z",
-   "abstract": "In trap-based verification of blind quantum computation, traps can be placed where an undetected deviation would cause the most damage. Because the damage depends on the client's secret computation, such a tailored placement leaks information and tells the server where to aim. We quantify this leakage cost by comparing an informed server, which knows the computation, with a leak-limited server, which sees only the placement label and chooses the deviation position and its Pauli type as a best response. Under simulation-based blindness, which label-indexed trappified schemes provide, the leak-limited cost depends only on the server's posteriors through a function G, and tailoring helps only where G is not convex. We give a computable regret certificate and weak- and strong-detection limits that explain when tailoring helps, and we extend the value-of-information results to realizable trap configurations. In four classes of delegated circuits, water-filling on the class-average profile outperforms full tailoring against a leak-limited server with eight test rounds and detection probability one half, and no announced rule improves on it by more than 4.1%.",
-   "genre_ids": [
-    "ft",
-    "qit",
-    "crypto"
-   ]
-  },
-  {
-   "arxiv_id": "2612.17642",
-   "title": "Cryptographic Characterization of Randomness Certification",
-   "authors": [
-    "Ilya Merkulov",
-    "Noam Avidan"
-   ],
-   "published_at": null,
-   "abstract": "Certifying randomness from a single quantum device requires a computational assumption: a classical device with unbounded computation can fix its coins in advance and pass every test that an honest quantum device passes. Existing protocols each rely on a specific assumption, such as the hardness of learning with errors, a conjecture about random circuits, or an idealized oracle. We ask which cryptographic assumption is necessary and sufficient. We show that robust proofs of randomness, with a classical verifier that is efficient during the interaction but may take unbounded time to reach its decision, and with entropy certified against an eavesdropper entangled with the prover, exist if and only if post-quantum one-way puzzles exist. Together with the characterization of inefficiently verifiable quantum advantage by classically secure one-way puzzles, due to Morimae, Shirakawa and Yamakawa, this shows that the gap between certifying quantumness and certifying randomness is exactly the gap between classical and post-quantum security of one-way puzzles. For sufficiency, we introduce inefficient-verifier qubit tests, which abstract hidden-qubit CHSH tests, construct them from arbitrary post-quantum one-way puzzles using post-quantum interactive hashing, and compile every qubit test into a proof of randomness. For necessity, we turn every proof of randomness into a distributional one-way puzzle with one-bit solutions, and amplify it into a one-way puzzle with a black-box argument that holds against uniform adversaries, quantum circuits and quantum advice. As a consequence, post-quantum one-way functions suffice for certified randomness, and so do primitives that may exist even if one-way functions do not, such as pseudorandom states.",
-   "genre_ids": [
-    "crypto"
-   ]
-  },
-  {
-   "arxiv_id": "2612.17564",
-   "title": "Quantum vs. Pseudo-Random Number Generation in Randomized Machine Learning Algorithms: A Controlled Empirical Study",
-   "authors": [
-    "Ravindranath Sedidi",
-    "Charles Nicholas",
-    "Ajinkya Borle"
-   ],
-   "published_at": null,
-   "abstract": "Quantum random number generators (QRNGs) have been proposed as a source of superior randomness for a variety of applications, originally targeted at cybersecurity. Whether that promise extends to machine learning is less clear, and rigorous controlled comparisons against modern pseudo-random number generators (PRNGs) remain sparse. We present a fixed-input controlled study comparing two QRNG sources (the QCi photonic cloud API and the ANU quantum random number service) against two PRNG algorithms (PCG64 and MT19937) across three randomized ML algorithms: Randomized Singular Value Decomposition (SVD), K-Means clustering, and Random Forest classification. Experiments used n=80 trials per condition, with all five primary conditions additionally replicated at n=121; the SVD 16-bit condition has about 80% statistical power for effect size d=0.36 at n=121. Of the 22 comparisons, 21 were non-significant by Welch's t-test at the 0.05 level, and the one exception does not survive multiple-comparison correction (Section 4.2). No comparison met the strict +/-0.20 TOST equivalence criterion, so the study fails to reject the null hypothesis of no difference but does not establish equivalence. JZS Bayes factors gave BF01 from 0.99 to 7.10 across the 22 comparisons: 19 indicate moderate evidence for the null, two only anecdotal evidence for the null, and one (ANU SVD 32-bit at n=80, BF01 = 0.99) is indecisive (nominally anecdotal for the alternative). For the workloads and scales tested, we find no statistically significant difference between QRNG and PRNG sources that is robust across tests, sources, or sample sizes, although a small difference for the ANU 32-bit source cannot be ruled out. API-based QRNG access also adds substantial overhead in these settings, which reflects the delivery mechanism and not the quality of the underlying devices.",
-   "genre_ids": [
-    "crypto",
-    "hardware"
    ]
   }
  ]

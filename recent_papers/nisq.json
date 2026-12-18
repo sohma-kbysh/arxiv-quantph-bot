@@ -1,6 +1,40 @@
 {
- "generated_at": "2026-12-17T14:37:00Z",
+ "generated_at": "2026-12-18T07:03:31Z",
  "papers": [
+  {
+   "arxiv_id": "2502.15742",
+   "title": "Currency Arbitrage Optimization using Quantum Annealing, QAOA and Constraint Mapping",
+   "authors": [
+    "Sangram Deshpande",
+    "Elin Ranjan Das",
+    "Frank Mueller"
+   ],
+   "published_at": null,
+   "abstract": "Currency arbitrage capitalizes on price discrepancies in currency exchange rates between markets to produce profits with minimal risk. By employing a combinatorial optimization problem, one can ascertain optimal paths within directed graphs, thereby facilitating the efficient identification of profitable trading routes. This research investigates the methodologies of quantum annealing and gate-based quantum computing in relation to the currency arbitrage problem. In this study, we implement the Quantum Approximate Optimization Algorithm (QAOA) utilizing Qiskit version 1.2. In order to optimize the parameters of QAOA, we perform simulations utilizing the AerSimulator and carry out experiments in simulation. Furthermore, we present an NchooseK-based methodology utilizing D-Wave's Ocean suite. This methodology enables a comparison of the effectiveness of quantum techniques in identifying optimal arbitrage paths. The results of our study enhance the existing literature on the application of quantum computing in financial optimization challenges, emphasizing both the prospective benefits and the present limitations of these developing technologies in real-world scenarios.",
+   "genre_ids": [
+    "nisq"
+   ]
+  },
+  {
+   "arxiv_id": "2612.29365",
+   "title": "Toward scalable quantum-classical auxiliary-field quantum Monte Carlo: The role of trial state quality",
+   "authors": [
+    "Yu-Ping Lin",
+    "Joshua J. Goings",
+    "Evgeny Epifanovsky",
+    "Martin Roetteler",
+    "Luning Zhao",
+    "Arseny Kovyrshin",
+    "Lars Tornberg",
+    "Anders Broo"
+   ],
+   "published_at": null,
+   "abstract": "The quantum-classical auxiliary-field quantum Monte Carlo method (QC-AFQMC) combines the advantages of quantum-computer-generated trial states with the capacity of classical phaseless AFQMC for treating strongly correlated electronic problems. With high-quality trial states prepared on a quantum computer within a selected active space, classical postprocessing efficiently approaches the full-space ground state through stochastic imaginary-time evolution. Recent developments have significantly reduced per-step costs in classical postprocessing. However, repeating these evaluations throughout a long imaginary-time propagation can still be expensive. In this work, we investigate how improving the quality of trial states reduces the number of steps in classical propagation in AFQMC. Using hydrogen chains with various sizes and correlation strengths, we find that increasing the trial state quality generally improves the AFQMC energy accuracy and lowers the estimated length of imaginary-time propagation for a target statistical uncertainty. In particular, rapid cost reduction occurs in the high-quality regime, where the trial state has close-to-unity overlap with the ground state within the selected active space. Our benchmark suggests that QC-AFQMC with high-quality trial states, potentially prepared on quantum computers, is a promising approach to scalable, high-accuracy computations of large, strongly correlated systems.",
+   "genre_ids": [
+    "sim",
+    "nisq"
+   ]
+  },
   {
    "arxiv_id": "2612.26958",
    "title": "Investigation of the Energy Landscape of QAOA",
@@ -449,102 +483,6 @@
    "abstract": "Ising machines and quantum annealers solve combinatorial optimization problems by searching for low-energy spin configurations. Recent work has shown that Ising energy minimization can itself serve as a trainable supervised model. We turn this model into a reusable deep learning component: a differentiable Ising module. Its forward pass calls an annealing solver to compute the ground-state energy of a parametric Ising Hamiltonian; its backward pass computes the analytic gradient with respect to the couplings from the spin configuration the solver returns. The module is therefore compatible with automatic differentiation in PyTorch. On top of it we build the Ising network, a shallow architecture that combines several Ising modules through a trainable linear readout. We compare the single module against the network on nine UCI benchmarks, both in their original imbalanced form and in a balanced variant, and on XOR problems of growing dimensionality. The network matches or outperforms the single module on every benchmark: it removes the tendency to collapse onto one class under imbalance and captures interactions up to six dimensions, while remaining trainable within the standard PyTorch ecosystem. A final experiment trains both models on a D-Wave quantum processor and reproduces the simulated results on a reduced XOR task.",
    "genre_ids": [
     "qml",
-    "nisq"
-   ]
-  },
-  {
-   "arxiv_id": "2612.18880",
-   "title": "AI-enhanced sampling efficiency in sample-based quantum diagonalization for Hamiltonian simulations demonstrated on a large-scale molecule dataset",
-   "authors": [
-    "Jannis Born",
-    "Patrick Ruch",
-    "Joris Schaller",
-    "Moshiko Raboh",
-    "Federico Zipoli",
-    "Julian Schuhmacher",
-    "Dimitrios Christofidellis",
-    "Mara Graziani",
-    "Alberto Baiardi",
-    "Stefano Barison",
-    "Marvin Alberts",
-    "Alex Golts",
-    "Yoel Shoshan",
-    "Vadim Ratner",
-    "Antonio Foncubierta-Rodriguez",
-    "Doriela Grabocka",
-    "Anna van Elst",
-    "Francesco Tacchino",
-    "Frank Hongliang Chi",
-    "Efrat Hexter",
-    "May Hamri",
-    "Bibek Pokharel",
-    "Petar Jurcevic",
-    "Danil Kaliakin",
-    "Akhil Shajan",
-    "Fangchun Liang",
-    "Kenneth Merz",
-    "Ivano Tavernelli",
-    "Teodoro Laino",
-    "Matteo Manica"
-   ],
-   "published_at": null,
-   "abstract": "Strongly correlated molecules, such as transition-metal complexes, remain a core challenge for computational chemistry, often pushing classical electronic-structure methods beyond their practical limits. Quantum-centric supercomputing approaches such as sample-based quantum diagonalization (SQD) offer a promising alternative by combining quantum-generated samples with classical diagonalization in a recovered electronic subspace. Here, we introduce AI-based configuration recovery methods that learn to reconstruct electronic configurations from noisy quantum samples. To benchmark configuration recovery methods at unprecedented scale, we assemble the largest SQD study to date, comprising 760 molecules from 16 chemical families spanning 10-60 spatial orbitals (20-120 qubits) and two quantum circuit ans\\\"atze, LUCJ and SqDRIFT. The resulting benchmark encompasses 1.14 million quantum circuits, 224 hours of quantum hardware execution, and 2.3 billion samples collected on an IBM Heron r3 processor. Our results show that the advantage of AI-driven configuration recovery grows with system size, yielding increasingly accurate ground-state energies for larger problems. For selected molecules studied with SqDRIFT, the proposed methods achieve a roughly $2\\times$ improvement in sampling efficiency over state-of-the-art configuration recovery approaches under direct diagonalization of recovered determinants. Scaling experiments on the 303-atom Trp-cage miniprotein demonstrate that AI-driven recovery lowers variational fragment energies up to 50mHa which translate into lower conformer energies. These results establish AI-enhanced configuration recovery as a practical route to improve SQD accuracy while reducing sampling needs, extending the applicability of quantum-centric workflows to increasingly challenging electronic-structure problems.",
-   "genre_ids": [
-    "nisq"
-   ]
-  },
-  {
-   "arxiv_id": "2612.20042",
-   "title": "Neural-Network Backflow Resonating Valence Bond States for Frustrated Quantum Spin Systems",
-   "authors": [
-    "Luciano Loris Viteritti",
-    "Alessandro Sinibaldi",
-    "and Riccardo Rende"
-   ],
-   "published_at": "2026-12-12T15:27:07Z",
-   "abstract": "We introduce a new class of neural-network quantum states (NQS) that generalizes resonating valence bond (RVB) states, standard descriptions of quantum spin liquids, through a learned backflow transformation of the pairing matrix. The resulting ansatz reaches the exact ground state of two models on which traditional NQS, which map each spin configuration directly to its amplitude, typically fail, namely the Kitaev honeycomb model, which hosts a quantum spin liquid, and the rotated cluster model, whose long-range conditional correlations hinder the optimization. Moreover, this construction allows us to exploit physically motivated RVB states as a mean-field bias for the backflow pairing matrix, guiding the optimization toward an expected phase. Specifically, with the $\\mathbb{Z}_2$ Dirac spin liquid as bias, we obtain a new state-of-the-art variational energy for the $J_1$-$J_2$ Heisenberg model on the $10\\times10$ square lattice at $J_2/J_1=0.5$. Our construction extends naturally to other strongly correlated spin systems, such as the Kitaev-Heisenberg model, and, with a projector that only excludes doubly occupied sites, to doped Mott insulators.",
-   "genre_ids": [
-    "nisq",
-    "sim"
-   ]
-  },
-  {
-   "arxiv_id": "2612.18274",
-   "title": "Revisiting Quantum Autoencoders: How Close Do Trained Circuits Get to the Compression Limit?",
-   "authors": [
-    "Sweta",
-    "Akanksha Chougule",
-    "Anurag K. S. V.",
-    "Raghavan Solium"
-   ],
-   "published_at": null,
-   "abstract": "Quantum autoencoders compress a family of quantum states into fewer qubits by training a parameterised circuit to move redundant information into trash qubits. We revisit the quantum autoencoder of Romero et al. on four systems: H$_2$ and H$_4$ molecules and the $2\\times1$ and $2\\times2$ Fermi-Hubbard models. Both original circuit families are trained with L-BFGS-B and evaluated on unseen test states using trash fidelity, reconstruction fidelity, and energy error. The eigenvalues of the ensemble density matrix of each dataset determine the highest trash fidelity that any encoder can reach, providing a theoretical reference for lossless compression. Our simulations improve upon the results reported by Romero et al. across all 18 configurations, with 15 reaching the lossless compression threshold. At higher compression rates, however, the trained circuits remain below the lossless compression threshold for H$_4$ and the $2\\times2$ Hubbard model even though the dataset spectra theoretically permit lossless compression.",
-   "genre_ids": [
-    "nisq",
-    "qml"
-   ]
-  },
-  {
-   "arxiv_id": "2612.18650",
-   "title": "Fewer Qubits for Quantum Computation: Partial Strong-Disorder Renormalization before Variational Quantum Eigensolvers on Random Quantum Chains",
-   "authors": [
-    "Fawaz Hrahsheh"
-   ],
-   "published_at": null,
-   "abstract": "Variational quantum eigensolvers on noisy processors are limited by the number of qubits and by circuit depth. For strongly disordered quantum chains, the strong-disorder renormalization group (SDRG) removes the strongest local terms one at a time by perturbation theory. We stop this procedure at a control ratio r_c and pass the remaining, shorter chain to the variational stage. We test this partial SDRG (pSDRG) on the random transverse-field Ising chain (up to 2048 sites) and the random Ashkin-Teller chain on its four-state Potts line (up to 256 qubits). The 90th percentile of the relative energy error decreases with chain length, while the fraction of qubits removed is nearly independent of it. At the strongest disorder studied, r_c = 8 removes 40% of the Ashkin-Teller qubits at a 90th-percentile error of 1.8 x 10^-4, where full SDRG errs by 1.4 x 10^-2. The leading error of a decimation, derived for both chains, predicts the error of each chain and, added to the energy, lowers the 90th-percentile error by a factor of 4.6 to 17. We also simulate 12-qubit chains at the strongest disorder, with angles optimized without noise and evaluated with depolarizing noise and error mitigation. With a Hamiltonian variational ansatz at equal depth, the reduced chains at r_c = 8 reach a median error equal to or below that of the full chains with one half to two thirds of the two-qubit gates; at these depths the ansatz is not converged on the full chains. For the Ising chain, with a circuit built from the SDRG clusters, the gain in accuracy is smaller, and pSDRG mainly saves gates.",
-   "genre_ids": [
-    "nisq"
-   ]
-  },
-  {
-   "arxiv_id": "2612.17940",
-   "title": "Anchored Block Gibbs Denoising of Utility-Scale Instantaneous Quantum Polynomial Circuits",
-   "authors": [
-    "Gennaro De Luca"
-   ],
-   "published_at": null,
-   "abstract": "Classically trained Instantaneous Quantum Polynomial (IQP) Quantum Circuit Born Machines (QCBMs) are scalable to large qubit counts during training, but hardware noise corrupts sampled bitstrings on noisy quantum processors, with standard expectation value and readout noise mitigators failing to effectively recover clean multi-qubit samples. This work introduces Anchored Block Gibbs (ABG) denoising, a training-free post-processing methodology that projects noisy Quantum Processing Unit (QPU) bitstrings onto a block factorized Boltzmann distribution while matching classically tractable IQP moments. For block size $|b|$, exact $2^{|b|}$ intra-block marginalization is performed to accelerate Markov Chain Monte Carlo (MCMC) mixing, while a closed-form least squares depolarizing estimator ($\\hat{\\alpha}_{\\mathrm{LS}}$) adaptively anchors the surrogate to empirical QPU block marginals. Experiments were run on ibm_fez, scaling from $25$ to $150$ qubits and up to $1320$ $CZ$ gates, achieving up to $4.3\\times$ lower $6$-qubit marginal total variation distance (TVD), up to $8\\times$ faster block sampling runtime, and up to $117\\times$ lower $\\mathrm{MMD}^2$ on trained IQP QCBMs.",
-   "genre_ids": [
     "nisq"
    ]
   }

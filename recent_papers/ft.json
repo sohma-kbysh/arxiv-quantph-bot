@@ -1,6 +1,67 @@
 {
- "generated_at": "2026-12-17T14:37:00Z",
+ "generated_at": "2026-12-18T07:03:31Z",
  "papers": [
+  {
+   "arxiv_id": "2612.29357",
+   "title": "Automorphism Finding and Logical Clifford Analysis for Quantum and Classical Codes",
+   "authors": [
+    "Stergios Koutsioumpas",
+    "Mark Webster"
+   ],
+   "published_at": null,
+   "abstract": "Code automorphisms have important applications in cryptography, decoding and logical operations for quantum error-correcting codes. Finding code automorphisms can be done using Leon's algorithm or by mapping to a graph automorphism problem. For general codes, existing methods for calculating automorphisms (such as Magma) involve the enumeration of all codewords, limiting them to relatively small codes. We extend the range of codes where automorphism groups can be generated exactly by using the Brouwer--Zimmermann algorithm to generate weight classes. For larger codes, we use heuristic methods based on the random information-set algorithm, complemented by the Lee--Brickell, Canteaut--Chabaud and Stern algorithms. An important application of these methods is finding a generating set of low-weight detectors for a given detector error model, which we illustrate. For quantum codes, analysis of the group of logical actions we can implement fault-tolerantly is an important problem. Given a set of logical Clifford generators, we show how to compute the logical group order and test whether a desired logical Clifford is in the group using stabiliser-chain algorithms. We also give computational methods for extracting fold-transversal gates from involutive automorphisms and determining the logical groups they generate. We benchmark our methods using classical and quantum codes from codetables.de: for smaller codes where Magma gives a result, our results are fast and accurate, whilst allowing much larger codes to be analysed. We then apply our methods to bivariate bicycle, Tanner, QGPU and affine-permutation qLDPC code families. In particular, for affine-permutation codes on up to 9216 qubits we obtain fold-extended logical Clifford groups of order exceeding $10^{57}$.",
+   "genre_ids": [
+    "qec",
+    "ft"
+   ]
+  },
+  {
+   "arxiv_id": "2612.29040",
+   "title": "CSS Floquet Codes in a Spin-Photon Hybrid Architecture",
+   "authors": [
+    "Th\\'eo Dessertaine",
+    "Pierre Colonna d'Istria",
+    "Samuel T. Mister",
+    "Boris Bourdoncle"
+   ],
+   "published_at": null,
+   "abstract": "Hybrid spin-photon architectures offer a route to scalable quantum computing by combining stationary spin qubits and photonic interconnects. Their native parity measurements make them particularly well suited to Floquet codes. Here, we investigate the CSS honeycomb Floquet code implemented on the spin-optical quantum computing architecture. We account for photon loss, photon distinguishability, spin decoherence, photon emission errors and single-qubit gate errors. Our numerical simulations show that the photon loss threshold is on par with the value predicted by a percolation-theory analysis, and that the decoherence and distinguishability thresholds are the highest reported to date for a hybrid spin-photon platform. Moreover, we show that repeating parity checks further improves distinguishability tolerance but reduces loss tolerance. We therefore introduce an adaptive protocol that uses heralded loss events to decide when to acquire additional measurement records within a fixed time budget. The protocol approximately follows, and in some regimes exceeds, the fault-tolerant envelope of the fixed repetition schedules. Finally, we benchmark CSS hyperbolic Floquet codes against photon loss, photon distinguishability and spin decoherence, and show that they are promising candidates for optically connected spin architectures, as they combine high thresholds and a nonzero asymptotic encoding rate.",
+   "genre_ids": [
+    "qec",
+    "ft"
+   ]
+  },
+  {
+   "arxiv_id": "2612.28715",
+   "title": "ultsim: an ultra-fast simulator of stabilizer circuits with measurement, built on canonical ZX rewriting",
+   "authors": [
+    "Aly Nasrallah",
+    "Yaroslav Kholodov"
+   ],
+   "published_at": null,
+   "abstract": "ultsim is a simulator of stabilizer circuits. Its algorithm is a set of ZX-calculus rules, implemented as written. Once oriented, the rules for Clifford conjugation of Pauli strings form a canonical rewrite system. We prove this and extend the system to computational-basis measurements and classically controlled Pauli corrections. It stays canonical with the outcomes kept as symbols, so one run of ultsim covers every outcome branch and returns a complete set of independent detectors. Shots are sampled from the record of that run without simulating again. The rules act on one or two wires and change only Pauli boxes and scalars, so ultsim applies them to all rows of a stabilizer configuration at once, in a few word operations on bit-packed columns. The columns of a configuration are the normal forms of the adjoint diagrams $U^\\dagger Z_q U$ and $U^\\dagger X_q U$. Their scalars are the expectation values of the back-propagated observables, so a deterministic measurement is a single read. A random measurement updates every column on its own, so consecutive collapses are applied in one pass. On a 120-thread server ultsim measures every qubit of a $10^5$-qubit state in $21$ seconds against $2.2$ hours for the C++ simulator stim, $386$ times faster, and $150$ times on a fully scrambled state. It measures every qubit of a $10^6$-qubit state in five hours, a run that extrapolates to months for stim. On a laptop ultsim measures every qubit after a $10^4$-qubit random circuit in under a second, $15$ times faster than stim, and it is up to $31$ times faster on stim's own benchmark circuits. One core carries a Pauli string through $2\\times10^{12}$ gates on $10^{11}$ qubits in $33$ hours. ultsim is ahead of stim on every task and at every size tested, even where the margins are small. It is verified against the definitions of the rewrite system, dense state vectors, stim and Qiskit.",
+   "genre_ids": [
+    "qec",
+    "ft"
+   ]
+  },
+  {
+   "arxiv_id": "2612.27326",
+   "title": "Factoring on noisy quantum computers without mid-circuit fresh qubits",
+   "authors": [
+    "Anurag Anshu",
+    "Sitan Chen",
+    "Yunchao Liu",
+    "Quynh T. Nguyen",
+    "Christopher A. Pattison"
+   ],
+   "published_at": null,
+   "abstract": "In the theory of quantum fault tolerance, mid-circuit fresh qubit initializations and classical feedback play the crucial role of removing the entropy generated by noise and hence keeping the computation alive. In fact, it has been unclear whether noisy quantum circuits without such primitives can offer computational advantage over classical computation. In this work, we show that any constant-depth quantum computation with unbounded fan-out gates ($\\mathsf{QNC}^0_f$) can be simulated by such a noisy quantum circuit. As a corollary, we show that factoring can be solved by a noisy quantum computer without mid-circuit fresh qubits or classical feedback. At the heart of our argument is a new method for the fault tolerant preparation of a logical qubit with smaller depth overhead relative to Aharonov and Ben-Or's quantum concatenation scheme.",
+   "genre_ids": [
+    "ft",
+    "algo"
+   ]
+  },
   {
    "arxiv_id": "2612.26983",
    "title": "Recursive Stabilizer Decompositions for Faster Classical Simulation of Quantum Circuits",
@@ -475,116 +536,6 @@
    "published_at": null,
    "abstract": "In fault-tolerant architectures based on injected magic states, non-Clifford $T$ gates can dominate resource costs and logical errors, and their errors may be coherent, correlated between uses, and carried from one use to the next by a quantum memory. In this work, we treat the $N$ uses of a noisy $T$ gate as a quantum network and quantify them by a single number, the fidelity $F$ compared with $N$ ideal $T$ gates. We introduce a randomized routing protocol with random Clifford twirls that estimates $F$ with perfect stabilizer operations, final measurements and three qubits by sending each twirled use through a randomly chosen qubit. We prove that its estimator is unbiased and needs $\\lceil 4\\ln(2/\\lambda)/\\varepsilon^2\\rceil$ runs for precision $\\varepsilon$ and failure probability $\\lambda$, independently of $N$, and that this is optimal up to a constant factor even for procedures with arbitrary quantum operations, adaptivity and quantum memory. We also extend the analysis to Pauli noise in the tester.",
    "genre_ids": [
-    "ft"
-   ]
-  },
-  {
-   "arxiv_id": "2612.20063",
-   "title": "Growth rates of catalytic gate sets and the cost of Clifford+T rotation synthesis",
-   "authors": [
-    "Yevgen Kotukh"
-   ],
-   "published_at": "2026-12-12T15:50:01Z",
-   "abstract": "Motlagh and Azad recently showed that three reusable catalyst qubits roughly halve the expected T-count of mixed-fallback synthesis of single-qubit rotations. We ask what fixes the size of this gain and how far it can be pushed. First, we classify single-qubit phase-kickback catalysts by exact enumeration of all 294840 single-qubit Clifford+T operators with T-count at most 12: the three known catalysts realise every kickback phase available with at most four T gates, and the first new phases cost five. Second, we treat a catalyst bank $B$ as a weighted gate set and give a normal form for the group it generates, an upper bound on the number of exactly implementable operators of a given T-cost, and its exponential growth rate $\\rho_B$. Third, we test the hypothesis that the cost of synthesis scales as $1/\\log_2\\rho_B$, which extends the $\\log_b(1/\\varepsilon)$ scaling of Bocharov, Roetteler and Svore to catalytic gate sets. With no fitted parameter it reproduces the three published slope ratios to within 2%. In our own optimiser of mixed-fallback protocols, run on seven banks including three not studied before, the fitted slopes equal $\\kappa/(2\\log_2\\rho_B)$ with $\\kappa$ between 1.28 and 1.36 while the slopes vary by a factor of 2.2; the measured slope ratios lie 1.6 to 5.5% below the prediction, a small but statistically significant deviation. Fourth, the hypothesis fails for deterministic, measurement-free catalytic synthesis, where the measured ratios deviate by between -26% and +46%; catalysts nevertheless reduce the mean deterministic T-count at $\\varepsilon=2^{-9}$ by 37 to 71%. Finally, the growth rate implies that single-qubit kickback catalysis is nearly saturated by the three known catalysts, and we show that the catalysts cannot be prepared exactly in Clifford+T but that their preparation error enters the error budget only once.",
-   "genre_ids": [
-    "ft"
-   ]
-  },
-  {
-   "arxiv_id": "2612.19504",
-   "title": "The Leakage Cost of Tailored Traps in Verifiable Blind Quantum Computation",
-   "authors": [
-    "Noureldin Mohamed",
-    "Saif Al-Kuwari"
-   ],
-   "published_at": "2026-12-12T00:02:45Z",
-   "abstract": "In trap-based verification of blind quantum computation, traps can be placed where an undetected deviation would cause the most damage. Because the damage depends on the client's secret computation, such a tailored placement leaks information and tells the server where to aim. We quantify this leakage cost by comparing an informed server, which knows the computation, with a leak-limited server, which sees only the placement label and chooses the deviation position and its Pauli type as a best response. Under simulation-based blindness, which label-indexed trappified schemes provide, the leak-limited cost depends only on the server's posteriors through a function G, and tailoring helps only where G is not convex. We give a computable regret certificate and weak- and strong-detection limits that explain when tailoring helps, and we extend the value-of-information results to realizable trap configurations. In four classes of delegated circuits, water-filling on the class-average profile outperforms full tailoring against a leak-limited server with eight test rounds and detection probability one half, and no announced rule improves on it by more than 4.1%.",
-   "genre_ids": [
-    "ft",
-    "qit",
-    "crypto"
-   ]
-  },
-  {
-   "arxiv_id": "2612.17841",
-   "title": "Logical Encoding, Error Mitigation, and Optimization in Variational Eigensolvers: A Two-Qubit H$_2$ Case Study of the NISQ-to-Early-Fault-Tolerant Transition",
-   "authors": [
-    "Yu Gan",
-    "Yuqing Li",
-    "Yue Yu",
-    "Jinglei Cheng",
-    "Guangyi Li",
-    "Zeguan Wu",
-    "Zolt\\'an Zimbor\\'as",
-    "Victor S. Batista",
-    "Junyu Liu"
-   ],
-   "published_at": null,
-   "abstract": "Moving variational quantum algorithms from noisy intermediate-scale quantum (NISQ) hardware to early fault-tolerant devices changes both how a circuit executes and how its parameters are optimized. We separate these two effects for the variational quantum eigensolver (VQE) on H$_2$ in a minimal basis, an exact two-qubit problem, protected by the [[5, 1, 3]] code using paired training and frozen-parameter evaluation. Under ideal syndrome extraction and single-fault recovery, protected Clifford errors in the energy and exact gradient fall from first to second order in the physical Clifford noise strength $\\lambda_C$, while pre-encoding noise on injected rotation states stays first order. In an exact logical-level simulation of the 19-qubit encoded protocol, encoding lowers the final energy error up to $\\lambda_C = 0.15$, cutting it by 195 mHa at $\\lambda_C = 0.05$ (176 mHa from execution bias and 19 mHa from a better learned state that proves sensitive to optimizer tuning), before reversing near the decoder fixed point $\\lambda_C \\simeq 0.19$. At a fixed qubit-shot budget, a second concatenation level helps only above a break-even shot count, located within a factor of two to four by a two-parameter semi-empirical rule. With hardware-rate molecular noise, full protection under ideal recovery leaves a second-order bias (0.24 mHa at $20\\times$ nominal rates) roughly four times below the 800-sample standard error of probabilistic error cancellation (PEC) despite a squared one-norm overhead of 1.002, showing that estimator variance, not one-norm overhead, decides whether mitigation after correction is worthwhile. Conversely, pre-encoding rotation noise or first-order recovery faults restore a first-order residual where PEC pays off at 103-104 accepted samples.",
-   "genre_ids": [
-    "ft",
-    "qec"
-   ]
-  },
-  {
-   "arxiv_id": "2612.18976",
-   "title": "Universal logic with the toric code",
-   "authors": [
-    "Kiran Amin",
-    "Andrew Patterson",
-    "Ophelia Crawford",
-    "Annie Ray",
-    "Daniel Sabsovich"
-   ],
-   "published_at": null,
-   "abstract": "In this work, we introduce a novel technique we call cylindrisation to decouple the two logical qubits of the toric code during syndrome extraction, and present a unified framework for addressable logic with the toric code. We report numerical simulations of our addressable transversal Clifford operations under $p=0.1\\%$ circuit-level, uniform depolarising noise and find that they consistently outperform the corresponding logical operations on the rotated planar code, while being competitive with existing methods for addressable logic in the toric code. Moreover, for a fixed target logical error probability at $p=0.1\\%$, we find that the toric code is $1.3$-$5\\times$ more qubit efficient than the rotated planar code for logic and memory. We also introduce novel techniques for magic state cultivation in the toric code that outperform previous methods for cultivation in the planar code. In particular, we achieve a logical error probability of $5.9\\times10^{-7}$ per $|T\\rangle$ state at an expected volume cost of $1.6\\times10^{3}$ qubit-rounds for $p=0.1\\%$. Combined with the known transversal global Clifford operations of the toric code, this allows fast and parallel teleportation of T gates into the toric code, including an addressable S correction as necessary. We use our novel framework for addressable logic to present a universal gate set for the toric code enabling flexible, low-depth compilation that exploits the parallelisability as well as addressability of the toric code.",
-   "genre_ids": [
-    "qec",
-    "ft"
-   ]
-  },
-  {
-   "arxiv_id": "2612.17638",
-   "title": "XOR-SAT and Belief Propagation for Correlation Surfaces in Fault-Tolerant Quantum Circuits",
-   "authors": [
-    "Alexandru Paler",
-    "Ioana Moflic"
-   ],
-   "published_at": null,
-   "abstract": "Fault-tolerant quantum computations built from surface-code lattice surgery are commonly specified as ZX-diagrams, whose logical correctness is certified by \\emph{correlation surfaces}: sets of stabilizers that propagate logical Pauli operators from inputs to outputs. Computing these surfaces relies either on general SAT encodings or ad-hoc graph traversal. We show that correlation surfaces are solutions of an XOR-SAT instance, derived from a ZX-diagram by decomposing every spider into three-legged spiders with linear parity (``pairwise'') or equality (``all-or-none'') constraints. This formulation (i) is solvable in polynomial time by Gaussian elimination, (ii) detects local and non-local applications of the Hopf rule through unsatisfiability, and (iii) maps directly to a parity-check matrix, so that message-passing decoders such as belief-propagation (BP) and ordered statistics decoding (OSD) can be reused as correlation-surface compilers. Moreover, the SAT formulation can be used by MaxSAT solvers for compiling optimal (i.e. minimal size) correlation surfaces. We show that BP-OSD finds every existing surface and is more than two orders of magnitude faster than MaxSAT on large diagrams. Its surfaces are on average only 2--8\\% larger than the minimum, while the surfaces found by a SAT solver can be more than 1000 times larger. We run benchmarks on ZX diagrams with up to $10^5$ spiders, and show that our method makes just-in-time compilation of large fault-tolerant circuits practical.",
-   "genre_ids": [
-    "ft",
-    "qec"
-   ]
-  },
-  {
-   "arxiv_id": "2612.18734",
-   "title": "Gradual Patch Rotations: Logical Hadamards at a Quarter of the Space-Time Volume in the Rotated Surface Code",
-   "authors": [
-    "Modesto Orozco-Ruiz",
-    "Ophelia Crawford"
-   ],
-   "published_at": null,
-   "abstract": "Patch rotations and logical Hadamard gates in the rotated surface code are conventionally built from purely spatial deformation steps, each of which displaces logical corners within a single time slice and is followed by $d$ rounds of syndrome extraction. We introduce a family of gradual patch rotations in which the logical corners are displaced by two rows every two rounds while syndrome extraction continues, so that their world lines are inclined in space-time. The members of the family differ in how the displacements of the corners are divided between the growth and the contraction of the patch, and so trade the number of rounds against the space needed around the patch. The smallest leading-order space-time volume in the family, $3d^3/2$, is attained in about $d$ rounds. It is a quarter of the volume of the known rotation that brings the patch back to its original support, and we show that no such rotation can do better to leading order. Completed by a transversal Hadamard layer and an in-place background-lattice change, the rotations yield logical Hadamard gates with the same reduction in volume, which preserve the circuit-level fault distance $d$ with a six-layer syndrome-extraction schedule set by a single rule. Under SI1000 noise at a physical error rate of $1.3\\times10^{-3}$, their logical error probability is 34% to 65% lower than that of the earlier time-like logical Hadamard gates at $d=3$ to 11. The flexibility of the family makes it applicable to a range of settings. Three applications illustrate it: logical Hadamards on two patches that share a free region, a logical Hadamard applied to a patch while it is being moved, and a shorter measurement of the outer-code checks of one-dimensional yoked surface codes.",
-   "genre_ids": [
-    "ft",
-    "qec"
-   ]
-  },
-  {
-   "arxiv_id": "2612.17631",
-   "title": "Hardware-Efficient Recurrent Neural Decoders for Surface Codes: Toward Real-Time FPGA Deployment",
-   "authors": [
-    "Karrie Kah Yee Chey",
-    "Giuseppe Di Guglielmo",
-    "Vince Kurtz",
-    "Andy C. Y. Li",
-    "Gabriel N. Perdue"
-   ],
-   "published_at": null,
-   "abstract": "Real-time surface-code quantum error correction requires accurate decoders that operate within the resource and timing constraints of classical hardware. There may be scaling advantages to running decoding algorithms on edge hardware, with the possibility of co-locating in the cryogenics offering even further savings. This motivates studies of efficient decoders that may be translated to hardware. We study neural-network decoders based on gated recurrent units (GRUs) for rotated surface codes at distances d=5,7,9 under simulated circuit-level noise. Across the tested physical error rates of 0.3%, 0.4%, and 0.5%, single-basis Z-memory GRU decoders reduce logical error probabilities by 14.3-41.8% relative to uncorrelated minimum-weight perfect matching (MWPM). At p=0.4%, sharing recurrent layers between X- and Z-memory decoders reduces the total parameter count by 31-50% while retaining an advantage over uncorrelated MWPM in both bases. Distilled student models achieve 3.68-fold and 3.31-fold parameter reductions at d=5 and d=7, respectively, while retaining a decoding advantage over uncorrelated MWPM after quantization. At d=9, mixed-precision quantization preserves the performance of the full teacher with no statistically detectable degradation on the evaluated samples. Correlated MWPM outperforms the joint GRU decoders at d=7 and d=9. FPGA synthesis shows that reducing numerical precision can shift resource usage from digital signal processing (DSP) blocks to lookup tables (LUTs) with comparable inference latency. At d=5, the estimated initiation interval of 5.44 $\\mu$s at 200 MHz is shorter than the nominal shot duration of 5.5 $\\mu$s. These findings demonstrate the complementary roles of architectural and numerical compression and motivate the joint optimization of decoding accuracy, model complexity, and hardware efficiency for scalable quantum error correction.",
-   "genre_ids": [
-    "qec",
     "ft"
    ]
   }

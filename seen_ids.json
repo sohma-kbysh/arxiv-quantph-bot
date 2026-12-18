@@ -17185,6 +17185,25 @@
     "source_feed": "cs.IT",
     "announce_type": "external"
    }
+  },
+  "cs.CR:2612.28210": {
+   "genre_ids": [
+    "pqc"
+   ],
+   "classifier": "gemini-decision-1",
+   "skip_votes": [],
+   "reviewed_at": "2026-12-18T14:09:54Z",
+   "policy": "fd2c562c07888784fcf6",
+   "classification": {
+    "policy": "fd2c562c07888784fcf6",
+    "base_genre_ids": [
+     "pqc"
+    ],
+    "final_genre_ids": [
+     "pqc"
+    ],
+    "postprocess": []
+   }
   }
  },
  "external_pending": {},
@@ -31829,21 +31848,76 @@
     }
    },
    "queued_at": "2026-12-18T06:59:24Z"
+  },
+  "2612.28210": {
+   "paper": {
+    "id": "2612.28210",
+    "title": "Measuring the Network Cost of Post-Quantum Signatures in Bitcoin Core",
+    "link": "https://arxiv.org/abs/2612.28210",
+    "authors": "Vincent Cautaerts, Kevin Bogner, Varesh Mishra, Tom Van Cutsem, Bart Preneel",
+    "categories": [
+     "cs.CR"
+    ],
+    "primary": "cs.CR",
+    "abstract": "Post-quantum public keys and signatures are many times larger than those of ECDSA, yet, to our knowledge, their effect on Bitcoin's network has not been measured with Bitcoin Core on a geographically distributed network. We integrate HAWK-512, a lattice-based signature scheme, into Bitcoin Core as a new witness output type, and validate it on a regtest network. We compare HAWK-512 with ECDSA on a private 1000-node Bitcoin network deployed across 26 AWS regions, with an empirically motivated topology and a 30-block test run per scheme. Full HAWK-512 blocks hold 0.275 times as many transactions as full ECDSA blocks and are 2.10 times as large, as Bitcoin's weight accounting predicts, which lowers capacity at the ten-minute block target from 11.9 to 3.3 transactions per second. The per-transaction connection time was similar for both schemes (0.88 times), so block connection time scales with the number of transactions per block. The ECDSA transaction injection rate was too low to keep its blocks full, so block propagation could not be compared at equal fill, and with few blocks per scheme it is not possible to determine whether HAWK-512 blocks propagate more slowly. Block capacity is the largest cost we measured in this testbed. HAWK was withdrawn from NIST's standardisation process in July 2026 after a key-recovery attack, so we report it as a measured case rather than a recommendation.",
+    "published": "2026-12-17T08:55:26Z",
+    "updated": "2026-12-17T08:55:26Z",
+    "source_feed": "cs.CR",
+    "announce_type": "external",
+    "external_genre_ids": [
+     "pqc"
+    ],
+    "external_classifier": "gemini-decision-1",
+    "external_classification": {
+     "policy": "fd2c562c07888784fcf6",
+     "base_genre_ids": [
+      "pqc"
+     ],
+     "final_genre_ids": [
+      "pqc"
+     ],
+     "postprocess": []
+    }
+   },
+   "genre_ids": [
+    "pqc"
+   ],
+   "classifier": "gemini-decision-1",
+   "classification": {
+    "policy": "fd2c562c07888784fcf6",
+    "base_genre_ids": [
+     "pqc"
+    ],
+    "final_genre_ids": [
+     "pqc"
+    ],
+    "postprocess": []
+   },
+   "abstract_translated": null,
+   "title_translated": null,
+   "need_translation": true,
+   "allow_untranslated": false,
+   "channels": {
+    "pqc": {
+     "status": "pending"
+    }
+   },
+   "queued_at": "2026-12-18T14:09:54Z"
   }
  },
  "external_cursors": {
-  "cs.CR": "2026-12-17T07:04:04Z",
+  "cs.CR": "2026-12-18T13:55:10Z",
   "cs.CC": "2026-12-17T14:23:20Z",
-  "cs.IT": "2026-12-18T10:47:50Z"
+  "cs.IT": "2026-12-18T14:09:53Z"
  },
  "feed_cursors": {
   "quant-ph": "2026-11-11T07:41:15.607094+00:00"
  },
  "oai_cursors": {
   "physics:quant-ph": "2026-12-17T07:03:56Z",
-  "cs:cs:CR": "2026-12-17T07:04:00Z",
+  "cs:cs:CR": "2026-12-18T13:54:11Z",
   "cs:cs:CC": "2026-12-17T14:23:17Z",
-  "cs:cs:IT": "2026-12-18T10:47:46Z"
+  "cs:cs:IT": "2026-12-18T14:09:50Z"
  },
  "translation_alerts": {},
  "translation_status": {
@@ -31887,9 +31961,8 @@
   }
  },
  "source_failure_streaks": {
-  "arXiv OAI-PMH:physics:quant-ph": 4,
-  "arXiv OAI-PMH:cs:cs:CR": 4,
-  "arXiv OAI-PMH:cs:cs:CC": 2
+  "arXiv OAI-PMH:physics:quant-ph": 5,
+  "arXiv OAI-PMH:cs:cs:CC": 3
  },
  "delivery_spread": {
   "date": "2026-12-18",

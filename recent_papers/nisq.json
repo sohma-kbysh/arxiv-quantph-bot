@@ -1,6 +1,34 @@
 {
- "generated_at": "2026-12-18T10:49:51Z",
+ "generated_at": "2026-12-18T14:11:50Z",
  "papers": [
+  {
+   "arxiv_id": "2612.29350",
+   "title": "Certified mirror randomized benchmarking without assuming exponential decay",
+   "authors": [
+    "Nicolo Colombo"
+   ],
+   "published_at": null,
+   "abstract": "Mirror randomized benchmarking (MRB) underlies several error metrics hardware developers report, such as layer error rates, layer fidelities, and errors per layered gate. Computing their uncertainty requires assuming the process polarization decays exponentially with the circuit depth. The assumption rarely holds in real-world hardware. We compute error bars that are valid without it and for a finite number of circuits. The distribution of the random circuits is also arbitrary and can be fixed in advance. We only require that the circuits are sampled independently: the device may drift during a run, and the guarantees then hold for its performance averaged over the run. Focusing on MRB, we obtain our certified confidence intervals for the process polarization using a recent testing-by-betting statistical approach. The intervals hold simultaneously for every depth range. To compare with standard RB all-depth average error rates, we use the certified intervals to design a test of the exponential decay assumption. When the test rejects the assumption, we quantify the departure from an exponential decay within the certified intervals for all depths. We prove our claims theoretically and test them against traditional approaches, such as $\\chi^2$ and bootstrap, on simulations matched to, and runs on, Rigetti and IBM superconducting processors. Remarkably, we rejected the exponential-decay hypothesis in all our hardware runs, showing the practical need for assumption-free certification.",
+   "genre_ids": [
+    "nisq",
+    "hardware"
+   ]
+  },
+  {
+   "arxiv_id": "2612.27936",
+   "title": "Hamiltonian-Native Joint-Embedding Predictive Architectures",
+   "authors": [
+    "Ziqing Guo",
+    "Xiaoyu Huo",
+    "Ziwen Pan"
+   ],
+   "published_at": null,
+   "abstract": "Joint-embedding predictive architectures (JEPAs) are energy-based world models whose latent variables encode what the observed context leaves undetermined. Prior quantum approaches sample these latents from variational circuits trained with parameter-shift gradients, which requires a large shot overhead and is limited by barren plateaus. To remove the trained circuit, we propose a Hamiltonian-native scheme in which a classical encoder programs the fields and couplings of a transverse-field Ising Hamiltonian, combined with fixed-schedule quantum evolution. All learning is classical, so that the quantum device is queried only to sample the energy landscape that the model has defined. We quantify the sampler by its divergence from the learned Gibbs prior and derive its short-time behavior, which shows good agreement with our numerical simulations and experimental results on an IBM quantum processor. For a fixed Trotter depth, increasing the ramp time initially cools the sampled distribution quadratically -- a quench regime in which the ramp time acts as a temperature knob. Past an optimal ramp time the sampler cools below the temperature of the prior toward a deterministic output, and past a critical time proportional to the depth the Trotter threshold is crossed. On synthetic multimodal contexts, a depth-eight sampler matches an ideal classical Gibbs sampler of the same Hamiltonian with classical training alone.",
+   "genre_ids": [
+    "nisq",
+    "qml"
+   ]
+  },
   {
    "arxiv_id": "2612.27536",
    "title": "Application of gate-based quantum computing for site energy dispatch optimization",

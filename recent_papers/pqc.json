@@ -1,6 +1,22 @@
 {
- "generated_at": "2026-12-18T10:49:51Z",
+ "generated_at": "2026-12-18T14:11:50Z",
  "papers": [
+  {
+   "arxiv_id": "2612.28210",
+   "title": "Measuring the Network Cost of Post-Quantum Signatures in Bitcoin Core",
+   "authors": [
+    "Vincent Cautaerts",
+    "Kevin Bogner",
+    "Varesh Mishra",
+    "Tom Van Cutsem",
+    "Bart Preneel"
+   ],
+   "published_at": "2026-12-17T08:55:26Z",
+   "abstract": "Post-quantum public keys and signatures are many times larger than those of ECDSA, yet, to our knowledge, their effect on Bitcoin's network has not been measured with Bitcoin Core on a geographically distributed network. We integrate HAWK-512, a lattice-based signature scheme, into Bitcoin Core as a new witness output type, and validate it on a regtest network. We compare HAWK-512 with ECDSA on a private 1000-node Bitcoin network deployed across 26 AWS regions, with an empirically motivated topology and a 30-block test run per scheme. Full HAWK-512 blocks hold 0.275 times as many transactions as full ECDSA blocks and are 2.10 times as large, as Bitcoin's weight accounting predicts, which lowers capacity at the ten-minute block target from 11.9 to 3.3 transactions per second. The per-transaction connection time was similar for both schemes (0.88 times), so block connection time scales with the number of transactions per block. The ECDSA transaction injection rate was too low to keep its blocks full, so block propagation could not be compared at equal fill, and with few blocks per scheme it is not possible to determine whether HAWK-512 blocks propagate more slowly. Block capacity is the largest cost we measured in this testbed. HAWK was withdrawn from NIST's standardisation process in July 2026 after a key-recovery attack, so we report it as a measured case rather than a recommendation.",
+   "genre_ids": [
+    "pqc"
+   ]
+  },
   {
    "arxiv_id": "2612.26891",
    "title": "Do Bitcoin Holders Move Quantum-Exposed Coins? Evidence from Key-Level Exposure and Flows, 2009-2026",

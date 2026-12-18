@@ -1,6 +1,151 @@
 {
- "generated_at": "2026-12-18T10:49:51Z",
+ "generated_at": "2026-12-18T14:11:50Z",
  "papers": [
+  {
+   "arxiv_id": "2612.29436",
+   "title": "Neither Hermitian nor Markovian: memory and exceptional points in exact post-selected quantum dynamics",
+   "authors": [
+    "Guglielmo Pellitteri",
+    "Antonio D'Abbruzzo",
+    "Vasco Cavina"
+   ],
+   "published_at": null,
+   "abstract": "Non-Hermitian Hamiltonians naturally emerge when quantum dynamics is post-selected on the absence of quantum jumps. In this work, we establish a framework for the analysis of post-selected quantum systems in the non-Markovian regime, based on the Schwinger-Keldysh contour formalism. We start by introducing a notion of divisibility of post-selected maps, together with a set of associated witnesses. We proceed to establish a fundamental selection rule for the contour-valued correlators of post-selected environments. For the case of Gaussian systems post-selected on the environmental vacuum, we derive an exact non-Hermitian master equation valid at arbitrarily strong coupling. We employ the latter to study the exact dynamics and signatures of non-Markovianity in a post-selected Caldeira-Leggett model. Finally, we observe a time-dependent crossing of exceptional points in a dissipative dimer, driven exclusively by memory.",
+   "genre_ids": [
+    "foundations"
+   ]
+  },
+  {
+   "arxiv_id": "2612.29085",
+   "title": "ProcessTensors.jl: An ITensor-native framework for non-Markovian open quantum dynamics",
+   "authors": [
+    "Gauthameshwar S.",
+    "John F. Kam",
+    "Aaron Sander",
+    "Dario Poletti",
+    "Kavan Modi"
+   ],
+   "published_at": null,
+   "abstract": "We present ProcessTensors.jl, a Julia package for constructing and interrogating process tensors using ITensor. Alongside the software, we present the theory of quantum stochastic processes from the ground up, taking a pedagogical approach that connects mathematical expressions to tensor diagrams, tagged ITensor indices, and working code. Through guided examples, we demonstrate how to construct process tensors, apply sequences of quantum instruments, and design multi-time experiments using testers with ancillary quantum systems. While the package offers research-grade numerical tools, both the software and this paper are designed to enable students and researchers with little prior experience in the field to incorporate process tensors into their own research. We review the current landscape of process tensor software, benchmark our implementation of the Automated Compression of Environments (ACE) algorithm against the original C++ implementation, and outline future extensions, including improved ACE compression, driven and dissipative bath modes, Gaussian PT-TEMPO, and chain-mapped environments. Our broader aim is to make process tensor methods accessible to a wider scientific community and encourage their development and application across diverse areas of physics.",
+   "genre_ids": [
+    "foundations"
+   ]
+  },
+  {
+   "arxiv_id": "2612.28926",
+   "title": "Quantum strong Mpemba effect across Liouvillian exceptional points in the anisotropic Rabi model with two-photon relaxation",
+   "authors": [
+    "Qing-Feng Gong",
+    "Qi-Yue Shen",
+    "Zi-Cheng Liu",
+    "Zi-Min Li"
+   ],
+   "published_at": null,
+   "abstract": "If a quantum state does not excite the slowest decay mode, it can relax exponentially faster than a state initially closer to stationarity. This is the quantum strong Mpemba effect. At a Liouvillian exceptional point (LEP), however, two slow eigenoperators coalesce, and suppressing a single mode no longer suffices. We develop a scheme to sustain this effect across two LEPs in the positive-parity sector of the anisotropic Rabi model with two-photon loss. Increasing loss sweeps the two lowest bare states of this sector through an effective resonance, suppressing and then restoring oscillations of the slow modes at successive LEPs. Although each coalescence leaves only one eigenoperator and introduces time-weighted decay, the two-dimensional slow subspace stays isolated and varies smoothly with loss. Setting the initial spectral projection onto this subspace to zero gives a single rule for continuously tuning the relative weight and phase of these two bare states. This preparation accelerates long-time relaxation, yet a higher asymptotic rate does not guarantee reaching a finite target trace distance first. Between the LEPs, a state that suppresses only the slowest mode can reach intermediate targets before one that suppresses both slow modes. The surviving second mode partially cancels the third and lowers the trace distance until the second mode dominates. These results establish a unified subspace criterion for fast relaxation across LEPs and guide state preparation for relaxation to a prescribed precision.",
+   "genre_ids": [
+    "foundations"
+   ]
+  },
+  {
+   "arxiv_id": "2612.28408",
+   "title": "Quantum Undercurrents: Hidden Schmidt Circulation in Stationary States",
+   "authors": [
+    "Qian-Rui Lee",
+    "Daw-Wei Wang"
+   ],
+   "published_at": null,
+   "abstract": "A local phase flip can reveal probability currents hidden from both marginals of a stationary bipartite state. In finite dimensions, these quantum undercurrents circulate among a reduced state's full eigenspaces (blocks) without changing their populations. At the instant we flip one block, neither marginal changes. We then monitor another fixed block under the original Hamiltonian. Multiplying its initial population slope by $\\hbar/2$ gives its pre-flip current into the flipped block. A nonzero slope certifies both a quantum undercurrent and discord on the measured subsystem. Even at fixed Hamiltonian, marginals, and nonzero discord on that subsystem, the same test yields opposite slopes for two separable stationary states and zero for a third. Full dephasing in the measured marginal's eigenbasis maps all three to one stationary state with unchanged marginals. The current magnitude and interaction strength give lower bounds on interblock coherence and pure-state entanglement entropy. For two distinguishable particles on a translation-invariant triangle, the ordering of three distinct interaction energies fixes the direction of Gibbs-state momentum circulation in every total-momentum sector at any finite positive temperature. Joint position snapshots and calibrated energies for each relative displacement yield the circulation summed over sectors. At zero hopping, a classical site mixture carries momentum circulation within one block but no undercurrent. When independent measurements resolve three distinct single-particle momentum probabilities, the snapshots reveal a quantum undercurrent and its direction.",
+   "genre_ids": [
+    "foundations"
+   ]
+  },
+  {
+   "arxiv_id": "2612.28059",
+   "title": "Capibara.jl: A user-friendly Julia package for two-qubit steering and Bell nonlocality",
+   "authors": [
+    "Lucas E. A. Porto",
+    "S\\'ebastien Designolle",
+    "Marco T\\'ulio Quintino"
+   ],
+   "published_at": null,
+   "abstract": "Entanglement, steering, and Bell nonlocality are distinct forms of quantum correlations that underpin our current understanding of quantum theory. A central problem is to characterise and identify the quantum states capable of exhibiting these correlations, which is in general a very difficult task. Even for the simplest case of two qubits, while entanglement is easily characterised by partial transposition, deciding whether a given two-qubit state can manifest Bell nonlocality or steering is considerably more challenging. In this work, we gather, refine, and implement in a user-friendly way computational methods that either certify the existence of local hidden-state (LHS) and local hidden-variable (LHV) models or demonstrate violations of steering and Bell inequalities for two-qubit states under projective measurements. Our code is openly available as a Julia package named Capibara.jl. We apply these methods to estimate, with respect to the Hilbert-Schmidt measure, the relative volumes of two-qubit states that are unsteerable, one-way steerable, and Bell local, values we contrast with the volume of separable qubit pairs. Moreover, we obtain LHV models for partially entangled two-qubit states subjected to different noise models. In particular, we construct an exact LHV model for all projective measurements on the two-qubit Werner state with visibility $\\eta \\approx 0.69106$. This model additionally certifies an analytical upper bound on the Grothendieck constant of order three, $K_G(3) < 1.44705$.",
+   "genre_ids": [
+    "foundations"
+   ]
+  },
+  {
+   "arxiv_id": "2612.27437",
+   "title": "Quantum physics relative to a single particle",
+   "authors": [
+    "Davide Mattei",
+    "Vittorio D'Esposito",
+    "Emanuele Panella",
+    "Giorgio Lo Giudice",
+    "Flaminia Giacomini"
+   ],
+   "published_at": null,
+   "abstract": "A quantum particle provides a minimal model of a finite-mass reference body whose quantum properties and recoil cannot be neglected. Due to the Heisenberg uncertainty principle, it cannot serve as an ideal quantum reference frame (QRF) for the Galilei group, providing a natural setting in which to investigate the effects of non-ideality on the relational description of many-particle systems. In this article, we define the perspective of a QRF operationally as the structure induced by the available elementary instruments, which are the resources defining the directly measurable observables. For a system of $N$ particles in phase space, these observables are the positions and momenta relative to the chosen QRF, which together form a relational chart. For ideal QRFs the relational chart is canonical, and a notion of independent subsystems is retained. In this setting, our formulation provides a unifying picture of different QRF approaches, in particular recovering the perspectival quantum reference frame transformations (QRFTs) without imposing constraints on the global symmetry generators. In contrast, the relational chart defined by a single-particle is non-canonical and leads to the loss of an independent subsystem structure. We clarify the physical meaning of such a non-canonical structure, which reflects the operational restriction on the available instruments and manifests itself through measurement back-reaction between subsystems sharing the same reference particle. We realise the perspective of a single particle within that of an ideal two-particle QRF by means of a Stinespring dilation, where the absence of an internal degree of freedom translates into the loss of subsystem independence, and then construct invertible QRFTs. Finally, we investigate the composition of subsystems and provide a natural resolution of the paradox of the third-particle.",
+   "genre_ids": [
+    "foundations"
+   ]
+  },
+  {
+   "arxiv_id": "2612.27338",
+   "title": "A unified algebraic framework for quantum reference frames",
+   "authors": [
+    "Alberto Spalvieri",
+    "Giacomo Boschi",
+    "Anne-Catherine de la Hamette",
+    "\\v{C}aslav Brukner"
+   ],
+   "published_at": null,
+   "abstract": "We present a simple unified algebraic framework that reproduces all current approaches to ideal quantum reference frames (QRFs) for $N$ particles on a line. The framework rests on three conceptual elements: (I) the degree of belief in an external structure, (II) the choice of quantum reference systems and the observables defined relative to them, as described from the perspective of a hypothetical external agent, and (III) the set of observables actually directly accessible to the internal agents. Within it, all these approaches to QRFs are recovered using only standard quantum information tools. The result is a clear overview of the landscape of approaches and their connections, complemented by an interactive meta-map. We find that, in this setting, all approaches are realizations of standard quantum mechanics in different tensor product structures and with different accessible information. In particular, the distinction between physical and gauge symmetries in some of these approaches reduces to a difference in belief about the external structure, with no operational consequences for internal agents. Finally, we discuss the limitations of this idealized setting, in which a Heisenberg cut shared by all agents sidesteps the description of preparation and measurement within the perspectives, and argue that genuinely new features require non-ideal frames or perspective-dependent Heisenberg cuts.",
+   "genre_ids": [
+    "foundations"
+   ]
+  },
+  {
+   "arxiv_id": "2612.29371",
+   "title": "The Thermodynamic Value of Prediction with Quantum Memory",
+   "authors": [
+    "Franz Gerhold",
+    "Lukas J. Fiderer"
+   ],
+   "published_at": null,
+   "abstract": "The second law of thermodynamics links a classical agent's predictive information to its ability to extract work. To investigate this connection in the quantum regime, we model the agent as a transducer that sequentially processes correlated quantum systems and can retain quantum information in memory. For transducers that thermalize their outputs, we show that, in units of $k_{\\mathrm{B}}T$, the gain in mean work value over optimal memoryless processing equals the quantum predictive information retained in memory, while the gap to the quantum optimum equals the quantum predictive information lost. The mean work value, given by the time-averaged decrease in nonequilibrium free energy, admits two operational interpretations involving learning followed by a single work-extraction step and sequential work extraction from parallel source-transducer pairs. For a source encoding a symmetric binary Markov chain in nonorthogonal pure qubit states, we analytically derive the optimal mean work value achievable with classical memory. This optimum is attained by an adaptive Bayesian strategy that maximizes predictive information about the next input at each step. We also find that one bit of classical memory suffices to attain this optimum. Finally, we show that delaying the measurements of this one-bit strategy by a single step allows a one-qubit transducer to outperform every finite classical-memory transducer, even though the source's temporal correlations arise entirely from classical dynamics.",
+   "genre_ids": [
+    "qit",
+    "foundations"
+   ]
+  },
+  {
+   "arxiv_id": "2612.28682",
+   "title": "Radial peak splitting and measurement asymmetry of Gaussian quantum discord in a model of the Schwarzschild quantum atmosphere",
+   "authors": [
+    "Siwei Li",
+    "Xiaofen Huang"
+   ],
+   "published_at": null,
+   "abstract": "We investigate Gaussian quantum discord in a vacuum-assisted amplifier model of the Schwarzschild quantum atmosphere, where the radial dependence of the effective temperature determines the amplifier gain. We show that the temperature maximum governs the radial behavior of discord: both directional discords of the Alice--accessible pair attain minima there, whereas both discords of the amplifier-output pair attain maxima. For the Alice--partner pair, measuring Alice gives a maximum at the temperature peak, while measuring the partner can produce two equal maxima at distinct finite radii, determined by a unique optimal occupation. We further identify a separate threshold for measurement-direction reversal and show that it coincides with the optimal occupation only at a single critical initial squeezing. Finally, we establish an exact correlation balance in which the loss of accessible discord is equal to the sum of quantum discord and Gaussian classical correlation in the Alice--partner pair. These results reveal the distinct roles of radial peak splitting, measurement asymmetry, and correlation redistribution in the quantum atmosphere.",
+   "genre_ids": [
+    "foundations",
+    "qit"
+   ]
+  },
+  {
+   "arxiv_id": "2612.28710",
+   "title": "Parametric control of steady-state quantum correlations in a non-Hermitian cavity dimer",
+   "authors": [
+    "Faisal Farooq",
+    "Muzaffar Qadir Lone"
+   ],
+   "published_at": null,
+   "abstract": "We investigate the steady-state dynamics of two coupled cavities with balanced gain and loss in the presence of parametric driving using the Schwinger-Keldysh functional formalism. This approach allows us to analyze the non-Hermitian dynamics and evaluate steady-state observables associated with non-classical behavior. We show that a parametric drive breaks the exact PT symmetry of the system and acts as a control parameter that induces a population imbalance between the cavities. The interplay of coherent tunneling, balanced loss-gain and two photon driving give rise to pronounced population imbalance between the cavities that tends to a limiting value for strong dissipation. This signals a drive-induced localization and Zeno-like suppression of photon distribution. Intermode quantum correlations are characterized using the entanglement negativity, revealing a drive-dependent threshold for entanglement generation and the occurrence of entanglement sudden death at finite dissipation. In addition, near the exceptional points the system becomes sensitive to fluctuations resulting in the minimum of the steady state purity. The presence of the parametric drive modifies this behavior by lifting the non-Hermitian spectral degeneracy and altering the steady-state coherence properties of the system. Our results demonstrate how parametric driving provides a versatile mechanism for controlling localization, quantum correlations, and fluctuation properties in driven-dissipative non-Hermitian systems.",
+   "genre_ids": [
+    "foundations",
+    "sim"
+   ]
+  },
   {
    "arxiv_id": "2612.29339",
    "title": "Wigner's friend doesn't know quantum mechanics",

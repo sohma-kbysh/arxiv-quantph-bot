@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T09:54:45Z",
+ "generated_at": "2026-12-19T13:00:38Z",
  "papers": [
   {
    "arxiv_id": "2612.29440",
@@ -370,63 +370,6 @@
    "abstract": "Dynamic quantum programs use branches and loops, e.g., to react to mid-circuit measurements, a capability required by many fault-tolerant protocols. On Quantum Charge-Coupled Device (QCCD) architectures, this control flow also determines when and where ions must be transported, since gates, measurements, and resets can only be executed in localized processing zones. However, existing general-purpose shuttling compilers target static circuits and thus do not natively support such programs. In this work, we comprehensively discuss how such compilers can nevertheless realize dynamic programs by resolving the control flow at compile time. We show that basic approaches cause either exponential compilation effort (to the point where compilations would take years) or substantial avoidable transport overhead, and that maintaining reliability with bounded conditional loops creates a scalability barrier. Building on these insights, we then present the first open ahead-of-time shuttling compiler for general QCCD architectures that preserves nested control flow and thereby avoids both overheads and this barrier. Evaluations on relevant fault-tolerant protocols confirm the analysis. In adaptive error correction, the presented compiler avoids the exponential compilation effort and the unnecessary transport overhead. In repeat-until-success state preparation, it natively supports the conditional loop and thus avoids the scalability barrier. The implementation is publicly available at https://github.com/munich-quantum-toolkit/ionshuttler.",
    "genre_ids": [
     "ft"
-   ]
-  },
-  {
-   "arxiv_id": "2612.25012",
-   "title": "QNDB: A Prototype Open-Source Quantum-Native Database Engine for Fault-Tolerant Data Management and Grover-Accelerated Query Processing",
-   "authors": [
-    "Abhishek Panthee",
-    "Rajad Shakya"
-   ],
-   "published_at": null,
-   "abstract": "Quantum algorithms such as Grover search and HHL offer provable asymptotic speedups over classical counterparts, yet few systems attempt to integrate these algorithms with data encoding, fault-tolerant storage, and distributed consensus into a unified database architecture. We explore this design space with QNDB, a proof-of-concept quantum-native database engine built on Google Cirq. Running entirely on a classical state-vector simulator, QNDB does not demonstrate quantum advantage but investigates whether theoretical speedups are preserved when quantum subroutines are composed end-to-end. The prototype contributes three design ideas: (1) a multi-strategy encoding layer that maps relational data to amplitude, basis-state, or QRAM representations depending on access patterns; (2) a fault-tolerant storage layer based on rotated surface codes with configurable code distances, magic state distillation, and lattice surgery; and (3) an end-to-end query pipeline in which a predicate AST is compiled directly into a Grover oracle, enabling $O(\\sqrt{N})$ unstructured search. Empirical evaluation on Cirq's state-vector simulator shows that Grover search scales as $O(N^{0.63\\pm0.04})$, closely tracking the theoretical $\\sqrt{N}$ bound, while the classical Python linear-scan baseline scales linearly. Surface code syndrome extraction completes in 0.074 ms at code distance $d=3$, growing to 0.218 ms at $d=5$, consistent with the expected $d^2$ qubit overhead. The system passes all 591 unit tests and is released under the MIT license.",
-   "genre_ids": [
-    "algo",
-    "qec",
-    "ft"
-   ]
-  },
-  {
-   "arxiv_id": "2612.24817",
-   "title": "Cheaper quantum lookup table (QROM) using sequences of T rotations",
-   "authors": [
-    "Christoph S\\\"underhauf"
-   ],
-   "published_at": null,
-   "abstract": "Quantum lookup tables are an indispensable component and frequent bottleneck in many quantum algorithms, loading data such as Hamiltonians and other matrices. Here, we present a conceptually new method to reduce $T$ count, when using clean ancilla qubits. Rather than writing output bits with controlled $X$ gates as in prior methods (eg QROAM), it constructs them as sequences of $T$ and $S$ rotation gates. This undercuts the $T$ counts of prior methods at equal ancilla count. The new circuit immediately reduces the resource estimates of quantum chemistry, block encoding, and other quantum algorithms.",
-   "genre_ids": [
-    "ft",
-    "algo"
-   ]
-  },
-  {
-   "arxiv_id": "2612.23349",
-   "title": "PACS: Pairwise Architecture-Aware Synthesis of Clifford Circuits from Tableaus",
-   "authors": [
-    "Lauri Vuorenkoski"
-   ],
-   "published_at": "2026-12-14T21:40:04Z",
-   "abstract": "Clifford circuits are an important part of many quantum algorithms and quantum error correction, and making them as compact as possible is essential for reducing errors on current hardware. Most algorithms for synthesizing Clifford circuits from Clifford tableaus assume a fully connected device, so their output must be routed to the target architecture afterwards, which adds many CNOT gates. We present a new architecture-aware algorithm (Pairwise Architecture-aware Clifford Synthesis, PACS) that synthesizes a Clifford tableau directly into a circuit that uses only CNOT gates allowed by the connectivity graph of the device. The algorithm disentangles the qubits one at a time, reducing each stabilizer row and its destabilizer row simultaneously, column by column, using decision rules based on a classification of column types. We benchmarked it against six existing algorithms on square-lattice architectures with 4 to 100 qubits. Our algorithm produced several times fewer CNOT gates than architecture-agnostic algorithms combined with routing, and 26-27% fewer than the previous state-of-the-art architecture-aware algorithm, while running significantly faster. The previous algorithm retained a slightly lower CNOT depth.",
-   "genre_ids": [
-    "qec",
-    "ft"
-   ]
-  },
-  {
-   "arxiv_id": "2612.22642",
-   "title": "From Optical Noise to Fault-Tolerant Logical Gates in Photonic Quantum Computing",
-   "authors": [
-    "Jakub Garwo{\\l}a",
-    "Xiang Zou",
-    "Yuxuan Zhang",
-    "Dvira Segal"
-   ],
-   "published_at": null,
-   "abstract": "In fault-tolerant measurement-based quantum computation, logical qubits can be encoded as topological defects in a three-dimensional cluster state, and logical gates are implemented by manipulating these defects. While previous studies have established fault-tolerance thresholds for photonic quantum memories, noise benchmarks of a complete defect-based gate set under noise have not been explored. Here, we extend a physics-informed noise model for physical qubits encoded in Gottesman--Kitaev--Preskill states and derive the measurement error probabilities as functions of a single noise parameter. We compile the Clifford logical gates on the Raussendorf--Harrington--Goyal lattice, including a phase gate without magic states, outline how a non-Clifford gate can be added by state injection, verify the logical action of the Clifford gates, and simulate the Clifford gates under this noise. Assuming noiseless temporal boundaries and a computational depth that grows with the lattice size, we obtain a fault-tolerance threshold of the quantum memory of approximately $18.2$ dB in the noise parameter per optical element. At $21.4$ dB, we estimate that achieving a logical error probability per gate of $10^{-6}$ in the $\\bar X$ sector for a gate spanning ten measurement layers requires a lattice size $d=21$, corresponding to approximately $3.2\\times10^3$ physical qubits per logical qubit. This estimate does not account for $\\bar Z$ errors, whose code distance remains fixed in our construction. By connecting physical optical noise to logical gate performance and resource requirements, our results provide a quantitative framework for assessing the feasibility and guiding the development of fault-tolerant photonic quantum processors.",
-   "genre_ids": [
-    "ft",
-    "qec"
    ]
   }
  ]

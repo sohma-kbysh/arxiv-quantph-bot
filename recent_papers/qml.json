@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T09:54:45Z",
+ "generated_at": "2026-12-19T13:00:38Z",
  "papers": [
   {
    "arxiv_id": "2612.27936",
@@ -176,72 +176,6 @@
    "published_at": null,
    "abstract": "Quantum siamese networks provide a parameter-efficient way to learn pairwise similarity, but switch-multiplexed designs trained only with final global measurements can lose useful VQC-dependent signal or rely on post-quantum classical heads. We propose a local-cost-supervised quantum siamese architecture. The method introduces switch-controlled local observable blocks for intermediate quantum embeddings distance/overlap supervision and a weighted aggregation circuit that estimates a combined local-global cost term using a single circuit run. This would otherwise have required multiple circuit runs for each of the local cost terms as the state of the circuit collapses after each measurement for the local cost terms. On the BindingDB drug-protein interaction benchmark using the Gao/BridgeDPI split, our method improves unseen-protein generalization without a post-quantum classical head, achieving 89.99 ACC and 94.54 AUROC as compared to 87.71 ACC and 93.11 AUROC for the best Qiamese with post-quantum classical head baseline. We also conduct testing on the PneumoniaMNIST dataset and achieve best metrics of 86.80 ACC and 90.24 AUROC. The results suggest that local observable supervision can improve trainability and reduce dependence on classical post-processing in quantum siamese models.",
    "genre_ids": [
-    "qml"
-   ]
-  },
-  {
-   "arxiv_id": "2612.24948",
-   "title": "Engineered Physical Memory in Quantum Neuromorphic Hardware: Photonic Quantum Memristors, Non-Markovian Dynamics and an Environmental Time-Series Benchmark",
-   "authors": [
-    "Domenica Dibenedetto",
-    "Salahuddin Nur"
-   ],
-   "published_at": null,
-   "abstract": "Physical memory that is usually treated as an imperfection in quantum devices may be useful for temporal processing. We set out how to test this for quantum neuromorphic hardware built from photonic quantum memristors. In such devices, memory can sit in a classical measurement record, in a retained optical mode coupled to a structured environment, or in both, and these carriers act on timescales that differ by many orders of magnitude. We review the relevant neuron models, open-system theory and photonic experiments, and propose a reference neuron model, a memristive optical mode coupled to a pseudomode, in which each memory mechanism has its own control. Its controls include a fixed-setting Markovian model with matched stationary coherent response and a classical coupled-mode model with the same auxiliary state. Together they support separate tests of three claims: that retained memory helps, that non-Markovian dynamics helps, and that the quantum implementation contributes. For each claim, we specify the hardware route and the inputs and observables that can test it, including two-photon interference with joint-count features as the selected quantum control. We also define a retrospective benchmark on satellite active-fire detections with mechanism-matched classical baselines, and quantitative stage-gates. This roadmap reports no experimental results; it defines experiments designed to test these claims.",
-   "genre_ids": [
-    "qml",
-    "hardware"
-   ]
-  },
-  {
-   "arxiv_id": "2612.24643",
-   "title": "QUILT: Quantum Observable Encoded Static Biases for Pruned MoE Recovery",
-   "authors": [
-    "Jialiang Tang",
-    "Yuan Wei",
-    "Longshan Xu",
-    "Junyue Ming",
-    "Xiaohan Shan",
-    "Xiaoming Sun"
-   ],
-   "published_at": null,
-   "abstract": "Sparse mixture-of-experts (MoE) models activate only a small subset of experts per token but still incurring the full memory overhead of the full expert pool. Static biases provide compact replacements for pruned experts, yet independently optimized biases do not explicitly share recovery parameters across experts. We present QUILT, a recovery framework that replaces each pruned expert with a static bias, learned by parameterized quantum circuits (PQCs) which supply low-weight Pauli expectations. Through observable encoding, a classical encoder maps each expert's mean calibration output to coefficients that combine these expectations into an expert-specific readout. Further, experts with similar mean directions share a projection from their readouts back into the model's hidden space. On GLM-4.7-Flash, retaining 24 or 32 of 64 experts per layer yields six-task mean accuracies of 58.36% and 62.87%, respectively. Our method improves the six-task mean accuracy over direct biases by 0.89% and 1.33% at the two pruning levels. It also exceeds STEP, REAP, and MAN recovery protocols, with gains of 2.93% and 1.52% over the best of these baselines. On Moonlight-16B-A3B-Instruct, it exceeds the strongest evaluated native pruning baseline by 6.45 and 3.56 percentage points at the corresponding pruning levels. For GLM with 24 retained experts per layer, packed expert weights reduce peak A100 80GB GPU memory usage by 50.7% compared with the unpruned model, while end-to-end throughput rises by 46.5% under 16 concurrent requests with 512-token inputs and 128-token autoregressive generations. The code for QUILT is available at https://github.com/JialiangTang/QUILT.",
-   "genre_ids": [
-    "qml"
-   ]
-  },
-  {
-   "arxiv_id": "2612.23165",
-   "title": "Trained classically, deployed on 100-qubit processors: quantum generative models for spin-ensemble thermometry",
-   "authors": [
-    "Oleksandr Kyriienko"
-   ],
-   "published_at": "2026-12-14T19:00:40Z",
-   "abstract": "We propose a quantum generative model that is trained efficiently in total variation distance on probability distributions of interacting spin ensembles. We consider the thermal state of an effective Hamiltonian dressed by a dynamical sequence that corresponds to an instantaneous quantum polynomial-time (IQP) circuit. We show that all spin occupations are learned to high accuracy through a closed-form relation, with guarantees for the full distribution. We demonstrate that datasets can be augmented by deploying the learned model on quantum processors at scale. Running circuits with up to $102$ superconducting qubits, we generate $10^6$ samples within about ten seconds of cloud runtime and recover all $102$ occupations to within $0.004$ in the root mean square. From the dynamics of $100$ interacting qubits we also learn $153$ couplings with a median error of $5\\%$. Classical samplers do not keep up at larger scale. For IQP graphs of degree $20$ on $100$ qubits we estimate that exact sampling of $10^4$ bitstrings takes $16$ years on an exascale computer, and spoofers fitted to low-order correlations stay at a total variation distance of $0.3$ from a $24$-qubit model at occupations of one percent. We propose applications in which a model learned with few shots from real molecular or spin ensembles generates larger synthetic datasets and predicts unmeasured correlations and rare collective events, from nuclear-spin thermometry to the characterization of defects.",
-   "genre_ids": [
-    "nisq",
-    "qml"
-   ]
-  },
-  {
-   "arxiv_id": "2612.22530",
-   "title": "ArcQML: A Rust-native Quantum Machine Learning Framework",
-   "authors": [
-    "Songtao Liu",
-    "Xiangzhen Zhou",
-    "Fanxu Meng",
-    "Zhengyi Liu",
-    "Mingyu Huang",
-    "Xianglong Liu",
-    "Shenggang Ying",
-    "Guolong Cui",
-    "Zihao Liu",
-    "Jinlong Chen"
-   ],
-   "published_at": null,
-   "abstract": "Variational Quantum Algorithms (VQAs) combine a quantum ansatz with classical optimization of a task-dependent loss function. To simplify their implementation, we present ArcQML, a quantum machine learning framework implemented natively in Rust. ArcQML provides core capabilities for quantum circuit construction, state vector simulation, observable expectation evaluation, automatic differentiation, and parameter optimization. ArcQML supports single-state and batched-state vector simulation and represents observables as real linear combinations of Pauli strings. During gradient-based optimization, expectation values are returned as differentiable tensors that can be directly composed with classical operations and loss functions. Reverse-mode automatic differentiation propagates the derivatives of loss function through the classical operations, while a customized adjoint backward rule computes the gradients of circuit parameters. ArcQML supports applications including Variational Quantum Eigensolver (VQE), Quantum Neural Network (QNN), quantum state analysis, unitary synthesis, etc. We benchmark ArcQML against four baseline quantum machine learning frameworks: MindQuantum, PennyLane, TensorCircuit, and TensorFlow Quantum. Across 27 shared VQE benchmark configurations covering six molecular systems with 4-14 qubits and 6-134 circuit layers, ArcQML achieves average speedups of up to 4.17x and uses as little as approximately 1/90 of the peak resident memory required by the selected baseline quantum frameworks. For ten-qubit QNN across 25 configurations with 1-40 circuit layers and 4-64 CPU workers, ArcQML achieves average training speedups of up to 51.89x. These results demonstrate ArcQML's high computational efficiency across the evaluated workloads. The source code is available at https://quantumquill.arclightquantum.com/en/modules/arcqml/index.html.",
-   "genre_ids": [
-    "nisq",
     "qml"
    ]
   }

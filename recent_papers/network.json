@@ -1,6 +1,81 @@
 {
- "generated_at": "2026-12-19T13:00:38Z",
+ "generated_at": "2026-12-21T07:12:24Z",
  "papers": [
+  {
+   "arxiv_id": "2612.31116",
+   "title": "Quantum repeater false heralds: high-loss channel impacts",
+   "authors": [
+    "Arash Ahmadi",
+    "Jasminder S. Sidhu",
+    "Patrick M. Ledingham",
+    "Markus Krutzik",
+    "Daniel K. L. Oi",
+    "Mustafa G\\\"undo\\u{g}an"
+   ],
+   "published_at": null,
+   "abstract": "Heralding the arrival of photonic qubits at remote quantum memories is a crucial operation in many quantum repeater architectures. Here we investigate the largely overlooked impact of false arrival heralds in highly lossy channels. Falsely confirmed links with missing photons can propagate through successive nesting levels, leading to failed swaps and repeated link preparation. Together with the additional memory modes occupied by false heralds, this imposes more stringent requirements on quantum memories. For a four-link repeater with 32 dB loss per arm and a pair generation probability of 0.02 per trial, we find that a false herald probability of $10^{-3}$ reduces the detected rate by nearly five orders of magnitude, even with unlimited memory capacity and no retrieval decay. At fixed pair rate and false herald probability per trial, lower pair probabilities require higher pump repetition rates or more multiplexed channels, increasing false heralds and memory demand. Our findings highlight the advantages of near-deterministic entanglement sources and the importance of reliable arrival heralding in highly lossy channels.",
+   "genre_ids": [
+    "network"
+   ]
+  },
+  {
+   "arxiv_id": "2612.30042",
+   "title": "A Framework for Compositional Verification of LOCC Quantum Protocols",
+   "authors": [
+    "Le Chang",
+    "Kevin Ye",
+    "Junyi Liu",
+    "Xiaodi Wu",
+    "Mingsheng Ying",
+    "Runzhou Tao"
+   ],
+   "published_at": null,
+   "abstract": "Local Operations and Classical Communication (LOCC) protocols are fundamental to distributed quantum computation and quantum networking. In LOCC, parties may share entangled qubits in advance, perform quantum operations on their own qubits, and coordinate only through classical messages. Such protocols enable quantum-state transfer and entanglement-assisted gates between remote quantum processors. Verifying these protocols is essential, and it requires showing that the local actions of all parties, in every order the messages permit, jointly establish the intended global properties. Existing approaches verify communicating processes through behavioral equivalence or compose proofs of input-output properties for computation and communication steps under mutually exclusive Boolean guards. We propose LocQHL, a compositional Hoare logic that combines proofs of computation and communication to establish quantitative input-output guarantees under nondeterministic communication choices. Our distributed operational semantics separates scheduling nondeterminism from quantum measurement branching. On top of this semantics, we develop a proof system using classical-quantum (cq) assertions for local reasoning even when the global state is entangled. We prove soundness for both partial and total correctness. We also establish relative completeness under a compatibility condition that allows overlapping guards. We demonstrate the framework on canonical LOCC benchmarks, including quantum teleportation, entanglement swapping, and BBPSSW entanglement distillation. VeriLocQ, the first automated verifier for a Hoare logic of LOCC protocols, derives the Hoare triples of these protocols from their annotated programs. A Rocq artifact mechanizes the semantics, the proof rules, the soundness and completeness theorems, and the protocol proofs.",
+   "genre_ids": [
+    "qit",
+    "network"
+   ]
+  },
+  {
+   "arxiv_id": "2612.30662",
+   "title": "Variational Certification of Randomness in Quantum Networks",
+   "authors": [
+    "Diogo Duarte",
+    "Alberto Palhares",
+    "Tailan S. Sarubi",
+    "Jonatan Bohr Brask",
+    "Jo\\~ao Medeiros de Ara\\'ujo",
+    "Rafael Chaves"
+   ],
+   "published_at": null,
+   "abstract": "Certifying randomness requires determining how well an eavesdropper can guess the outcomes while remaining compatible with the observed correlations. Semidefinite-programming hierarchies provide powerful tools for bounding the eavesdroppers optimal guessing probability, particularly in standard Bell scenarios. However, quantum networks pose a fundamental difficulty since their correlations are subject to non-convex constraints, most notably those arising from the independence of distinct sources, which standard SDP relaxations cannot, in general, faithfully reproduce. Here, we introduce a complementary variational approach in which quantum states, measurements, and adversarial operations are parametrized by variational quantum circuits designed to satisfy the relevant physical and causal constraints by construction. Each optimized circuit provides an explicit adversarial strategy, yielding an achievable lower bound on Eves optimal guessing probability. We benchmark this approach in standard Bell scenarios and dimension-bounded prepare-and-measure protocols, and apply it to bilocal and triangle networks under different adversarial models. Our results establish variational optimization as a constructive complement to SDP relaxations, providing access to explicit adversarial strategies while respecting the non-convex structure of increasingly complex quantum networks.",
+   "genre_ids": [
+    "network",
+    "crypto"
+   ]
+  },
+  {
+   "arxiv_id": "2612.29768",
+   "title": "Robust Quantum Communication with Energy-Time Entanglement",
+   "authors": [
+    "Markus Leipe",
+    "Manasa Vannadil Surendran",
+    "Nicolas Tangarife Villamizar",
+    "Yugant Hadiyal",
+    "Sebastiano Cocchi",
+    "Carlos Sevilla-Guti\\'errez",
+    "Karin Burger",
+    "Carlos Andres Melo Luna",
+    "Meritxell Cabrejo-Ponce",
+    "Fabian Steinlechner"
+   ],
+   "published_at": null,
+   "abstract": "Scaling quantum networks requires protocols that tolerate environmental fluctuations with minimal alignment. Polarization-based protocols require tracking of polarization transformations during transmission, whereas energy-time encodings require interferometric phase stabilization between distant parties. Reference-Frame-Independent Quantum Key Distribution relaxes this need for a shared reference frame, but has been mostly investigated in polarization or prepare-and-measure schemes. We extend it to energy-time entanglement analyzed entirely in the time domain, and demonstrate it on a deployed 1.7 km free-space link. Our analyzer measures in two mutually unbiased time-superposition bases in a single interferometer, which eliminates remaining phase stabilization requirements in this protocol. We obtain quantum bit error rates of 4.9% and asymptotic key rates of 4.76 kbit/s in daylight. The correlation parameter $C$ stays at 0.9, under drift speeds of up to 0.29 rad/s, higher than expected from Doppler-induced drifts in most satellite scenarios. This establishes energy-time entanglement as a practical alternative to polarization for satellite links and heterogeneous quantum networks.",
+   "genre_ids": [
+    "crypto",
+    "network"
+   ]
+  },
   {
    "arxiv_id": "2612.29044",
    "title": "T center as an optical interface for gate-defined quantum dot spins in silicon",
@@ -50,86 +125,6 @@
    "genre_ids": [
     "network",
     "crypto"
-   ]
-  },
-  {
-   "arxiv_id": "2612.27933",
-   "title": "All-optical generation and entanglement swapping of bosonic qutrits with Schr\\\"odinger-cat states",
-   "authors": [
-    "Shohei Kiryu",
-    "Haruki Aoki",
-    "Kazufumi Tanji",
-    "Junko Ishi-Hayase",
-    "Masahiro Takeoka"
-   ],
-   "published_at": null,
-   "abstract": "Multi-component cat states can be used as qudits because their photon number modulo structure allows multiple orthogonal states to be constructed. However, optical methods for their generation and Bell measurements have not been sufficiently investigated. In this work, we propose a method for generating a three-component cat-qutrit state from a pair of two-component cat states using passive linear optics and photon-number-resolving detectors (PNRDs). We further show that cat-qutrit Bell-state generation and Bell measurement can also be implemented using these optical components. For ideal detectors, the probability of inconclusive events in the Bell measurement approaches zero as the average photon number increases. In contrast, for finite detection efficiency, photon loss causes misidentification of the Bell state, resulting in a trade-off between suppressing inconclusive events and identification accuracy. The cat-qutrit generation, Bell measurement, and entanglement swapping proposed in this work can be implemented using passive linear optics and PNRDs without requiring strong optical nonlinearities.",
-   "genre_ids": [
-    "network"
-   ]
-  },
-  {
-   "arxiv_id": "2612.25427",
-   "title": "A Telecom Photon-Pair Source from a PPLN Micro-Ring Resonator for Quantum Networks",
-   "authors": [
-    "J. Petrovic",
-    "M. Wu",
-    "N. Kuznetsov",
-    "Z. Li",
-    "T. Kippenberg",
-    "T. Brydges"
-   ],
-   "published_at": null,
-   "abstract": "Integrated photonics is a highly promising avenue for the development of compact, field-deployable photon sources for quantum networks. Entangled photon-pairs are a crucial resource for enabling quantum networks, however real-world networks need the robustness and stability of integrated sources for full deployment. This work presents an integrated entangled photon-pair source at telecom wavelengths, based on a periodically-poled thin-film lithium niobate micro-ring racetrack resonator interfaced with fibre-based, off-the-shelf components. The source generates energy-time entangled photon-pairs with a raw two-photon interference visibility of 0.91$\\pm$0.01, and background-subtracted net visibility of 0.95$\\pm$0.01. In a proof-of-principle demonstration, the potential of the source for use in real-world quantum networks is shown by distribution of one photon of the pair through a deployed fibre network in a loop-back configuration spanning 11.2km. A raw(net) visibility of 0.79$\\pm$0.01(0.95$\\pm$0.02) shows entanglement sufficient to violate a Bell inequality remains after distribution through the network. This work demonstrates the utility of these devices as entangled photon-pair sources for deployed quantum networks through a simple, flexible setup using primarily off-the-shelf components.",
-   "genre_ids": [
-    "network"
-   ]
-  },
-  {
-   "arxiv_id": "2612.26526",
-   "title": "Control-Plane Configuration of Entanglement Scheduling via Graph Coloring",
-   "authors": [
-    "Si-Yi Chen",
-    "Marcello Caleffi",
-    "Angela Sara Cacciapuoti"
-   ],
-   "published_at": null,
-   "abstract": "Entanglement in quantum networks is an inherently stateful, volatile and non-local resource, making its scheduling fundamentally different from classical scheduling. This paper studies a control-plane configuration problem underlying entanglement scheduling: how the control plane should partition a multipartite entanglement resource into scheduling domains before request-level scheduling and operation sequencing take place. To this aim, we introduce a graph-coloring framework in which the number of colors $k$ acts as a control-plane parameter that configures the entanglement graph induced by a distributed graph state. Through Multipartite Entanglement Complementation, each choice of $k$ yields a complement inter-graph that determines the available remote entanglement connections. We show that $k$ simultaneously governs three scheduling dimensions: (1) network concurrency, lower-bounded by the maximum induced matching of the complement inter-graph; (2) reconfiguration capacity, given by the edge count of the complement inter-graph; and (3) fidelity, affected by the multiplicative propagation of Pauli noise through all qubits. Simulations over entanglement-induced graphs with different chromatic numbers and densities reveal a non-monotonic three-way trade-off among these metrics. The results characterize principled trade-offs for selecting $k$ according to topology density, noise regime, and scheduling priority, establishing graph coloring as a quantum-native control-plane primitive for entanglement scheduling.",
-   "genre_ids": [
-    "network"
-   ]
-  },
-  {
-   "arxiv_id": "2612.25793",
-   "title": "Satellite-based quantum steering with continuous variables",
-   "authors": [
-    "Qianqian Liu",
-    "Shu-Min Wu",
-    "Cuihong Wen",
-    "Jieci Wang"
-   ],
-   "published_at": null,
-   "abstract": "The Gaussian quantum steering in free space is a key resource for satellite-based quantum communication. In this work, we model the free space transmission of Gaussian states as a fading and noisy quantum channel, incorporating key loss mechanisms including diffraction, atmospheric attenuation, turbulence, and receiver-side background photons. Our study encompasses a broad range of practical conditions, including uplink and downlink transmission, and daytime and nighttime operation. We show that Gaussian steerability decreases monotonically with satellite altitude, transitioning from two-way to one-way steering and ultimately to nonsteerability. Furthermore, we find that the nighttime downlink channel experiences the lowest overall loss and exhibits the greatest robustness, thereby providing the most favorable conditions for achieving Gaussian quantum steerability. Our results quantitatively characterize channel-induced steering asymmetry and provide guidelines for optimizing continuous-variable satellite quantum communication.",
-   "genre_ids": [
-    "network",
-    "sensing"
-   ]
-  },
-  {
-   "arxiv_id": "2612.26734",
-   "title": "An outdoor entanglement-based quantum link to a moving ground receiver",
-   "authors": [
-    "Subhra Dey",
-    "Saumya Ranjan Behera",
-    "M. Ibrahim",
-    "S. Sujatha",
-    "Urbasi Sinha"
-   ],
-   "published_at": null,
-   "abstract": "Extending entanglement-based quantum key distribution to moving platforms requires maintaining an optical link along a continuously changing line of sight while preserving the polarization correlations between spatially separated photons. Although active pointing can compensate for the motion of the receiver, an important question is whether a polarization calibration performed at rest remains effective during motion. We investigate this question experimentally using a stationary source of polarization-entangled photon pairs and a self-contained moving receiver operating outdoors. One photon of each pair is measured locally, while its partner is transmitted over a free-space link to the receiver. A bidirectional beacon-assisted pointing system maintains optical alignment using motorised gimbal mirrors without the need for a separate fast-steering mirror. The receiver's polarization measurement bases are determined through two-photon quantum state tomography prior to motion and remain fixed throughout each pass. Across 160 acquisitions at eight mean receiver speeds ranging from 3.49 to 15.86 mm/s, we recorded 88.6 million sifted bits over 3,200 s of acquisition time. The mean sifted-key rates ranged from 20.69 to 34.74 kbit/s, with pooled quantum bit error rates (QBERs) between 6.95% and 8.54%. Despite appreciable short-term fluctuations in photon collection, the median sifted-key rate measured over 100 ms intervals remained within 6.6% of the corresponding mean at every speed. Interestingly, in 18 of the 24 passes comprising multiple acquisitions, both the sifted-key rate and the QBER increased from the first to the last acquisition. These observations highlight the importance of independently assessing photon collection and polarization agreement in quantum communication links involving moving receivers.",
-   "genre_ids": [
-    "crypto",
-    "network"
    ]
   }
  ]

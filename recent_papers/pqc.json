@@ -1,6 +1,19 @@
 {
- "generated_at": "2026-12-19T13:00:38Z",
+ "generated_at": "2026-12-21T07:12:24Z",
  "papers": [
+  {
+   "arxiv_id": "2612.31358",
+   "title": "4-round (resp. 5-round) Luby-Rackoff Construction is--indeed--a qPRP (resp. qSPRP)",
+   "authors": [
+    "Ritam Bhaumik"
+   ],
+   "published_at": "2026-12-18T18:58:44Z",
+   "abstract": "The Feistel network is one of the most widely studied construction techniques in symmetric-key cryptography, useful both for domain extension of a primitive and for constructing a permutation from an arbitrary (possibly non-invertible) round function. The first security proof was given by Luby and Rackoff (SICOMP '88), who showed that the balanced Feistel network with independent random round functions is a pseudorandom permutation (PRP) with three rounds and a strong pseudorandom permutation (SPRP) with four. The study of its security against quantum adversaries making superposition queries began much later, when the three-round construction was broken with only forward queries (Kuwakado and Morii, ISIT '10). This attack was later extended to four rounds when both forward and inverse queries are available (Ito et al., CT-RSA '19). On the proof side, Hosoyamada and Iwata (Asiacrypt '19) published a proof that four rounds are a quantum pseudorandom permutation (qPRP), but Bhaumik et al. (Asiacrypt '24) found a gap in it, and could recover only non-adaptive security. Adaptive security of four rounds has been open since. We show that four rounds suffice for adaptive qPRP security and five for quantum strong pseudorandomness (qSPRP). Both round counts are optimal. Specifically, for a balanced Feistel network on b-bit halves, we show that an adversary making q forward superposition queries distinguishes four rounds from a uniformly random permutation with advantage at most 1000(q+1)^3/2^(b/2), while for five rounds, an adversary making q queries, with the direction of each query in superposition, has advantage at most 104q^2/2^(b/2). Together with the known distinguishers, these results show that superposition access costs exactly one additional Feistel round in each model. The optimal number of queries for distinguishing either construction remains open.",
+   "genre_ids": [
+    "pqc",
+    "crypto"
+   ]
+  },
   {
    "arxiv_id": "2612.28210",
    "title": "Measuring the Network Cost of Post-Quantum Signatures in Bitcoin Core",
@@ -15,79 +28,6 @@
    "abstract": "Post-quantum public keys and signatures are many times larger than those of ECDSA, yet, to our knowledge, their effect on Bitcoin's network has not been measured with Bitcoin Core on a geographically distributed network. We integrate HAWK-512, a lattice-based signature scheme, into Bitcoin Core as a new witness output type, and validate it on a regtest network. We compare HAWK-512 with ECDSA on a private 1000-node Bitcoin network deployed across 26 AWS regions, with an empirically motivated topology and a 30-block test run per scheme. Full HAWK-512 blocks hold 0.275 times as many transactions as full ECDSA blocks and are 2.10 times as large, as Bitcoin's weight accounting predicts, which lowers capacity at the ten-minute block target from 11.9 to 3.3 transactions per second. The per-transaction connection time was similar for both schemes (0.88 times), so block connection time scales with the number of transactions per block. The ECDSA transaction injection rate was too low to keep its blocks full, so block propagation could not be compared at equal fill, and with few blocks per scheme it is not possible to determine whether HAWK-512 blocks propagate more slowly. Block capacity is the largest cost we measured in this testbed. HAWK was withdrawn from NIST's standardisation process in July 2026 after a key-recovery attack, so we report it as a measured case rather than a recommendation.",
    "genre_ids": [
     "pqc"
-   ]
-  },
-  {
-   "arxiv_id": "2612.26891",
-   "title": "Do Bitcoin Holders Move Quantum-Exposed Coins? Evidence from Key-Level Exposure and Flows, 2009-2026",
-   "authors": [
-    "Saurabh Kumar",
-    "Marisha Sahay"
-   ],
-   "published_at": "2026-12-16T16:23:45Z",
-   "abstract": "A large quantum computer could derive a Bitcoin private key from its public key, and coins whose key is already on the ledger would be the first at risk. Counts of those coins exist as snapshots and address-level series, but none separates the flows into and out of the exposed stock or tests whether holders moved as the threat drew closer. We assign every output an exposure height under the draft standard BIP 362, matching keys rather than addresses, and follow the exposed stock month by month from 2009 to November 2026. Our count is within 0.009% of an independent key-level count. Through 30 November 2026, most exposed value had not moved, and the stock was growing. It held 7.24 million BTC (35.96% of supply), up from 29.0% in January 2021, mostly in reused SegWit outputs exposed in place by other spends. Across 12 pre-registered milestone tests from 2024 to 2026, no increase in moves to fresh keys survives multiple-testing correction, and dormant early P2PK coins almost never moved. In a post-cut check through 13 December 2026, after a U.S. government advisory and developer statements, the exposed stock fell by 878,277 BTC to 6.36 million BTC (31.59%). Outputs of at least 100 BTC (92.2% of that drop) and reused hash-based formats (92.2%) drove the decline, while 98.8% of P2PK stayed unspent. Stopping address reuse shrinks most current exposure without a soft fork, yet roughly a third of supply stays in dormant coins.",
-   "genre_ids": [
-    "pqc"
-   ]
-  },
-  {
-   "arxiv_id": "2612.25886",
-   "title": "Pre-Q-Day Watch: A Daily Web Tracker for the Post-Quantum Transition After Early AI-Driven Cryptographic Warnings",
-   "authors": [
-    "Mengxiao Wang",
-    "Nitesh Saxena"
-   ],
-   "published_at": "2026-12-16T04:46:26Z",
-   "abstract": "Websites protect their visitors with two uses of classical public-key cryptography (e.g., RSA or discrete-logarithm-based schemes). For confidentiality, a key exchange feeds into the symmetric-key encryption that hides the traffic, and for authentication, certificate authority (CA) signatures establish the server's identity. An attacker can record this traffic today and, if equipped with a powerful quantum computer in the future, will decrypt it later, and an attacker who breaks one CA key that browsers trust can impersonate any website. After reports of AI-assisted advances in cryptanalysis, the U.S. National Security Agency (NSA) urged an immediate move to post-quantum cryptography. We call this day Pre-Q-Day, a precursor to Q-Day, when quantum computers break classical cryptography. Chrome, Edge and Safari then decided to distrust every chain with a CA key on the P-256 curve from 15 March 2027. However, public post-quantum trackers and measurement studies follow only the key exchange, and on-demand checkers test one site at a time, so no public source counts how many websites are on such chains. In this paper, we present Pre-Q-Day Watch, the first academic web tracker of both exposures. Unlike other trackers, it builds each chain as a browser does, examines every CA key on it, and tests the same 15,103 websites daily. This brief reports its design, implementation and validation against headless Chrome, and a preliminary analysis of its data from 7 December to 14 December. By then, 32.3% of reachable sites still used a classical key exchange, and 3,307 sites, including www.google.com, were still on such chains, a number that fell by only 4 in the first week. Site owners, CAs and browser vendors can now follow both exposures.",
-   "genre_ids": [
-    "pqc"
-   ]
-  },
-  {
-   "arxiv_id": "2612.26575",
-   "title": "An Absorbing Problem: Second-Order Key Recovery from the Masked Keccak Absorption of a Unified ML-KEM/ML-DSA FPGA Implementation",
-   "authors": [
-    "Peio Urrutibeaskoa",
-    "Diego Munuera",
-    "Patrik Dobias",
-    "Lukas Malina",
-    "Unai Rioja"
-   ],
-   "published_at": "2026-12-16T13:39:00Z",
-   "abstract": "The transition to post-quantum cryptography has moved from standardization to deployment, and hardware accelerators for the NIST standards FIPS 203 (ML-KEM) and FIPS 204 (ML-DSA) are now becoming available. To resist side-channel analysis, these designs usually adopt the masking countermeasure, which splits every sensitive value into shares so that no single share depends on the secret. In hardware, however, a first-order masked implementation may update both shares of a value in the same clock cycle. When it does, a second-order dependency can collapse into a single univariate sample, so a design that is secure at first order may still admit a far cheaper attack than its masking order suggests. We study this effect on a recently proposed unified first-order masked ML-DSA/ML-KEM FPGA architecture. We find no exploitable first-order leakage, but identify a second-order leakage in the masked Keccak absorption during the Fujisaki-Okamoto re-encryption of ML-KEM decapsulation, where this same-cycle share update exposes the Hamming weight of the unmasked message in the variance of the leakage. Using chosen ciphertexts that reduce each message bit to a single secret coefficient, a univariate second-order CPA recovers the full ML-KEM-768 secret key from 9M traces and key enumeration. We further propose a low-cost countermeasure that randomises the pre-absorption state without modifying the masking scheme and we validate it experimentally and observe no exploitable second-order leakage. Our findings indicate that, for masked post-quantum hardware, first-order masking is necessary but not sufficient, and motivate second-order evaluation in order to know the actual security level of an implementation.",
-   "genre_ids": [
-    "pqc",
-    "hardware"
-   ]
-  },
-  {
-   "arxiv_id": "2612.25659",
-   "title": "HPPK KEM and the Lattice Reconstitution Attack",
-   "authors": [
-    "Daniel Johnson",
-    "Randy Kuang",
-    "Daniel Panario"
-   ],
-   "published_at": "2026-12-16T00:08:18Z",
-   "abstract": "The HPPK KEM is a cryptographic primitive intended for the post-quantum era, with benchmarked parameter sets appearing to satisfy common NIST security requirements. However, in this paper we show that its related knapsack struc- ture, while resisting a number of well-known attacks, remains vulnerable to a strong key-recovery algorithm. Our classical cryptanalytic algorithm, called the Lattice Reconstitution Attack (LRA), has low-degree polylogarithmic complexity on input parameters and theoretical success probability above 0.86. Experimen- tally, the LRA even shows deterministic success against parameters well above suggested implementations and in less than 1 second on a common laptop. To recover the security of the HPPK KEM against such attacks, our results suggest double-layered internal encryption as a necessary countermeasure",
-   "genre_ids": [
-    "pqc"
-   ]
-  },
-  {
-   "arxiv_id": "2612.26769",
-   "title": "Rethinking $\\mathsf{r}\\text{-}\\mathsf{PKP}$: a New Formulation for the Relaxed Permuted Kernel Problem",
-   "authors": [
-    "Giuseppe D'Alconzo",
-    "Andrea Gangemi",
-    "Lorenzo Romano",
-    "Giuliano Romeo"
-   ],
-   "published_at": "2026-12-16T15:19:06Z",
-   "abstract": "The Permuted Kernel Problem (PKP) asks, on input three matrices $\\boldsymbol{H}, \\boldsymbol{X}, \\boldsymbol{Y}$, to find a permutation matrix $\\boldsymbol{P}$ such that $\\boldsymbol{H} \\boldsymbol{P} \\boldsymbol{X} = \\boldsymbol{Y}$. It underlies several post-quantum signature schemes, most notably PERK, a former candidate in the second round of NIST's additional call for digital signatures. To achieve better performance and smaller signatures, the first version of PERK based its security on a relaxed assumption: given a PKP instance, $\\boldsymbol{P}$ only has to satisfy $(\\boldsymbol{H} \\boldsymbol{P} \\boldsymbol{X})\\boldsymbol{v} = \\boldsymbol{Y} \\boldsymbol{v}$ for some non-null vector $\\boldsymbol{v}$. In this work, we rephrase the relaxed problem so that it depends neither on the PKP instance nor on the vector $\\boldsymbol{v}$. We show that it suffices to find $\\boldsymbol{P}$ such that $\\boldsymbol{H} \\boldsymbol{P} \\boldsymbol{X} - \\boldsymbol{Y}$ has a rank deficiency. This generalized formulation is easier to model and allows us to design an algebraic attack inspired by those of MinRank and Rank Syndrome Decoding, writing a polynomial system in the entries of $\\boldsymbol{P}$. Moreover, we can consider it as linear in the minors of $\\boldsymbol{P}$ and provide some results on them, which may be of independent interest.",
-   "genre_ids": [
-    "pqc",
-    "qec"
    ]
   }
  ]

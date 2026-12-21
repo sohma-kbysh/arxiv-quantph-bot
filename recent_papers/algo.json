@@ -1,6 +1,56 @@
 {
- "generated_at": "2026-12-19T13:00:38Z",
+ "generated_at": "2026-12-21T07:12:24Z",
  "papers": [
+  {
+   "arxiv_id": "2612.30961",
+   "title": "Qubit-Efficient Continuous Optimization with Pauli Correlation Encoding: No Free Lunch for Qubit Compression",
+   "authors": [
+    "Jacobo Pad\\'in-Mart\\'inez"
+   ],
+   "published_at": null,
+   "abstract": "Pauli Correlation Encoding (PCE) encodes the variables of an optimization problem in the expectation values of Pauli strings, so that the number of qubits scales sublinearly with the number of variables. Since these expectation values are real numbers in $[-1,1]$, a natural question is whether PCE can also solve real-variable optimization problems. We show that the direct encoding $x_i=\\langle\\Pi_i\\rangle$ cannot reach every point of the solution space $[-1,1]^m$: uncertainty relations and product relations among the strings forbid part of it. Encoding the variables as $\\langle\\Pi_i\\rangle=\\gamma x_i$ with a scaling factor $\\gamma\\leq1$ restores the whole solution space. We establish the conditions that $\\gamma$ must satisfy and compute it for different families of Pauli strings. From these results we prove that a scaling factor $\\gamma<1$ is necessary not only to reach the whole solution space, but also to keep the sublinear scaling of PCE: $\\gamma=1$ is only possible with at least one qubit per variable.",
+   "genre_ids": [
+    "algo",
+    "nisq"
+   ]
+  },
+  {
+   "arxiv_id": "2612.30469",
+   "title": "Accelerated quantum Zeno dragging for ground state preparation of frustration-free Hamiltonians",
+   "authors": [
+    "Artem Mamichev",
+    "Thilo Scharnhorst",
+    "Yipei Zhang",
+    "Tathagata Karmakar",
+    "Alain Sarlette",
+    "Birgitta Whaley"
+   ],
+   "published_at": null,
+   "abstract": "Quantum Zeno dragging (QZD) provides a quantum computing paradigm in which a quantum state is steered toward the solution of a computational problem by progressively sharpening the resolution implied by a set of measured observables. We extend QZD here beyond classical constraint-satisfaction problems to the quantum ground-state preparation of general frustration-free Hamiltonians that also allow entangled solutions. Furthermore, we develop an ancilla-assisted accelerated QZD algorithm for frustration-free Hamiltonians that exploits spectral-gap amplification, yielding a square-root improvement over the canonical QZD time-to-solution. We achieve this acceleration with a set of measurement operators that remains frustration-free throughout the evolution, allowing gap amplification to persist along the full preparation path. The resulting end-to-end runtime scales as $\\widetilde{\\mathcal{O}}(1/\\sqrt{\\Delta})$, where $\\Delta$ denotes the minimum spectral gap along the path. We compare this with the $\\widetilde{\\mathcal{O}}(1/\\Delta_{\\mathrm{QA}})$ scaling for the standard transverse-field quantum annealing (QA) path. Numerical simulations on random 3-SAT instances indicate shorter time-to-solution for accelerated QZD on the hardest sampled cases, suggesting it may be a competitive algorithm.",
+   "genre_ids": [
+    "algo"
+   ]
+  },
+  {
+   "arxiv_id": "2612.29786",
+   "title": "Low-Weight Codewords as a Shared Resource for Decoded Quantum Interferometry and Classical Optimization",
+   "authors": [
+    "Yair Be'ery",
+    "Sergei V. Isakov",
+    "Nir Weinberger",
+    "Ohad Aharon",
+    "Ishay Be'ery",
+    "Tomer Raviv",
+    "Eliran Elisha",
+    "Stephen P. Jordan"
+   ],
+   "published_at": null,
+   "abstract": "Decoded quantum interferometry (DQI) reduces max-XORSAT optimization to decoding a dual linear code. As the matrix defining the optimization problem and its dual decoding problem becomes denser, both problems typically become harder. However, it was shown by Bossert and Hergert in 1986 that one can decode a code with dense parity check matrices at relatively high error rate given knowledge of low-Hamming weight codewords of its dual. Here, we investigate whether DQI, using BH decoding, can achieve quantum advantage in this scenario. Although we wish to address algebraically unstructured problems, we use BCH codes as our test case, because the algebraic structure of the codes makes it computationally feasible for us to find the necessary low Hamming weight codewords. Subsequently, our DQI algorithm and the classical optimization heuristics that we compete it against make no further use of the algebraic structure of the BCH codes; they only exploit the list of low weight codewords. We find that DQI with Bossert-Hergert decoding is able in some cases to surpass the satisfaction fraction achieved by simulated annealing with standard single bit flip moves. However, it does not surpass Prange's algorithm. Furthermore, we show that the low weight codewords can be used as cluster moves in simulated annealing, and a cluster-move-assisted simulated annealing heuristic outperforms both single bit flip simulated annealing and DQI. To further improve the performance of DQI we develop a variant of BH decoding assisted by beam search, and we introduce a refinement of DQI in which the DQI polynomial is specifically optimized to exploit the observed success rate of a decoder as a function of error Hamming weight. Although neither of these improvements suffice to yield quantum advantage in our test cases, they should be of independent interest.",
+   "genre_ids": [
+    "qec",
+    "algo"
+   ]
+  },
   {
    "arxiv_id": "2612.29388",
    "title": "Efficient Quantum Spherical Harmonic Transform",
@@ -76,194 +126,6 @@
    "genre_ids": [
     "algo",
     "ft"
-   ]
-  },
-  {
-   "arxiv_id": "2612.29163",
-   "title": "Quantum Interior Point Methods for Second-Order Cone Optimization Problems",
-   "authors": [
-    "Brandon Augustino",
-    "Adrian Harkness",
-    "Mohammadhossein Mohammadisiahroudi",
-    "Giacomo Nannicini",
-    "Tam\\'as Terlaky",
-    "Luis Zuluaga"
-   ],
-   "published_at": null,
-   "abstract": "We present an inexact-feasible quantum interior point method for second-order conic optimization problems. Our analysis establishes the polynomial convergence for a short-step primal-dual algorithm based on the Monteiro-Zhang (MZ) family of directions. These results combine recent progress in quantum linear system solvers and the block-encoding technique with a classical optimization tool known as iterative refinement. In the presence of quantum-accessible storage (also known as QRAM), we are able to obtain speedups in terms of the size of the problem, at the price of a quadratic dependence on an upper bound for the condition number of the constraint matrix A.",
-   "genre_ids": [
-    "algo"
-   ]
-  },
-  {
-   "arxiv_id": "2612.27899",
-   "title": "An Efficient End-to-End Quantum Algorithm for the Steady Stokes Equations",
-   "authors": [
-    "Haochen Lyu",
-    "Dong An",
-    "Yong Xu"
-   ],
-   "published_at": null,
-   "abstract": "We develop an end-to-end quantum algorithm for solving the $d$-dimensional steady Stokes equations. Starting from a marker-and-cell (MAC) discretization, our algorithm constructs efficiently implementable quantum inputs for the resulting saddle-point system and applies quantum linear system solver to prepare the solution state, from which physically relevant quantities can be extracted, completing the computational pipeline from discretization to observable estimation. We further establish the end-to-end algorithmic complexity for computing the target physical observables. In particular, for a given tolerance $\\epsilon$, estimating a regional kinetic energy fraction costs $\\widetilde{O}\\left(\\epsilon^{-2}\\right)$, achieving a polynomial improvement in accuracy in the unpreconditioned setting over the classical minimum residual (MINRES) method in dimensions $d\\ge 3$.",
-   "genre_ids": [
-    "algo"
-   ]
-  },
-  {
-   "arxiv_id": "2612.27326",
-   "title": "Factoring on noisy quantum computers without mid-circuit fresh qubits",
-   "authors": [
-    "Anurag Anshu",
-    "Sitan Chen",
-    "Yunchao Liu",
-    "Quynh T. Nguyen",
-    "Christopher A. Pattison"
-   ],
-   "published_at": null,
-   "abstract": "In the theory of quantum fault tolerance, mid-circuit fresh qubit initializations and classical feedback play the crucial role of removing the entropy generated by noise and hence keeping the computation alive. In fact, it has been unclear whether noisy quantum circuits without such primitives can offer computational advantage over classical computation. In this work, we show that any constant-depth quantum computation with unbounded fan-out gates ($\\mathsf{QNC}^0_f$) can be simulated by such a noisy quantum circuit. As a corollary, we show that factoring can be solved by a noisy quantum computer without mid-circuit fresh qubits or classical feedback. At the heart of our argument is a new method for the fault tolerant preparation of a logical qubit with smaller depth overhead relative to Aharonov and Ben-Or's quantum concatenation scheme.",
-   "genre_ids": [
-    "ft",
-    "algo"
-   ]
-  },
-  {
-   "arxiv_id": "2612.26592",
-   "title": "Mean-field quantum algorithm for the nonlinear lattice Boltzmann method",
-   "authors": [
-    "Lukas C. Birk",
-    "Josef M. Winter",
-    "Felix Tennie",
-    "Daniel Berger",
-    "Nikolaus A. Adams"
-   ],
-   "published_at": null,
-   "abstract": "Quantum computers can encode a flow field on $N$ lattice nodes using only $\\mathcal{O}(\\log N)$ qubits. A promising candidate for quantum computational fluid dynamics is the lattice Boltzmann method (LBM) because of its mesoscopic formulation. Its collision is nonlinear, whereas quantum evolution is linear. Existing quantum LBM approaches therefore either restrict themselves to linear dynamics, such as advection-diffusion, or handle nonlinearity through truncated linearisation, intermediate measurements, or postselection. Carleman linearisation must truncate an infinite hierarchy of tensor powers and remains accurate only for weak nonlinearities. Hybrid schemes measure and re-encode at each time step, potentially compromising the quantum advantage. Postselected non-unitary collisions lose success probability at every step. We present a quantum algorithm that realises the full nonlinear collision, including the quadratic incompressible and cubic weakly compressible Boltzmann-equilibrium terms, over multiple time steps within a single quantum circuit. It builds on the mean-field embedding, which represents lattice-state dynamics through $n$ linearly evolving replicas. Its first key element is equilibrium injection, which rotates amplitude from an equilibrium source into the stresses, controlled on the momentum state of partner replicas. The equilibrium is thus never evaluated but arises from the control probabilities. No information needs to be extracted between time steps, and the cost per time step grows only polylogarithmically in $N$. Its second key element is Richardson extrapolation in the number of replicas, which largely removes the remaining finite-$n$ error. Gate-level simulations with up to $29$ qubits and an emulator with up to $16$ replicas confirm the algorithm's functionality for a one-dimensional benchmark. Extensions to two and three dimensions are outlined.",
-   "genre_ids": [
-    "algo"
-   ]
-  },
-  {
-   "arxiv_id": "2612.25371",
-   "title": "Constraint preserving quantum circuits for credit line optimization",
-   "authors": [
-    "Andras Ferenczi",
-    "Dagen Wang",
-    "Mariya Bessonova",
-    "Guillermo Mijares Vilari\\~no",
-    "Alberto Maldonado Romo",
-    "Vaibhaw Kumar",
-    "Amol Deshmukh"
-   ],
-   "published_at": null,
-   "abstract": "In the banking sector, credit line optimization can be formulated as a constrained combinatorial optimization problem. Here, customers are assigned credit levels subject to budget, risk, and return constraints. The resulting models are typically solved with classical optimization solvers, such as CPLEX. However, as the number of customers grows, classical solvers can struggle to find optimal credit level assignments. Here, we show a full end-to-end pipeline to tackle these constrained optimization problems with quantum computers. In particular, we combine multiple constraint encoding strategies, such as one-hot encodings with iterative XY-mixers, and unbalanced penalization to handle each constraint in a hardware-friendly fashion. We show on quantum hardware with up to 120 qubits that our unbalanced penalization, supporting multiple penalty factors, beats a hinge-loss encoding. Our results show that credit line optimization may be an interesting problem to investigate further to seek a practical quantum advantage.",
-   "genre_ids": [
-    "nisq",
-    "algo"
-   ]
-  },
-  {
-   "arxiv_id": "2612.25784",
-   "title": "Trained IQP Born machines are classically sampleable at their training precision",
-   "authors": [
-    "Jian Xu",
-    "Chao Li",
-    "Delu Zeng",
-    "Qibin Zhao"
-   ],
-   "published_at": null,
-   "abstract": "Classically trained, quantum deployed generative models built on instantaneous quantum polynomial (IQP) circuits now reach a thousand qubits, on the premise that quantum hardware is needed to sample from the trained circuit. For circuits with one- and two-body gates we give a closed-form classical sampler that reads only the trained parameters and needs neither data nor training. It matches every parity moment up to $4\\sum_{i<j\\in S}\\theta_{ij}^2$, and for dense couplings of order $n^{-1/2}$, the regime trained models occupy, its kernel discrepancy decays as $n^{-2}$, with an exact prefactor for random couplings. Every marginal on $k$ qubits agrees with the circuit's in total variation up to $O(k^2/n)$, so every training objective that is Lipschitz in few-qubit marginals is reproduced, while a global parity can tell the two apart. On four public models with 484 to 1000 qubits it reaches MMD$^2$ between $10^{-7}$ and $4\\times10^{-6}$.",
-   "genre_ids": [
-    "qml",
-    "algo"
-   ]
-  },
-  {
-   "arxiv_id": "2612.25409",
-   "title": "The power of fractional IQP circuits",
-   "authors": [
-    "Bence Bak\\'o",
-    "Zolt\\'an Kolarovszki",
-    "Zs\\'ofia Kallus",
-    "Zolt\\'an Zimbor\\'as"
-   ],
-   "published_at": null,
-   "abstract": "Instantaneous quantum polynomial-time (IQP) circuits are a well-understood family of non-universal quantum circuits built from commuting gates. While sampling from them is believed to be hard, their expectation values can be estimated efficiently classically, which enables applications such as generative modeling and the validation of devices. In this work, we study how a continuous generalization of the IQP circuit class affects its most important properties. Namely, we replace the simple Hadamard transform by its fractional counterpart, whose orders interpolate between trivial and ordinary IQP circuits, opening up a natural resource-theoretic perspective. We show that the hardness of computing output probabilities carries over to every fixed nonzero order, and that for circuits of $Z$ and $CZ$ gates, which are classically simulable at the IQP order, approximating output probabilities becomes $\\#\\mathsf P$-hard. Consequently, these circuits admit no efficient classical sampler with constant multiplicative error, unless the polynomial hierarchy collapses. Fractional orders also make the circuits strictly more expressive, a separation that persists for one- and two-qubit gates with any number of hidden qubits. This comes at a cost in classical estimation: at generic orders, the natural generalization of the IQP estimator for the Fourier coefficients of the output distribution requires a number of samples that grows exponentially with the support of the observable, and thus remains efficient only for observables of logarithmic support. Marginal probabilities, however, can be estimated as efficiently as for ordinary IQP circuits at every order, which gives polynomial-time classical estimates of the squared maximum mean discrepancy with a Gaussian kernel, and thereby enables the classical training of the associated generative models and the validation of imperfect devices.",
-   "genre_ids": [
-    "algo",
-    "qml"
-   ]
-  },
-  {
-   "arxiv_id": "2612.25266",
-   "title": "Quantum Query Complexity of Weighted Triangle Problems",
-   "authors": [
-    "Naman Goyal"
-   ],
-   "published_at": null,
-   "abstract": "We study triangle problems on $n$-vertex graphs whose edge weights are read by quantum queries to the adjacency matrix. For unweighted triangle detection the best algorithm uses $O(n^{5/4})$ quantum queries, while for weighted problems the learning graph of Lee, Magniez and Santha gives $O(n^{9/7})$. We show that deciding whether some triangle has weight at most $t$ costs $O(n^{5/4})$ quantum queries for every finite set of real weights and every $t$. Hence a minimum weight triangle with weights in $\\{1,\\dots,M\\}$ can be found with $O(n^{5/4}\\log M)$ queries and a negative triangle with $O(n^{5/4})$. The proof runs the analyses of Le Gall and of Carette, Lauri\\`ere and Magniez with an apex keeping a pair only if it closes the pair more cheaply than every sampled vertex, and it proves the parts of the second analysis that it uses over every finite alphabet. The same construction handles every triangle predicate at a cost $w^{1/4}$ in the width $w$ of its slices: a triangle of weight exactly $s$ with weights in $\\{1,\\dots,M\\}$, $M\\le n^{1/3}$, can be found with $O(n^{5/4}M^{1/4})$ queries, while over large alphabets some exact sums need $n^{9/7-o(1)}$ queries, by a result of Belovs and Rosmanis. We also show that $1$-local reductions to unweighted detection need oracle graphs with about $nM^{2/3}$ vertices in total, and that under the Quantum APSP Conjecture negative triangle has a polynomial gap between quantum queries and quantum time.",
-   "genre_ids": [
-    "algo",
-    "complexity"
-   ]
-  },
-  {
-   "arxiv_id": "2612.26466",
-   "title": "Quantum speed limits for chiral quantum walks on circulant graphs",
-   "authors": [
-    "Leo Gentilomo",
-    "Matteo G. A. Paris"
-   ],
-   "published_at": null,
-   "abstract": "We investigate orthogonalization quantum speed limits for continuous-time chiral quantum walks on circulant graphs. For arbitrary pure initial states, we express the Mandelstam-Tamm and Margolus-Levitin bounds in terms of coherences and ground-state energy, making explicit their dependence on hopping phases and graph connectivity. We also establish a symmetry-sector embedding that transfers the dynamics of smaller circulant systems to larger ones. For ring graphs, we analyze localized states and equal-weight superpositions of two energy eigenspaces, including opposite-momentum states whose energy splitting is controlled by the chiral phase. These examples distinguish saturation of a state's own speed limit from minimization of the orthogonalization time over initial states. We then consider next-nearest-neighbor couplings, which introduce additional loops in the graph, and phase dependence in the dynamics. To assess saturation, we evaluate the departure probability at the quantum speed-limit time. Our results clarify how chirality affects the bound and its attainability, and why phase dependence of the survival dynamics need not be reflected in the bound itself.",
-   "genre_ids": [
-    "algo"
-   ]
-  },
-  {
-   "arxiv_id": "2612.27010",
-   "title": "ASQCI: Accumulated Sample Quantum Configuration Interaction",
-   "authors": [
-    "Jeremiah Rowland",
-    "Mafalda Ramoa",
-    "J. Wayne Mullinax",
-    "Stefan Leichenauer",
-    "Grant M. Rotskoff",
-    "Norm M. Tubman",
-    "Sophia E. Economou",
-    "Brenda Rubenstein",
-    "Ryan LaRose"
-   ],
-   "published_at": null,
-   "abstract": "We introduce Accumulated Sample Quantum Configuration Interaction (ASQCI), a hybrid quantum-classical algorithm for ground-state energy estimation. Building on Quantum Selected Configuration Interaction (QSCI), our algorithm accumulates bitstrings from successive iterations of a depth-increasing variational ansatz, such as ADAPT, and uses them to define the subspace in which the Hamiltonian is classically diagonalized. Unlike Krylov sample-based quantum diagonalization, which accumulates samples from states generated through Hamiltonian time evolution, our algorithm avoids potentially deep Trotter circuits and takes a more direct path to the ground state. Leveraging the compactness of ADAPT circuits and retaining configurations sampled at shallower depths, ASQCI exploits the increased expressivity of deeper circuits while mitigating the impact of hardware noise. We establish sufficient conditions under which the ASQCI energy estimate converges to the ground-state energy with probability one, with the expected error after $p$ ADAPT iterations scaling as $O(e^{-cp} + 1 / p)$ for a constant $c>0$. We further establish conditions under which ASQCI achieves a lower expected energy error than QSCI applied to any individual circuit in the sequence under the same total shot budget. We identify two Hamiltonian families satisfying these conditions: a spin-1/2 model on a star network and a chain of weakly coupled H$_2$ molecules. Further, we prove that with depolarizing noise, there exists a minimum iteration $p$ beyond which ASQCI produces a lower expected energy error than QSCI under the same shot budget, and we illustrate this advantage in noisy simulations for a variety of molecules.",
-   "genre_ids": [
-    "nisq",
-    "algo"
-   ]
-  },
-  {
-   "arxiv_id": "2612.26402",
-   "title": "Quantum HiPPO State-Space Memory via Schr\\\"odingerization, LCHS, and QSVT: Exact Block-Encodings, Interaction-Picture Fast-Forwarding, and Honest Resource Limits",
-   "authors": [
-    "Amin Ebrahimi"
-   ],
-   "published_at": null,
-   "abstract": "Structured State Space Models (SSMs) built on High-order Polynomial Projection Operators (HiPPO) compress long sequential histories via linear ordinary differential equations (ODEs), yet existing quantum SSM proposals wrap variational circuits around classical layers without dynamics-level complexity guarantees. We formulate the HiPPO memory ODE directly as a quantum linear-dynamics problem combining Schr\\\"odingerization, Linear Combination of Hamiltonian Simulation (LCHS), and Quantum Singular Value Transformation (QSVT). We prove that the scaled Legendre generator satisfies $A = V\\Theta V - \\hat{N} = \\frac{1}{2}(I + K + vv^\\top)$, guaranteeing strict dissipativity ($A + A^\\top \\succeq I$) while revealing strong non-normality: $\\rho(A) = N$ whereas $\\|A\\|_2 = \\Theta(N^2)$. Using a Cuccaro ripple-carry adder and linear combination of unitaries (LCU), we construct and verify at the gate level an explicit block-encoding $U_A$ on $2n + O(1)$ qubits with normalization $\\alpha_A = 2N^2 - 1$ ($\\alpha_A/\\|A\\|_2 \\to \\pi$), and prove a log-time reduction requiring evolution time $\\ln L$. For the Fourier variant (HiPPO-FouT), we resolve a $0.30$-error closure pitfall via Dirichlet endpoint averaging ($A_F = 2qq^\\top + D$), prove linear norm $\\|A_F\\|_2 \\approx 3.43\\,N$, and fast-forward $e^{-D\\tau}$ in $O(n)$ gates. Finally, we establish an end-to-end resource ledger incorporating Holevo readout bounds, energy-capture post-selection ceilings $p^\\star$, classical $\\ell_2$-sampling dequantization, memory capacity vs.\\ variational QRNNs, and genomic fingerprint benchmarks.",
-   "genre_ids": [
-    "algo",
-    "sim"
-   ]
-  },
-  {
-   "arxiv_id": "2612.25279",
-   "title": "Quantum Query Complexity of Minimum Weight Cycles",
-   "authors": [
-    "Naman Goyal"
-   ],
-   "published_at": null,
-   "abstract": "We study the minimum weight cycle problem on undirected $n$-vertex graphs with integer edge weights in $\\{1,\\dots,M\\}$, given by quantum queries to the adjacency matrix. Classical algorithms need $\\Theta(n^2)$ queries, already for unit weights, and the best lower bound is $\\Omega(n^{3/2})$, from the acyclicity bound of Childs and Kothari. Known tools give $\\tilde O(n^{7/4})$ queries: learn the lightest edges, so that the Moore bound leaves at most three heavier edges on a lightest cycle, and search for them. We give a quantum algorithm that finds a minimum weight cycle with $n^{833/528}\\,\\mathrm{polylog}(nM)$ queries for every $M$, where $833/528\\approx1.578$. Most of the gain comes from one idea, counting the heavier weight classes instead of learning them, which alone gives $n^{19/12}$. Minimum weight triangles cost $\\tilde O(n^{9/7})$ queries by the learning graphs of Lee, Magniez and Santha, so the two problems are polynomially separated in this model, although they are equivalent for classical running time. For directed graphs, where the Moore bound fails, we extend the lower-bound method of Belovs and Rosmanis from triangles to cycles of a prescribed total weight.",
-   "genre_ids": [
-    "algo",
-    "complexity"
    ]
   }
  ]

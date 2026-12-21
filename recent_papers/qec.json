@@ -1,6 +1,72 @@
 {
- "generated_at": "2026-12-19T13:00:38Z",
+ "generated_at": "2026-12-21T07:12:24Z",
  "papers": [
+  {
+   "arxiv_id": "2612.30645",
+   "title": "Singleton Bounds and Optimal Stabilizer Constructions for Quantum Rank-Metric Codes",
+   "authors": [
+    "Ryutaroh Matsumoto",
+    "Ferruh \\\"Ozbudak"
+   ],
+   "published_at": null,
+   "abstract": "Let $q$ be a power of a prime $p$. We measure Pauli errors on $n$ layers of $m$ qudits of dimension $q$ by the rank over $\\mathbb{F}_q$ of their $n \\times 2m$ label matrices. Minimum rank distance $d \\geq 1$ occurs at some dimension $K > 1$ exactly when $\\max(n, 2m)(d - 1) < mn$. The largest $K$ over all quantum codes is then $q^{mn - \\max(n, 2m)(d - 1)}$. For $d \\geq 2$, a stabilizer code of distance $d$ attains this dimension exactly when its check space is an additive maximum rank distance (MRD) code. For these distances we obtain optimal $\\mathbb{F}_q$-linear checks on every feasible layout by expanding Hermitian ($n \\leq 2m$) or symplectic ($n \\geq 2m$) self-orthogonal Gabidulin codes with a common scaled-trace coordinate rule. For each integer $K$ with $2 \\leq K \\leq q^{mn}$, the largest distance is $1 + \\lfloor (mn - \\log_q K)/\\max(n, 2m) \\rfloor$. For additive Calderbank-Shor-Steane (CSS) codes with sector distances $d_X, d_Z$, we prove $\\log_q K \\leq mn - \\max(m, n)(d_X + d_Z - 2)$, with equality exactly when each nonzero sector check space is MRD. Equality can occur even when a sector check space is not $\\mathbb{F}_q$-linear. For every feasible $d \\geq 2$, the general dimension bound is attained by a stabilizer code whose check space does not split as $C_X \\times C_Z$ in the given coordinates. At that distance an additive CSS code attaining the general bound exists if and only if $n \\leq m$. For the same feasible $d \\geq 2$, the column bound of Kim and coauthors is attained by a stabilizer code exactly when $d$ is odd and $n \\geq 2m$, or $d = 2$ and $n \\leq 2m$.",
+   "genre_ids": [
+    "qec"
+   ]
+  },
+  {
+   "arxiv_id": "2612.29786",
+   "title": "Low-Weight Codewords as a Shared Resource for Decoded Quantum Interferometry and Classical Optimization",
+   "authors": [
+    "Yair Be'ery",
+    "Sergei V. Isakov",
+    "Nir Weinberger",
+    "Ohad Aharon",
+    "Ishay Be'ery",
+    "Tomer Raviv",
+    "Eliran Elisha",
+    "Stephen P. Jordan"
+   ],
+   "published_at": null,
+   "abstract": "Decoded quantum interferometry (DQI) reduces max-XORSAT optimization to decoding a dual linear code. As the matrix defining the optimization problem and its dual decoding problem becomes denser, both problems typically become harder. However, it was shown by Bossert and Hergert in 1986 that one can decode a code with dense parity check matrices at relatively high error rate given knowledge of low-Hamming weight codewords of its dual. Here, we investigate whether DQI, using BH decoding, can achieve quantum advantage in this scenario. Although we wish to address algebraically unstructured problems, we use BCH codes as our test case, because the algebraic structure of the codes makes it computationally feasible for us to find the necessary low Hamming weight codewords. Subsequently, our DQI algorithm and the classical optimization heuristics that we compete it against make no further use of the algebraic structure of the BCH codes; they only exploit the list of low weight codewords. We find that DQI with Bossert-Hergert decoding is able in some cases to surpass the satisfaction fraction achieved by simulated annealing with standard single bit flip moves. However, it does not surpass Prange's algorithm. Furthermore, we show that the low weight codewords can be used as cluster moves in simulated annealing, and a cluster-move-assisted simulated annealing heuristic outperforms both single bit flip simulated annealing and DQI. To further improve the performance of DQI we develop a variant of BH decoding assisted by beam search, and we introduce a refinement of DQI in which the DQI polynomial is specifically optimized to exploit the observed success rate of a decoder as a function of error Hamming weight. Although neither of these improvements suffice to yield quantum advantage in our test cases, they should be of independent interest.",
+   "genre_ids": [
+    "qec",
+    "algo"
+   ]
+  },
+  {
+   "arxiv_id": "2612.30843",
+   "title": "Practical Quantum Error Correction Decoding with Neutral-Atom Loss",
+   "authors": [
+    "Ryan Liu",
+    "Zachary Mann",
+    "Lucas Tecot",
+    "Muzhou Ma",
+    "Cho-Jui Hsieh",
+    "Hsin-Yuan Huang",
+    "Aditya Bhardwaj"
+   ],
+   "published_at": null,
+   "abstract": "Decoding on neutral-atom quantum processors faces two challenges. Atom loss is a major error channel and induces correlations that are hard to model efficiently. Real-time sliding-window decoding requires a worst-case latency per window bounded by the $O$(1 ms) syndrome extraction cycle time. We address both with the Belief propagation Layered between Transformer (BLT) decoder. To model atom loss, we derive a loss-aware factor graph for belief propagation that treats the possible locations of each heralded loss as mutually exclusive. We also design a recurrence-free training framework that lets neural sliding-window decoders and belief propagation hand off in either direction at any window, so a neural decoder bounds the latency. BLT combines algorithmic and neural decoders into a practical design for real-time loss-aware sliding-window decoding. On [[144,12,12]] gross-code memories, BLT sustains a logical error rate per round below $10^{-9}$ over $10^6$ rounds at $p=0.1\\%$ under circuit-level noise with atom loss.",
+   "genre_ids": [
+    "qec",
+    "ft"
+   ]
+  },
+  {
+   "arxiv_id": "2612.29978",
+   "title": "Exact stabilizer lengths for addressable transversal phase gates",
+   "authors": [
+    "Qiwei Zhang (University of Melbourne)",
+    "Weijian Liu (Georgia Institute of Technology)"
+   ],
+   "published_at": null,
+   "abstract": "A transversal $T$ gate on a whole block depends only on the logical Hamming weight modulo eight. Independent control of groups splits these eigenspaces. For $k$ logical qubits in $g$ independently addressable groups, the minimum binary stabilizer code length for single-qubit error detection is $3k+4g+4+3\\epsilon$, where $\\epsilon=1$ if any group has odd size and $\\epsilon=0$ otherwise. We derive the lower bound from the joint logical spectrum, allowing arbitrary one-qubit gates and any fixed encoding. A separate overlap count proves that the $3k+8$ columns of Bravyi--Haah triorthogonal matrices are optimal for even $k$ at $Z$-distance at least two. Coherent storage of group weights gives general codes with $n\\le k+2g+o(k)$ for $2\\le d=o(k)$. At these lengths, if physical powers of $T$ implement the requests, every exact Clifford+$T$ encoder requires at least $3k/44-o(k)$ gates $T^{\\pm1}$ per nonzero branch. For individual control, stabilizer codes need at least $7k+4$ physical qubits for protected error detection even with arbitrary gauge qubits. With unrestricted connectivity, our linear-distance codes have bounded-weight commuting checks and use at most $(3+\\eta)k$ live qubits including recovery ancillas for fixed $\\eta>0$ and large $k$. Below a constant circuit-level local stochastic noise threshold, the half diamond distance from the ideal channel after $m$ prescribed layers is at most $m e^{-\\Omega(k)}$ with encoded input, one noisy recovery round per layer, and ideal final recovery.",
+   "genre_ids": [
+    "qec",
+    "ft"
+   ]
+  },
   {
    "arxiv_id": "2612.29412",
    "title": "Information-Optimal Correlated Decoding of Quantum LDPC Codes",
@@ -170,277 +236,6 @@
    "genre_ids": [
     "qec",
     "ft"
-   ]
-  },
-  {
-   "arxiv_id": "2612.29426",
-   "title": "Quantum phase-space lithography",
-   "authors": [
-    "Wonyong Chung"
-   ],
-   "published_at": null,
-   "abstract": "For an electron in a strong perpendicular magnetic field, the guiding-center coordinates form a canonical pair, $[\\hat X,\\hat Y]=+i\\lB^2$: the drift plane is a phase space whose both coordinates are laboratory coordinates, and the frozen-index guiding-center mode has no frequency of its own, so a laboratory-static electrode pattern is its complete Hamiltonian. We develop this fact into a quantitative design method, quantum phase-space lithography: a constructive transfer function mapping gate voltages to projected guiding-center Hamiltonians through the electrostatic standoff kernel and the Landau form factor. There is no rotating frame, no resonant drive, and no rotating-wave approximation anywhere. Jointly programmed static magnetic and electric field profiles supply input and output on one exactly solvable theory backbone. The method's first target is the quantum Hall plateau transition, whose critical theory has stayed unsettled through thirty-five years. No experiment separates the interactions, disorder correlations, and dephasing, because every sample is many-electron and no material retunes its own disorder. Drawn disorder removes all three: a one-electron experiment has no interactions by construction; a drawn random landscape resamples at a thousand realizations per chip. The second program is a drawn lattice realizing the Hofstadter problem with flux per cell set by pitch and field. The same write chain realizes the hardware-encoded Gottesman--Kitaev--Preskill lattice. Every opening measurement runs without guiding-center phase coherence, which is the one number no existing measurement determines. The coherence time at lithographic standoffs has a calculable Johnson floor, an unmeasured surface channel, and a self-hosted measurement that is the program's opening experiment.",
-   "genre_ids": [
-    "qec",
-    "hardware"
-   ]
-  },
-  {
-   "arxiv_id": "2612.28246",
-   "title": "Comp-BP: a high-accuracy belief propagation decoder for real-time decoding of quantum stabilizer codes",
-   "authors": [
-    "Zhengzhong Yi",
-    "Shijia Zhang",
-    "Le Niu",
-    "Xinpeng Yang",
-    "Fusheng Chen"
-   ],
-   "published_at": null,
-   "abstract": "We propose an improved belief propagation decoder named Competitive-BP (Comp-BP). Using an ensemble of independent EWAInit-BP, Comp-BP exhibits high decoding accuracy and strong potential for parallel hardware implementation. With sufficient parallel hardware and a fixed per-instance iteration budget, Comp-BP can substantially improve decoding accuracy by increasing the ensemble size while keeping the iteration-stage latency nearly constant. Compared to IBM's Relay-BP-5, Comp-BP achieves substantially lower logical error rates across the tested surface, color, gross, and two-gross codes. Estimates under a fully parallel timing model also indicate lower decoding latency and substantially smaller shot-to-shot fluctuations. On the Zuchongzhi~3.2 logical-operation dataset, Comp-BP also provides a modest but consistent improvement over Tesseract, supporting its potential for high-accuracy decoding of logical operations. These benchmark results support a shift in the principal design trade-off in real-time quantum decoding: from trading time for accuracy to trading hardware for accuracy.",
-   "genre_ids": [
-    "qec"
-   ]
-  },
-  {
-   "arxiv_id": "2612.27233",
-   "title": "On the Low-Noise Quantum Capacity of the Depolarizing Channel",
-   "authors": [
-    "Hassan Khodaiemehr",
-    "Chen Feng"
-   ],
-   "published_at": null,
-   "abstract": "The qubit depolarizing channel is the standard model of quantum noise. Its quantum capacity vanishes when the total error probability $q$ is at least $1/4$, but it is not known at any $q\\in(0,1/4)$. At low noise the hashing rate is the natural candidate, and degenerate codes improve on it by at most $O(q^2\\log(1/q))$. We study whether hashing is exact at low noise through an identity in which an input beats hashing precisely when the environment learns more than the receiver about a random Pauli twirl of that input. First, a sharp local theory: for $q\\le q_b=\\frac34(2-\\varrho^2)\\approx0.1838$, with $\\varrho$ the plastic number, the maximally mixed input is a strict local maximizer of the $n$-letter coherent information for every $n$, while for every $q$ between $q_b$ and the hashing threshold some finite block beats hashing. Any interval of hashing optimality therefore lies in $[0,q_b]$. Second, converses at every block length: the maximally mixed state of a stabilizer code never beats hashing when $q\\le(2-\\sqrt3)/4\\approx0.0670$, and that of a CSS code never does when $q\\le q_c=\\frac34(1-\\sqrt{2\\sqrt2-2})\\approx0.06737$. The CSS bound rests on a correlation inequality for product measures, proved at every noise level: heavier syndrome classes are, on average, more concentrated. The receiver-step inequality that adds the checks of a binary code one at a time holds for every code exactly when $q\\le q_c$. Further converses cover single stabilizers with arbitrary bias up to $q_b$, codes with a prescribed weight profile or bounded check weight, and outer codes on parity blocks. Third, the full conjecture is equivalent to a single inequality for inputs of total spin zero on the central error shell, while a sharpened receiver-step inequality for CSS codes and a strong data-processing inequality for diagonal inputs are false.",
-   "genre_ids": [
-    "qit",
-    "qec"
-   ]
-  },
-  {
-   "arxiv_id": "2612.29357",
-   "title": "Automorphism Finding and Logical Clifford Analysis for Quantum and Classical Codes",
-   "authors": [
-    "Stergios Koutsioumpas",
-    "Mark Webster"
-   ],
-   "published_at": null,
-   "abstract": "Code automorphisms have important applications in cryptography, decoding and logical operations for quantum error-correcting codes. Finding code automorphisms can be done using Leon's algorithm or by mapping to a graph automorphism problem. For general codes, existing methods for calculating automorphisms (such as Magma) involve the enumeration of all codewords, limiting them to relatively small codes. We extend the range of codes where automorphism groups can be generated exactly by using the Brouwer--Zimmermann algorithm to generate weight classes. For larger codes, we use heuristic methods based on the random information-set algorithm, complemented by the Lee--Brickell, Canteaut--Chabaud and Stern algorithms. An important application of these methods is finding a generating set of low-weight detectors for a given detector error model, which we illustrate. For quantum codes, analysis of the group of logical actions we can implement fault-tolerantly is an important problem. Given a set of logical Clifford generators, we show how to compute the logical group order and test whether a desired logical Clifford is in the group using stabiliser-chain algorithms. We also give computational methods for extracting fold-transversal gates from involutive automorphisms and determining the logical groups they generate. We benchmark our methods using classical and quantum codes from codetables.de: for smaller codes where Magma gives a result, our results are fast and accurate, whilst allowing much larger codes to be analysed. We then apply our methods to bivariate bicycle, Tanner, QGPU and affine-permutation qLDPC code families. In particular, for affine-permutation codes on up to 9216 qubits we obtain fold-extended logical Clifford groups of order exceeding $10^{57}$.",
-   "genre_ids": [
-    "qec",
-    "ft"
-   ]
-  },
-  {
-   "arxiv_id": "2612.29040",
-   "title": "CSS Floquet Codes in a Spin-Photon Hybrid Architecture",
-   "authors": [
-    "Th\\'eo Dessertaine",
-    "Pierre Colonna d'Istria",
-    "Samuel T. Mister",
-    "Boris Bourdoncle"
-   ],
-   "published_at": null,
-   "abstract": "Hybrid spin-photon architectures offer a route to scalable quantum computing by combining stationary spin qubits and photonic interconnects. Their native parity measurements make them particularly well suited to Floquet codes. Here, we investigate the CSS honeycomb Floquet code implemented on the spin-optical quantum computing architecture. We account for photon loss, photon distinguishability, spin decoherence, photon emission errors and single-qubit gate errors. Our numerical simulations show that the photon loss threshold is on par with the value predicted by a percolation-theory analysis, and that the decoherence and distinguishability thresholds are the highest reported to date for a hybrid spin-photon platform. Moreover, we show that repeating parity checks further improves distinguishability tolerance but reduces loss tolerance. We therefore introduce an adaptive protocol that uses heralded loss events to decide when to acquire additional measurement records within a fixed time budget. The protocol approximately follows, and in some regimes exceeds, the fault-tolerant envelope of the fixed repetition schedules. Finally, we benchmark CSS hyperbolic Floquet codes against photon loss, photon distinguishability and spin decoherence, and show that they are promising candidates for optically connected spin architectures, as they combine high thresholds and a nonzero asymptotic encoding rate.",
-   "genre_ids": [
-    "qec",
-    "ft"
-   ]
-  },
-  {
-   "arxiv_id": "2612.28715",
-   "title": "ultsim: an ultra-fast simulator of stabilizer circuits with measurement, built on canonical ZX rewriting",
-   "authors": [
-    "Aly Nasrallah",
-    "Yaroslav Kholodov"
-   ],
-   "published_at": null,
-   "abstract": "ultsim is a simulator of stabilizer circuits. Its algorithm is a set of ZX-calculus rules, implemented as written. Once oriented, the rules for Clifford conjugation of Pauli strings form a canonical rewrite system. We prove this and extend the system to computational-basis measurements and classically controlled Pauli corrections. It stays canonical with the outcomes kept as symbols, so one run of ultsim covers every outcome branch and returns a complete set of independent detectors. Shots are sampled from the record of that run without simulating again. The rules act on one or two wires and change only Pauli boxes and scalars, so ultsim applies them to all rows of a stabilizer configuration at once, in a few word operations on bit-packed columns. The columns of a configuration are the normal forms of the adjoint diagrams $U^\\dagger Z_q U$ and $U^\\dagger X_q U$. Their scalars are the expectation values of the back-propagated observables, so a deterministic measurement is a single read. A random measurement updates every column on its own, so consecutive collapses are applied in one pass. On a 120-thread server ultsim measures every qubit of a $10^5$-qubit state in $21$ seconds against $2.2$ hours for the C++ simulator stim, $386$ times faster, and $150$ times on a fully scrambled state. It measures every qubit of a $10^6$-qubit state in five hours, a run that extrapolates to months for stim. On a laptop ultsim measures every qubit after a $10^4$-qubit random circuit in under a second, $15$ times faster than stim, and it is up to $31$ times faster on stim's own benchmark circuits. One core carries a Pauli string through $2\\times10^{12}$ gates on $10^{11}$ qubits in $33$ hours. ultsim is ahead of stim on every task and at every size tested, even where the margins are small. It is verified against the definitions of the rewrite system, dense state vectors, stim and Qiskit.",
-   "genre_ids": [
-    "qec",
-    "ft"
-   ]
-  },
-  {
-   "arxiv_id": "2612.26042",
-   "title": "Euclidean and Symplectic Self-Orthogonality of Multi-twisted Codes and Applications to Quantum Stabilizer Codes",
-   "authors": [
-    "Kislaya Tiwari",
-    "Ritumoni Sarma"
-   ],
-   "published_at": "2026-12-16T07:22:39Z",
-   "abstract": "Multi-twisted (MT) codes were introduced as a generalization of quasi-cyclic (QC) and quasi-twisted (QT) codes, which are well-known sources of good classical ingredients for the construction of quantum stabilizer codes. In this article, we establish an improved necessary and sufficient criterion for Euclidean self-orthogonality using $\\mathbb F_q$-linear maps between the spaces corresponding to constituents of an MT-code and its Euclidean dual. Further we present a constituent decomposition of the symplectic dual $(\\mathcal{C}^{\\perp_s})$ of an MT code $(\\mathcal{C})$ and provide a relation between the constituents of $\\mathcal{C}$ and those of $\\mathcal{C}^{\\perp_s}$ and we also derive a necessary and sufficient condition, at the constituent level, for $\\mathcal{C}$ to be symplectic self-orthogonal. As an application, we use this characterization to control the dimension of the symplectic hull, and we exploit this control to find a record-breaking ternary quantum code with parameters $[[34,5,10]]_3$, obtained from a nearly symplectic self-orthogonal MT code through the symplectic Construction X. Besides, there are numerous ternary symplectic self-orthogonal and nearly self-orthogonal MT codes whose associated quantum codes match the best known parameters in Grassl's online table.",
-   "genre_ids": [
-    "qec"
-   ]
-  },
-  {
-   "arxiv_id": "2612.26041",
-   "title": "Complete Local Degeneracy Aggregation for Surface-Code Decoding via Constraint-Preserving Simulated Bifurcation",
-   "authors": [
-    "Jiapei Zhuang",
-    "Yaocheng Chen"
-   ],
-   "published_at": null,
-   "abstract": "Degeneracy in quantum error correction means the most probable physical error does not generally maximize logical-class probability. We combine constraint-preserving simulated bifurcation (CP-SB) with complete stabilizer-orbit expansion (SOE) to bridge low-energy search and maximum-likelihood decoding. Bifurcation dynamics in independent stabilizer-generator coordinates enforce feasibility without penalty terms. Around each class's lowest-energy candidate, SOE sums exact Boltzmann weights over a complete generator-space Hamming ball, incorporating unvisited degenerate errors. At radius two, overlap-corrected histogram counting evaluates this local mass in linear time under bounded locality. On rotated surface codes under code-capacity depolarizing noise, fixed-budget CP-SB with radius-two SOE outperforms matching and correlated belief propagation with ordered-statistics post-processing in all 54 held-out conditions and stays within 1.1513 times the exact or matrix-product-state reference up to distance 9. At distance 13, histogram counting accelerates radius-two aggregation (14,197 class configurations) roughly 4,300-fold to 0.816 ms, improving over candidate-only inference while clarifying work-depth tradeoffs against simulated annealing.",
-   "genre_ids": [
-    "qec"
-   ]
-  },
-  {
-   "arxiv_id": "2612.26838",
-   "title": "Clifford simulator for quantum error correction under non-Pauli device noise",
-   "authors": [
-    "Manav Seksaria",
-    "Anil Prabhakar"
-   ],
-   "published_at": null,
-   "abstract": "Quantum error correction workflows face two persistent bottlenecks: a physics gap, where fast Pauli-frame simulators rely on distorting Pauli twirls to approximate realistic non-Pauli device noise, and a fragmentation gap across separate simulators, detector error model (DEM) builders, decoders, and noise-calibration tools. We present \\texttt{qliff}, a library that compiles a Clifford circuit and its physical noise model once into a unified program. Without twirling, its frame sampler tracks reset branches (amplitude damping), leakage, atom loss, hidden-state correlated noise, and coherent over-rotations up to fourth order, falling back to a stratified quasi-probability tableau sampler for signed-weight channels. The same program drives twirl-free DEM generation with reusable structure across parameter updates, multiple integrated decoders, rare-event estimators, fault analysis and circuit rewriting, and we use it to fit noise models to the shots of devices. On single-threaded benchmarks for a distance-11, 11-round surface-code memory, \\texttt{qliff} outperforms reference implementations across every stage: frame sampling is $7.3\\times$ faster than \\texttt{Stim}; matching decoders are up to $2\\times$ faster than \\texttt{PyMatching}; BP+OSD is $39\\times$ faster than \\texttt{ldpc}; and $A^*$ search is $35\\times$ faster than \\texttt{tesseract-decoder}. At distance 7, its fault-distance search is $180\\times$ faster than \\texttt{Stim}, establishing a unified, high-throughput foundation for realistic fault-tolerance studies.",
-   "genre_ids": [
-    "qec",
-    "ft"
-   ]
-  },
-  {
-   "arxiv_id": "2612.26230",
-   "title": "Measurement-Free Quantum Error Correction of Erasure Errors",
-   "authors": [
-    "Gina Warttmann",
-    "Katharina Brechtelsbauer",
-    "Markus M\\\"uller",
-    "Hans Peter B\\\"uchler"
-   ],
-   "published_at": null,
-   "abstract": "In this work, we derive a fault-tolerant and measurement-free framework for quantum error correction of erasure errors. It is based on the [[4, 1, 2]] code, combined with detection units flagging erasures and transformation units converting them into Pauli errors. We construct an explicit quantum error correction circuit, an encoding circuit preparing an arbitrary logical state, and a universal gate set and verify their fault tolerance. Using numerical simulations, we characterize their logical noise model via Kraus channels, and find break-even points within the range of experimentally relevant error rates. The erasure-free logical qubits can serve as the lowest level of a concatenated architecture, with a standard error correction scheme correcting remaining Pauli errors on higher levels.",
-   "genre_ids": [
-    "qec",
-    "ft"
-   ]
-  },
-  {
-   "arxiv_id": "2612.26797",
-   "title": "Predicting Bivariate Bicycle Code Performance",
-   "authors": [
-    "Colin Krawchuk",
-    "Tiffany Duneau"
-   ],
-   "published_at": null,
-   "abstract": "Comparing quantum error-correcting codes can be costly, often requiring an impractical number of decoding trials. In order to screen candidate codes more efficiently, in this work we study how structural features can be used to distinguish bivariate bicycle codes and estimate their logical error rates. We first consider pairs of both equivalent and distinct codes with matching structural summaries. We find that two pseudoweight features derived from the check matrices distinguish most inequivalent pairs and agree on all equivalent pairs. We then combine these features with the structural summaries in a decision tree model to rank candidate codes by logical error rate. Our results show that the predicted rankings correlate well with those obtained from decoding simulations, even for codes constructed from unseen group presentations. We also find that supplementing structural features with a small number of decoding trials improves ranking and best-code selection at the higher physical error rate considered, but is more useful for screening out poor candidates at the lower rate. Overall, our proposed minimal feature sets and models provide a fast initial estimate of code quality to enable faster automated code discovery.",
-   "genre_ids": [
-    "qec"
-   ]
-  },
-  {
-   "arxiv_id": "2612.26794",
-   "title": "The Bootstrap decoder for logical SU(2) gates in transversal quantum architectures",
-   "authors": [
-    "Michael A. Perlin",
-    "Yuwei Jin"
-   ],
-   "published_at": null,
-   "abstract": "Single-qubit SU(2) gates are ubiquitous in quantum algorithms. Synthesizing a fault-tolerant SU(2) gate from a Clifford+$T$ gate set requires decoding $T$-gate injections in real time. We present the Bootstrap decoder for a logical SU(2) gate in a transversal quantum architecture based on self-dual codes. Bootstrap builds on an \"inner\" minimum-weight code-capacity decoder that corrects all Pauli errors up to weight $t$ on a single code block. A \"flip uniqueness\" property guarantees that all Pauli faults that (a) are consistent with the recently measured syndromes and (b) contain at most $t$ errors in every $O(\\log t)$ consecutive injections imply the same logical flip. Bootstrap determines this flip from $O(t^{1.45})$ queries to the inner decoder, or raises an erasure flag when it finds that no such fault exists. Bootstrap can thereby serve as the first stage of a hierarchical decoder. Our work enables near-term implementations of logical SU(2) gates in quantum architectures based on trapped ion and neutral atom hardware.",
-   "genre_ids": [
-    "ft",
-    "qec"
-   ]
-  },
-  {
-   "arxiv_id": "2612.25871",
-   "title": "Quantum Error Correction for Reliable Quantum Memory",
-   "authors": [
-    "Younghun Kim",
-    "Muhammad Usman"
-   ],
-   "published_at": null,
-   "abstract": "Quantum error correction (QEC) bridges the gap between fragile physical qubits and long-lived logical qubits, providing a feasible framework for fault-tolerant quantum architectures. This chapter introduces the concepts and terminology needed to follow the modern QEC literature, including subsequent chapters. We draw parallels between classical and quantum coding, emphasizing the role of parity checks in detecting and correcting errors, and we focus on encoding and syndrome extraction as the ingredients of a robust quantum memory. Concrete examples such as the repetition code and Shor's nine-qubit code lead into the Knill-Laflamme correctability criterion, the stabilizer formalism, and the Calderbank-Shor-Steane construction that underpins practical codes such as surface and quantum low-density parity-check (qLDPC) codes. Hopefully, having established concepts of encoding and syndrome extraction in this chapter will lead readers to comprehensively understand the crucial parts of the classical decoding process to be detailed in subsequent chapters.",
-   "genre_ids": [
-    "qec",
-    "ft"
-   ]
-  },
-  {
-   "arxiv_id": "2612.26769",
-   "title": "Rethinking $\\mathsf{r}\\text{-}\\mathsf{PKP}$: a New Formulation for the Relaxed Permuted Kernel Problem",
-   "authors": [
-    "Giuseppe D'Alconzo",
-    "Andrea Gangemi",
-    "Lorenzo Romano",
-    "Giuliano Romeo"
-   ],
-   "published_at": "2026-12-16T15:19:06Z",
-   "abstract": "The Permuted Kernel Problem (PKP) asks, on input three matrices $\\boldsymbol{H}, \\boldsymbol{X}, \\boldsymbol{Y}$, to find a permutation matrix $\\boldsymbol{P}$ such that $\\boldsymbol{H} \\boldsymbol{P} \\boldsymbol{X} = \\boldsymbol{Y}$. It underlies several post-quantum signature schemes, most notably PERK, a former candidate in the second round of NIST's additional call for digital signatures. To achieve better performance and smaller signatures, the first version of PERK based its security on a relaxed assumption: given a PKP instance, $\\boldsymbol{P}$ only has to satisfy $(\\boldsymbol{H} \\boldsymbol{P} \\boldsymbol{X})\\boldsymbol{v} = \\boldsymbol{Y} \\boldsymbol{v}$ for some non-null vector $\\boldsymbol{v}$. In this work, we rephrase the relaxed problem so that it depends neither on the PKP instance nor on the vector $\\boldsymbol{v}$. We show that it suffices to find $\\boldsymbol{P}$ such that $\\boldsymbol{H} \\boldsymbol{P} \\boldsymbol{X} - \\boldsymbol{Y}$ has a rank deficiency. This generalized formulation is easier to model and allows us to design an algebraic attack inspired by those of MinRank and Rank Syndrome Decoding, writing a polynomial system in the entries of $\\boldsymbol{P}$. Moreover, we can consider it as linear in the minors of $\\boldsymbol{P}$ and provide some results on them, which may be of independent interest.",
-   "genre_ids": [
-    "pqc",
-    "qec"
-   ]
-  },
-  {
-   "arxiv_id": "2612.26713",
-   "title": "A Geometric Approach to Spatially Coupled Quantum Low-Density Parity-Check Codes",
-   "authors": [
-    "Tefjol Pllaha",
-    "Diego Romero"
-   ],
-   "published_at": null,
-   "abstract": "We develop a geometric approach to spatially coupled quantum low-density parity-check codes, complementing existing algebraic constructions. We first show that periodic local stabilizer check patterns on tessellations of $\\R^d$ admit $d$-dimensional tail-biting spatially coupled representations, with coupling memory at most one in each coordinate after a suitable choice of period cell. Motivated by this geometric construction, we establish a general characterization: a finite Pauli parity-check matrix admits a multidimensional tail-biting spatially coupled representation if and only if a nontrivial finite abelian group acts freely on both its check and qubit labels while preserving the Pauli entries. This criterion extends the geometric framework beyond Euclidean lattices, yielding spatially coupled representations for stabilizer codes on finite quotients of hyperbolic tessellations. We illustrate the approach using toric and color codes, the X-cube model, bivariate bicycle codes, and hyperbolic surface codes. Finally, we show that paired puncturing and shortening of Calderbank-Shor-Steane codes preserve a spatially coupled representation when the removed qubits are invariant under a suitable subgroup of the original symmetry group. Our framework provides a geometric interpretation of spatial coupling and a structural foundation for investigating its potential applications to quantum code optimization and decoding.",
-   "genre_ids": [
-    "qec"
-   ]
-  },
-  {
-   "arxiv_id": "2612.27134",
-   "title": "Magic gates below the color code threshold",
-   "authors": [
-    "Sivaprasad Omanakuttan",
-    "Anthony Alexiades Armenakas",
-    "Joseph Sullivan",
-    "Yuwei Jin",
-    "Zichang He",
-    "Tianyi Hao",
-    "Pragna Subrahmanya",
-    "Diego Forlivesi",
-    "Natalie C. Brown",
-    "Karl Mayer",
-    "Chris N. Self",
-    "Ciar\\'an Ryan-Anderson",
-    "Tzvetan S. Metodi",
-    "David Hayes",
-    "David Amaro",
-    "Michael A. Perlin",
-    "Ruslan Shaydulin"
-   ],
-   "published_at": null,
-   "abstract": "Large-scale quantum computation requires suppressing logical error rates, which can be done by increasing the distance of an error correcting code as long as physical error rates are below a certain threshold. Universal quantum computation further requires suppressing logical errors across a universal gate set, which includes non-Clifford (magic) gates with real-time feedback. We study the performance of the distance-3 and the distance-5 color codes on the 4.8.8 and 6.6.6 lattices for both Steane-style memory cycles and $T$ gates on the Quantinuum Helios device. For memory, we observe a logical error rate per error correction cycle of $\\approx 8\\times 10^{-5}$ for both distance-5 codes, with an error suppression factor of $\\Lambda_{3/5}^{\\text{mem}}\\approx 2$ over the distance-3 color code. For $T$ gates, we observe an entanglement infidelity of $3.5^{+0.5}_{-0.5}\\times 10^{-4}$ for the 4.8.8 code and $4.1^{+0.6}_{-0.5}\\times 10^{-4}$ for the 6.6.6 code at distance 5, with respective error suppression factors of $\\Lambda_{3/5}^{T}=1.8^{+0.4}_{-0.3}$ and $\\Lambda_{3/5}^{T}=1.6^{+0.3}_{-0.2}$. We execute sequences of up to 1000 $T$ gates, demonstrating coherent logical information processing and the stable operation of a quantum computer for up to six minutes and 200,000 physical two-qubit gates. Our $T$-gate data implies the ability to synthesize arbitrary logical single-qubit rotations to an expected error of $\\approx 4\\times10^{-3}$, which includes both gate and synthesis error. Together with recent Clifford-gate experiments (arXiv:2610.24077), our results show that larger color codes can suppress errors across a universal gate set.",
-   "genre_ids": [
-    "qec",
-    "ft"
-   ]
-  },
-  {
-   "arxiv_id": "2612.26879",
-   "title": "Depth-Optimal Coherent Encoding of Good Quantum LDPC Codes",
-   "authors": [
-    "Lin Zhu",
-    "Tongyin Lin",
-    "Shenggen Zheng",
-    "Xin Wang"
-   ],
-   "published_at": null,
-   "abstract": "Asymptotically good quantum low-density parity-check (qLDPC) codes offer a promising route toward low-overhead quantum error correction. However, achieving efficient coherent encoding while preserving sparse parity checks, constant rate, and linear distance remains a fundamental challenge. In this work, we explicitly construct a family of qLDPC codes with arbitrarily high constant rates and linear distance that admit exact coherent encoding with $N(\\log N)^{1/2+o(1)}$ gates, optimal logarithmic depth, and no additional ancilla qubits. A key ingredient of our construction is a near-linear-size reversible circuit for implementing quadratically dense matrix inverses, obtained by exploiting the algebraic structure of quantum Tanner codes over finite $2$-groups. Our codes also admit single-shot decoding with asymptotically optimal linear sequential time or logarithmic parallel depth, even in the presence of noisy syndromes. Beyond quantum error correction, we show that the same algebraic structure enables exact preparation of Gibbs states of the associated Hamiltonians at arbitrary temperatures with near-linear gate complexity and logarithmic depth. At sufficiently low temperatures, we prove that this depth is optimal even when a sufficiently small constant error in trace distance is allowed.",
-   "genre_ids": [
-    "qec",
-    "ft"
-   ]
-  },
-  {
-   "arxiv_id": "2612.26673",
-   "title": "Efficient spatial access to the surface code Hadamard and Y basis",
-   "authors": [
-    "Yiming Zhang"
-   ],
-   "published_at": null,
-   "abstract": "In topological spacetime diagrams, surface-code Clifford computations can be rotated freely between space and time to trade circuit depth for qubit footprint. At the physical circuit level, however, this symmetry has been obstructed by the lack of efficient circuit constructions for spatial Hadamard pipes and spatial $Y$-basis blocks. At code distance $d$, we construct circuits that implement the spatial Hadamard pipe in place without additional overhead and realize the spatial $Y$-basis block in a $d \\times d \\times d$ spacetime volume. We use Monte Carlo sampling to benchmark the performance of both constructions under circuit-level noise. Together, these primitives make full Clifford spacetime symmetry practical in physical surface-code circuits at low overhead, giving lattice-surgery compilers more freedom to orient operations across space and time.",
-   "genre_ids": [
-    "ft",
-    "qec"
    ]
   }
  ]

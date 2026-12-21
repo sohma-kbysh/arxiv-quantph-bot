@@ -1,6 +1,59 @@
 {
- "generated_at": "2026-12-19T13:00:38Z",
+ "generated_at": "2026-12-21T07:12:24Z",
  "papers": [
+  {
+   "arxiv_id": "2612.31358",
+   "title": "4-round (resp. 5-round) Luby-Rackoff Construction is--indeed--a qPRP (resp. qSPRP)",
+   "authors": [
+    "Ritam Bhaumik"
+   ],
+   "published_at": "2026-12-18T18:58:44Z",
+   "abstract": "The Feistel network is one of the most widely studied construction techniques in symmetric-key cryptography, useful both for domain extension of a primitive and for constructing a permutation from an arbitrary (possibly non-invertible) round function. The first security proof was given by Luby and Rackoff (SICOMP '88), who showed that the balanced Feistel network with independent random round functions is a pseudorandom permutation (PRP) with three rounds and a strong pseudorandom permutation (SPRP) with four. The study of its security against quantum adversaries making superposition queries began much later, when the three-round construction was broken with only forward queries (Kuwakado and Morii, ISIT '10). This attack was later extended to four rounds when both forward and inverse queries are available (Ito et al., CT-RSA '19). On the proof side, Hosoyamada and Iwata (Asiacrypt '19) published a proof that four rounds are a quantum pseudorandom permutation (qPRP), but Bhaumik et al. (Asiacrypt '24) found a gap in it, and could recover only non-adaptive security. Adaptive security of four rounds has been open since. We show that four rounds suffice for adaptive qPRP security and five for quantum strong pseudorandomness (qSPRP). Both round counts are optimal. Specifically, for a balanced Feistel network on b-bit halves, we show that an adversary making q forward superposition queries distinguishes four rounds from a uniformly random permutation with advantage at most 1000(q+1)^3/2^(b/2), while for five rounds, an adversary making q queries, with the direction of each query in superposition, has advantage at most 104q^2/2^(b/2). Together with the known distinguishers, these results show that superposition access costs exactly one additional Feistel round in each model. The optimal number of queries for distinguishing either construction remains open.",
+   "genre_ids": [
+    "pqc",
+    "crypto"
+   ]
+  },
+  {
+   "arxiv_id": "2612.30662",
+   "title": "Variational Certification of Randomness in Quantum Networks",
+   "authors": [
+    "Diogo Duarte",
+    "Alberto Palhares",
+    "Tailan S. Sarubi",
+    "Jonatan Bohr Brask",
+    "Jo\\~ao Medeiros de Ara\\'ujo",
+    "Rafael Chaves"
+   ],
+   "published_at": null,
+   "abstract": "Certifying randomness requires determining how well an eavesdropper can guess the outcomes while remaining compatible with the observed correlations. Semidefinite-programming hierarchies provide powerful tools for bounding the eavesdroppers optimal guessing probability, particularly in standard Bell scenarios. However, quantum networks pose a fundamental difficulty since their correlations are subject to non-convex constraints, most notably those arising from the independence of distinct sources, which standard SDP relaxations cannot, in general, faithfully reproduce. Here, we introduce a complementary variational approach in which quantum states, measurements, and adversarial operations are parametrized by variational quantum circuits designed to satisfy the relevant physical and causal constraints by construction. Each optimized circuit provides an explicit adversarial strategy, yielding an achievable lower bound on Eves optimal guessing probability. We benchmark this approach in standard Bell scenarios and dimension-bounded prepare-and-measure protocols, and apply it to bilocal and triangle networks under different adversarial models. Our results establish variational optimization as a constructive complement to SDP relaxations, providing access to explicit adversarial strategies while respecting the non-convex structure of increasingly complex quantum networks.",
+   "genre_ids": [
+    "network",
+    "crypto"
+   ]
+  },
+  {
+   "arxiv_id": "2612.29768",
+   "title": "Robust Quantum Communication with Energy-Time Entanglement",
+   "authors": [
+    "Markus Leipe",
+    "Manasa Vannadil Surendran",
+    "Nicolas Tangarife Villamizar",
+    "Yugant Hadiyal",
+    "Sebastiano Cocchi",
+    "Carlos Sevilla-Guti\\'errez",
+    "Karin Burger",
+    "Carlos Andres Melo Luna",
+    "Meritxell Cabrejo-Ponce",
+    "Fabian Steinlechner"
+   ],
+   "published_at": null,
+   "abstract": "Scaling quantum networks requires protocols that tolerate environmental fluctuations with minimal alignment. Polarization-based protocols require tracking of polarization transformations during transmission, whereas energy-time encodings require interferometric phase stabilization between distant parties. Reference-Frame-Independent Quantum Key Distribution relaxes this need for a shared reference frame, but has been mostly investigated in polarization or prepare-and-measure schemes. We extend it to energy-time entanglement analyzed entirely in the time domain, and demonstrate it on a deployed 1.7 km free-space link. Our analyzer measures in two mutually unbiased time-superposition bases in a single interferometer, which eliminates remaining phase stabilization requirements in this protocol. We obtain quantum bit error rates of 4.9% and asymptotic key rates of 4.76 kbit/s in daylight. The correlation parameter $C$ stays at 0.9, under drift speeds of up to 0.29 rad/s, higher than expected from Doppler-induced drifts in most satellite scenarios. This establishes energy-time entanglement as a practical alternative to polarization for satellite links and heterogeneous quantum networks.",
+   "genre_ids": [
+    "crypto",
+    "network"
+   ]
+  },
   {
    "arxiv_id": "2612.28205",
    "title": "An Exactly Solvable Oscillator Realization of E91: Bell-Correlation Degradation under a von Neumann Eavesdropping Attack",
@@ -29,111 +82,6 @@
    "abstract": "Superconducting quantum processors operate natively in the microwave band, yet quantum networking has been built almost entirely on optical photons, an asymmetry that forces every such processor to convert its fragile quantum states out of the microwave regime before it can communicate. Quantum microwave communication (QMC) confronts this mismatch directly, treating gigahertz-frequency photons, already the native carrier of superconducting hardware, as a communication medium in their own right instead of merely a substrate for local computation. Complementary to, rather than competing with, long-range optical quantum communication, QMC is positioned as the natural physical layer for short-range, high-fidelity interconnects within and between cryogenic data centers, analogous to the role on-chip and rack-scale fabrics play in classical high-performance computing. This survey provides a comprehensive treatment of QMC organized around a four-layer taxonomy that stratifies the microwave-specific physical substrate beneath the protocol and application layers built upon it, treating the microwave band throughout as a channel to be characterized and engineered in its own right. We first establish the conceptual foundations distinguishing continuous-variable (CV) from discrete-variable architectures, and explain why CV has emerged as the natural encoding for the microwave-frequency regime. We then detail the physical layer-nonclassical microwave state generation, resonators, parametric and cryogenic amplification, and transmission and reception across guided and open-air channels-before examining protocols built upon it: entanglement distribution, quantum teleportation, and CV quantum key distribution (CV-QKD), where CV-QKD in particular emerges as the most mature secure-communication primitive demonstrated in the microwave band.",
    "genre_ids": [
     "network",
-    "crypto"
-   ]
-  },
-  {
-   "arxiv_id": "2612.26590",
-   "title": "Locking Two-Way Distillable Entanglement and the Secret Key Rate with One Classical Bit",
-   "authors": [
-    "Ao-Xiang Liu",
-    "Xue-Hao Yu",
-    "Cong-Feng Qiao"
-   ],
-   "published_at": null,
-   "abstract": "We study the loss of entanglement and secret key upon discarding a single qubit of a bipartite quantum state. We show that discarding just one classical bit per copy can reduce both two-way distillable entanglement and the secret key rate by arbitrarily large amounts while lowering the entanglement cost by less than one ebit. Our approach uses a binary verification test on the classical outputs of an arbitrary key distillation protocol to translate the requirements of agreement and secrecy into constraints on a single operator acting on the input. We further show that for any verification task, the advantage of knowing a classical label cannot exceed the sum of the error probability and the average disturbance in recovering it by local operations and classical communication (LOCC). Notably, this sum is bounded below asymptotically by the relative loss of either rate. For specific states, the discarded bit can be inferred by LOCC from a single copy with vanishing error, yet requiring vanishing disturbance leaves no asymptotic advantage over random guessing.",
-   "genre_ids": [
-    "qit",
-    "crypto"
-   ]
-  },
-  {
-   "arxiv_id": "2612.25565",
-   "title": "Quantum Position-Verification in the Plane",
-   "authors": [
-    "Serge Fehr",
-    "Dominique Unruh"
-   ],
-   "published_at": null,
-   "abstract": "Most positive results on position-based quantum cryptography (which require some restriction on the adversaries) are rigorously proven only in the 1-dimensional setting. For instance, in their original paper on the topic, Buhrman et al. gave a rigorous security analysis for a particular scheme that works in the 1-dimensional case, while offering only an informal argument for why the obvious extension of the scheme to higher dimensions should still be secure. As pointed out by Unruh (Crypto 2014), this informal argument for the higher dimensional case is actually incomplete and does not lead to a rigorous security proof. A proof for higher dimensions was left as an open problem. We make a first step in this direction by providing a rigorous security proof for the 2-dimensional version of the scheme by Buhrman et al. Our proof is by means of a careful decomposition of spacetime during the execution of the scheme into different regions, which are distinguished by the information that may be present there, and showing that the security of the scheme reduces to a monogamy-of-entanglement game. Like Buhrman et al., we only assume the absence of pre-shared entanglement (and we make more precise what that means).",
-   "genre_ids": [
-    "crypto"
-   ]
-  },
-  {
-   "arxiv_id": "2612.27196",
-   "title": "The Anticommuting Candidate for Unclonable Encryption Is Insecure",
-   "authors": [
-    "Pierre Botteron"
-   ],
-   "published_at": null,
-   "abstract": "In an unclonable bit scheme, Alice encrypts a bit and sends the quantum ciphertext to a Pirate. The Pirate splits it between Bob and Charlie, who can no longer communicate. Once they learn the key, what is the probability that they both recover the bit? In the candidate of Botteron, Broadbent, Culf, Nechita, Pellegrini, and Rochette, the $K$ keys specify pairwise anticommuting observables. The optimal winning probability was conjectured to be $1/2+1/(2\\sqrt K)$, which was proved for $2\\leq K\\leq7$ and supported numerically for $2\\leq K\\leq40$. In this work, we extend the proof of the conjecture to $2\\leq K\\leq76$ with exact sum-of-squares certificates but, surprisingly, refute it for every $K\\geq205$. More specifically, we construct a single splitting channel with which Bob and Charlie win with constant probability $17/32=0.53125$ on every key~$K$ and each plaintext. It follows that the anticommuting candidate is not even weakly unclonable-indistinguishable secure. This channel beats the conjectured value for $K\\geq257$, and a second attack covers $205\\leq K\\leq256$. We also prove that the optimal winning probability converges to a limit in $[17/32,\\,0.543794)$. Finally, we compute the winning probability of our attack on other Pauli encodings and use a spectral bound of Ragavan to prove strong security for the three efficient candidates proposed by Botteron, Designolle, and Fawzi.",
-   "genre_ids": [
-    "crypto"
-   ]
-  },
-  {
-   "arxiv_id": "2612.26589",
-   "title": "Traceable Calibration and Phase-Space Characterization of IQ-Modulated Coherent States",
-   "authors": [
-    "Yijian Meng",
-    "Luiz Couto Correa Pinto Filho",
-    "Jesper Bjerge Christensen",
-    "Luke Arabskyj",
-    "John H. Lehman",
-    "Adnan A. E. Hajomer",
-    "Christopher J. Chunnilall",
-    "Mikael Lassen"
-   ],
-   "published_at": null,
-   "abstract": "We present an SI-traceable metrological framework for quantitative characterization of IQ-modulated coherent states using independently calibrated balanced heterodyne detection and optical radiometry. Four-state quadrature phase-shift keying (QPSK) coherent states are characterized over detected mean photon numbers from $0.41$ to $4.62$ photons. Shot-noise-referenced phase-space reconstruction enables determination of quadrature displacements, optical phases, covariance matrices, and excess noise. Independent radiometric cross-validation reveals linear photon-number scaling with a mean discrepancy of $+1.6 \\pm 2.8\\,\\%$ ($+0.07 \\pm 0.11\\,\\unit{\\deci\\bel}$, $k = 2$) across a $3.33\\,\\%$ ($k = 2$) median expanded photon-number uncertainty. The reconstructed states exhibit near-unity purity, excess noise consistent with the shot-noise limit, and optical phase jitter of $\\sigma_Q = 1.07^{+0.11}_{-0.09}\\,^\\circ$, while electrical IQ drive fluctuations contribute less than $1\\,\\%$ of the observed phase variance. This experimentally validated framework establishes a reproducible and uncertainty-quantified methodology for coherent-state transmitter and receiver characterization, supporting security-relevant parameter estimation in continuous-variable quantum key distribution (CV-QKD), independent device validation, and international quantum technology standardization.",
-   "genre_ids": [
-    "crypto",
-    "sensing"
-   ]
-  },
-  {
-   "arxiv_id": "2612.26734",
-   "title": "An outdoor entanglement-based quantum link to a moving ground receiver",
-   "authors": [
-    "Subhra Dey",
-    "Saumya Ranjan Behera",
-    "M. Ibrahim",
-    "S. Sujatha",
-    "Urbasi Sinha"
-   ],
-   "published_at": null,
-   "abstract": "Extending entanglement-based quantum key distribution to moving platforms requires maintaining an optical link along a continuously changing line of sight while preserving the polarization correlations between spatially separated photons. Although active pointing can compensate for the motion of the receiver, an important question is whether a polarization calibration performed at rest remains effective during motion. We investigate this question experimentally using a stationary source of polarization-entangled photon pairs and a self-contained moving receiver operating outdoors. One photon of each pair is measured locally, while its partner is transmitted over a free-space link to the receiver. A bidirectional beacon-assisted pointing system maintains optical alignment using motorised gimbal mirrors without the need for a separate fast-steering mirror. The receiver's polarization measurement bases are determined through two-photon quantum state tomography prior to motion and remain fixed throughout each pass. Across 160 acquisitions at eight mean receiver speeds ranging from 3.49 to 15.86 mm/s, we recorded 88.6 million sifted bits over 3,200 s of acquisition time. The mean sifted-key rates ranged from 20.69 to 34.74 kbit/s, with pooled quantum bit error rates (QBERs) between 6.95% and 8.54%. Despite appreciable short-term fluctuations in photon collection, the median sifted-key rate measured over 100 ms intervals remained within 6.6% of the corresponding mean at every speed. Interestingly, in 18 of the 24 passes comprising multiple acquisitions, both the sifted-key rate and the QBER increased from the first to the last acquisition. These observations highlight the importance of independently assessing photon collection and polarization agreement in quantum communication links involving moving receivers.",
-   "genre_ids": [
-    "crypto",
-    "network"
-   ]
-  },
-  {
-   "arxiv_id": "2612.25737",
-   "title": "Quantum-Assisted Session Authentication in Quantum-Augmented Networks",
-   "authors": [
-    "Nitin Jha",
-    "Prateek Paudel",
-    "Abhishek Parakh"
-   ],
-   "published_at": null,
-   "abstract": "Quantum communication protocols are commonly studied for key distribution, secure direct communication, quantum signatures, and identity authentication. Just as classical networks rely on session tokens, quantum-augmented networks will need lightweight session-layer mechanisms that provide freshness, transcript binding, replay resistance, and confirmation that two parties derived the same session material. This paper introduces the Quantum Secret Session Token (QSST) framework for this intermediate layer. QSST takes quantum-derived raw bit-strings and applies information reconciliation, error verification, privacy amplification with a two-universal hash family, and MAC-based confirmation. The result is a transcript-bound session token and directional confirmation keys. The construction is a wrapper around an underlying quantum entropy-generation primitive. We show that if the quantum phase and reconciliation procedure produce a reconciled string with sufficient smooth conditional min-entropy after public leakage, then QSST extracts session material that is close to uniform from the adversary's perspective. The probability that both parties accept unequal session material is at most 2^(-{\\nu}), where {\\nu} is the verification-hash length. We analyze token secrecy using the quantum leftover hash lemma and transcript binding under MAC unforgeability. For sequential sessions, we bound the probability that a receiver accepts a previously recorded tag, assuming its verification key is close to uniform and independent of the adversary's view before confirmation. The secrecy guarantee requires an independently established bound on the entropy remaining after public disclosures. The Ping-Pong and three-stage exchanges illustrate how two protocols can supply the raw bits.",
-   "genre_ids": [
-    "crypto"
-   ]
-  },
-  {
-   "arxiv_id": "2612.25424",
-   "title": "Auditing Backdoors in Quantum Learning Models with Queries and State Copies",
-   "authors": [
-    "Hassan Khodaiemehr",
-    "Chen Feng"
-   ],
-   "published_at": null,
-   "abstract": "Quantum learning models will for some time be trained by the few providers that own quantum hardware, and a buyer cannot see how a model was trained. We ask when a buyer can detect a planted backdoor, either by querying the model or by measuring copies of the quantum state that the model uses. We find that the answer depends on the phases of the delivered state, which the model itself never uses. In a quantum Fourier-feature model, if the provider applies one shared pseudorandom phase function to all copies, a lattice backdoor based on continuous learning with errors is undetectable. If the specification fixes a public reference state, projecting onto it rejects backdoored copies with probability at least $1-2\\beta$ per copy up to explicit errors, where $\\beta$ is the pancake width, whatever phases were delivered. Behind the first case is a general symmetry criterion: under invariant training and a shared pseudorandom group element, the auditor's view is computationally equivalent to the training transcript together with copies averaged over the group. We give two applications. For the feature map of Havl\\'i\\v{c}ek et al., a public fiducial state certifies any shipped state that changes the model's outputs. For a discrete-logarithm kernel with a classically hard learning task, the same cell-mass states are undetectable with randomized phases and are rejected with probability at least $1-2\\beta-o(1)$ per copy against a fixed reference. For query access, signature-based backdoors stay undetectable. For models with quantum inputs, BB84 trigger states give statistically undetectable backdoors, and an adversary holding one activated input produces two triggering inputs with probability at most $2^q(3/4)^\\lambda$ after $q$ queries. Classical simulations confirm the predicted detection rates.",
-   "genre_ids": [
-    "qml",
     "crypto"
    ]
   }

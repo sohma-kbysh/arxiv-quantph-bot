@@ -1,57 +1,15 @@
 {
- "generated_at": "2026-12-19T13:00:38Z",
+ "generated_at": "2026-12-21T07:12:24Z",
  "papers": [
   {
-   "arxiv_id": "2612.27178",
-   "title": "On the Power of Unentanglement with LOCC Measurements",
+   "arxiv_id": "2612.31234",
+   "title": "Postselection in Thermal Correlations: The Sign of Spin Influence in the Ising Model at Fixed Temperature",
    "authors": [
-    "Ainesh Bakshi",
-    "Marios Rozos"
+    "Ryu Hayakawa"
    ],
    "published_at": null,
-   "abstract": "We investigate the power of multiple unentangled quantum provers when the verifier is restricted to local operations and classical communication (LOCC). We show that any polynomial number of such provers has the same computational power as a single quantum prover. That is, for every polynomially bounded $m$, \\[ \\mathsf{QMA}(m)_{\\text{LOCC}}=\\mathsf{QMA}. \\] This settles a question left open by Brand\\~ao, Christandl, and Yard (Communications in Mathematical Physics, 2011) concerning the power of unentangled quantum proofs under general LOCC measurements. Our main technical ingredient is a quantum de Finetti theorem that lets us replace the promise of unentanglement by a symmetry the verifier can enforce. In particular, for a permutation-invariant state on $n$ registers of $q$ qubits each, we show that when $n=\\text{poly}(m,q,1/\\varepsilon)$, the reduced state on any $m$ registers can be approximated by a mixture $\\sum_i p_i \\tau_i^{\\otimes m}$, i.e. for every LOCC measurement, the relative entropy between the outcome distributions on the reduced state and on this same mixture is at most $\\varepsilon$. In contrast, for unrestricted measurements, it is known that even $2^q$ registers need not suffice.",
+   "abstract": "We study the complexity of determining the sign of spin influence in the zero-field Ising model (equivalently, whether two specified spins are more likely to agree or to disagree). We establish completeness results for postselected classical computation and a computational phase transition coinciding with the tree uniqueness threshold. (i) At inverse temperature $\\beta=1$, the problem is Promise-PostBPP-complete for every fixed promise gap on graphs of bounded degree with couplings $J_e\\in\\{-1,+1\\}$. (ii) Completeness holds even on regular graphs of fixed degree with $J_e=-1$ on every edge and influence of magnitude at least $0.98$. (iii) On cubic graphs with $J_e=-1$, we establish a computational phase transition that coincides with the Gibbs uniqueness transition on the infinite cubic tree. For $\\beta\\le\\beta_c=\\frac{1}{2}\\log 3$, a deterministic polynomial-time algorithm determines the sign of a single influence for every fixed promise gap. For each $\\beta>\\beta_c$, the problem is Promise-PostBPP-complete for some fixed gap under randomized reductions. Our reduction encodes postselection on a possibly exponentially rare event in an unconditional two-spin correlation. In (ii), one Gibbs sample suffices even with total variation error $0.1$. Efficient classical sampling would thus imply $\\mathsf{PostBPP}=\\mathsf{BPP}$, and efficient quantum sampling would imply $\\mathsf{PostBPP}\\subseteq\\mathsf{BQP}$.",
    "genre_ids": [
-    "complexity"
-   ]
-  },
-  {
-   "arxiv_id": "2612.25266",
-   "title": "Quantum Query Complexity of Weighted Triangle Problems",
-   "authors": [
-    "Naman Goyal"
-   ],
-   "published_at": null,
-   "abstract": "We study triangle problems on $n$-vertex graphs whose edge weights are read by quantum queries to the adjacency matrix. For unweighted triangle detection the best algorithm uses $O(n^{5/4})$ quantum queries, while for weighted problems the learning graph of Lee, Magniez and Santha gives $O(n^{9/7})$. We show that deciding whether some triangle has weight at most $t$ costs $O(n^{5/4})$ quantum queries for every finite set of real weights and every $t$. Hence a minimum weight triangle with weights in $\\{1,\\dots,M\\}$ can be found with $O(n^{5/4}\\log M)$ queries and a negative triangle with $O(n^{5/4})$. The proof runs the analyses of Le Gall and of Carette, Lauri\\`ere and Magniez with an apex keeping a pair only if it closes the pair more cheaply than every sampled vertex, and it proves the parts of the second analysis that it uses over every finite alphabet. The same construction handles every triangle predicate at a cost $w^{1/4}$ in the width $w$ of its slices: a triangle of weight exactly $s$ with weights in $\\{1,\\dots,M\\}$, $M\\le n^{1/3}$, can be found with $O(n^{5/4}M^{1/4})$ queries, while over large alphabets some exact sums need $n^{9/7-o(1)}$ queries, by a result of Belovs and Rosmanis. We also show that $1$-local reductions to unweighted detection need oracle graphs with about $nM^{2/3}$ vertices in total, and that under the Quantum APSP Conjecture negative triangle has a polynomial gap between quantum queries and quantum time.",
-   "genre_ids": [
-    "algo",
-    "complexity"
-   ]
-  },
-  {
-   "arxiv_id": "2612.25378",
-   "title": "Oracularized Quantum Isomorphism and Homomorphism Counts from String Graphs",
-   "authors": [
-    "Prem Nigam Kar",
-    "Amin Karamlou",
-    "Nihil Shah",
-    "Peter Zeman"
-   ],
-   "published_at": null,
-   "abstract": "Man\\v{c}inska and Roberson showed that two finite graphs are quantum isomorphic in the commuting-operator framework if and only if they have equal homomorphism counts from every planar graph. We establish an analogous characterization for string graphs, the intersection graphs of curves in the plane. We study an oracularized variant of the graph isomorphism game, in which players may be queried about edges as well as vertices, and prove that two graphs admit a perfect commuting-operator strategy for this game if and only if they have equal homomorphism counts from every string graph. Our proof extends the quantum group-theoretic approach of Man\\v{c}inska and Roberson, replacing Banica's quantum automorphism groups with Bichon's. We show that Bichon's additional commutation relations correspond to adjoining a single edge-swap generator to the category of planar bilabelled graphs, and that the unlabelled, loopless graphs in the resulting category are precisely the string graphs. We also show that oracularized quantum isomorphism is strictly weaker than classical isomorphism and strictly stronger than quantum isomorphism, both in the tensor-product and commuting operator frameworks. Finally, we prove that oracularized quantum isomorphism is undecidable in both the finite-dimensional tensor-product and commuting-operator frameworks. Consequently, homomorphism indistinguishability over string graphs is undecidable.",
-   "genre_ids": [
-    "complexity"
-   ]
-  },
-  {
-   "arxiv_id": "2612.25279",
-   "title": "Quantum Query Complexity of Minimum Weight Cycles",
-   "authors": [
-    "Naman Goyal"
-   ],
-   "published_at": null,
-   "abstract": "We study the minimum weight cycle problem on undirected $n$-vertex graphs with integer edge weights in $\\{1,\\dots,M\\}$, given by quantum queries to the adjacency matrix. Classical algorithms need $\\Theta(n^2)$ queries, already for unit weights, and the best lower bound is $\\Omega(n^{3/2})$, from the acyclicity bound of Childs and Kothari. Known tools give $\\tilde O(n^{7/4})$ queries: learn the lightest edges, so that the Moore bound leaves at most three heavier edges on a lightest cycle, and search for them. We give a quantum algorithm that finds a minimum weight cycle with $n^{833/528}\\,\\mathrm{polylog}(nM)$ queries for every $M$, where $833/528\\approx1.578$. Most of the gain comes from one idea, counting the heavier weight classes instead of learning them, which alone gives $n^{19/12}$. Minimum weight triangles cost $\\tilde O(n^{9/7})$ queries by the learning graphs of Lee, Magniez and Santha, so the two problems are polynomially separated in this model, although they are equivalent for classical running time. For directed graphs, where the Moore bound fails, we extend the lower-bound method of Belovs and Rosmanis from triangles to cycles of a prescribed total weight.",
-   "genre_ids": [
-    "algo",
     "complexity"
    ]
   }

@@ -1,6 +1,32 @@
 {
- "generated_at": "2026-12-19T13:00:38Z",
+ "generated_at": "2026-12-21T07:12:24Z",
  "papers": [
+  {
+   "arxiv_id": "2612.30513",
+   "title": "Learning Quantum Boltzmann Machines from Certified Phase-Estimation Gibbs Samplers",
+   "authors": [
+    "Kourosh Mirsohi"
+   ],
+   "published_at": null,
+   "abstract": "Training a fully visible quantum Boltzmann machine (QBM) whose Hamiltonian is linear in its parameters requires Gibbs-state expectation values at each gradient step. Finite-resolution quantum phase estimation (QPE) can bias these values, so sampler design affects both learning accuracy and resource cost. We express the accepted state of a windowed QPE sampler as a Gibbs state reweighted by an energy-dependent distortion. Its logarithmic spread controls trace distance and gradient bias, yielding projected-gradient guarantees with separate optimisation, sampler-bias and shot-noise terms. An autocorrelation formulation enables convex window design under throughput and far-leakage constraints. Dual bounds and interval arithmetic verify $18$ windows over a continuous spectral interval and certify $14$ within $25\\%$ of the constrained minimum log spread. Under explicit kernel conditions, standard decoding has a boundary-induced distortion floor; extended decoding reduces this obstruction. In small Ising and transverse-field Ising simulations, the tested smooth windows with extended decoding match exact-Gibbs training loss to the reported precision. In a four-qubit example, the expected ideal evolution-cost bound is within $5\\%$ of the trajectory-evaluated cost for the prescribed training budget, although the corresponding loss guarantee remains conservative.",
+   "genre_ids": [
+    "qml",
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.29639",
+   "title": "Neuroscience-inspired quantum-classical neural networks with the large-scale integration of tunneling memristors and superconductor-ionic quantum memory",
+   "authors": [
+    "Osama M. Nayfeh"
+   ],
+   "published_at": null,
+   "abstract": "Hybrid quantum-classical neuron technologies are critical for implementing advanced neuroscience-inspired quantum-neuromorphic systems for creating quantum neural processors. We therefore examined using advanced simulations guided from experiments of hardware neurons, the large-scale action of networks formed with larger-scale integration of tunneling memristors and superconductor-ionic quantum memories. We start the analysis ranging from their experimental ability to produce a wide range of neuroscience types of time dependent spiking patterns (burst, tonic, resonant, adaptive, chaotic, hybrid, etc.) and that when networked to 50 neural units with calibrated non-volatility, resemble a transition from individual to brain wave neuroscience inspired activity as evidenced from the time and frequency dependent responses and synchronization. We analyze the training and learning operations occurring when small signal stimulus signals are injected and we provide an approach on how these large-scale properties are integrated in the development of quantum-classical brain inspired networks in the quantum regime where neuron-qubit memory effects are apparent in the response of experimental networks- and this guides us in performing calculations and comparing with open-system dissipative mean field quantum master equation and semiclassical Keldysh quantum field theory models- and we analyzed the levels of recallable associative neural memory, and reconfigurability of the attractor engrams for larger networks increasing in scale to 120 of the hybrid quantum-classical neurons; providing a way of performing advanced neural quantum processing where problems are directly mappable to the neural network's learned Hamiltonian parameters and we apply this to language generation functions with synaptic network activity and qubit states created from hardware defined quantum neural states.",
+   "genre_ids": [
+    "qml",
+    "hardware"
+   ]
+  },
   {
    "arxiv_id": "2612.27936",
    "title": "Hamiltonian-Native Joint-Embedding Predictive Architectures",
@@ -34,149 +60,6 @@
    "genre_ids": [
     "qml",
     "nisq"
-   ]
-  },
-  {
-   "arxiv_id": "2612.29381",
-   "title": "3+1d SU(3) Yang-Mills with the theta-term using neural-network quantum states",
-   "authors": [
-    "Joshua Lin",
-    "Jane Kim",
-    "Alessandro Lovato",
-    "Yong Zhao"
-   ],
-   "published_at": null,
-   "abstract": "Understanding the $\\theta$-dependence of QCD is crucial for QCD axion phenomenology. Including the $\\theta$-term in conventional Euclidean lattice QCD calculations leads to a sign problem, making calculations at nonzero $\\theta$ challenging. An alternative is provided by the Hamiltonian formulation. However, existing approaches based on exact diagonalisation and quantum computing have been limited to small volumes and severe truncations of the Hilbert space. We instead employ variational Monte Carlo methods, which circumvent the sign problem associated with the complex Euclidean action, to study $\\mathrm{SU}(3)$ Yang--Mills theory directly at nonzero $\\theta$. We parametrise the wave function using neural-network quantum states (NQS), replacing an explicit linear Hilbert-space truncation with a nonlinear variational manifold over continuous $\\mathrm{SU}(3)$ gauge degrees of freedom. We demonstrate for the first time systematically controlled NQS parametrisations of $3+1$d $\\mathrm{SU}(3)$ lattice gauge theory and present a pathway towards Hamiltonian calculations of $\\theta$-dependent physical quantities.",
-   "genre_ids": [
-    "other",
-    "qml"
-   ]
-  },
-  {
-   "arxiv_id": "2612.25784",
-   "title": "Trained IQP Born machines are classically sampleable at their training precision",
-   "authors": [
-    "Jian Xu",
-    "Chao Li",
-    "Delu Zeng",
-    "Qibin Zhao"
-   ],
-   "published_at": null,
-   "abstract": "Classically trained, quantum deployed generative models built on instantaneous quantum polynomial (IQP) circuits now reach a thousand qubits, on the premise that quantum hardware is needed to sample from the trained circuit. For circuits with one- and two-body gates we give a closed-form classical sampler that reads only the trained parameters and needs neither data nor training. It matches every parity moment up to $4\\sum_{i<j\\in S}\\theta_{ij}^2$, and for dense couplings of order $n^{-1/2}$, the regime trained models occupy, its kernel discrepancy decays as $n^{-2}$, with an exact prefactor for random couplings. Every marginal on $k$ qubits agrees with the circuit's in total variation up to $O(k^2/n)$, so every training objective that is Lipschitz in few-qubit marginals is reproduced, while a global parity can tell the two apart. On four public models with 484 to 1000 qubits it reaches MMD$^2$ between $10^{-7}$ and $4\\times10^{-6}$.",
-   "genre_ids": [
-    "qml",
-    "algo"
-   ]
-  },
-  {
-   "arxiv_id": "2612.25409",
-   "title": "The power of fractional IQP circuits",
-   "authors": [
-    "Bence Bak\\'o",
-    "Zolt\\'an Kolarovszki",
-    "Zs\\'ofia Kallus",
-    "Zolt\\'an Zimbor\\'as"
-   ],
-   "published_at": null,
-   "abstract": "Instantaneous quantum polynomial-time (IQP) circuits are a well-understood family of non-universal quantum circuits built from commuting gates. While sampling from them is believed to be hard, their expectation values can be estimated efficiently classically, which enables applications such as generative modeling and the validation of devices. In this work, we study how a continuous generalization of the IQP circuit class affects its most important properties. Namely, we replace the simple Hadamard transform by its fractional counterpart, whose orders interpolate between trivial and ordinary IQP circuits, opening up a natural resource-theoretic perspective. We show that the hardness of computing output probabilities carries over to every fixed nonzero order, and that for circuits of $Z$ and $CZ$ gates, which are classically simulable at the IQP order, approximating output probabilities becomes $\\#\\mathsf P$-hard. Consequently, these circuits admit no efficient classical sampler with constant multiplicative error, unless the polynomial hierarchy collapses. Fractional orders also make the circuits strictly more expressive, a separation that persists for one- and two-qubit gates with any number of hidden qubits. This comes at a cost in classical estimation: at generic orders, the natural generalization of the IQP estimator for the Fourier coefficients of the output distribution requires a number of samples that grows exponentially with the support of the observable, and thus remains efficient only for observables of logarithmic support. Marginal probabilities, however, can be estimated as efficiently as for ordinary IQP circuits at every order, which gives polynomial-time classical estimates of the squared maximum mean discrepancy with a Gaussian kernel, and thereby enables the classical training of the associated generative models and the validation of imperfect devices.",
-   "genre_ids": [
-    "algo",
-    "qml"
-   ]
-  },
-  {
-   "arxiv_id": "2612.26948",
-   "title": "Gutzwiller Projected Fermionic Neural Quantum States for Quantum Spin Liquid candidates",
-   "authors": [
-    "Fabian D\\\"oschl",
-    "Francesco Conoscenti",
-    "Hannah Lange",
-    "Juan Carrasquilla",
-    "Ashvin Vishwanath",
-    "Clemens Kuhlenkamp",
-    "Annabelle Bohrdt"
-   ],
-   "published_at": null,
-   "abstract": "Quantum spin liquids lack conventional magnetic order, and are instead characterized by long range entanglement, emergent gauge structure and, in gapped phases, topological order. Capturing these non local properties with numerical methods remains difficult, since a low variational energy alone does not guarantee a correct representation. Here, we introduce Gutzwiller projected hidden fermion determinant states (G-HFDS) for spin $1/2$ systems. On exactly diagonalizable $J_1$-$J_2$ square lattice Heisenberg models, the G-HFDS matches the variational energies of a vision transformer with about half the number of parameters, while learning the non-trivial sign structure more accurately and reaching a lower infidelity. It shows entanglement consistent with a volume-law scaling already at random initialization and reproduces the entanglement spectrum of the ground state with almost uniform accuracy. Finally, its quantum geometric tensor is less affected by sampling noise, which allows for weaker regularization during optimization. We apply the G-HFDS to the chiral spin liquid phase of the triangular lattice $J_1$-$J_\\chi$ model. On a $9\\times6$ torus, we obtain both quasi degenerate ground states and follow them under flux insertion, finding a quantized spin quantum Hall response $\\sigma^s_{xy}$. Using Bennett's acceptance ratio estimator, we evaluate the entanglement of arbitrary superpositions within the ground state manifold from a single set of samples. The resulting minimally entangled states show semionic statistics, consistent with a Kalmeyer-Laughlin state. Our work paves the way for accurate large scale simulations of quantum spin liquid states and their characterization.",
-   "genre_ids": [
-    "qml",
-    "sim"
-   ]
-  },
-  {
-   "arxiv_id": "2612.25597",
-   "title": "Efficient Classical Simulation of Quantum Kernels Based on Instantaneous Quantum Polynomial Embeddings",
-   "authors": [
-    "Sebastian Egginger",
-    "Alexander Mandl",
-    "Richard Kueng",
-    "Johannes Kofler"
-   ],
-   "published_at": null,
-   "abstract": "Instantaneous Quantum Polynomial (IQP) circuits are a prominent family of quantum circuits which are conjectured to be hard to simulate classically. As such, they form essential building blocks in the quest for quantum advantage. In quantum machine learning, IQP embeddings are widely used to encode classical data into $n$-qubit circuits and quantum states. In this work, we exploit the specific product form present in parametrized IQP embeddings, which makes them more structured than general IQP circuits. For quantum kernel methods based on these embeddings, we derive a provably efficient classical simulation protocol via Fourier-based Linear Combination of Unitaries. We subsequently use importance sampling to further improve resource requirements and complement these theoretical results with empirical evaluations of IQP kernel functions for up to 300 qubits. While our findings do put into question the widespread use of structured IQP embeddings (in their current form) in quantum machine learning, they do not threaten the classical hardness of general IQP circuits.",
-   "genre_ids": [
-    "qml"
-   ]
-  },
-  {
-   "arxiv_id": "2612.25270",
-   "title": "Calibrating Rydberg atom quantum simulator from many-body dynamics using diffusion transformer",
-   "authors": [
-    "Tianyi Yan",
-    "Feng-Yuan Kuang",
-    "Weibin Li"
-   ],
-   "published_at": null,
-   "abstract": "The interatomic distances of a programmable Rydberg atom array fix the interaction strengths in its many-body Hamiltonian, yet verifying them by imaging becomes increasingly demanding as array size grows. Here we show that the geometry of a one-dimensional Rydberg atom chain can instead be read out from the many-body dynamics that the geometry itself generates. A conditional diffusion transformer (DiT) infers all nearest-neighbor bond lengths from site-resolved occupation time series following a quench from the all-ground state $|\\mathbf{0}\\rangle$, assuming only the known form of the Hamiltonian. The interaction strength $C_6$ is never supplied, even though training spans more than two orders of magnitude in $C_6$. A model trained on chains of $L=3$-$7$ recovers bond lengths for displacements as small as $0.5~\\mu$m ($\\approx6\\%$ of the nominal lattice spacing), including multiple simultaneous defects. For single-defect tests, median absolute errors over distorted bonds at $L=5,6,7$ are $0.059$, $0.069$, $0.066~\\mu\\mathrm{m}$ (weak) and $0.058$, $0.301$, $0.050~\\mu\\mathrm{m}$ (intermediate). Temporal rotary positional embeddings (RoPE) and spatial attention with linear biases (ALiBi) enable inference at $L=8$-$11$ without retraining; at weak interactions the single-defect error rises from $0.069~\\mu\\mathrm{m}$ at $L=8$ to $0.152~\\mu\\mathrm{m}$ at $L=11$. Blockade-subspace leakage is crucial and distortion-dependent at weak and intermediate $C_6$ (where recovery is good) but strongly suppressed under strong blockade, where kinetically constrained dynamics become insensitive to bond length. Success and failure of the inference are thus set by how much geometric information the dynamics retain. These results identify the dynamical window between strong blockade and the interaction-free regime in which a neutral-atom array can calibrate its own geometry.",
-   "genre_ids": [
-    "sim",
-    "qml"
-   ]
-  },
-  {
-   "arxiv_id": "2612.26842",
-   "title": "Improving Shot Efficiency of a Perceptron-inspired Quantum Neural Network",
-   "authors": [
-    "Emiliano Tolotti",
-    "Sebastian Nagies",
-    "Enrico Blanzieri"
-   ],
-   "published_at": null,
-   "abstract": "The output of a quantum neural network (QNN) is typically an expectation value estimated from a finite number of measurement repetitions, or shots, making the required shot count a central practical cost. How this cost depends on the architecture has received far less attention than expressivity or trainability. We study it for perceptron-like QNNs that use the SWAP test to measure the similarity between an encoded input and trainable weights on a single auxiliary qubit. We show that their poor low-shot performance stems not from limited expressivity but from a built-in signal-to-noise problem: the measured probability never drops below one half, so weakly overlapping inputs, the typical case, land where shot noise is largest. We remove this bottleneck by entangling the input and weight states before readout, which unlocks the full output range, and by adding a structured circuit layer that exposes phase and population information the standard SWAP test discards. On spiral and Iris classification benchmarks, the modified architecture reaches the original's accuracy with up to two orders of magnitude fewer shots, and its best configurations match or exceed standard variational quantum circuits, at the cost of additional circuit depth. More broadly, our results show that shot efficiency can be built into QNN architectures and should be weighed alongside expressivity in their design.",
-   "genre_ids": [
-    "qml"
-   ]
-  },
-  {
-   "arxiv_id": "2612.25424",
-   "title": "Auditing Backdoors in Quantum Learning Models with Queries and State Copies",
-   "authors": [
-    "Hassan Khodaiemehr",
-    "Chen Feng"
-   ],
-   "published_at": null,
-   "abstract": "Quantum learning models will for some time be trained by the few providers that own quantum hardware, and a buyer cannot see how a model was trained. We ask when a buyer can detect a planted backdoor, either by querying the model or by measuring copies of the quantum state that the model uses. We find that the answer depends on the phases of the delivered state, which the model itself never uses. In a quantum Fourier-feature model, if the provider applies one shared pseudorandom phase function to all copies, a lattice backdoor based on continuous learning with errors is undetectable. If the specification fixes a public reference state, projecting onto it rejects backdoored copies with probability at least $1-2\\beta$ per copy up to explicit errors, where $\\beta$ is the pancake width, whatever phases were delivered. Behind the first case is a general symmetry criterion: under invariant training and a shared pseudorandom group element, the auditor's view is computationally equivalent to the training transcript together with copies averaged over the group. We give two applications. For the feature map of Havl\\'i\\v{c}ek et al., a public fiducial state certifies any shipped state that changes the model's outputs. For a discrete-logarithm kernel with a classically hard learning task, the same cell-mass states are undetectable with randomized phases and are rejected with probability at least $1-2\\beta-o(1)$ per copy against a fixed reference. For query access, signature-based backdoors stay undetectable. For models with quantum inputs, BB84 trigger states give statistically undetectable backdoors, and an adversary holding one activated input produces two triggering inputs with probability at most $2^q(3/4)^\\lambda$ after $q$ queries. Classical simulations confirm the predicted detection rates.",
-   "genre_ids": [
-    "qml",
-    "crypto"
-   ]
-  },
-  {
-   "arxiv_id": "2612.25171",
-   "title": "Local Cost Observable Circuits for Loss Signal Supervision in Quantum Siamese Networks",
-   "authors": [
-    "Soham Pawar",
-    "Madhav Patil",
-    "Parthsarathi Samanta",
-    "Aryan Sujay",
-    "Abhirath Adamane",
-    "Ved Savjani",
-    "Aryan Bansal"
-   ],
-   "published_at": null,
-   "abstract": "Quantum siamese networks provide a parameter-efficient way to learn pairwise similarity, but switch-multiplexed designs trained only with final global measurements can lose useful VQC-dependent signal or rely on post-quantum classical heads. We propose a local-cost-supervised quantum siamese architecture. The method introduces switch-controlled local observable blocks for intermediate quantum embeddings distance/overlap supervision and a weighted aggregation circuit that estimates a combined local-global cost term using a single circuit run. This would otherwise have required multiple circuit runs for each of the local cost terms as the state of the circuit collapses after each measurement for the local cost terms. On the BindingDB drug-protein interaction benchmark using the Gao/BridgeDPI split, our method improves unseen-protein generalization without a post-quantum classical head, achieving 89.99 ACC and 94.54 AUROC as compared to 87.71 ACC and 93.11 AUROC for the best Qiamese with post-quantum classical head baseline. We also conduct testing on the PneumoniaMNIST dataset and achieve best metrics of 86.80 ACC and 90.24 AUROC. The results suggest that local observable supervision can improve trainability and reduce dependence on classical post-processing in quantum siamese models.",
-   "genre_ids": [
-    "qml"
    ]
   }
  ]

@@ -1,6 +1,77 @@
 {
- "generated_at": "2026-12-19T13:00:38Z",
+ "generated_at": "2026-12-21T07:12:24Z",
  "papers": [
+  {
+   "arxiv_id": "2612.31274",
+   "title": "Primitive Gates for $\\Sigma(36\\times 3)$ on a Heterogeneous Qudit Architecture",
+   "authors": [
+    "Denis Bitnaya",
+    "Henry Lamm",
+    "Edison M. Murairi"
+   ],
+   "published_at": null,
+   "abstract": "We construct the primitive gates for simulations of pure SU(3) gauge theory with the 108-element discrete subgroup $\\Sigma(36\\times3)$ on a register of a quheptacosadit ($d=27$) and a ququart ($d=4$). As native gates we take SNAP and displacement gates on each bosonic mode and, as the entangling gate, a joint SNAP gate on two modes. The multiplication gate needs this gate on two $d=27$ modes, which has not been demonstrated. We compile every piece into layers of these gates, with fidelities evaluated on 120 Fock levels. One Trotter step of a single plaquette then requires 2437 layers when the total infidelity of the compiled pieces is at most $10^{-3}$. These numbers set targets for hardware. With the fastest measured SNAP gates one Trotter step takes milliseconds, and a total error of 1\\% per step requires a hardware error per layer of about $4\\times10^{-6}$. For photon loss alone in the register that is acted on, this means a cavity lifetime of about 5~s at a layer time of $1.55~\\mu$s, which assumes a simulated fast SNAP gate, and about 20~s if the idle registers lose photons at the same rate.",
+   "genre_ids": [
+    "sim",
+    "hardware"
+   ]
+  },
+  {
+   "arxiv_id": "2612.30780",
+   "title": "Frame-based simulation of Lindblad dynamics via continuous-time Markov chains",
+   "authors": [
+    "Sam Slezak",
+    "Omar Fawzi",
+    "Tony Jin",
+    "Daniel Stilck Fran\\c{c}a",
+    "Mischa Woods"
+   ],
+   "published_at": null,
+   "abstract": "Classical Monte Carlo simulation of quantum dynamics is limited by a sign problem whose severity depends on the chosen representation. Frame theory has recently appeared as a promising direction to unify a broad class of classical simulation strategies for noisy quantum circuits into a single quasiprobability Monte Carlo scheme. We extend this formalism to continuous time and show that the relevant quantity for computability is a frame- and gauge-dependent bound on the growth of stochastic trajectory weights. We then introduce a new frame, which we call the Pauli parity frame, and derive within it a necessary and sufficient criterion for this growth rate to vanish. In particular, for unital local noise, this implies that there is a threshold value for the noise above which Pauli sparse observable estimation through classical Monte Carlo sampling is efficient by Gillespie's algorithm, with rigorous polynomial sample-complexity and runtime bounds. We illustrate this with various numerical experiments demonstrating that even when the noise is weak enough that our guarantees do not apply, the algorithm can still track the evolution of local observables through to equilibrium, and with a demonstration that in the certified regime the technique still simulates evolutions with significant entanglement and magic. Finally, we show that, surprisingly, there exists a noisy metrology protocol with noise above the threshold for our method to be efficient at all times where local Heisenberg scaling can still be achieved.",
+   "genre_ids": [
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.29881",
+   "title": "Area-Law Embedding of Volume-Law Chaos in an Ergodic Sea",
+   "authors": [
+    "Peng-Fei Zhou",
+    "Shi-Ju Ran"
+   ],
+   "published_at": null,
+   "abstract": "Exponentially large chaotic subspaces inside an ergodic sea evade single-state tensor networks and global spectral probes. We show that embedding complexity decouples from eigenstate entanglement: shallow-circuit partial isometries and effective Hamiltonians remain area-law for volume-law eigenstates. On a spin ladder ($N\\le 80$; local dynamics $N\\le 20$) and $\\mathbb{Z}_2$ lattice gauge theory ($N\\le 31$), compression predicts un-postselected local observables and restricted equilibrium past eigenstate melting and resolves hidden crossovers and spatial doorways without diagonalization.",
+   "genre_ids": [
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.29531",
+   "title": "Pushing tensor networks to the limit: 1 million qubits quantum annealing simulation",
+   "authors": [
+    "Ilia A. Luchnikov",
+    "Stefano Carrazza",
+    "Leandro Aolita"
+   ],
+   "published_at": null,
+   "abstract": "Belief propagation (BP) has turned graph tensor networks into a practical tool for simulating the dynamics of large quantum systems with nontrivial geometry. In existing implementations, however, BP and the gauging and truncation routines built on top of it are executed tensor by tensor, which leaves modern accelerators idle and limits practical system sizes to a few thousand qubits. We show that these routines can be compiled into a short, size-independent sequence of batched operations: tensors of equal degree are stacked into one tall tensor, all messages into one tall message, and every BP sweep, gauge transformation, gate layer and truncation becomes a handful of batched contractions and decompositions executed on a GPU in parallel. A layer of commuting diagonal two-qubit gates, such as the ZZ gates of Trotterized annealing, is applied by a new simple update algorithm for messages, which, unlike the conventional sequential simple update algorithm for the Vidal gauge, runs on the GPU in parallel over all bonds. This allows us to approximately simulate Trotterized adiabatic quantum annealing, within the BP approximation at fixed bond dimension, on random 3-regular graphs with up to one million qubits and 1.5*1e10 two-qubit gates on a single GPU, two to four orders of magnitude more qubits than in typical TN simulations of quantum dynamics.",
+   "genre_ids": [
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.30513",
+   "title": "Learning Quantum Boltzmann Machines from Certified Phase-Estimation Gibbs Samplers",
+   "authors": [
+    "Kourosh Mirsohi"
+   ],
+   "published_at": null,
+   "abstract": "Training a fully visible quantum Boltzmann machine (QBM) whose Hamiltonian is linear in its parameters requires Gibbs-state expectation values at each gradient step. Finite-resolution quantum phase estimation (QPE) can bias these values, so sampler design affects both learning accuracy and resource cost. We express the accepted state of a windowed QPE sampler as a Gibbs state reweighted by an energy-dependent distortion. Its logarithmic spread controls trace distance and gradient bias, yielding projected-gradient guarantees with separate optimisation, sampler-bias and shot-noise terms. An autocorrelation formulation enables convex window design under throughput and far-leakage constraints. Dual bounds and interval arithmetic verify $18$ windows over a continuous spectral interval and certify $14$ within $25\\%$ of the constrained minimum log spread. Under explicit kernel conditions, standard decoding has a boundary-induced distortion floor; extended decoding reduces this obstruction. In small Ising and transverse-field Ising simulations, the tested smooth windows with extended decoding match exact-Gibbs training loss to the reported precision. In a four-qubit example, the expected ideal evolution-cost bound is within $5\\%$ of the trajectory-evaluated cost for the prescribed training budget, although the corresponding loss guarantee remains conservative.",
+   "genre_ids": [
+    "qml",
+    "sim"
+   ]
+  },
   {
    "arxiv_id": "2612.29425",
    "title": "Mixed electric-magnetic basis for Hamiltonian SU(3) simulations",
@@ -152,271 +223,6 @@
    ],
    "published_at": null,
    "abstract": "Estimating the ground state energy of molecular systems in the clamped nucleus approximation is a promising application of fault-tolerant quantum computers. However, approaches such as standard quantum phase estimation (QPE) have rigorous demands in terms of circuit depth and number of logical qubits required. In this work we explore the application of the quantum multiple eigenvalue Gaussian-filtered search (QMEGS) to molecular ground state energy estimation. Using several small molecular systems we empirically validate its Heisenberg-limited scaling and demonstrate that it can achieve similar accuracy to QPE using much shallower circuits. We investigate the dependence of QMEGS performance on the overlap of the trial state with the ground eigenstate and propose strategies to enable energy estimation even for trial states with very small overlaps. Throughout this work we make extensive use of the classical filter function signal that comes from processing the quantum data and show that its inspection can provide additional qualitative and quantitative insights. Finally, we consider the application of QMEGS in a blind situation where the true molecular solutions are not classically known, corresponding to the desired future use case of the algorithm. We propose and demonstrate an improved protocol for estimating ground state energies in this realistic application.",
-   "genre_ids": [
-    "algo",
-    "sim"
-   ]
-  },
-  {
-   "arxiv_id": "2612.29365",
-   "title": "Toward scalable quantum-classical auxiliary-field quantum Monte Carlo: The role of trial state quality",
-   "authors": [
-    "Yu-Ping Lin",
-    "Joshua J. Goings",
-    "Evgeny Epifanovsky",
-    "Martin Roetteler",
-    "Luning Zhao",
-    "Arseny Kovyrshin",
-    "Lars Tornberg",
-    "Anders Broo"
-   ],
-   "published_at": null,
-   "abstract": "The quantum-classical auxiliary-field quantum Monte Carlo method (QC-AFQMC) combines the advantages of quantum-computer-generated trial states with the capacity of classical phaseless AFQMC for treating strongly correlated electronic problems. With high-quality trial states prepared on a quantum computer within a selected active space, classical postprocessing efficiently approaches the full-space ground state through stochastic imaginary-time evolution. Recent developments have significantly reduced per-step costs in classical postprocessing. However, repeating these evaluations throughout a long imaginary-time propagation can still be expensive. In this work, we investigate how improving the quality of trial states reduces the number of steps in classical propagation in AFQMC. Using hydrogen chains with various sizes and correlation strengths, we find that increasing the trial state quality generally improves the AFQMC energy accuracy and lowers the estimated length of imaginary-time propagation for a target statistical uncertainty. In particular, rapid cost reduction occurs in the high-quality regime, where the trial state has close-to-unity overlap with the ground state within the selected active space. Our benchmark suggests that QC-AFQMC with high-quality trial states, potentially prepared on quantum computers, is a promising approach to scalable, high-accuracy computations of large, strongly correlated systems.",
-   "genre_ids": [
-    "sim",
-    "nisq"
-   ]
-  },
-  {
-   "arxiv_id": "2612.29228",
-   "title": "Out-of-equilibrium entanglement Hamiltonian for free fermions with self-similar dynamics",
-   "authors": [
-    "Riccarda Bonsignori",
-    "Viktor Eisler",
-    "Stefano Scopa"
-   ],
-   "published_at": null,
-   "abstract": "We study the entanglement Hamiltonian of a class of one-dimensional hard-core particle systems exhibiting self-similar dynamics under time-dependent external potentials. Our main example is a free-fermion chain subject to a driven linear potential, featuring an interface region with a time-dependent width. In this setting, the two-point correlations retain their equilibrium form only up to a unitary transformation, which nevertheless modifies the entanglement Hamiltonian. In the hydrodynamic scaling limit, this is due to a nontrivial drift of the Fermi points. Using a low-energy description in terms of Dirac fermions in curved spacetime, we show that, despite this drift, the continuum limit of the entanglement Hamiltonian retains a Bisognano-Wichmann form in terms of the comoving energy density. On the lattice, we further show that the entanglement Hamiltonian commutes exactly with a tridiagonal operator, obtained by a linear deformation of a dynamical invariant. Finally, we discuss the analogous construction for a Tonks-Girardeau gas in a time-dependent harmonic trap, thus extending the equilibrium setup to arbitrary driving protocols.",
-   "genre_ids": [
-    "sim"
-   ]
-  },
-  {
-   "arxiv_id": "2612.28782",
-   "title": "Perfect Quantum State Transfer from a Krylov-Space Perspective",
-   "authors": [
-    "Parsa Kafashi",
-    "Niloofar Vardian"
-   ],
-   "published_at": null,
-   "abstract": "We formulate quantum state transfer as a localization problem in Krylov space and use this perspective to engineer transfer Hamiltonians from auxiliary generators with saturating complexity. A reference state or operator selects a dynamically accessible subspace. When the generator on this subspace has a chain representation aligned with the relevant physical states or operators, the auxiliary Lanczos coefficients can be matched to physical couplings and onsite terms. For an endpoint-seeded, excitation-preserving XY chain, the state Krylov basis coincides with the single-excitation site basis, making perfect endpoint transfer equivalent to maximal spread complexity. A fictitious-spin generator then recovers the established square-root coupling profile. Extending the construction to driven spins yields time-dependent couplings and fields, including exact resonant pulse protocols, while more general driving is assessed numerically through a piecewise Magnus expansion. In operator space, a closed Majorana Krylov chain similarly recovers the engineered Ising interactions and transverse fields for measurement-assisted transfer through an uninitialized medium. The full operator evolution supplies the endpoint identities required for decoding, clarifying the distinction between operator localization and qubit transfer. Together, these constructions provide a common framework for coupling design and transfer certification in state and operator Krylov spaces.",
-   "genre_ids": [
-    "sim"
-   ]
-  },
-  {
-   "arxiv_id": "2612.28592",
-   "title": "Updated Results of 3+1D Hamiltonian Lattice Gauge Theories with a $\\theta$-Term",
-   "authors": [
-    "Emil Otis Rosanowski",
-    "Giovanni Cataldi",
-    "M. Cristina Diamantini",
-    "Lena Funcke",
-    "Karl Jansen",
-    "Pietro Silvi",
-    "Carlo A. Trugenberger"
-   ],
-   "published_at": null,
-   "abstract": "Simulating the topological $\\theta$-term of (3+1)D lattice gauge theories is difficult for Monte Carlo methods due to the sign problem, but can be performed using Hamiltonian approaches such as tensor networks, neural quantum states, and quantum simulations. We revisit the Hamiltonian formulation of the (3+1)D lattice $\\theta$-term derived in [PRD 104, 034504 (2021)] via the transfer-matrix method and correct it by including a previously omitted term proportional to $\\theta^{2}$. We compare the resulting lattice Hamiltonian with the one obtained by directly discretizing the continuum Hamiltonian and show that both agree in the naive continuum limit. For a pure compact U(1) lattice gauge theory on a single cube, we exactly diagonalize both Hamiltonians and compute observables, including the topological charge and susceptibility. Finally, we discuss a recent proposal that, in the presence of a $\\theta$-term, compact QED admits a strong-coupling continuum limit described by a string theory.",
-   "genre_ids": [
-    "sim"
-   ]
-  },
-  {
-   "arxiv_id": "2612.27389",
-   "title": "Open collective light-matter and phonon interactions on hybrid CV-DV quantum simulator",
-   "authors": [
-    "Jaber I. Taher",
-    "Muhammad Asaduzzaman",
-    "Isaac Svedberg",
-    "Alexander F. Kemper"
-   ],
-   "published_at": null,
-   "abstract": "Collective light-matter interactions can give rise to extraordinary many-body phenomena, such as superfluorescence. However, simulating their open-system dynamics classically becomes increasingly challenging as the Hilbert-space dimension grows exponentially with the number of emitters. A hybrid continuous-variable-discrete-variable (CV-DV) quantum architecture, in which photons and phonons are encoded in bosonic modes and emitters in qubits, offers a native platform for light-matter interactions. Gate-level circuits are developed for collective emitters coupled to single-mode and multimode environments, with dissipation implemented through a reset-ancilla collision model and with position-dependent couplings. Starting from the Wigner-Weisskopf model, a hierarchy of increasingly realistic models is used to approach free-space collective emission. A finite set of closed modes reproduces the superfluorescent burst but exhibits recurrences. Introducing a lossy mode removes these recurrences, while several damped directional modes capture the reduction in collective emission as the spatial extent of the ensemble increases. Applied to exciton-phonon-photon interactions in lead-halide perovskites, the full quantum simulation reveals exciton-lattice correlations that persist long after the emission burst and are absent in mean-field treatments, and shows how linear and quadratic exciton-phonon couplings enhance or suppress superfluorescence. The results highlight the potential of hybrid architectures for simulating correlated light-matter dynamics.",
-   "genre_ids": [
-    "sim"
-   ]
-  },
-  {
-   "arxiv_id": "2612.26973",
-   "title": "Classical algorithm for Hamiltonian dynamics with Long-Range interactions",
-   "authors": [
-    "Junxiang Huang",
-    "Chuan Wang",
-    "Yusen Wu"
-   ],
-   "published_at": null,
-   "abstract": "Long-range interactions are ubiquitous in quantum many-body systems, and characterizing their global properties--such as return probabilities and excitation-number generating functions--provides essential insight into the underlying quantum dynamics. Yet simulating these quantities poses a fundamental challenge: long-range interactions induce dense interaction graphs that degrade the efficiency of standard locality-based methods, such as cluster expansions and Lieb-Robinson bounds. Moreover, because these global observables often decay exponentially with system size, estimating them requires relative-precision guarantees, which is substantially more demanding than achieving additive error. To probe the boundary between classical simulability and potential quantum advantage, we present the first efficient classical algorithm for global quantum mean values driven by short-time Hamiltonian dynamics with long-range interactions. The fundamental idea is to decompose the logarithm of the global expectation value into connected local dynamical contributions, and the resulting spanning-tree structure enables efficient sampling. Our classical simulation framework naturally incorporates interleaved product quantum channels and, given a uniform positive lower bound on zero-time local outcome probabilities, supports polynomial-time approximate sampling via next-bit conditional log-ratios. This broadens short-time classical relative estimation to summable long-range models and generalizes tree-based cumulant estimation from thermal states to noncommuting dynamics, with numerical benchmarks on quantum systems up to 128 qubits.",
-   "genre_ids": [
-    "sim"
-   ]
-  },
-  {
-   "arxiv_id": "2612.25459",
-   "title": "Preparation of $L$-qubit TFIM ground states can be done in $L/2$ layers of VQCS",
-   "authors": [
-    "Edward Jiang"
-   ],
-   "published_at": null,
-   "abstract": "We show that the ground state of a transverse-field Ising model (TFIM) on even $L$ qubits and arbitrary field strength can always be prepared by a variational quantum-classical simulation (VQCS) circuit ansatz containing $L/2$ layers, thus proving the weak form of a conjecture originally posed by Ho and Hsieh. The strong form of the conjecture regarding the saturation of the expressivity of the ansatz at $L/2$ layers was recently disproved. Our proof uses recent techniques in quantum signal processing (QSP) to reduce the problem to the existence of two polynomials satisfying certain conditions, which we then explicitly construct. Consequently, the rotation angles can be found numerically without simulating the quantum circuit.",
-   "genre_ids": [
-    "nisq",
-    "sim"
-   ]
-  },
-  {
-   "arxiv_id": "2612.25299",
-   "title": "Observing many-body dynamics of a $3+1$D lattice gauge theory on a quantum computer",
-   "authors": [
-    "Umberto Borla",
-    "Na\\\"im E. Mackel",
-    "Kaidi Xu",
-    "Sheng-Hsuan Lin",
-    "Kevin H\\'emery",
-    "Henrik Dreyer",
-    "Enrico Rinaldi",
-    "Jad C. Halimeh"
-   ],
-   "published_at": null,
-   "abstract": "Spatial dimensionality determines which excitations can emerge in quantum many-body systems and how extended objects decay. Advancing large-scale quantum simulations of real-time lattice gauge dynamics from $1{+}1$D and $2{+}1$D to $3{+}1$D, however, has remained a major challenge. Here we simulate a $3{+}1$D $\\mathbb{Z}_2$ lattice gauge theory with dynamical matter on the \\texttt{Quantinuum Helios} trapped-ion processor. We encode a periodic lattice of $4\\times4\\times2$ matter sites in $96$ link qubits. By parallelizing four- and six-body interactions, we schedule $512$ two-qubit gates in $16$ layers per additional time step, a depth independent of lattice volume. In this theory, electric strings can end on point charges, whereas magnetic flux forms loops that bound surfaces called membranes. To probe the role of excitation geometry, we quench a toric-code ground state, matching the energies and local amplitudes for creating charge pairs and elementary flux loops. We observe that electric strings partly regain the length they initially lose while magnetic membranes do not recover, a fundamentally $3{+}1$D asymmetry. In our $2{+}1$D control, where both charges and fluxes are pointlike, electric and magnetic strings shrink and regrow together. In separate quenches exploring the confined and Higgs regimes, we observe signatures of string breaking by charge-pair creation and of membrane puncturing by flux-loop nucleation, a decay channel absent in $2{+}1$D. These experiments set a new benchmark for digital quantum simulation in the full $3{+}1$ dimensions of spacetime, opening a route to studying the thermal stability of topological order in quantum matter and providing lattice analogues of proposed decay mechanisms for cosmic strings and domain walls.",
-   "genre_ids": [
-    "sim",
-    "hardware"
-   ]
-  },
-  {
-   "arxiv_id": "2612.26737",
-   "title": "A Variational Quantum Eigensolver for Electromagnetic Modes in Cold-Plasma-Filled Waveguides",
-   "authors": [
-    "J. M. S\\'anchez Meli\\'an",
-    "G. Amor Roca",
-    "M. J. Mantsinen",
-    "E. Cabrera"
-   ],
-   "published_at": null,
-   "abstract": "We develop a variational quantum eigensolver (VQE) formulation for electromagnetic cutoff modes in cold, magnetized, inhomogeneous plasmas: the eigenmodes at which the propagation constant along the guide vanishes, marking the transition from propagating to evanescent waves. For ordinary (O) modes the electron density enters as a position-diagonal potential. For extraordinary (X) modes we keep the full inverse transverse dielectric tensor, derive the boundary condition at a conducting wall, and obtain a Hermitian operator whose frequency-dependent coefficients make the eigenproblem nonlinear. Because the X-mode operator depends on the frequency being sought, we guess a frequency, compute the corresponding eigenvalue with VQE, and repeatedly halve an interval known to contain the solution until the eigenvalue and the guessed frequency agree. In noiseless statevector simulations with a Gaussian density profile, VQE frequencies match the discrete classical references to within 6x10^-4 % for the first three O and X modes. Field residuals for those modes are at most 0.93% and 0.75%, respectively, and at most 1.9% throughout the scans. The results establish the accuracy and convergence requirements of the formulation in ideal statevector simulations, while finite-shot measurement costs, hardware noise and computational resource scaling remain to be assessed.",
-   "genre_ids": [
-    "nisq",
-    "sim"
-   ]
-  },
-  {
-   "arxiv_id": "2612.25315",
-   "title": "Analytical and adaptive variational dynamics of open quantum systems in phase space",
-   "authors": [
-    "Leo Goutte",
-    "Vincenzo Savona"
-   ],
-   "published_at": null,
-   "abstract": "We derive fully analytical equations of motion for the variational multi-Gaussian dynamics of open bosonic systems in phase space, building on the work of Tosca et al. [Phys. Rev. X 16, 031077 (2026)]. Exploiting the Gaussian structure of the ansatz, the quantum geometric tensor and the Liouvillian gradient reduce to closed-form pair overlaps and multidimensional Hermite polynomials, removing the need for automatic differentiation. Compared to automatic differentiation, the computational cost of the analytical gradients is up to two orders of magnitude cheaper, and they allow a significantly more expressive ansatz at comparable cost. We use them to simulate the stabilization, bit-flip rates, and a CNOT gate of two-mode cat qubits far from the adiabatic regime, where non-Gaussian correlations between memory and buffer require a multi-Gaussian representation of the state including up to $256$ Gaussians. Finally, we introduce an adaptive scheme in which the number of Gaussians is dynamically varied to keep the variational residual constant, further improving the efficiency of the variational dynamics.",
-   "genre_ids": [
-    "sim"
-   ]
-  },
-  {
-   "arxiv_id": "2612.25298",
-   "title": "UV/Vis Absorption Spectra from Short Quantum Circuits via a Dual-Measurement Scheme",
-   "authors": [
-    "Ludwig N\\\"utzel",
-    "Nina Stockinger",
-    "Michael K\\\"uhn",
-    "Michael J. Hartmann"
-   ],
-   "published_at": null,
-   "abstract": "Accurate prediction of ultraviolet-visible absorption spectra is crucial for developing photocatalysts and light-harvesting materials, yet classical computational approaches fail to scale efficiently or maintain accuracy for strongly correlated molecular systems. We introduce Autocorrelation and Transition Hadamard tests for ENergies and Absorption (ATHENA), a dual-measurement quantum algorithm that simultaneously determines both excitation energies and transition dipole moments required for constructing such spectra, reducing circuit depths by up to 2 orders of magnitude compared to phase estimation. Our protocol separates the measurement of vertical excitation energies from those of transition dipole moments by time-evolving specific trial states. First, we extract excitation energies and eigenbasis expansion coefficients through autocorrelation function measurements. Second, we measure unitarily evolved dipole operator components using the same trial states to determine transition dipole moments that are scaled by eigenbasis expansion coefficients. By combining amplitudes from both measurement channels, the a priori unknown expansion coefficients cancel out, isolating the transition dipole moments. Classical simulations confirm the approach's viability by successfully reconstructing absorption spectra of azulene in active spaces up to 20 qubits. The algorithm is thus a promising candidate for early fault-tolerant quantum computers, which can execute only a limited number of logical gates per circuit at sufficiently low logical error rates.",
-   "genre_ids": [
-    "sim"
-   ]
-  },
-  {
-   "arxiv_id": "2612.26948",
-   "title": "Gutzwiller Projected Fermionic Neural Quantum States for Quantum Spin Liquid candidates",
-   "authors": [
-    "Fabian D\\\"oschl",
-    "Francesco Conoscenti",
-    "Hannah Lange",
-    "Juan Carrasquilla",
-    "Ashvin Vishwanath",
-    "Clemens Kuhlenkamp",
-    "Annabelle Bohrdt"
-   ],
-   "published_at": null,
-   "abstract": "Quantum spin liquids lack conventional magnetic order, and are instead characterized by long range entanglement, emergent gauge structure and, in gapped phases, topological order. Capturing these non local properties with numerical methods remains difficult, since a low variational energy alone does not guarantee a correct representation. Here, we introduce Gutzwiller projected hidden fermion determinant states (G-HFDS) for spin $1/2$ systems. On exactly diagonalizable $J_1$-$J_2$ square lattice Heisenberg models, the G-HFDS matches the variational energies of a vision transformer with about half the number of parameters, while learning the non-trivial sign structure more accurately and reaching a lower infidelity. It shows entanglement consistent with a volume-law scaling already at random initialization and reproduces the entanglement spectrum of the ground state with almost uniform accuracy. Finally, its quantum geometric tensor is less affected by sampling noise, which allows for weaker regularization during optimization. We apply the G-HFDS to the chiral spin liquid phase of the triangular lattice $J_1$-$J_\\chi$ model. On a $9\\times6$ torus, we obtain both quasi degenerate ground states and follow them under flux insertion, finding a quantized spin quantum Hall response $\\sigma^s_{xy}$. Using Bennett's acceptance ratio estimator, we evaluate the entanglement of arbitrary superpositions within the ground state manifold from a single set of samples. The resulting minimally entangled states show semionic statistics, consistent with a Kalmeyer-Laughlin state. Our work paves the way for accurate large scale simulations of quantum spin liquid states and their characterization.",
-   "genre_ids": [
-    "qml",
-    "sim"
-   ]
-  },
-  {
-   "arxiv_id": "2612.25270",
-   "title": "Calibrating Rydberg atom quantum simulator from many-body dynamics using diffusion transformer",
-   "authors": [
-    "Tianyi Yan",
-    "Feng-Yuan Kuang",
-    "Weibin Li"
-   ],
-   "published_at": null,
-   "abstract": "The interatomic distances of a programmable Rydberg atom array fix the interaction strengths in its many-body Hamiltonian, yet verifying them by imaging becomes increasingly demanding as array size grows. Here we show that the geometry of a one-dimensional Rydberg atom chain can instead be read out from the many-body dynamics that the geometry itself generates. A conditional diffusion transformer (DiT) infers all nearest-neighbor bond lengths from site-resolved occupation time series following a quench from the all-ground state $|\\mathbf{0}\\rangle$, assuming only the known form of the Hamiltonian. The interaction strength $C_6$ is never supplied, even though training spans more than two orders of magnitude in $C_6$. A model trained on chains of $L=3$-$7$ recovers bond lengths for displacements as small as $0.5~\\mu$m ($\\approx6\\%$ of the nominal lattice spacing), including multiple simultaneous defects. For single-defect tests, median absolute errors over distorted bonds at $L=5,6,7$ are $0.059$, $0.069$, $0.066~\\mu\\mathrm{m}$ (weak) and $0.058$, $0.301$, $0.050~\\mu\\mathrm{m}$ (intermediate). Temporal rotary positional embeddings (RoPE) and spatial attention with linear biases (ALiBi) enable inference at $L=8$-$11$ without retraining; at weak interactions the single-defect error rises from $0.069~\\mu\\mathrm{m}$ at $L=8$ to $0.152~\\mu\\mathrm{m}$ at $L=11$. Blockade-subspace leakage is crucial and distortion-dependent at weak and intermediate $C_6$ (where recovery is good) but strongly suppressed under strong blockade, where kinetically constrained dynamics become insensitive to bond length. Success and failure of the inference are thus set by how much geometric information the dynamics retain. These results identify the dynamical window between strong blockade and the interaction-free regime in which a neutral-atom array can calibrate its own geometry.",
-   "genre_ids": [
-    "sim",
-    "qml"
-   ]
-  },
-  {
-   "arxiv_id": "2612.27222",
-   "title": "Quantum simulation of monopole dynamics in three-dimensional spin ice",
-   "authors": [
-    "Julian Boesl",
-    "Rafael Flores-Calder\\'{o}n",
-    "Eli Chertkov",
-    "David Hayes",
-    "Henrik Dreyer",
-    "Andrew C. Potter",
-    "Michael Knap",
-    "Frank Pollmann",
-    "Michael Foss-Feig"
-   ],
-   "published_at": null,
-   "abstract": "The apparent lack of isolated magnetic monopoles in nature is a long-standing mystery: Electrodynamics allows for their existence, and even a single monopole would explain the observed quantization of electric charge, yet many attempts to find them have been unsuccessful. However, monopoles can exist as emergent quasiparticles in frustrated quantum magnets known as spin ice, and while individual monopoles have not been directly observed in these materials, there is strong indirect evidence for their presence. Here, we use the Helios 98-qubit trapped-ion quantum computer to simulate spin ice on a three-dimensional pyrochlore lattice, controllably preparing emergent monopoles and visualizing their dynamics. By tuning the Hamiltonian and the initial temperature, we use injected monopoles to probe the energetic and entropic mechanisms that drive a transition between confinement and deconfinement in the emergent $U(1)$ lattice gauge theory. Adapting a monopole detection experiment carried out at Stanford, we measure the magnetic flux through a plane after a quench into the deconfined phase. The $U(1)$ gauge structure and associated Gauss' law connects the fluctuations of this flux to fluctuations of charge density, heralding the presence of unbound monopoles. These results establish quantum computers as a platform for studying the dynamics of emergent gauge theories in three dimensions.",
-   "genre_ids": [
-    "sim"
-   ]
-  },
-  {
-   "arxiv_id": "2612.26683",
-   "title": "Efficient Quantum Time Evolution of Burgers' and Navier-Stokes Equations via Tensor Networks",
-   "authors": [
-    "Moshe Inger",
-    "Steven Frankel"
-   ],
-   "published_at": null,
-   "abstract": "Simulating the nonlinear, non-unitary convection of fluid flow on quantum hardware is fundamentally hindered by exponential state preparation costs and the incompatibility of convective advection with unitary quantum mechanics. We propose an end-to-end quantum algorithmic framework for the incompressible Navier-Stokes equations that addresses these bottlenecks, and we also validate many of its components. By utilizing a Matrix Product State (MPS) architecture with sequential Singular Value Decomposition (SVD) truncation, we bound global entanglement and reduce the circuit complexity of dense fluid state preparation. The core nonlinear evolution is developed and validated on the two dimensional Burgers' equation, where spatial derivatives are discretized, block-encoded as Matrix Product Operators (MPOs), and advanced via a Trotterized Linear Combination of Unitaries (LCU). To lift this scheme to a fully coherent Navier-Stokes solver, we enforce fluid incompressibility using the Harrow-Hassidim-Lloyd (HHL) algorithm for the pressure Poisson equation, which we test numerically and validate, and execute the fractional-step update through a purely coherent LCU state-addition circuit. Stabilized by Fixed-Point Amplitude Amplification (FPAA) to prevent exponential success probability decay, our proposed framework tracks convective nonlinearities and viscous dissipation across multiple time steps. This approach could achieve significant memory compression while controlling circuit depth, establishing a pathway for computational fluid dynamics on fault-tolerant quantum architectures, which becomes scalable conditional on developing a fast-forwarding algorithm and preconditioning of the pressure solve.",
-   "genre_ids": [
-    "sim"
-   ]
-  },
-  {
-   "arxiv_id": "2612.25302",
-   "title": "Systematic Uncertainties in Real-Time Lattice Simulations of Continuum Gauge Theories",
-   "authors": [
-    "Anthony N. Ciavarella",
-    "Sebastian Grieninger",
-    "Christian W. Bauer"
-   ],
-   "published_at": null,
-   "abstract": "Simulating the dynamics of lattice gauge theories requires an expansion in a small lattice spacing $a$, a large lattice volume $L$, a truncation $\\Lambda$ of bosonic degrees of freedom, and in most cases a small Trotter step size. To obtain continuum predictions, the resulting systematic uncertainties from these approximations must be estimated from the simulation data alone. In this work, a procedure for such an estimate is developed and tested on the massless Schwinger model, where results are known analytically. Extracting the temporal and spatial scales directly from dynamical simulations allows us to determine the parameters directly from the Trotterized Hamiltonian. We develop improved expressions for the measured observables, and for the charge density they give lattice artifacts that vanish quadratically in the lattice spacing. Our results demonstrate that qualitative measurements with O(10%) systematic uncertainties are possible with as few as 24 qubits.",
-   "genre_ids": [
-    "sim"
-   ]
-  },
-  {
-   "arxiv_id": "2612.26402",
-   "title": "Quantum HiPPO State-Space Memory via Schr\\\"odingerization, LCHS, and QSVT: Exact Block-Encodings, Interaction-Picture Fast-Forwarding, and Honest Resource Limits",
-   "authors": [
-    "Amin Ebrahimi"
-   ],
-   "published_at": null,
-   "abstract": "Structured State Space Models (SSMs) built on High-order Polynomial Projection Operators (HiPPO) compress long sequential histories via linear ordinary differential equations (ODEs), yet existing quantum SSM proposals wrap variational circuits around classical layers without dynamics-level complexity guarantees. We formulate the HiPPO memory ODE directly as a quantum linear-dynamics problem combining Schr\\\"odingerization, Linear Combination of Hamiltonian Simulation (LCHS), and Quantum Singular Value Transformation (QSVT). We prove that the scaled Legendre generator satisfies $A = V\\Theta V - \\hat{N} = \\frac{1}{2}(I + K + vv^\\top)$, guaranteeing strict dissipativity ($A + A^\\top \\succeq I$) while revealing strong non-normality: $\\rho(A) = N$ whereas $\\|A\\|_2 = \\Theta(N^2)$. Using a Cuccaro ripple-carry adder and linear combination of unitaries (LCU), we construct and verify at the gate level an explicit block-encoding $U_A$ on $2n + O(1)$ qubits with normalization $\\alpha_A = 2N^2 - 1$ ($\\alpha_A/\\|A\\|_2 \\to \\pi$), and prove a log-time reduction requiring evolution time $\\ln L$. For the Fourier variant (HiPPO-FouT), we resolve a $0.30$-error closure pitfall via Dirichlet endpoint averaging ($A_F = 2qq^\\top + D$), prove linear norm $\\|A_F\\|_2 \\approx 3.43\\,N$, and fast-forward $e^{-D\\tau}$ in $O(n)$ gates. Finally, we establish an end-to-end resource ledger incorporating Holevo readout bounds, energy-capture post-selection ceilings $p^\\star$, classical $\\ell_2$-sampling dequantization, memory capacity vs.\\ variational QRNNs, and genomic fingerprint benchmarks.",
    "genre_ids": [
     "algo",
     "sim"

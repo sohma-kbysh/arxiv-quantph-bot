@@ -1,6 +1,87 @@
 {
- "generated_at": "2026-12-21T07:12:24Z",
+ "generated_at": "2026-12-21T11:38:01Z",
  "papers": [
+  {
+   "arxiv_id": "2612.31134",
+   "title": "Compression of 2D quantum circuits with belief propagation",
+   "authors": [
+    "Sean Casey",
+    "Niall F. Robertson"
+   ],
+   "published_at": null,
+   "abstract": "Variational compression with matrix product operators (MPOs) is an established way to reduce depth in one-dimensional (1D) quantum circuits, but quasi-1D methods do not carry over at scale in two-dimensional (2D) circuits. To allow variational compression to take full advantage of the 2D connectivity in existing quantum hardware, we introduce a method that uses tensor network operators (TNOs) -- higher-dimensional generalisations of MPOs -- to create a general bridge from the existing 1D algorithms to 2D circuit compression. We use belief propagation (BP) to approximate the contractions and introduce a number of techniques to create a scalable algorithm for computing the relevant cost function and its gradient efficiently. These techniques are amalgamated into a single ``BP cost-and-gradient oracle'' that can be applied with a variety of optimisation algorithms developed and analysed in the 1D circuit compression literature. We demonstrate the algorithm by achieving significant compression of the time evolution of the Ising and XXZ models on a $10\\times 10$ square grid.",
+   "genre_ids": [
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.30468",
+   "title": "Quantum Computing of Ground- and Excited-State Electronic Properties of Donor-Acceptor Organic Photovoltaic Materials Using VQE and qEOM",
+   "authors": [
+    "Nambury Surendra Babu"
+   ],
+   "published_at": null,
+   "abstract": "We report a quantum-computing simulation of ground- and excited-state properties of a donor-acceptor organic photovoltaic model based on 3-methylthiophene (P3MT), benzo[c][1,2,5]oxadiazole (BzOx), and 4,7-bis(thienyl)benzo[c][1,2,5]oxadiazole (T-BzOx-T) as a donor-acceptor-donor (D-A-D) repeat-unit proxy. Hartree-Fock calculations with the STO-3G basis were used to construct a two-electron/two-orbital (2e,2o) active space containing the HOMO and LUMO. The fermionic Hamiltonian was mapped using the ParityMapper with two-qubit symmetry reduction. Ground-state energies were obtained with a UCCSD-based variational quantum eigensolver (VQE), and low-lying excitation energies with quantum Equation-of-Motion (qEOM). VQE energies agree with exact diagonalization of identical reduced Hamiltonians within 0.000231 mHartree for the D-A-D system. The lowest singlet excitation energy decreases from 4.7262 eV for P3MT to 3.0362 eV for BzOx and 2.9778 eV for T-BzOx-T, corresponding to a red shift from about 262 to 416 nm. The D-A-D system has a larger ground-state dipole moment (3.3770 D), lower ionization potential (4.7655 eV), and lower triplet excitation energy (2.0171 eV) than the isolated donor. Expanding the active space from (2e,2o) to (4e,4o) lowers the D-A-D ground-state energy by about 2.0 mHartree (0.055 eV). A Scharber-model workflow gives an estimated open-circuit voltage of 2.42 V, treated only as a molecular-level methodological estimate. Runtime benchmarking shows that statevector VQE is about three times slower than exact diagonalization at two qubits and about 73 times slower at six qubits; therefore, no quantum advantage is claimed. The study provides a reproducible workflow linking molecular electronic structure, excited-state spectroscopy, and photovoltaic descriptors, while identifying active-space, basis-set, and solid-state limitations for quantitative materials prediction.",
+   "genre_ids": [
+    "nisq",
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.29543",
+   "title": "Efficient Codesigned Bravyi--Kitaev Superfast Circuits for Fermionic Simulation on Heavy-Hex Hardware",
+   "authors": [
+    "Francesco Paganelli",
+    "Michele Grossi",
+    "Joana Fraxanet",
+    "Pedro Rivero",
+    "Vedran Dunjko",
+    "Jordi Tura",
+    "Enrique Rico"
+   ],
+   "published_at": null,
+   "abstract": "Simulating the real-time evolution of two-dimensional fermionic systems on qubits requires a fermion-to-qubit mapping compatible with the hardware connectivity. The Jordan-Wigner transformation produces Pauli strings, or fermionic SWAP overheads, that grow with system size, while local fermionic encodings bound the Pauli weight at the cost of additional qubits, a benefit that is lost when the encoded terms do not match the coupling graph and must be routed. Here we show that codesigning the encoding with the device can restore this benefit. We map the Bravyi-Kitaev superfast encoding of the honeycomb lattice onto the heavy-hex connectivity of IBM processors, placing data qubits on the edge sites and using the vertex sites as parity ancillas. We prove that ordering the edges by a proper edge coloring minimizes the maximum Pauli weight of the hopping terms, and construct circuits that implement a second-order Trotter step without SWAP gates, with a two-qubit depth of 36 independent of system size and a gate count linear in the number of modes. At 62 modes, this uses 3.6 times fewer gates and a depth 37 times smaller than generic routing, and the depth falls below that of Jordan-Wigner fermionic-SWAP networks beyond about 100 modes. We demonstrate the approach on ibm\\_boston, simulating the dynamics of the spinless t-V model on 62 modes with 144 qubits, in circuits of up to 6,479 CZ gates at depth 189. Because the codesigned circuits are shallow, they retain enough signal for error mitigation, combining dynamical decoupling, Pauli twirling, readout mitigation, and training with fermionic linear optics, to reduce the deviation from tensor-network references by a factor of 6 to 12 and recover the dynamics of the sublattice imbalance, the interaction energy, and the particle current. These results show that codesign makes local fermionic encodings practical on current quantum hardware.",
+   "genre_ids": [
+    "sim",
+    "hardware"
+   ]
+  },
+  {
+   "arxiv_id": "2612.29406",
+   "title": "Bridging classically selected and quantum-sampled configuration interaction through spin projection and orbital optimization",
+   "authors": [
+    "Nikhil Kodali",
+    "Soham Bhandary",
+    "Debasmita Bhoumik",
+    "Dhinakaran Vinayagamurthy",
+    "Phani Motamarri"
+   ],
+   "published_at": null,
+   "abstract": "Selected configuration interaction (SCI) approximates molecular electronic wavefunctions in a subset of Slater determinants, chosen classically or drawn from quantum measurements. A central challenge in SCI is achieving high accuracy within computationally tractable determinant spaces. While considerable effort has focused on improving determinant selection, a complementary approach is to improve the accuracy achievable with a given number of determinants. To this end, we introduce PrOSCI, a spin-projected, orbital-optimized SCI method that selects the important determinants from given occupation strings, alternates selection with orbital updates, adds a closed-form second-order correction to the spin-projected energy and extrapolates that energy to zero correction. Across seven representative molecular Hamiltonians, orbital optimization gives up to 4.2$\\times$ lower errors in the variational energy. For iron--sulfur clusters, spin projection with the proposed correction gives up to 19$\\times$ lower errors than those of the Epstein--Nesbet-corrected variational energy. Extrapolations reproduce exact [2Fe-2S] and N$_2$ energies within 0.06 millihartree. Combined with PrOSCI, heat-bath CI and TrimCI reach up to 11$\\times$ and 64$\\times$ lower errors in the second-order-corrected energy than in stand-alone runs. For [4Fe-4S] with $3\\times10^6$ determinants, the extrapolated energy of PrOSCI lies 3.1 millihartree above the near-exact density matrix renormalization group estimate. Its second-order-corrected energy has a 1.4$\\times$ lower error than that of stand-alone TrimCI from localized orbitals with the same number of determinants and 2.8$\\times$ lower than that of stand-alone heat-bath CI with $9.7\\times10^6$ determinants. With strings sampled from local unitary cluster Jastrow circuits on an IBM Nighthawk quantum processor, PrOSCI matches these accuracies within 0.1 millihartree.",
+   "genre_ids": [
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.31330",
+   "title": "Computational complexity of sample-based quantum diagonalization",
+   "authors": [
+    "Joel Rajakumar",
+    "Su-un Lee",
+    "Riccardo Molteni",
+    "Leo Zhou",
+    "Javier Robledo-Moreno",
+    "Kunal Sharma",
+    "Will Kirby",
+    "Abhinav Deshpande"
+   ],
+   "published_at": null,
+   "abstract": "Sample-based quantum diagonalization (SQD) methods estimate ground-state energies by classically diagonalizing a Hamiltonian in a subspace spanned by configurations sampled from a quantum computer. One such algorithm, sample-based Krylov quantum diagonalization (SKQD), admits a convergence guarantee under conditions similar to those for quantum phase estimation, with the additional requirement that the ground state be approximately sparse in a known product basis. This sparsity condition raises the question of whether such methods can outperform classical algorithms for approximating ground states. Here we construct a family of local Hamiltonians for which estimating the ground-state energy to a specified inverse-polynomial accuracy is at least as hard as integer factoring, and show that SKQD achieves that accuracy in polynomial time. More generally, we show that finding a polynomially sized set of configurations on which classical diagonalization certifies low energy is solvable by SKQD and complete for $\\mathsf{FNP} \\cap \\mathsf{FBQP}$, the class of search problems solvable on a quantum computer and verifiable on a classical one. Thus SKQD achieves the full computational power of sample-based methods and can realize any instance of classically verifiable quantum advantage. These hard instances illustrate problem features that can lead to SKQD outperforming classical solvers. We characterize corresponding parameter regimes in which our improved convergence bounds guarantee inverse-polynomial accuracy for SKQD but only constant accuracy for a classical analogue of SKQD, the truncated power method.",
+   "genre_ids": [
+    "complexity",
+    "sim"
+   ]
+  },
   {
    "arxiv_id": "2612.31274",
    "title": "Primitive Gates for $\\Sigma(36\\times 3)$ on a Heterogeneous Qudit Architecture",
@@ -139,92 +220,6 @@
    "published_at": null,
    "abstract": "We propose a framework for optimizing quantum circuits using their error generators in approximating time evolution unitaries. The error generator, expressed in the Pauli basis, can be efficiently approximated for each part of the circuit via the Magnus expansion and accumulated for the entire evolution using Pauli propagation. We demonstrate the framework in choosing the optimal Trotterization sequence and, subsequently, variationally minimizing the error in approximating time evolutions. Measuring error in the generator norm also turns each variational update into a quadratic optimization, resulting in faster descent than tensor-network alternatives. We apply this framework to simulate several one- and two-dimensional many-body Hamiltonians with short- and long-range interactions. We consider both unitary and state-dependent settings. In these examples, we observe several times smaller error relative to both second-order product formulas and tensor-network optimizations. This framework offers a promising route to shallower quantum-simulation circuits through classical optimization tailored to the Hamiltonian and the target state.",
    "genre_ids": [
-    "sim"
-   ]
-  },
-  {
-   "arxiv_id": "2612.29370",
-   "title": "False vacuum decay near a tricritical point on quantum hardware",
-   "authors": [
-    "Joana Fraxanet",
-    "James Ingoldby",
-    "Michael Spannowsky",
-    "Simon Williams",
-    "Matthew Wingate"
-   ],
-   "published_at": null,
-   "abstract": "False-vacuum decay is a paradigmatic non-perturbative phenomenon whose real-time dynamics remain challenging to simulate classically. Quantum computers offer a promising alternative, but resolving these dynamics on noisy hardware requires careful validation. The O'Brien-Fendley spin chain provides a controlled setting to test semiclassical predictions and assess the capabilities of present-day quantum processors. The model supports a phase with three coexisting vacua, near to its tricritical point, whose degeneracy is lifted by a longitudinal symmetry-breaking magnetic field to produce metastable states. We show using tensor-network simulations that the decay rates exhibit the expected semiclassical scaling, consistent with predictions based on an independently calculated kink mass. We implement the corresponding Trotterised dynamics on an IBM quantum processor using 80 qubits. Benchmarking the hardware results against TDVP and noiseless Trotterised tensor-network simulations distinguishes Trotterisation errors from hardware noise and identifies the limitations imposed by circuit depth. Among the error-mitigation techniques tested, operator decoherence renormalisation substantially improves agreement with noiseless circuit simulations, enabling the hardware measurements to resolve how false-vacuum dynamics depends on the magnetic field strength.",
-   "genre_ids": [
-    "sim",
-    "nisq"
-   ]
-  },
-  {
-   "arxiv_id": "2612.29316",
-   "title": "Optimal learning of quantum spin chains at any temperature",
-   "authors": [
-    "Leeseok Kim",
-    "Luis Pedro Garc\\'ia-Pintos"
-   ],
-   "published_at": null,
-   "abstract": "Learning the parameters of a many-body Hamiltonian from its Gibbs states is a fundamental task in quantum science. Despite substantial effort, whether optimal protocols exist across all temperature regimes has remained open even for one-dimensional (1D) systems. We close this gap by proposing a sample- and time-optimal protocol that learns unknown 1D finite-range Hamiltonians from their Gibbs states at any temperature $\\beta^{-1}$, using only local Pauli measurements. Building on the framework of Anshu et al. [\\href{https://www.nature.com/articles/s41567-021-01232-0}{Nature Physics \\textbf{17}, 931-935 (2021)}], we achieve optimal sample complexity by exploiting the spatial locality of thermal correlations to bound the propagation of errors from local expectation values to Hamiltonian parameters independently of the system size. Optimal time complexity follows from a new classical algorithm that computes all required local expectation values of $n$-qubit 1D Gibbs states to accuracy $\\zeta$ in time $\\mathcal O(ne^{\\mathcal O(\\beta)}\\zeta^{-p})$ for any fixed $p>0$. The same construction yields a classical algorithm for approximating the full Gibbs state in time $e^{\\mathcal O(\\beta)}\\operatorname{poly}(n,1/\\varepsilon)$, yielding, to our knowledge, the first polynomial-time guarantee for $\\beta=\\mathcal O(\\log n)$.",
-   "genre_ids": [
-    "sim"
-   ]
-  },
-  {
-   "arxiv_id": "2612.29058",
-   "title": "Coherent-core simulation of interacting fermionic dynamics",
-   "authors": [
-    "Pablo Bermejo",
-    "M. Cerezo"
-   ],
-   "published_at": null,
-   "abstract": "We use our coherent-core simulation (CCS) framework to simulate the dynamics of one- and two-dimensional Fermi-Hubbard models studied on IBM and Google's Willow quantum processors, respectively, with up to 120 qubits. Rather than evolving the entire lattice, we exploit its geometry and the conservation of particle number to perform calculations on different coherent subsystems and combine their predictions to account for correlations between them. For the 120-mode chain, we calculate all one- and two-mode occupation correlators in approximately 4.97-6.56 seconds on a laptop GPU, over 5400 and 490 times faster than matrix product operator and temporal matrix product state simulations, respectively, and 25-33 times faster than the reported IBM quantum device execution time. For the two-dimensional model, we calculate all one- and two-mode occupation correlators for lattices of up to 72 fermionic modes. On the 32-mode benchmark, CCS reduces the error in the staggered magnetization by factors of approximately 114 and 6 relative to Majorana propagation and Patchwork Propagation, respectively, while using substantially less reported memory. Interestingly, for the one-dimensional chain CCS reproduces a late-time increase in the magnetization observed experimentally but missed by lower-bond-dimension tensor-network simulations. Conversely, for the two-dimensional lattice both CCS and Patchwork Propagation predict an increase absent from the experimental data. Our results demonstrate the potential of CCS for studying interacting fermionic dynamics and assessing the accuracy of large quantum simulations.",
-   "genre_ids": [
-    "sim"
-   ]
-  },
-  {
-   "arxiv_id": "2612.28672",
-   "title": "Simulating (3+1)D SU(2) Hamiltonian lattice gauge theory with a topological $\\theta$-term",
-   "authors": [
-    "Giovanni Cataldi",
-    "Emil Otis Rosanowski",
-    "Pietro Silvi",
-    "Lena Funcke"
-   ],
-   "published_at": null,
-   "abstract": "We numerically study the topological $\\theta$-term in (3+1)D pure SU(2) Yang-Mills theory using a sign-problem-free Hamiltonian lattice formulation, exact diagonalization on a single periodic cube, and minimal field truncation. At strong coupling, the ground state changes from the electric vacuum to winding flux loops at a truncation-dependent level crossing, followed by further crossings, all visible in the electric flux, magnetic energy, and topological charge. We also analyze the entanglement entropy to assess prospects for tensor-network and quantum-computing studies at larger volumes.",
-   "genre_ids": [
-    "sim",
-    "other"
-   ]
-  },
-  {
-   "arxiv_id": "2612.27778",
-   "title": "A Multi-GPU Study of 2D Operator Dynamics: Timing, Autocorrelation, and Pauli Weight",
-   "authors": [
-    "Paolo D'Alberto"
-   ],
-   "published_at": null,
-   "abstract": "Simulating the dynamics of an operator on a two-dimensional lattice is a compromise among memory, speed, and the accuracy of the observables we want to compute and, eventually, measure in practice. We use tensor networks and our own GPU-native implementation to investigate three things: the performance available from the several GPUs of a single node, the role of the precision of the linear-algebra routines, and the numerical quirks and pitfalls that appear as the lattice grows toward the scale of today's largest quantum processors, about a thousand qubits. A mixed-precision SVD and QR make a step about 5x faster on one card and closer to double precision; two and three cards add about 1.7x and 2.5x. We follow lattices of up to 21x21 sites for tens of Trotter steps (epsilon=0.1), and 1024 qubits for a short perturbed-coupling scan. Where the estimate of the Pauli weight fails, the simulation shows it from the inside: the weight map jumps in one step while the autocorrelation stays smooth. Exact contractions on strips of two to five rows show that the exact weight of the stored state has no jump, and we trace ours to two causes: a shortcut of the estimate, which keeps only the diagonal terms of the sum and whose exact value goes wrong on a lattice with loops, and our restart of a few messages, which moved the belief propagation onto it. With the messages kept the jump is gone. What remains is a quiet difference between the belief propagation with vector messages and the one with matrix messages, which we measure and leave open.",
-   "genre_ids": [
-    "sim"
-   ]
-  },
-  {
-   "arxiv_id": "2612.29264",
-   "title": "Estimating molecular ground state energies using a quantum Gaussian-filtered search",
-   "authors": [
-    "Wendy M. Billings",
-    "Martin Head-Gordon",
-    "K. Birgitta Whaley"
-   ],
-   "published_at": null,
-   "abstract": "Estimating the ground state energy of molecular systems in the clamped nucleus approximation is a promising application of fault-tolerant quantum computers. However, approaches such as standard quantum phase estimation (QPE) have rigorous demands in terms of circuit depth and number of logical qubits required. In this work we explore the application of the quantum multiple eigenvalue Gaussian-filtered search (QMEGS) to molecular ground state energy estimation. Using several small molecular systems we empirically validate its Heisenberg-limited scaling and demonstrate that it can achieve similar accuracy to QPE using much shallower circuits. We investigate the dependence of QMEGS performance on the overlap of the trial state with the ground eigenstate and propose strategies to enable energy estimation even for trial states with very small overlaps. Throughout this work we make extensive use of the classical filter function signal that comes from processing the quantum data and show that its inspection can provide additional qualitative and quantitative insights. Finally, we consider the application of QMEGS in a blind situation where the true molecular solutions are not classically known, corresponding to the desired future use case of the algorithm. We propose and demonstrate an improved protocol for estimating ground state energies in this realistic application.",
-   "genre_ids": [
-    "algo",
     "sim"
    ]
   }

@@ -1,6 +1,54 @@
 {
- "generated_at": "2026-12-21T07:12:24Z",
+ "generated_at": "2026-12-21T11:38:01Z",
  "papers": [
+  {
+   "arxiv_id": "2612.30250",
+   "title": "Competing nonlinearities in atom-based quantum transduction",
+   "authors": [
+    "James C. Bainbridge",
+    "Thomas B. Smith",
+    "Gargi Tyagi",
+    "John G. Bartholomew",
+    "Andrew C. Doherty",
+    "Michael J. Steel",
+    "Mikolaj K. Schmidt"
+   ],
+   "published_at": null,
+   "abstract": "Efficient and high-fidelity transduction of quantum information between microwave and optical frequencies would enable novel architectures for large-scale quantum computing and networking. Quantum transducers that employ atomic ensembles in solids (e.g. Er$^{3+}$ or Yb$^{3+}$) require a strong optical drive to bridge the large spectral gap between the two frequency regimes. However, this drive can induce unwanted parasitic processes that limit the quality of transduction. Here we present a compact, generalized framework, based on a multi-parameter Schrieffer-Wolff method, that allows us to characterize the effective microwave-optical interaction terms of an atom-based transducer to arbitrary order. We focus on the impact of off-resonant two-mode squeezing, and a family of Kerr-like nonlinearities. We investigate their impact on the efficiency and fidelity of transduction of number states, coherent states, and Gottesman-Kitaev-Preskill states, identifying parameter regimes where these effects may be mitigated. Our work provides deeper insights into the challenges to be faced in realizing atom-based transducers, as well as future opportunities for sharing large-scale photonic resource states across widely-separated frequency regimes.",
+   "genre_ids": [
+    "network"
+   ]
+  },
+  {
+   "arxiv_id": "2612.30850",
+   "title": "Design and Implementation of a Multi-Level Compiler Infrastructure for Quantum Internet Programs running on the Qoala Runtime",
+   "authors": [
+    "Sacha Bernheim",
+    "Bart van der Vecht",
+    "Davide Ferrari",
+    "Diego Rivera",
+    "Stephanie Wehner"
+   ],
+   "published_at": null,
+   "abstract": "Quantum internet applications integrate classical control, local quantum operations, and entanglement and classical communication across loosely integrated nodes under strict protocol-level ordering constraints. While Qoala and QNodeOS provide programming and execution abstractions for such applications, there is no compiler infrastructure that systematically lowers Qoala programs to executable node-level code while enabling optimization. We present the first end-to-end compiler pipeline for Qoala quantum internet programs, built on an MLIR-based multi-IR architecture aligned with the Qoala execution model. On top of this pipeline we implement optimization passes and static analyses that target the dominant fidelity-loss mechanism in this setting --- qubit idle time during entanglement generation and classical communication. We evaluate the compiler on a rotation-merging benchmark, blind quantum computing with both teleportation and remote state preparation, a ping-pong teleportation benchmark, and a multi-node GHZ-state generation benchmark, using density-matrix simulation and correlating the simulated success probability or correlation rate with our static metrics. Block reordering yields measurable fidelity gains in latency-dominated regimes, where qubit idle time during entanglement generation dominates the error budget, while compilation overhead remains modest. The IR-derived ESP reproduces the qualitative optimized vs unoptimized gap observed in simulation, making static analysis a practical proxy when comparing compilation strategies before running full-stack simulation.",
+   "genre_ids": [
+    "network",
+    "crypto"
+   ]
+  },
+  {
+   "arxiv_id": "2612.31034",
+   "title": "Quantum Networks beyond Graph States",
+   "authors": [
+    "Alexander Pirker"
+   ],
+   "published_at": null,
+   "abstract": "We present a protocol to distribute any quantum state in a quantum network. First, we identify requests to distribute a quantum state with a quantum circuit acting on a known, fixed, input state. Next, we divide the circuit into Clifford and Non-Clifford parts. We associate each sub-circuit with entangled states by using results from measurement-based quantum computing. As a consequence, preparing a quantum state in a network corresponds to executing a distributed circuit via MBQC by consuming entanglement in the network. Using our results we find that graph states suffice to distribute any quantum state, motivating entanglement-based quantum networks based on graph states. For such networks the maximum storage of each node scales linear in the number of nodes of the network. As an application we study distributed quantum computing (DQC), and find that the overall storage in the network scales quadratically in the number of nodes and linear in the nesting-depth of Clifford operations.",
+   "genre_ids": [
+    "network",
+    "qec"
+   ]
+  },
   {
    "arxiv_id": "2612.31116",
    "title": "Quantum repeater false heralds: high-loss channel impacts",
@@ -90,41 +138,6 @@
    "genre_ids": [
     "hardware",
     "network"
-   ]
-  },
-  {
-   "arxiv_id": "2612.28203",
-   "title": "Selective probabilistic perfect state transfer and realization of state-restoring operator",
-   "authors": [
-    "E. B. Fel'dman",
-    "I. D. Lazarev",
-    "H. -H. Qin",
-    "J. Wu",
-    "A. I. Zenchuk"
-   ],
-   "published_at": null,
-   "abstract": "We develop the probabilistic perfect state transfer along the spin-1/2 chain based on state-restoring and ancilla measurement with certain success probability $p$. The control at the receiver side allows one to select the required part of the initial sender state providing flexibility of state transfer. State restoring is arranged by the restoring transformation of the extended receiver. We prepare the optimization algorithm with a specific objective function approximating the above restoring transformation by the one-qubit rotations and C-NOTs up to the required accuracy, demonstrating the robustness of the state-restoring algorithm with respect to perturbations of the restoring operator. In this algorithm, we derive the general relation between the derivatives of the objective function with respect to optimization parameters introduced through the rotation operators and the values of the objective function at shifted parameters. We also derive the algebraic relation among the $\\lambda$-parameters not equal to each other in general. The theoretical arguments are verified by numerical simulation of the state-transfer and restoring along the 10- and 42-node chains. In the latter case, we discuss two methods of increasing { the parameter $\\lambda^2$ responsible for the success probability} based on the weak end-bonds and on the completely engineered spin chain.",
-   "genre_ids": [
-    "network"
-   ]
-  },
-  {
-   "arxiv_id": "2612.27773",
-   "title": "Quantum Microwave Communication: A Survey",
-   "authors": [
-    "Abrar Ul Haque",
-    "Abdurrahman Wachid Shaffar",
-    "Amirul Adlil Hakim",
-    "Usama Inam Paracha",
-    "Uman Khalid",
-    "Caiyan Qin",
-    "Hyundong Shin"
-   ],
-   "published_at": null,
-   "abstract": "Superconducting quantum processors operate natively in the microwave band, yet quantum networking has been built almost entirely on optical photons, an asymmetry that forces every such processor to convert its fragile quantum states out of the microwave regime before it can communicate. Quantum microwave communication (QMC) confronts this mismatch directly, treating gigahertz-frequency photons, already the native carrier of superconducting hardware, as a communication medium in their own right instead of merely a substrate for local computation. Complementary to, rather than competing with, long-range optical quantum communication, QMC is positioned as the natural physical layer for short-range, high-fidelity interconnects within and between cryogenic data centers, analogous to the role on-chip and rack-scale fabrics play in classical high-performance computing. This survey provides a comprehensive treatment of QMC organized around a four-layer taxonomy that stratifies the microwave-specific physical substrate beneath the protocol and application layers built upon it, treating the microwave band throughout as a channel to be characterized and engineered in its own right. We first establish the conceptual foundations distinguishing continuous-variable (CV) from discrete-variable architectures, and explain why CV has emerged as the natural encoding for the microwave-frequency regime. We then detail the physical layer-nonclassical microwave state generation, resonators, parametric and cryogenic amplification, and transmission and reception across guided and open-air channels-before examining protocols built upon it: entanglement distribution, quantum teleportation, and CV quantum key distribution (CV-QKD), where CV-QKD in particular emerges as the most mature secure-communication primitive demonstrated in the microwave band.",
-   "genre_ids": [
-    "network",
-    "crypto"
    ]
   }
  ]

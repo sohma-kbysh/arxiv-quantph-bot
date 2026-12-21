@@ -1,6 +1,83 @@
 {
- "generated_at": "2026-12-21T07:12:24Z",
+ "generated_at": "2026-12-21T11:38:01Z",
  "papers": [
+  {
+   "arxiv_id": "2612.31282",
+   "title": "Multimodal Characterization of Interfacial Niobium Silicide in Niobium Superconducting Quantum Devices",
+   "authors": [
+    "Dominic P. Goronzy",
+    "Mitchell J. Walker",
+    "Peter G. Lim",
+    "Andr\\'e Valli\\`eres",
+    "David A. Garcia-Wetten",
+    "Carlos G. Torres-Castanedo",
+    "Celeo D. Matute Diaz",
+    "Anthony McFadden",
+    "Paul Masih Das",
+    "Nikolay Zhelev",
+    "Michael J. Bedzyk",
+    "Jens Koch",
+    "Vinayak P. Dravid",
+    "Mark C. Hersam"
+   ],
+   "published_at": null,
+   "abstract": "As superconducting quantum devices approach coherence limits, elucidation of the microscopic origins of decoherence has become increasingly critical. Among the many superconducting materials and substrates under consideration for quantum computing applications, niobium (Nb) thin films on silicon (Si) substrates have gained significant traction due to the relatively high superconducting transition temperature of Nb and the vast knowledge of Si processing that can be leveraged from the microelectronics industry. However, the Nb/Si buried interfaces are susceptible to interdiffusion, leading to the formation of niobium silicides whose impact on superconducting quantum device performance remains underexplored. Here, we utilize multimodal materials characterization to investigate the evolution of the Nb/Si interface under controlled thermal treatments. Most prominently, scanning transmission electron microscopy and X-ray diffraction reveal a bilayer silicide region that thickens with annealing and ultimately develops NbSi2 crystallites. Despite these substantial interfacial transformations, coplanar waveguide resonators exhibit negligible changes in power-independent microwave loss and only modest increases in two-level system loss at the most extreme annealing conditions. Overall, these results demonstrate that interfacial silicide formation does not constitute a dominant source of microwave loss in Nb superconducting devices, thus informing the development of fabrication strategies that incorporate elevated-temperature processing without compromising quantum coherence.",
+   "genre_ids": [
+    "hardware"
+   ]
+  },
+  {
+   "arxiv_id": "2612.30783",
+   "title": "Simultaneous magic trapping for two atomic transitions via polarization engineering",
+   "authors": [
+    "P. Sekhar",
+    "E. Sol\\'e Cardona",
+    "N. Antolini",
+    "A. Fioretti",
+    "C. Gabbanini",
+    "M. Lepers",
+    "G. Modugno",
+    "P. Lombardi",
+    "G. Ferioli"
+   ],
+   "published_at": null,
+   "abstract": "Magic trapping conditions, in which optical transitions become insensitive to the trapping-light intensity, are essential for the coherent manipulation of neutral atoms. Extending these conditions to multiple electronic states typically requires a careful choice of the trapping wavelength, imposing significant constraints on experimental implementations. Here, we demonstrate polarization-controlled triple-magic trapping of dysprosium in an optical dipole trap operating at 1064 nm. We independently characterize the scalar, vector, and tensor polarizabilities of the two excited states addressed by the narrow 626 nm and ultranarrow 741 nm transitions. By combining control over the trapping-light ellipticity and the orientation of the quantization axis, we identify and experimentally realize a configuration in which both transitions are simultaneously insensitive to the trapping intensity. The observed triple-magic condition is quantitatively predicted from the independently measured polarizabilities, without the introduction of additional adjustable parameters. Our results establish a versatile approach to multi-transition magic trapping based on polarization engineering rather than magic-wavelength selection, opening new possibilities for state-insensitive confinement, narrow-line cooling, and optical control of lanthanide atoms.",
+   "genre_ids": [
+    "hardware"
+   ]
+  },
+  {
+   "arxiv_id": "2612.29945",
+   "title": "Observation of Critical Entanglement in Non-Hermitian Topological Phases",
+   "authors": [
+    "Jia-Hui Zhang",
+    "Jianning Han"
+   ],
+   "published_at": null,
+   "abstract": "Topologically distinct Hermitian critical states can share the same logarithmic scaling of entanglement entropy yet exhibit different entanglement spectra. A fundamental question is whether these signatures of criticality and topology survive the opening of a point gap induced by non-Hermiticity. Here, we experimentally demonstrate that critical entanglement extends beyond Hermitian phase boundaries into non-Hermitian point-gap phases. Using topolectrical circuits, we realize a nonreciprocal Su--Schrieffer--Heeger lattice with tunable long-range hoppings. By reconstructing the time-evolution operator from measured voltage dynamics, we resolve the complex energy spectra and biorthogonal entanglement properties. We find that the point-gap phases with winding numbers $W=1/2$ and $3/2$ both retain the logarithmic entanglement scaling characteristic of Hermitian critical states, in sharp contrast to the area-law behavior of line-gap phases. Despite their shared logarithmic scaling, only the $W=3/2$ phase hosts a pair of midgap entanglement modes, mirroring the topological distinction between their Hermitian critical counterparts. Our findings open new avenues for exploring critical entanglement at the intersection of topology, criticality, and non-Hermiticity.",
+   "genre_ids": [
+    "hardware"
+   ]
+  },
+  {
+   "arxiv_id": "2612.29543",
+   "title": "Efficient Codesigned Bravyi--Kitaev Superfast Circuits for Fermionic Simulation on Heavy-Hex Hardware",
+   "authors": [
+    "Francesco Paganelli",
+    "Michele Grossi",
+    "Joana Fraxanet",
+    "Pedro Rivero",
+    "Vedran Dunjko",
+    "Jordi Tura",
+    "Enrique Rico"
+   ],
+   "published_at": null,
+   "abstract": "Simulating the real-time evolution of two-dimensional fermionic systems on qubits requires a fermion-to-qubit mapping compatible with the hardware connectivity. The Jordan-Wigner transformation produces Pauli strings, or fermionic SWAP overheads, that grow with system size, while local fermionic encodings bound the Pauli weight at the cost of additional qubits, a benefit that is lost when the encoded terms do not match the coupling graph and must be routed. Here we show that codesigning the encoding with the device can restore this benefit. We map the Bravyi-Kitaev superfast encoding of the honeycomb lattice onto the heavy-hex connectivity of IBM processors, placing data qubits on the edge sites and using the vertex sites as parity ancillas. We prove that ordering the edges by a proper edge coloring minimizes the maximum Pauli weight of the hopping terms, and construct circuits that implement a second-order Trotter step without SWAP gates, with a two-qubit depth of 36 independent of system size and a gate count linear in the number of modes. At 62 modes, this uses 3.6 times fewer gates and a depth 37 times smaller than generic routing, and the depth falls below that of Jordan-Wigner fermionic-SWAP networks beyond about 100 modes. We demonstrate the approach on ibm\\_boston, simulating the dynamics of the spinless t-V model on 62 modes with 144 qubits, in circuits of up to 6,479 CZ gates at depth 189. Because the codesigned circuits are shallow, they retain enough signal for error mitigation, combining dynamical decoupling, Pauli twirling, readout mitigation, and training with fermionic linear optics, to reduce the deviation from tensor-network references by a factor of 6 to 12 and recover the dynamics of the sublattice imbalance, the interaction energy, and the particle current. These results show that codesign makes local fermionic encodings practical on current quantum hardware.",
+   "genre_ids": [
+    "sim",
+    "hardware"
+   ]
+  },
   {
    "arxiv_id": "2612.31012",
    "title": "All-microwave CNOT through a strongly $ZZ$-coupled mediator transmon with hardware-aware optimal control",
@@ -176,71 +253,6 @@
    "genre_ids": [
     "hardware",
     "network"
-   ]
-  },
-  {
-   "arxiv_id": "2612.29320",
-   "title": "Shift-Invert Matrix-Product-State Branch Analysis for Superconducting Quantum Processors",
-   "authors": [
-    "Baptiste Hoyau",
-    "Alexander McDonald",
-    "Benjamin Levitan",
-    "Alexandre Blais"
-   ],
-   "published_at": null,
-   "abstract": "As superconducting quantum processors grow in size, modelling large (sub)systems becomes essential to device design and calibration, since residual couplings between nearby modes produce effects that models of small subsystems cannot capture. Such modelling is intrinsically challenging. The Hilbert space grows exponentially with the number of modes, which restricts exact diagonalization to small subsystems. Further, the relevant states (such as computational basis states) are excited dressed states that must often be identified with the bare states from which they originate, in a spectrum that becomes denser with system size. Here, we introduce the shift-invert matrix-product-state branch analysis (SIMBA), which tracks the dressed eigenstate from a chosen bare product state as interactions are gradually turned on. At every step, the state and energy obtained at the previous step serve as the initial state and target energy of a shift-invert calculation on matrix product states. Expressing the Floquet problem in Shirley space extends the method to driven systems. We illustrate SIMBA on two-dimensional arrays of transmon qubits connected by tunable transmon couplers. We compute all single-excitation dressed states of an array of 77 qubits and 136 couplers, with a Hilbert space of dimension $\\sim10^{111}$, and identify which of them delocalize. In a $5\\times5$ array, we resolve the shifts of the residual ZZ interaction induced by two excited couplers with an estimated error of at most 10 Hz. In the same array under readout drive, with a Hilbert space of dimension $\\sim10^{36}$, we locate a measurement-induced transition in which the excitation of the measured qubit is transferred to two couplers. These examples illustrate the kind of information that SIMBA gives access to for devices beyond the reach of exact diagonalization.",
-   "genre_ids": [
-    "hardware"
-   ]
-  },
-  {
-   "arxiv_id": "2612.28659",
-   "title": "Intrinsic Error Suppression of Two-Qubit Gates between Mobile Spins",
-   "authors": [
-    "Daniel Q. L. Nguyen",
-    "{\\L}ukasz Cywi\\'nski",
-    "Stefano Bosco",
-    "Maximilian Rimbach-Russ"
-   ],
-   "published_at": null,
-   "abstract": "Exchange-based two-qubit gates in semiconductor spin-qubit processors are particularly susceptible to local charge noise. Here, we show that shuttling an exchange-coupled double quantum dot during the gate can intrinsically suppress the resulting phase errors. We develop a linear-response theory of the exchange interaction to spatially and temporally fluctuating electrostatic potentials and identify two complementary mechanisms of error suppression. First, motion averages exchange fluctuations from spatially separated noise sources through motional narrowing. Second, the exchange response to a local perturbation changes sign as the perturbation passes from a dot to the interdot barrier. Shuttling along the interdot axis therefore intrinsically refocuses slowly varying perturbations, allowing the resulting over- and under-rotations to cancel within a single passage. For realistic $1/f$ charge noise, we predict a tenfold reduction in the exchange phase variance relative to a stationary gate after a shuttled distance of less than $1~\\mu$m in parallel lanes. Shuttling along the interdot axis yields an additional order of magnitude over the same distance and up to three orders of magnitude at longer but realistic shuttling distances. Significant suppression persists in the presence of substantial static charge disorder. We further propose a discrete implementation compatible with sparse qubit arrays. Our results establish qubit motion as a resource for suppressing exchange noise during entangling operations.",
-   "genre_ids": [
-    "hardware"
-   ]
-  },
-  {
-   "arxiv_id": "2612.27781",
-   "title": "Polarization-Resolved Photophysics of Single Silicon Vacancies in 4H-SiC: Photoexcitation Dynamics and All-Optical Thermometry",
-   "authors": [
-    "Tetsuri Nishikawa",
-    "Hiroshi Abe",
-    "Takeshi Ohshima",
-    "Naoya Morioka",
-    "Norikazu Mizuochi"
-   ],
-   "published_at": null,
-   "abstract": "4H polytype silicon carbide (4H-SiC) hosts two types of silicon vacancies, V1 and V2 centers, and V2 has been identified as a spin-active color center of particular interest in quantum technologies owing to its room-temperature spin initialization and readout capabilities and its maintained optical coherence up to 20 K. V1 and V2 have two electronic excited-state configurations, which are associated with orthogonal polarization with each other, as the photoluminescence of the V1 center exhibits two orthogonally polarized zero-phonon lines. While the second excited state of the V2 center has been demonstrated by absorption spectroscopy, its contribution to the photoluminescence is not yet fully understood. To address this issue, we investigate the polarization properties of V2 centers at room temperature, where the population in the second excited state is more significant compared to low-temperature characterization. We find that the fluorescence from the V2 center is preferentially polarized along the c-axis, and the fluorescence detection from the c-plane, a configuration usually used for room-temperature applications, collects photons from the second excited state. Also, we find the excitation polarization dependence of the fluorescence intensity and the saturation power for the V2 center, suggesting polarization-dependent deshelving and re-excitation from the metastable state to the excited state. Furthermore, we propose and evaluate an all-optical thermometry scheme based on the fluorescence polarization ratio of V2 centers without external magnetic fields, RF irradiation, or spectral analysis. Our findings deepen the understanding of the excited state structure and photophysics of V2 centers toward quantum applications.",
-   "genre_ids": [
-    "hardware",
-    "sensing"
-   ]
-  },
-  {
-   "arxiv_id": "2612.27392",
-   "title": "Strong Andreev spin-photon coupling in planar germanium",
-   "authors": [
-    "Devashish Shah",
-    "Giorgio Fabris",
-    "Kristen W. L\\'eonard",
-    "Kevin Roux",
-    "Afonso De Cerdeira Oliveira",
-    "Giovanni Isella",
-    "Georgios Katsaros"
-   ],
-   "published_at": null,
-   "abstract": "In the presence of spin-orbit interaction (SOI), an Andreev bound state with odd occupancy can carry a spin-dependent supercurrent, enabling fast readout and long-range coupling of Andreev spins. A promising platform for Andreev spin physics is germanium (Ge) as it combines weak hyperfine interaction, which favours long spin coherence times, with proximity-induced superconductivity. However, the spin-dependent supercurrent on which both readout and coupling rely has so far not been observed in planar Ge, and theoretical studies suggest that strain strongly suppresses it. To overcome this challenge, we define a proximitized quantum dot in an ultra-shallow Ge quantum well and embed it in a high-impedance granular aluminum resonator. Microwave spectroscopy resolves spin-split Andreev levels whose flux and magnetic-field dependence reveal an effective SOI comparable to that of state-of-the-art III-V devices. Tuning the spin transition into resonance with the resonator, we demonstrate strong, tunable coupling between a hole Andreev spin in a single quantum dot and a microwave photon, with $g/2\\pi$ = 38 MHz exceeding both the resonator and spin linewidths. These results lay the groundwork for the realization of Andreev spin qubits in Ge and their long-distance coupling.",
-   "genre_ids": [
-    "hardware"
    ]
   }
  ]

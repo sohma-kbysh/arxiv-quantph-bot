@@ -1,6 +1,230 @@
 {
- "generated_at": "2026-12-21T11:38:01Z",
+ "generated_at": "2026-12-21T16:45:59Z",
  "papers": [
+  {
+   "arxiv_id": "2612.29855",
+   "title": "New classes of n-to-1 mappings over finite fields and their applications in linear codes",
+   "authors": [
+    "Ziling Heng",
+    "Qin Du"
+   ],
+   "published_at": "2026-12-18T01:26:17Z",
+   "abstract": "Constructing $n$-to-$1$ mappings over finite fields, as a generalization of permutation polynomials, has recently attracted considerable research interest. Given their important applications in coding theory, cryptography, finite geometry, and combinatorial design, the construction of new $n$-to-$1$ mappings is of both theoretical and practical value. Motivated by this, we construct several classes of $n$-to-$1$ mappings of the form $f(x)=\\mathrm{Tr}_{q^l/q}(H(x))+cx$. By analyzing the solution structures of the associated equations, we prove that these functions are $n$-to-$1$ under suitable parameter conditions and that some of them are permutation polynomials. Our constructions are very generic in the sense that they contain many known constructions as special cases. Furthermore, using the Walsh transform and trace properties of these $n$-to-$1$ mappings, we construct several classes of linear codes and determine their parameters and weight distributions. The results demonstrate that some of these codes are simultaneously minimal and self-orthogonal, which makes them applicable to secret sharing schemes and quantum codes. In particular, we derive several new families of projective three-weight binary linear codes that can be used to construct association schemes.",
+   "genre_ids": [
+    "qec"
+   ]
+  },
+  {
+   "arxiv_id": "2612.31036",
+   "title": "Benchmarking and improving decoder confidence for quantum LDPC codes",
+   "authors": [
+    "Takumi Akiyama",
+    "Keisuke Fujii"
+   ],
+   "published_at": null,
+   "abstract": "Decoder confidence is useful for reducing logical error rates through post-selection. For quantum low-density parity-check (QLDPC) codes, however, the performance gap between post-selection using heuristic decoders and post-selection based on the logical gap remains unclear due to the high computational cost of obtaining the logical gap. We compute the logical gap exactly using integer linear programming and compare the post-selection performance of existing methods. In circuit-level memory simulations of the [[72, 12, 6]] bivariate bicycle code, conventional forced gap with BP-LSD and Relay-BP yields accepted-shot logical error rates approximately 18 and 11 times those obtained using the logical gap, respectively, at abort rates near 5%. Under the same decoder parameter settings, argument reweighting (AR) outperforms conventional forced gap for both decoders. By examining candidate selection in conventional forced gap, we find that reselecting a lower-weight competing correction discards information about the baseline decoder's failure to find a minimum-weight correction. Motivated by this observation, we introduce the anchored forced gap, which retains the baseline correction and computes the signed weight difference between the lowest-weight competing candidate and the baseline. At similar abort rates, anchoring reduces accepted-shot logical error rates by factors of approximately 4.2 and 5.5 for BP-LSD and Relay-BP, respectively, achieving performance comparable to AR without additional decoding runs relative to conventional forced gap. These results demonstrate that reconsidering how heuristic decoding candidates are used for correction selection and confidence calculation can improve post-selection performance.",
+   "genre_ids": [
+    "qec"
+   ]
+  },
+  {
+   "arxiv_id": "2612.30517",
+   "title": "Learning an adaptive strategy for stabilizer measurements in quantum error-correcting codes",
+   "authors": [
+    "Xiaotian Nie",
+    "Yuqing Wang",
+    "Tao Zhang",
+    "Linghui Chen"
+   ],
+   "published_at": null,
+   "abstract": "Quantum error correction relies on repeated stabilizer measurements to detect errors, yet those measurement circuits are themselves noisy. Measuring too frequently adds gate and readout errors, while waiting too long allows idle errors to accumulate unobserved and leaves too little syndrome information for reliable decoding. Here we train a reinforcement-learning policy that adaptively chooses when and where to measure stabilizers based on the observed measurement history. Since adaptive schedules produce sparse, irregular records, we design STGNN-D, a spatiotemporal graph neural network with dual temporal attention that separates the background timeline from actual measurements, jointly serving both the policy and the decoder. In circuit-level simulations of rotated surface-code memories, the learned policy measures only 17% of stabilizers while reducing the storage-averaged logical error probability by about 30% relative to optimized periodic extraction and the best heuristic baseline. Two distinct measurement patterns emerge from reinforcement learning: sparse inspection of quiet stabilizers and dense follow-up after recent local events. These results establish adaptive measurement selection as a trainable component of quantum error correction that improves logical protection at low measurement overhead.",
+   "genre_ids": [
+    "qec"
+   ]
+  },
+  {
+   "arxiv_id": "2612.31343",
+   "title": "Flexible quantum error correction in silicon",
+   "authors": [
+    "IBM Silicon Spin Qubit Team",
+    "Michael Abraham",
+    "Edwin Acuna",
+    "Moonmoon Akmal",
+    "Carter Andrews",
+    "Hussein P. Anton",
+    "Katherine M. Beech",
+    "Aaron J. Bluestone",
+    "Jacob Z. Blumoff",
+    "Matthew G. Borselli",
+    "Brydon Boyd",
+    "Jacob T. Boyer",
+    "Peter D. Brewer",
+    "Steven L. Brown",
+    "Joseph D. Broz",
+    "Steven S. Bui",
+    "Tyler A. Cain",
+    "John B. Carpenter",
+    "Stephen Carr",
+    "Brittany E. Carter",
+    "Faustin W. Carter",
+    "Matthew D. Chambers",
+    "James M. Chappell",
+    "Kevin C. Chen",
+    "Maxwell D. Choi",
+    "Matthew N. H. Chow",
+    "Justin E. Christensen",
+    "Aaron M. Chronister",
+    "Andrew M. Clapper",
+    "Abigail A. Coker",
+    "Michael D. Cornelius",
+    "Gregory M. Crosswhite",
+    "Garrison M. Crouch",
+    "Stanislav Culaclii",
+    "Erik S. Daniel",
+    "Dominic Daprano",
+    "John K. David",
+    "Genalyn S. Devera",
+    "J. P. Dodson",
+    "Charles R. Elliott",
+    "Kevin Eng",
+    "Colin P. Feeney",
+    "David J. Fialkow",
+    "Dylan H. Finestone",
+    "Micha N. Fireman",
+    "Bryan H. Fong",
+    "Trevor M. Fowler",
+    "Richie Y. Fu",
+    "Zachary A. Geiger",
+    "Bradley W. Greene",
+    "Rafael Guerra Fuentes",
+    "Hrayr K. Gurgenian",
+    "Alex Hamill",
+    "Brooke M. Hardesty",
+    "Jim W. Harrington",
+    "Ben M. Harrison",
+    "Alex Hirman",
+    "Donald A. Hitko",
+    "Dominic M. Holloman",
+    "Daniel R. Hulbert",
+    "Jake M. Hundley",
+    "Eric B. Isaacs",
+    "Clayton A. C. Jackson",
+    "Paul C. Jerger",
+    "Barry Johnson",
+    "Aaron M. Jones",
+    "Michael P. Jura",
+    "Adour V. Kabakian",
+    "Tyler Keating",
+    "Joseph Kerckhoff",
+    "Andrey A. Kiselev",
+    "Patrick W. Krantz",
+    "Thaddeus D. Ladd",
+    "Sanaaya Lakdawala",
+    "Elias Lawson-Fox",
+    "Alwina R. Liu",
+    "Manny R. Macias",
+    "Theodore K. Macioce",
+    "Ryan M. Martin",
+    "Daniel S. Matic",
+    "Gavin C. Mazur",
+    "Ryan McGeehan",
+    "Olivia F. Means",
+    "Austin E. Meyer",
+    "Ivan Milosavljevic",
+    "Samuel Mumford",
+    "Tina Niknejad",
+    "Rebecca N. Nishide",
+    "Travis J. Norton",
+    "Andrew Pan",
+    "Winston Pouse",
+    "Eric M. Prophet",
+    "Megan Quach",
+    "Matthew D. Reed",
+    "Marcus D. Rentie",
+    "Alec T. Roberson",
+    "Zechariah Rogers",
+    "Golam Sabbir",
+    "Spencer A. Sager",
+    "Christopher D. Sanborn",
+    "Jonathan S. Sanchez",
+    "Rachel H. Sarmiento",
+    "Christian J. Schnaible",
+    "Cole Scott",
+    "Shay M. Seguin",
+    "Aaron Smith",
+    "Daniel E. Smith",
+    "James D. Soash",
+    "Kevin C. Staley",
+    "Andrea F. Su",
+    "June Suh",
+    "Bo Sun",
+    "Christopher M. Swank",
+    "Noah Swimmer",
+    "Mariano J. Taboada",
+    "Bryan J. Thomas",
+    "Yessica Torres",
+    "Alan Tran",
+    "Ivan Tran",
+    "Tommy P. Tran",
+    "James R. van Meter",
+    "Franklin Vartanian",
+    "Daniel Volya",
+    "Annette L. Wagner",
+    "Daniel R. Ward",
+    "Aaron J. Weinstein",
+    "Abigail L. Wessels",
+    "Thomas V. Westrick",
+    "Evan T. White",
+    "Randall M. White",
+    "Parker Williams",
+    "Catrina E. Wilson",
+    "Courtney P. Wilt",
+    "Matthew C. Wingert",
+    "Jacob H. Yeh",
+    "Clifford S. YoungSciortino",
+    "Andrew Ziegler"
+   ],
+   "published_at": null,
+   "abstract": "Quantum computers are expected to solve problems intractable for conventional machines, but their information is fragile. Quantum error-correcting codes address this fragility by encoding information redundantly across many physical qubits and repeatedly checking for errors with multi-qubit measurements that leave the encoded information intact. This requires both many qubits and the ability to realize the specific interactions each code demands. Cryogenically controlled silicon spin qubits can be manufactured and integrated at scale, but their dense wiring requirements steer system designs toward quasi-one-dimensional arrays, raising concerns about whether the requisite interactions are achievable. Here we demonstrate multi-round quantum error correction with three distinct codes (surface, color, and concatenated) on an exchange-only silicon processor whose native swap operation dynamically reconfigures connectivity. We additionally show that leakage can be effectively mitigated and, once detected, converted into more easily corrected erasure errors. We use repetition codes to suppress logical errors to fewer than one per million rounds of syndrome extraction, consistent with an error model parameterized with local characterization data. Finally, complementary stability experiments reveal rare, spatially localized but time-correlated errors that the model does not capture. These results demonstrate that manufacturable silicon arrays can support flexible, repeated error correction, and represent continued progress toward understanding their system-level performance.",
+   "genre_ids": [
+    "qec",
+    "ft"
+   ]
+  },
+  {
+   "arxiv_id": "2612.30444",
+   "title": "Scaling and Performance Limits of Distributed Surface Codes with Sparse Interconnects and Explicit Leakage",
+   "authors": [
+    "Xianglun Ma",
+    "Junyan Zhu",
+    "Tianhao Ren",
+    "Peihao Huang",
+    "Huixin Zhou",
+    "Qiuhao Chen",
+    "Feng Xiong"
+   ],
+   "published_at": null,
+   "abstract": "In a synchronous two-chip memory, even qubits far from the interface accumulate idle errors while remote gates run. In simulations with active leakage removal and 204-ns remote gates, increasing code distance $D$ from 7 to 11 reduces both the remote gate fraction and logical failure probability $P$. Yet for 60 microseconds of storage, the distributed-to-monolithic failure ratio at equal distance rises from 1.66 to 2.94. The lifetime gain $G_\\tau$ over one module falls from 1.18 to 0.67. At fixed timing and decoder priors, the slope of $\\ln[-\\ln(1-2P)]$ versus the remote Pauli noise multiplier scales approximately as $m/(DL)$, where $m$ counts remote gates per round and $L$ scales local noise. One baseline per implementation and basis captures layout and waiting costs. Across eight distance-11 implementations, the mean absolute prediction error is 0.29 percentage points. For a given decoder and link concurrency, we identify when only the merged memory meets the error budget in both bases. To our knowledge, this is the first circuit-level evaluation of sparse interchip links in superconducting surface-code memories to explicitly track leakage and its effects on remote gate partners.",
+   "genre_ids": [
+    "qec",
+    "ft"
+   ]
+  },
+  {
+   "arxiv_id": "2612.29725",
+   "title": "Shelob: Optimized Semantically Correct Lattice Surgery Compilation with ZX",
+   "authors": [
+    "Paige Raun",
+    "Mattias Ehatamm",
+    "Runzhou Tao"
+   ],
+   "published_at": null,
+   "abstract": "Quantum computing is entering a regime of fault-tolerant quantum computing (FTQC), characterized by performing reliable computation on inherently noisy quantum hardware by utilizing error-correction schemes such as the surface code. The leading protocol for computation on surface codes is lattice surgery, which involves \"merges\" and \"splits\" of surface code blocks resulting in stochastic corrections that later operations must account for. Most existing lattice surgery compilers do not account for merge corrections and schedule operations before the merges whose corrections they depend on, resulting in invalid surface code schedules. We present Shelob, the first routing-level surface code compiler that schedules by Pauli flow, taking full advantage of lattice surgery while remaining valid under merge corrections. To achieve this, Shelob lowers an input circuit to a semantically equivalent graph, identifies a dependency-respecting layered schedule, then routes lattice surgery operations using 3D routing techniques. Shelob's schedules are validated for equivalence and correctability and compared against four state-of-the-art compilers. Shelob performs $1.48\\times$ to $2.72\\times$ better than all other tools and validates each schedule against the input circuit and its Pauli flow, which together show it is correct on every measurement outcome.",
+   "genre_ids": [
+    "ft",
+    "qec"
+   ]
+  },
   {
    "arxiv_id": "2612.31034",
    "title": "Quantum Networks beyond Graph States",
@@ -119,94 +343,6 @@
    "genre_ids": [
     "qec",
     "ft"
-   ]
-  },
-  {
-   "arxiv_id": "2612.29412",
-   "title": "Information-Optimal Correlated Decoding of Quantum LDPC Codes",
-   "authors": [
-    "Zac Tobias",
-    "Benedikt Placke"
-   ],
-   "published_at": null,
-   "abstract": "We introduce a variational framework for correlated decoding in quantum error correction and derive from it two general and efficient reweighting algorithms. Many practical decoders map the detector error model (DEM) of a noisy circuit onto a simpler DEM that is more efficient to decode, for example by decomposing hyperedges into the edges of a matching graph or by splitting the decoding problem of a CSS code into separate $X$ and $Z$ components. Such mappings discard correlations between error mechanisms, which correlated decoders aim to recover through syndrome-dependent reweighting. We formulate the goal of reweighting as minimising the Kullback--Leibler divergence between the distribution over errors induced by the original DEM and that of the simplified DEM, conditioned on the observed syndrome. For a fixed mapping, we show that the resulting information-optimal weights are those for which the simplified DEM reproduces the marginal probabilities of individual error mechanisms predicted by the original DEM. We derive two algorithms for approximating these optimal weights: one based on belief propagation, and one that uses error configurations returned by the decoder of the simplified DEM, generalising existing multi-pass decoding schemes. We demonstrate our framework across a range of codes and decoders. For the split $X/Z$ decoding problem of the gross code, our BP-based algorithm reduces the logical error rates of Tesseract and Relay-BP by factors of up to 16 and 20, respectively. For the surface code, both algorithms outperform existing correlated matching schemes and BeliefMatching. For the colour code, our approach substantially improves Chromobius.",
-   "genre_ids": [
-    "qec"
-   ]
-  },
-  {
-   "arxiv_id": "2612.28191",
-   "title": "Diting: Improved Correlated Matching with High Accuracy for Surface Codes",
-   "authors": [
-    "Zhengzhong Yi",
-    "Xinpeng Yang",
-    "Shijia Zhang",
-    "Yuwei Ma",
-    "Fusheng Chen"
-   ],
-   "published_at": null,
-   "abstract": "Correlated matching improves on minimum-weight perfect matching by using a matching in an $X$-graph to reweight the corresponding $Z$ graph, thereby exploiting correlations between $X$- and $Z$-type errors. Its accuracy is limited by two approximations: reweighting is conditioned on a single matching obtained from the source graph, and the decoder compares the probabilities of individual error configurations rather than the probabilities of logical classes. While ensemble-based matching decoders such as Harmony and Libra mitigate these limitations, they rely on stochastically perturbing the original detector error model or the corresponding original matching graph to generate diversity and require empirical tuning of multiple hyperparameters. Here we introduce Diting, a high-accuracy correlated matching decoder for surface codes that generates candidates deterministically without stochastically perturbing the original detector error model or the corresponding original matching graph. Compared with Libra, with the matching synthesis and SPC logical-class aggregation settings held fixed, Diting relies on a single hyperparameter --- the candidate depth --- whose value is straightforward to determine. Benchmarks on Zuchongzhi 3.2 and Willow experimental data show that Diting achieves substantially lower logical error rates than original correlated matching at every tested code distance, including a reduction of approximately $20\\%$ in the mean per-cycle logical error rate at $d=7$. Diting also outperforms Tesseract at all tested distances on both datasets and generally surpasses Libra in its ``degen'' mode on Zuchongzhi 3.2 ($d=5,7$) and Willow (all tested distances), with its relative advantage over both decoders tending to increase with code distance. Diting further achieves a larger noise-suppression factor $\\Lambda$ than all three decoders on both datasets.",
-   "genre_ids": [
-    "qec"
-   ]
-  },
-  {
-   "arxiv_id": "2612.29440",
-   "title": "Algebraic structures from lattice surgery on Hopf-algebra surface codes",
-   "authors": [
-    "Da-Chuan Lu"
-   ],
-   "published_at": null,
-   "abstract": "Lattice surgery implements logical operations on encoded qubits by merging and splitting surface-code patches. For a fixed two-dimensional quantum-double model based on a finite-dimensional $C^*$-Hopf algebra $H$, we consider a rectangular patch with alternating rough and smooth boundaries. The merge and split maps realize the Hopf--Frobenius structure of $H$ on the encoded states. By varying one smooth boundary and its two corner defects, we obtain more general $H$-comodule Frobenius algebras. A selected rough-merge outcome implements multiplication up to normalization, while a smooth split implements the $H$-coaction. Compatible patch sectors and their surgery maps assemble into a weak Hopf algebra. For suitable twisted boundaries, we recover cocycle-deformed Hopf algebras and the associated interface algebras between one-dimensional symmetry-protected topological phases, including those protected by noninvertible symmetries. We generalize the construction by comparing different orders of corner fusion. This allows us to recover quasi-Hopf algebras in the $D_4$ quantum double and in the double-semion model, which has a unique gapped boundary. We also recover superalgebras from fermionic topological orders with gapped boundaries. The surgery maps also serve as tensors for constructing symmetry operators and Hamiltonians on arbitrary lattices, providing a route to simulating gapped phases and their transitions on logical qudits. We illustrate this connection with a lattice-surgery protocol for implementing Kramers--Wannier duality for self-dual Hopf algebras with a symmetric Hopf Hadamard pairing, including preparation of generalized logical GHZ states from logical product states.",
-   "genre_ids": [
-    "qec",
-    "ft"
-   ]
-  },
-  {
-   "arxiv_id": "2612.29299",
-   "title": "Fault-Tolerant Quantum Computation with a Constant Fraction of Adversarial Errors",
-   "authors": [
-    "William Gay",
-    "Fernando Granha Jeronimo"
-   ],
-   "published_at": null,
-   "abstract": "How much noise can a quantum computer withstand when the noise is chosen by an adversary? We prove that universal quantum computation can tolerate adversarial faults on a constant fraction of all physical qubits at every time step, with constant space overhead. The adversary may choose its targets adaptively, act coherently and keep a quantum memory, and the simulation is nevertheless exact. We assume encoded inputs, ideal final decoding and free noiseless classical computation. This gives an adversarial counterpart of the constant-overhead quantum fault-tolerance theorem. In fact the space overhead can be made arbitrarily close to one. For every fixed $0 < \\varepsilon \\le 1/2$ and all sufficiently large $L$, every unitary Clifford-Toffoli circuit on $L$ qubits with $t$ Toffoli gates has an exact encoded simulation on $N\\le(1+\\varepsilon)L$ physical qubits, ancillas included, with depth $\\varepsilon^{-O(1)}(L+t)$, that tolerates a fault budget of $\\varepsilon^{O(1)}N$ at input and in every layer. Previously, Breuckmann, Golowich, and Vazirani achieved an almost-linear fault budget with polynomial width, so that the guaranteed fraction of faults vanishes as the computer grows. We raise the fraction to a constant and reduce the width to $(1+\\varepsilon)L$, at the cost of a sequential simulation.",
-   "genre_ids": [
-    "ft",
-    "qec"
-   ]
-  },
-  {
-   "arxiv_id": "2612.28871",
-   "title": "Finite squeezing analysis of all-Gaussian universality with the Gottesman-Kitaev-Preskill code",
-   "authors": [
-    "Eduardo Bardales Espa\\~na",
-    "Cameron Calcluth",
-    "Timo Hillmann",
-    "Laura Garc\\'ia-\\'Alvarez",
-    "Alessandro Ferraro",
-    "Giulia Ferrini"
-   ],
-   "published_at": null,
-   "abstract": "Gottesman-Kitaev-Preskill (GKP) states offer a promising way to encode qubits into the modes of a bosonic field and enable reliable quantum error correction. A circuit for generating magic GKP states was proposed by B.Q. Baragiola et al. [Phys. Rev. Lett. 123, 200502 (2019)], exploiting ideal, infinitely squeezed GKP auxiliary states prepared in a stabilizer state, and otherwise all-Gaussian quantum circuits with input vacuum state. While this solution is, in principle, appealing because it is well adapted to photonic circuits, it was unknown whether the proposed circuit was practically viable, because any meaningful state can only have finite energy. Here, we perform a detailed analysis of the output states of that circuit in the realistic case where the auxiliary GKP states have finite energy. We analyze the logical content of such states, as well as their quality for potential quantum error correction schemes. We provide an indication that for sufficiently high values of the input squeezing (around 13.15 dB), producing useful magic GKP states might still be possible. We further analyze the circuit output when the input vacuum state itself is replaced with a finitely squeezed GKP state, and show that in this case, only an even narrower squeezing regime might yield useful output magic states. We connect this finding to previous results on the simulatability of Gaussian circuits with squeezed GKP states.",
-   "genre_ids": [
-    "qec",
-    "ft"
-   ]
-  },
-  {
-   "arxiv_id": "2612.28012",
-   "title": "Many-Worlds Quantum Fault Tolerance: Noise Model and Finite-Threshold Theorem",
-   "authors": [
-    "Guo Zhang",
-    "Ying Li"
-   ],
-   "published_at": null,
-   "abstract": "Fault tolerance is essential for reliable large-scale quantum computation. To reduce qubit and time overheads, circuit compilers can introduce feedback that optimizes resource use during execution. Inspired by the many-worlds formulation of quantum mechanics, we represent such adaptive circuits as branching trees of measurement histories. This representation preserves the locality and timing of elementary operations even when feedback changes which qubits interact in the gate pattern. On these trees, we formulate an adversarial local stochastic noise model in which the fault support encountered during execution can depend on earlier measurement outcomes. We define gadget failures using faults on the realized branch. Our bounds on logical error probabilities account for how faults alter the probabilities of the measurement outcomes that select the branch. We then apply the analysis to quantum low-density parity-check codes, covering homological measurements and magic-state injection into surface codes. We establish positive physical fault thresholds for a range of fault-tolerant gadgets. These results allow us to assess fault tolerance even when feedback reconfigures the pattern of qubit interactions across the processor.",
-   "genre_ids": [
-    "ft",
-    "qec"
    ]
   }
  ]

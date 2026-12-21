@@ -1,6 +1,34 @@
 {
- "generated_at": "2026-12-21T11:38:01Z",
+ "generated_at": "2026-12-21T16:45:59Z",
  "papers": [
+  {
+   "arxiv_id": "2612.30755",
+   "title": "Logarithm Laws for Discrete-Time Quantum Walks",
+   "authors": [
+    "Zengjing Chen",
+    "Hao Jiang"
+   ],
+   "published_at": null,
+   "abstract": "We establish logarithmic laws for one-dimensional discrete-time quantum walks. More precisely, for a sequence of independent terminal-position measurements $X_n$, we prove that $$\\underset{n\\to\\infty}{\\limsup }\\ \\frac{X_n-|a|n}{n^{\\frac12}(\\log n)^{\\frac23}} = \\left ( \\frac{|b|\\sqrt{|a|} } {2\\sqrt2} \\right ) ^\\frac23 ,\\qquad P-a.s.;$$ and $$\\underset{n\\to\\infty}{\\liminf }\\ \\frac{X_n+|a|n}{n^{\\frac12}(\\log n)^{\\frac23}} =-\\left ( \\frac{|b|\\sqrt{|a|} } {2\\sqrt2} \\right ) ^\\frac23 ,\\qquad P-a.s..$$",
+   "genre_ids": [
+    "algo"
+   ]
+  },
+  {
+   "arxiv_id": "2612.30462",
+   "title": "An End-to-End Cost Model and Evidence Framework for Quantum Advantage",
+   "authors": [
+    "Pablo Herrero G\\'omez",
+    "Antonio Jimeno Morenilla",
+    "Francisco Pujol-L\\'opez",
+    "Higinio Mora"
+   ],
+   "published_at": null,
+   "abstract": "A primitive quantum speedup becomes an end-to-end advantage only if it survives the costs of constructing, loading, running and reading out the computation, relative to a classical procedure for the same task. End-to-end analyses have exposed these costs for particular applications, but charging both procedures by the same rules and deciding what incomplete bounds support have not been combined in a general procedure. This work derives an end-to-end cost model from classical and quantum computational workflows. On a common reference machine, the model separates construction, per-run execution and classical postprocessing, charges each at its required frequency, accounts for reuse and runs of unequal cost, and applies one formula to both procedures. An assessment framework built on this model fixes a comparable task contract, infers speedup bounds from upper and lower cost bounds, assigns a scoped verdict with a speedup type or ceiling, diagnoses the limiting mechanism and names the evidence missing from undecided comparisons. Two analytical results give task-wide ceilings: an interface ceiling, and a transfer of randomized query lower bounds to hybrid procedures whose input reaches the quantum processor only through classical reads. A manual audit of 100 algorithm-contract records establishes 16 advantages, all query separations, bounds 28 records by ceilings, and finds that the available evidence leaves every end-to-end speedup type undetermined. Written as a frozen prompt and applied blind, the rules reproduce 82 of the 100 audited verdicts (Cohen's $\\kappa=0.77$) and yield contract-scoped assessments of the 96 entries of the Quantum Algorithm Zoo.",
+   "genre_ids": [
+    "algo"
+   ]
+  },
   {
    "arxiv_id": "2612.30689",
    "title": "Quantum Algorithms for Risk-Sensitive Bandits: Matching Upper and Lower Bounds for Quantum CVaR Estimation",
@@ -74,39 +102,6 @@
    "abstract": "Decoded quantum interferometry (DQI) reduces max-XORSAT optimization to decoding a dual linear code. As the matrix defining the optimization problem and its dual decoding problem becomes denser, both problems typically become harder. However, it was shown by Bossert and Hergert in 1986 that one can decode a code with dense parity check matrices at relatively high error rate given knowledge of low-Hamming weight codewords of its dual. Here, we investigate whether DQI, using BH decoding, can achieve quantum advantage in this scenario. Although we wish to address algebraically unstructured problems, we use BCH codes as our test case, because the algebraic structure of the codes makes it computationally feasible for us to find the necessary low Hamming weight codewords. Subsequently, our DQI algorithm and the classical optimization heuristics that we compete it against make no further use of the algebraic structure of the BCH codes; they only exploit the list of low weight codewords. We find that DQI with Bossert-Hergert decoding is able in some cases to surpass the satisfaction fraction achieved by simulated annealing with standard single bit flip moves. However, it does not surpass Prange's algorithm. Furthermore, we show that the low weight codewords can be used as cluster moves in simulated annealing, and a cluster-move-assisted simulated annealing heuristic outperforms both single bit flip simulated annealing and DQI. To further improve the performance of DQI we develop a variant of BH decoding assisted by beam search, and we introduce a refinement of DQI in which the DQI polynomial is specifically optimized to exploit the observed success rate of a decoder as a function of error Hamming weight. Although neither of these improvements suffice to yield quantum advantage in our test cases, they should be of independent interest.",
    "genre_ids": [
     "qec",
-    "algo"
-   ]
-  },
-  {
-   "arxiv_id": "2612.29388",
-   "title": "Efficient Quantum Spherical Harmonic Transform",
-   "authors": [
-    "Aram W. Harrow",
-    "Vishnu Iyer",
-    "Siddhartha Jain",
-    "Antonio Anna Mele",
-    "Louis Schatzki",
-    "Alexander Schmidhuber"
-   ],
-   "published_at": null,
-   "abstract": "We construct efficient quantum circuits for a fundamental transform in theoretical physics defined by the spherical harmonics. This transform switches between angular momentum labels and the spherical harmonic wavefunctions within a bandlimit $B$ up to an error $\\varepsilon$ in time poly$(\\log B, \\log 1/\\varepsilon)$. Our starting point is the Jordan--Schwinger representation of angular momentum in terms of two quantum harmonic oscillators. We use an efficient quantum Hermite transform to switch to the position basis of each oscillator. Using the Herglotz generating function, we show that a quadratic change of coordinates in this basis allows us to reduce the remaining problem to a standard two-dimensional quantum Fourier transform.",
-   "genre_ids": [
-    "algo"
-   ]
-  },
-  {
-   "arxiv_id": "2612.28634",
-   "title": "Shor Cuts: Factoring RSA-2048 with Fewer Logical Qubits and Fewer Shots",
-   "authors": [
-    "Andr\\'e Chailloux",
-    "Dahmun Goudarzi",
-    "Antoine Joux",
-    "R\\'emi de la Vieuville",
-    "Axel Pappalardo"
-   ],
-   "published_at": null,
-   "abstract": "Since its publication in 1994, Shor's algorithm, which factors integers in quantum polynomial time, has been studied extensively. At the logical level, where the quantum machine is assumed to be noise-free, successive works have reduced the number of logical qubits needed to factor RSA-2048. In the last decade, it went from around 6,000 to around 1,400, at the price of an increase in Toffoli count from about three billion to about 6.5 billion (roughly 0.7 billion per shot on average). These improvements target the three main stages of the algorithm. The classical pre-processing sets up a sound basis and precomputed values. The quantum computation evaluates a periodic function and recovers its period. Finally, the classical post-processing recovers the factors from this period through classical computation. In this work, we propose one improvement at each of these stages. The first comes from an analysis of how RSA-2048 moduli are generated in practice. Their structure lets us save a handful of qubits. The second changes encodings in the computation basis to the phase encoding for some arithmetic, saving a couple of dozen qubits. The third recasts the classical post-processing as a multi-logarithm problem with small exponents, which recovers the logarithm from fewer runs on the quantum computer. Together, these three improvements yield significant savings. At the same qubit count as the state-of-the-art, they reduce the Toffoli count by up to 20%. At the same number of Toffoli gates as the state-of-the-art, they reduce the qubit count by about 100 logical qubits. Pushing the space-time trade-off further, the number of logical qubits can be reduced to about 1,200, at the cost of slightly fewer than four times as many Toffoli gates.",
-   "genre_ids": [
     "algo"
    ]
   }

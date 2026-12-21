@@ -1,6 +1,44 @@
 {
- "generated_at": "2026-12-21T11:38:01Z",
+ "generated_at": "2026-12-21T16:45:59Z",
  "papers": [
+  {
+   "arxiv_id": "2612.30188",
+   "title": "FockQKAN: Quantum Photonic Kolmogorov-Arnold Networks",
+   "authors": [
+    "Yu-Chao Hsu",
+    "Kai-Ming Wu",
+    "Jiun-Cheng Jiang",
+    "Chun-Hua Lin",
+    "Yun-Yuan Wang",
+    "Tzung-Chi Huang",
+    "Tai-Yue Li",
+    "Simon See",
+    "Kuan-Cheng Chen",
+    "Samuel Yen-Chi Chen",
+    "En-Jui Kuo",
+    "Hsi-Sheng Goan"
+   ],
+   "published_at": null,
+   "abstract": "Quantum-inspired Kolmogorov-Arnold networks (QKANs) use efficiently simulable single-qubit data re-uploading circuits to construct learnable edge functions. Building on this approach, we introduce FockQKAN, a photonic extension that implements these functions through data re-uploading in fixed-photon-number Fock space. The architecture alternates trainable linear-optical interferometers with mode-dependent phase encoding while preserving the edge-based structure of QKAN. In the single-photon regime, a photon distributed across $M$ optical modes encodes a $d=M$ qudit, providing a setting for investigating how Hilbert-space dimension shapes the spectral inductive bias of the activation functions. For the fixed phase-encoding scheme considered here, Fourier analysis gives a maximum candidate frequency of $rN(M-1)$ for $N$ photons, $M$ modes, and $r$ encoding stages. Photon number and mode count therefore provide complementary resources for broadening the candidate spectrum at fixed encoding depth, while attainable Fourier coefficients remain constrained by the input state, optical transformations, and observable. Exact classical simulations on three Feynman regression benchmarks and experimental datasets for quantum key distribution and quantum sensing show task-dependent predictive improvements for selected configurations. On the sensing benchmark, single-photon FockQKAN achieves 7.82% and 6.34% lower mean interpolation RMSE than approximately parameter-matched qubit QKAN and B-spline KAN baselines, respectively. These results extend the QKAN approach to higher-dimensional photonic activation models, providing a numerical foundation for future experimental investigations on optical quantum hardware.",
+   "genre_ids": [
+    "qml",
+    "crypto"
+   ]
+  },
+  {
+   "arxiv_id": "2612.29617",
+   "title": "Jet tagging with a single qubit",
+   "authors": [
+    "Yvonne Peters",
+    "Ethan Simpson",
+    "Zihan Zhang"
+   ],
+   "published_at": null,
+   "abstract": "In high-energy collider experiments, jet tagging identifies the type of particle that initiated a jet. Recent advances in quantum hardware have motivated the exploration of quantum machine learning for jet tagging, in which a jet is typically encoded into a register of multiple qubits. We present a quantum circuit that performs jet tagging using a single qubit. The kinematics of each jet constituent are encoded as rotations of the qubit, allowing the circuit to use all constituents without being limited by the register width of present quantum devices. We demonstrate that our approach outperforms existing quantum machine learning jet taggers in both top quark tagging and quark--gluon tagging. In top quark tagging, our approach also exceeds the published performance of two classical deep-learning jet taggers while using $10^4$ times fewer trainable parameters, making it, to our knowledge, the first quantum jet tagger to exceed the published benchmark performance of classical deep-learning taggers.",
+   "genre_ids": [
+    "qml"
+   ]
+  },
   {
    "arxiv_id": "2612.30698",
    "title": "When Does Grammar Help Quantum Natural Language Processing? A Controlled Study of Hindi Sentiment and Negation",
@@ -51,21 +89,6 @@
    "genre_ids": [
     "qml",
     "hardware"
-   ]
-  },
-  {
-   "arxiv_id": "2612.27936",
-   "title": "Hamiltonian-Native Joint-Embedding Predictive Architectures",
-   "authors": [
-    "Ziqing Guo",
-    "Xiaoyu Huo",
-    "Ziwen Pan"
-   ],
-   "published_at": null,
-   "abstract": "Joint-embedding predictive architectures (JEPAs) are energy-based world models whose latent variables encode what the observed context leaves undetermined. Prior quantum approaches sample these latents from variational circuits trained with parameter-shift gradients, which requires a large shot overhead and is limited by barren plateaus. To remove the trained circuit, we propose a Hamiltonian-native scheme in which a classical encoder programs the fields and couplings of a transverse-field Ising Hamiltonian, combined with fixed-schedule quantum evolution. All learning is classical, so that the quantum device is queried only to sample the energy landscape that the model has defined. We quantify the sampler by its divergence from the learned Gibbs prior and derive its short-time behavior, which shows good agreement with our numerical simulations and experimental results on an IBM quantum processor. For a fixed Trotter depth, increasing the ramp time initially cools the sampled distribution quadratically -- a quench regime in which the ramp time acts as a temperature knob. Past an optimal ramp time the sampler cools below the temperature of the prior toward a deterministic output, and past a critical time proportional to the depth the Trotter threshold is crossed. On synthetic multimodal contexts, a depth-eight sampler matches an ideal classical Gibbs sampler of the same Hamiltonian with classical training alone.",
-   "genre_ids": [
-    "nisq",
-    "qml"
    ]
   }
  ]

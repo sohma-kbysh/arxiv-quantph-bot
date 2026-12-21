@@ -1,6 +1,70 @@
 {
- "generated_at": "2026-12-21T11:38:01Z",
+ "generated_at": "2026-12-21T16:45:59Z",
  "papers": [
+  {
+   "arxiv_id": "2612.31227",
+   "title": "Virtually transparent: a quantum computing framework for tunnelling of the third kind",
+   "authors": [
+    "Steven Abel",
+    "Michael Spannowsky",
+    "Simon Williams"
+   ],
+   "published_at": null,
+   "abstract": "Tunnelling of the third kind, that is barrier penetration by conversion to a virtual freely-propagating species, is a relativistic field-theoretic effect with no equivalent in single-particle quantum mechanics. We present a quantum-computing framework for simulating this phenomenon non-perturbatively for a scalar Yukawa theory, which we implement using tensor-networks. As it is a process that is controlled by one interaction vertex on each side of the wall, it suggests a new kind of factorised Pad\\'e approximant, with one factor per side. The measured non-perturbative transmission is captured by this factorised Pade approximant with striking accuracy. As it is a higher-order effect, it establishes the possibility of precision physics on such platforms.",
+   "genre_ids": [
+    "sim",
+    "other"
+   ]
+  },
+  {
+   "arxiv_id": "2612.30504",
+   "title": "Long-Time Spectral Signatures of Dissipative Quantum Chaos",
+   "authors": [
+    "Kohei Kawabata",
+    "Keiji Saito"
+   ],
+   "published_at": null,
+   "abstract": "Quantum chaos provides a foundation for quantum statistical physics. In closed quantum systems, the emergence of random-matrix spectral statistics constitutes a hallmark of Hamiltonian quantum chaos. Although an analogous spectral characterization based on non-Hermitian random matrices was proposed for dissipative chaos in open quantum systems, its connection to the underlying semiclassical dynamics has recently been questioned. Here, we introduce timescale-resolved spectral statistics of Liouvillians and argue that the long-time spectral statistics provide signatures of dissipative quantum chaos. This characterization contrasts with the conventional complex spectral statistics in the spectral bulk, which reflect the transient dynamics instead of the asymptotic long-time dynamics. Specifically, we argue that the level repulsion among slowly decaying modes captures the chaotic correlations of the asymptotic semiclassical dynamics, whereas the absence of such level repulsion corresponds to the regular dynamics. After demonstrating this correspondence in random Lindbladians, we investigate a dissipative quantum kicked top and spin dimer, finding that their long-time spacing-ratio statistics exhibit the random-matrix and Poisson statistics in the semiclassically chaotic and regular regimes, respectively. Our work reconciles the spectral and dynamical approaches to dissipative quantum chaos and develops a unified perspective on the quantum-classical correspondence in open systems.",
+   "genre_ids": [
+    "foundations",
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.29705",
+   "title": "Generalized analysis of Trotter extrapolation",
+   "authors": [
+    "Samson Wang",
+    "James D. Watson"
+   ],
+   "published_at": null,
+   "abstract": "In this note we provide a simple generalization and unification of prior analyses of Trotter extrapolation into a single result. Specifically, we show that the output of a circuit containing Hamiltonian simulation blocks can be approximated by a quasi-probability distribution over circuit outputs where the blocks are replaced with product formulae. We give an approximation guarantee in the trace distance to the target output state, which allows approximation guarantees on general circuit outputs, including bitstring distributions from measurements on the output state. The form of the quasi-probability distribution can be constructed simply from any user-defined extrapolation method satisfying generic properties, and thus can be chosen or optimized heuristically, whilst retaining analytical guarantees. Further, as in prior analyses of Trotter extrapolation, the specific choice of an extrapolation schedule from Low--Kliuchnikov--Wiebe (2019) gives a quasi-probability distribution over circuits with exponentially improved gate depth in precision compared to a standard Trotterized circuit, at a cost of only poly-log-logarithmic multiplicative sample overhead. Our analysis extends previous results which only gave approximations for observables, or required circuits performing controlled time evolution with an ancillary register.",
+   "genre_ids": [
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.29517",
+   "title": "A comprehensive quantum information module for Qibo",
+   "authors": [
+    "Renato M. S. Farias",
+    "Andrea Papaluca",
+    "Alejandro Sopena",
+    "Andr\\'e J. Ferreira-Martins",
+    "Yelyzaveta Kolesnyk",
+    "Raghavendra D. Peddinti",
+    "Ingo Roth",
+    "Thais L. Silva",
+    "Leandro Aolita",
+    "Stefano Carrazza"
+   ],
+   "published_at": null,
+   "abstract": "We present quantum_info, the quantum information module of Qibo, an open-source, full-stack framework for quantum simulation, hardware control, and calibration. It provides random ensembles of states, unitaries, and channels; figures of merit for states, channels, and parametrised circuits; entropies and entanglement measures; conversions among six channel representations; quantum networks; and backend-agnostic linear algebra. We also describe two simulators built around it: the CliffordBackend, which evolves stabiliser tableaux, and the HammingWeightBackend, which efficiently simulates Hamming-weight-preserving circuits. Almost every function is written once against the Qibo backend interface and runs unchanged on multi-threaded CPUs, GPUs, and differentiable backends. We describe the design, illustrate each component with short examples, and benchmark against other open-source libraries. Finally, we demonstrate these components in three applications: a 150-qubit portfolio optimisation, the prediction of barren plateaus from dynamical Lie algebras, and the certification of noisy Greenberger--Horne--Zeilinger states on thousands of qubits.",
+   "genre_ids": [
+    "nisq",
+    "sim"
+   ]
+  },
   {
    "arxiv_id": "2612.31134",
    "title": "Compression of 2D quantum circuits with belief propagation",
@@ -150,76 +214,6 @@
    "abstract": "Training a fully visible quantum Boltzmann machine (QBM) whose Hamiltonian is linear in its parameters requires Gibbs-state expectation values at each gradient step. Finite-resolution quantum phase estimation (QPE) can bias these values, so sampler design affects both learning accuracy and resource cost. We express the accepted state of a windowed QPE sampler as a Gibbs state reweighted by an energy-dependent distortion. Its logarithmic spread controls trace distance and gradient bias, yielding projected-gradient guarantees with separate optimisation, sampler-bias and shot-noise terms. An autocorrelation formulation enables convex window design under throughput and far-leakage constraints. Dual bounds and interval arithmetic verify $18$ windows over a continuous spectral interval and certify $14$ within $25\\%$ of the constrained minimum log spread. Under explicit kernel conditions, standard decoding has a boundary-induced distortion floor; extended decoding reduces this obstruction. In small Ising and transverse-field Ising simulations, the tested smooth windows with extended decoding match exact-Gibbs training loss to the reported precision. In a four-qubit example, the expected ideal evolution-cost bound is within $5\\%$ of the trajectory-evaluated cost for the prescribed training budget, although the corresponding loss guarantee remains conservative.",
    "genre_ids": [
     "qml",
-    "sim"
-   ]
-  },
-  {
-   "arxiv_id": "2612.29425",
-   "title": "Mixed electric-magnetic basis for Hamiltonian SU(3) simulations",
-   "authors": [
-    "Irian D'Andrea",
-    "Dorota M. Grabowska",
-    "Christian W. Bauer"
-   ],
-   "published_at": null,
-   "abstract": "Hamiltonian lattice simulations of non-Abelian gauge theories near the continuum limit require resolving low-energy wave functions which have appreciable support over a large number of electric eigenstates. Consequently, conventional electric basis truncations become increasingly inefficient at weak coupling. The origin of this difficulty is the localization of the wave function near the identity element of the gauge group. To this end, we generalize the mixed basis construction for \\(\\mathrm{SU}(2)\\) to \\(\\mathrm{SU}(3)\\) lattice gauge theory, combining continuous magnetic coordinates with discrete electric quantum numbers. For an arbitrary number of lattice sites, we derive closed-form matrix elements of the magnetic loop operator, the left and right electric fields, and the electric Casimir. We construct and study a family of truncated Hamiltonians for the one-plaquette problem. With an adaptive sampling grid and 36 basis states, the relative ground-state energy error remains below \\(10^{-6}\\) at every sampled bare coupling in the range \\(0.001\\leq g\\leq1.5\\), and below \\(10^{-8}\\) for \\(g\\leq0.3\\).",
-   "genre_ids": [
-    "other",
-    "sim"
-   ]
-  },
-  {
-   "arxiv_id": "2612.29332",
-   "title": "Exact Rank-One Inversion for Nonequilibrium Steady States of Source-Driven Open Quantum Networks",
-   "authors": [
-    "Shmuel Lorber",
-    "Yonatan Dubi"
-   ],
-   "published_at": null,
-   "abstract": "In many open quantum networks, the Hamiltonian and the environment are fixed, and only the state into which excitations are injected changes. Examples include the LH2 light-harvesting complex, where excitations enter at different sites, and quantum classification networks, where each input vector is a different injected state. Standard methods recompute the non-equilibrium steady state (NESS) for every injected state, and a weak source makes each calculation stiff, both resulting in increased computational cost. We show that when excitations are injected from a vacuum state into a source state $\\rho_0$ and eventually return to it, the Liouvillian depends on $\\rho_0$ only through a rank-one term, $\\mathcal{L}=A+\\gamma|\\rho_0\\rangle\\rangle\\langle\\langle 0|$, where $A$ does not depend on the source (and hence only evaluated once). The source-specific NESS is then exactly $\\rho_{\\mathrm{st}}=A^{-1}\\rho_0/\\mathrm{Tr}(A^{-1}\\rho_0)$ (which holds if the network has no dark or trapped states). One factorization therefore serves every source, reducing computational cost substantially. Eliminating the vacuum removes the injection rate from the matrix to be inverted, so the method is free of stiffness and stays at machine precision for injection rates sixteen orders of magnitude below the internal dynamics. The same factorization gives exact gradients of any steady-state observable at the cost of one extra solve, which opens NESS optimization to gradient-based methods. For quantum classification networks, it speeds up training by up to $\\sim$350-fold relative to the published null-space route (a dense SVD for every input), and by up to 39-fold relative to a sparse direct solve for every input.",
-   "genre_ids": [
-    "sim"
-   ]
-  },
-  {
-   "arxiv_id": "2612.29192",
-   "title": "Event-chain Monte Carlo for path-integral quantum mechanics",
-   "authors": [
-    "Rachel Kane",
-    "James P. Edwards",
-    "Michael F. Faulkner"
-   ],
-   "published_at": null,
-   "abstract": "Numerical methods for path-integral quantum mechanics are often based on reversible Markov chains. These techniques provide a route to simulating quantum mechanical systems by generating samples of time-discretised quantum trajectories. This is achieved by discretising time into $N_{\\tau}$ intervals, but simulations can break down in the approach to the continuum-time limit due to a divergent correlation length along the resultant time lattice. This makes it increasingly difficult to generate independent trajectories with increasing $N_{\\tau}$ - as characterised by the Metropolis Monte Carlo and Hamiltonian Monte Carlo algorithms requiring, respectively, $\\mathcal{O}(N_{\\tau}^3)$ and $\\mathcal{O}(N_{\\tau}^{9/4})$ CPU operations to generate independent samples. Recent developments in statistical physics and Bayesian computation have led, however, to a new class of non-reversible Monte Carlo algorithms with the capacity to mitigate the divergent correlation length. Here we present one such algorithm, event-chain Monte Carlo, for path-integral quantum mechanics. We devise a sampling strategy that requires only $\\mathcal{O}(N_{\\tau}^{3/2})$ CPU operations to generate independent samples when applied to a variety of one-dimensional quantum oscillators. We discuss our results in the context of non-relativistic quantum mechanics and quantum chemistry. We conclude by considering the additional structure required to promote our approach from non-relativistic quantum mechanics to the worldline formalism of quantum field theory and discuss the potential of our method to circumvent its well-known undersampling problem at late times.",
-   "genre_ids": [
-    "sim"
-   ]
-  },
-  {
-   "arxiv_id": "2612.28710",
-   "title": "Parametric control of steady-state quantum correlations in a non-Hermitian cavity dimer",
-   "authors": [
-    "Faisal Farooq",
-    "Muzaffar Qadir Lone"
-   ],
-   "published_at": null,
-   "abstract": "We investigate the steady-state dynamics of two coupled cavities with balanced gain and loss in the presence of parametric driving using the Schwinger-Keldysh functional formalism. This approach allows us to analyze the non-Hermitian dynamics and evaluate steady-state observables associated with non-classical behavior. We show that a parametric drive breaks the exact PT symmetry of the system and acts as a control parameter that induces a population imbalance between the cavities. The interplay of coherent tunneling, balanced loss-gain and two photon driving give rise to pronounced population imbalance between the cavities that tends to a limiting value for strong dissipation. This signals a drive-induced localization and Zeno-like suppression of photon distribution. Intermode quantum correlations are characterized using the entanglement negativity, revealing a drive-dependent threshold for entanglement generation and the occurrence of entanglement sudden death at finite dissipation. In addition, near the exceptional points the system becomes sensitive to fluctuations resulting in the minimum of the steady state purity. The presence of the parametric drive modifies this behavior by lifting the non-Hermitian spectral degeneracy and altering the steady-state coherence properties of the system. Our results demonstrate how parametric driving provides a versatile mechanism for controlling localization, quantum correlations, and fluctuation properties in driven-dissipative non-Hermitian systems.",
-   "genre_ids": [
-    "foundations",
-    "sim"
-   ]
-  },
-  {
-   "arxiv_id": "2612.27864",
-   "title": "Variational error-generator optimization of quantum simulation circuits",
-   "authors": [
-    "Minh C. Tran",
-    "Lukasz Cincio",
-    "Kunal Sharma"
-   ],
-   "published_at": null,
-   "abstract": "We propose a framework for optimizing quantum circuits using their error generators in approximating time evolution unitaries. The error generator, expressed in the Pauli basis, can be efficiently approximated for each part of the circuit via the Magnus expansion and accumulated for the entire evolution using Pauli propagation. We demonstrate the framework in choosing the optimal Trotterization sequence and, subsequently, variationally minimizing the error in approximating time evolutions. Measuring error in the generator norm also turns each variational update into a quadratic optimization, resulting in faster descent than tensor-network alternatives. We apply this framework to simulate several one- and two-dimensional many-body Hamiltonians with short- and long-range interactions. We consider both unitary and state-dependent settings. In these examples, we observe several times smaller error relative to both second-order product formulas and tensor-network optimizations. This framework offers a promising route to shallower quantum-simulation circuits through classical optimization tailored to the Hamiltonian and the target state.",
-   "genre_ids": [
     "sim"
    ]
   }

@@ -1,6 +1,62 @@
 {
- "generated_at": "2026-12-21T16:45:59Z",
+ "generated_at": "2026-12-22T07:40:12Z",
  "papers": [
+  {
+   "arxiv_id": "2612.34378",
+   "title": "No-go theorems for optimal quantum error correction with unknown noise",
+   "authors": [
+    "Caisheng Cheng",
+    "Chenxu Li"
+   ],
+   "published_at": "2026-12-21T09:31:04Z",
+   "abstract": "Quantum error correction can protect quantum information without identifying the error that occurred. For a fixed code, we show that no deterministic quantum protocol using a bounded number of queries can attain the optimal entanglement fidelity for every unknown noise channel. Allowing a small additive loss $\\delta>0$ in fidelity makes the task possible with finitely many queries, at a cost exponential in the number of physical qubits. For any known encoding of $k\\geq1$ logical qubits into $n>k$ physical qubits, the optimal number of additional queries is $\\Theta(4^n/\\delta^2)$. The same scaling holds for the worst-case entanglement fidelity. We believe our no-go results indicate that high-performance quantum error correction requires the receiver to acquire information about the noise or to rely on prior constraints on its structure.",
+   "genre_ids": [
+    "qec"
+   ]
+  },
+  {
+   "arxiv_id": "2612.32534",
+   "title": "Tight Bounds on Information Transport in Three-Dimensional Quantum Memories",
+   "authors": [
+    "Aryaman Katoch"
+   ],
+   "published_at": "2026-12-19T19:46:34Z",
+   "abstract": "In a quantum memory of distance $d$, a single layer crossing a plane can reveal as much information as $\\Theta(\\sqrt{d})$ rounds of sustained transport at unit speed. For three-dimensional local commuting-projector codes, we bound the receiving half-space's gain in mutual information with a reference by $O(A/\\sqrt{d}+AcT/d)$ bits in $T$ rounds. Here $c$ bounds signal speed and $A$ bounds the cross section within causal reach. The code assumptions apply only to the initial encoding. Layer codes attain both scalings. One face reveals $\\Theta(A/\\sqrt{d})$ logical bits, while counterpropagating blocks deliver $\\Theta(A/d)$ qubits per round in each direction.",
+   "genre_ids": [
+    "qec",
+    "complexity"
+   ]
+  },
+  {
+   "arxiv_id": "2612.33759",
+   "title": "Running the Quantum Bus: Color Code to Surface Code State Teleportation on a Superconducting Quantum Processor",
+   "authors": [
+    "Hans Hohenfeld",
+    "Moritz Schmidt",
+    "Elie Mounzer",
+    "Linnea Grans-Samuelsson"
+   ],
+   "published_at": "2026-12-21T00:01:05Z",
+   "abstract": "Mixed-code setups, such as using separate codes for storage and compute, provide a larger design space than single-code setups. We demonstrate logical state teleportation at distance 3 between a color code and a surface code on IQM's 54-qubit square-lattice superconducting QPU Emerald. To account for resets performed via readout and classically controlled correction, as well as higher readout noise rates and slower speeds than other circuit components, we augment the merge measurements with distance d=2 repetition codes. We implement a neural network decoder that outputs soft information and show that post-selecting on decoder uncertainty improves logical error rates from 0.3459(33) (no post-selection) to 0.0494(48) with a 10% survival rate. We compare to Tesseract and a sliding-window lookup table decoder. Furthermore, we show how to adapt color-to-surface code lattice surgery to larger distances and to yoking of the surface code, accounting for the different boundary orientations between rotated surface code with canonical syndrome extraction and triangular color code with superdense syndrome extraction on a square lattice. We benchmark the full circuits in simulation, and also perform stability simulations of the merge steps. Finally, we explore using a simple effective logical error model to estimate the logical error rates of larger circuits. Effective models enable fast cost estimation for optimization and compilation, including for decisions on when to switch between codes.",
+   "genre_ids": [
+    "ft",
+    "qec"
+   ]
+  },
+  {
+   "arxiv_id": "2612.31381",
+   "title": "Benchmarking Measurement-Based and Measurement-Free Quantum Error Correction: Logical Correctness, Hardware Performance, and Fault Sensitivity",
+   "authors": [
+    "Pradip Bhattarai",
+    "Sangchul Oh"
+   ],
+   "published_at": "2026-12-18T00:30:09Z",
+   "abstract": "Measurement-based (MB) quantum error correction employs syndrome measurements and classical feed-forward, whereas measurement-free (MF) recovery uses syndrome-conditioned coherent operations. We experimentally benchmark both approaches using three-qubit repetition and nine-qubit Shor codes on IBM superconducting processors. For the three-qubit codes, MB achieves higher aggregate population fidelity, while the angular bit-flip fidelity difference is not statistically resolved. For the nine-qubit Shor code, conventional Exact MF achieves mean population and full-state fidelities of 0.8435 and 0.6125, compared with 0.7881 and 0.5459 for MB, respectively, in separate hardware campaigns. In an independent six-state, single-error-location benchmark, decode-first MF increases mean full-state fidelity from 0.6359 to 0.8529 relative to conventional Exact MF, while reducing CZ count by 76.03\\% and transpiled circuit depth by 69.22\\%. Within this benchmark, fidelity gains associated with recovery ordering exceed the corresponding MB-MF differences. Ideal recovery controls and circuit-level fault analysis distinguish logical correctness, population agreement, full-state preservation, and fault tolerance. Although hardware and compilation differences preclude an architecture-only causal interpretation, these results highlight recovery ordering as a key design consideration for hardware-efficient terminal logical recovery.",
+   "genre_ids": [
+    "qec",
+    "ft"
+   ]
+  },
   {
    "arxiv_id": "2612.29855",
    "title": "New classes of n-to-1 mappings over finite fields and their applications in linear codes",

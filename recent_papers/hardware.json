@@ -1,6 +1,178 @@
 {
- "generated_at": "2026-12-21T16:45:59Z",
+ "generated_at": "2026-12-22T07:40:12Z",
  "papers": [
+  {
+   "arxiv_id": "2612.34942",
+   "title": "Which Local Measurements Make Unseen Compositions Predictable?",
+   "authors": [
+    "Andrea Gasparini",
+    "Diego Iacopetta"
+   ],
+   "published_at": "2026-12-21T14:51:35Z",
+   "abstract": "Learning systems are often trained on the parts of a system and then asked about the whole. For quantum systems this can fail: a model can reproduce every measurement taken on two parts of a device and still be wrong about what the device does when the parts are connected, however much training data it has. The reason is interference. In the connected device a particle reaches the output along several paths, and the result depends on the relative phases of the paths. Each part contributes to these phases, and ordinary measurements on a part alone do not reveal its contribution. We ask which additional measurements, made on each part separately, make the connected device predictable. We answer the question for networks in which excitations hop between sites, for parts without closed loops and noise that commutes with phase rotations. For sets of measurements taken from a fixed menu, populations and correlations of pairs of sites, we prove a criterion that tells whether a set determines the output of the connected network. It is necessary and sufficient for almost every configuration of the phases. In the simplest network with two paths, it singles out four measurements, two on each part: correlations between the two sites at which the paths pass from one part to the other. We test the result on two superconducting quantum processors, with phases that we program and keep hidden from the estimator. After a calibration on three connected configurations, measurements on the separate parts predict the output for other phases with a mean absolute error of 0.035 and 0.064 in units of the ideal contrast, where simulations of the experiments give about 0.06. Ordinary measurements alone give 0.64 and 0.52. Correlations along every coupling, with twice the settings and the same shots in each test, give 0.15, at coupling strengths for which the theory favours the first choice.",
+   "genre_ids": [
+    "hardware"
+   ]
+  },
+  {
+   "arxiv_id": "2612.34826",
+   "title": "Robustness Level Sets for Parametric Quantum Gate Synthesis",
+   "authors": [
+    "Huiqi Xue",
+    "Xiu-Hao Deng"
+   ],
+   "published_at": "2026-12-21T13:58:48Z",
+   "abstract": "A robust pulse is traditionally obtained by optimizing the fidelity of one target gate at a time, each gate on its own landscape. The pulses of a gate family are then unrelated to one another, and the continuity between neighbouring gates is under-exploited. To capture this intrinsic continuity, we propose the target-independent quantum control robustness landscape (QCRL), which is defined from the lowest-order terms of the Magnus expansion of the error propagator in the toggling frame. Robust controls of every parametric gate lie on the same level set of this landscape, which is locally a smooth submanifold of dimension $p-r$ for $p$ control parameters and $r$ independent constraints. Traversing the level set produces the family, which is the essence of the proposed algorithm, robustness-invariant pulse variation (RIPV). It is a predictor-corrector continuation that varies one optimized seed pulse along the submanifold while holding the $r$ constraints, the dimensionless components of these lowest-order Magnus terms, at zero to within $10^{-10}$. For $R_x(\\theta)$ under quasistatic detuning noise, a single sweep along the level set spans the full family at first order and at first-plus-second order in the noise strength. Every pulse keeps an average gate fidelity above 0.999, computed by exact propagation, up to detunings of 4.7% and 10.5% of the peak control amplitude. The same construction yields a dual-control family robust to three-axis noise. By shifting from optimizing target-dependent fidelity to maintaining target-independent robustness, we unify the synthesis of robust gate families into a single geometric traversal.",
+   "genre_ids": [
+    "hardware"
+   ]
+  },
+  {
+   "arxiv_id": "2612.34082",
+   "title": "RealQ-Bench: Evaluating AI Agents on Core Tasks for Autonomous Quantum Laboratories",
+   "authors": [
+    "Xuanhe Zhou",
+    "Tianjie Hu",
+    "Xusheng Xu",
+    "Xiaoxiao Hu",
+    "Yukai Wu",
+    "Ding Wang",
+    "Buke Hu",
+    "Hongxu Liu",
+    "Jianqiao Deng",
+    "Hongtao Xue",
+    "Runqing Zhang",
+    "Zhixin Cui",
+    "Mingyu Gao",
+    "Nuozhou Fang",
+    "Shixuan Zhu",
+    "Jiaxin Tian",
+    "Fan Wu",
+    "Hongbin Liu",
+    "Zhenghao Fang",
+    "Gui-Lu Long"
+   ],
+   "published_at": "2026-12-21T05:55:52Z",
+   "abstract": "To run quantum experiments autonomously, AI agents must design circuits, adapt them to hardware constraints, and use noisy measurements to decide what to test next. Existing benchmarks rarely assess whether agents that excel at circuit design can also infer physical parameters from experimental data. We introduce RealQ-Bench, a benchmark of 20 quantum laboratory workflows spanning eight task families. The 7 simulation and 13 hardware-oriented workflows range from mapping circuits onto a grid of qubits to estimating excitation energies from spectra. Each task specifies what the agent can observe and which resources it can use. Executable verifiers check solutions against mathematical constraints and physical tolerances. We evaluate 14 model-harness configurations across 308 scored runs. The mean overall score across configurations is 0.3109. GPT-6.3 Astra with Codex leads overall (0.5869) and earns full credit on all four compilation tasks (yet ranks 13th on pulse calibration from archived scans). On the three inference tasks, even the best configuration averages only 0.2393.",
+   "genre_ids": [
+    "hardware"
+   ]
+  },
+  {
+   "arxiv_id": "2612.33485",
+   "title": "Complementary photonic heat switches beyond the Foster bound",
+   "authors": [
+    "F. Giazotto"
+   ],
+   "published_at": "2026-12-20T17:01:04Z",
+   "abstract": "Photonic heat switches regulate the radiative energy exchanged between two electronic reservoirs through a superconducting circuit, and represent key building blocks for heat management in cryogenic quantum technologies. Yet, how tightly such a switch can be closed while preserving its ON-state transmission has not been established. Here, we theoretically investigate broadband, non-galvanic photonic heat switches. We show that, within a lumped, lossless and reciprocal description, an inductive series switch, such as a flux-biased SQUID chain below its plasma frequency, hosts a perfectly transmitted window imposed by Foster's reactance theorem, which limits its ON/OFF contrast to $r\\leq1/d$, $d$ being the junction asymmetry of the SQUIDs; the bound is exact in the inductive approximation, for arbitrary coupling capacitance and temperature. A complementary series--shunt topology, standard in microwave engineering, suppresses this leakage by impedance mismatch and, when its OFF-state plateau covers the thermal band, yields $r\\simeq\\eta/4d^{2}$, $\\eta$ being the ON-state efficiency. For Al/AlO$_x$ tunnel junctions with sinusoidal current--phase relation, $d=1\\,\\%$ and negligible parasitic loads, the predicted contrast exceeds $3\\times10^{3}$ with $\\eta=91$--$95\\,\\%$ between $50$ and $100\\,$mK, more than two orders of magnitude above the series-only switch. With InAs-on-insulator reservoirs, whose electron--phonon coupling and electronic heat capacity are small, the relaxation-rate contrast at $50\\,$mK, based on an extrapolation of the measured electron--phonon coupling, is more than two orders of magnitude larger than with Cu reservoirs of the same volume, and ON transitions are predicted within $\\simeq130\\,$ns, about $150$ times faster. Our results provide design rules for photonic heat switches, routers and transistors in superconducting quantum circuits.",
+   "genre_ids": [
+    "hardware"
+   ]
+  },
+  {
+   "arxiv_id": "2612.33097",
+   "title": "Chirality-induced microwave nonreciprocity in a paramagnetic crystal at room temperature",
+   "authors": [
+    "Qiuhong Luo",
+    "Hao Wu",
+    "Dongfei Wang",
+    "Qing Zhao"
+   ],
+   "published_at": "2026-12-20T10:20:10Z",
+   "abstract": "Chiral cavity quantum electrodynamics (QED) provides a promising framework for nonreciprocal quantum control, directional information processing and sensing beyond reciprocal limits. However, in the microwave domain, realising these effects relies almost exclusively on dense ferrimagnets, due to the fundamental challenge of achieving chiral spin-photon coupling with sufficiently large cooperativity in other material platforms. Here we overcome the material constraints by exploiting a monolithic spin-photon coupling architecture and first uncover microwave chiral cavity QED in a paramagnetic crystal, ruby, at room temperature. We demonstrate that a chiral spin-photon interface emerges intrinsically in ruby, where the thermally polarised spins of dilute chromium ions asymmetrically couple to the polarisation-momentum-locked whispering-gallery modes supported by the sapphire host with near-unity magnetic filling. This configuration gives rise to a record spin-photon cooperativity of 20 for ruby spin systems, facilitating the observation of pronounced nonreciprocal microwave response. Leveraging the chiral cavity-QED effects, we realise a broadband optical pumping-free quantum magnetometer which is operational in Earth's field and exhibits a near 2-fold sensitivity enhancement offered by the nonreciprocity. Our work fills a critical materials gap, establishing dilute paramagnetic crystals as a room-temperature solid-state platform for investigating microwave chiral cavity QED and developing nonreciprocal quantum sensors.",
+   "genre_ids": [
+    "sensing",
+    "hardware"
+   ]
+  },
+  {
+   "arxiv_id": "2612.32642",
+   "title": "A fast and robust diamond quantum register enabled by clock transitions",
+   "authors": [
+    "Yuyang Han",
+    "Isaac B. W. Harris",
+    "Chao Li",
+    "Hanfeng Wang",
+    "Helaman R. Flores",
+    "Jinchen Wang",
+    "Bejoy Sikder",
+    "Sofia M. Patom\\\"aki",
+    "Mingran Jia",
+    "Genevieve Clark",
+    "Erin Morissette",
+    "Gerald Gilbert",
+    "Matthew E. Trusheim",
+    "Dirk R. Englund"
+   ],
+   "published_at": "2026-12-19T22:54:22Z",
+   "abstract": "Quantum information processing requires multi-qubit registers that combine long-lived memories with high-speed control. Diamond color centers have emerged as leading quantum-register candidates, owing to their long-lived nuclear-spin memories and efficient spin-photon interfaces. However, the small magnetic moments that protect these memories make them slow to control, exemplifying a common dilemma in quantum platforms. Here, we show that clock transitions of a tin-117-vacancy center in diamond enable a fast and robust two-qubit register that resolves this dilemma. Since these transitions are first-order insensitive to magnetic-field noise while retaining an electron-spin transition moment, we achieve a memory coherence time of 0.16 seconds and demonstrate quantum-state transfer and entanglement within half a microsecond. Our results establish this register as a key building block for future quantum technologies.",
+   "genre_ids": [
+    "hardware"
+   ]
+  },
+  {
+   "arxiv_id": "2612.31901",
+   "title": "QTSS: A Preemptive Quantum Time-Sharing System",
+   "authors": [
+    "Hongzheng Zhu",
+    "Zitai Xu",
+    "Junyi Liu",
+    "Ji Liu",
+    "Jason Nieh",
+    "Xiaodi Wu",
+    "Runzhou Tao"
+   ],
+   "published_at": "2026-12-19T03:36:35Z",
+   "abstract": "Quantum processors (QPUs) are shared as a cloud service because of their scarcity. Today's quantum cloud services let users share QPUs at a coarse-grained job level. Once a job starts, it holds the processor until all of its shots finish, causing low utilization and high waiting time. Existing multiprogramming compiler and system works aim to improve device utilization, but they still work at job level: a job still runs to completion and is not preemptible. We present the Quantum Time-Sharing System (QTSS), a preemptive multitasking operating system for quantum computers that is co-designed with the QPU's control system. QTSS compiles each program once into a relocatable executable without gate timing and binds a schedule when the process is placed, so one executable runs at every position of its shape that admits a valid schedule, even when gate durations differ between positions. The controller reloads only the regions whose programs change and context switches all regions at a common timeslice boundary. FIFO, round-robin, weighted fair queueing, and priority scheduling are interchangeable policies on this mechanism. On a 16-qubit control system, a context switch costs 0.7 ms on average. Under saturated load, round-robin with 100-shot timeslices cuts mean response time from run-to-completion's 14.6 s to 0.63 s, and FIFO cuts mean completion time from 15.6 s to 6.88 s. On a 156-qubit IBM Heron processor, we use a closed-loop simulation driven by real hardware measurements to extend these results to a full-size device, and measurements on that processor quantify the fidelity cost of sharing it in space.",
+   "genre_ids": [
+    "hardware"
+   ]
+  },
+  {
+   "arxiv_id": "2612.35036",
+   "title": "Eigenstate-Aligned Constraint-Typed Quantum Mixers for Hardware-Aware Constrained Optimization",
+   "authors": [
+    "Chia-Ho Ou"
+   ],
+   "published_at": "2026-12-21T15:36:20Z",
+   "abstract": "A two-qubit mixer can preserve the span of three allowed labels yet disturb the prepared state when the cost phase is zero. Eigenstate-aligned constraint-typed (EACT) compilation selects transitions from local feasibility tables and adjusts the relative phases of active and idle labels. For fixed rotation axes, an exact expression relates control-phase errors to echo return. When the phase of the fourth label is free, the pattern of nonzero entries in the three-label unitary determines whether zero, one or two controlled-Z gates are necessary. The classification also identifies all phases that attain the minimum. The ordered EACT mixer requires exactly two such gates whenever both transitions transfer amplitude. For uniform preparation, one gate per transition suffices because the two sign changes on the unused label cancel. On three superconducting processors, mean echo return over six nonzero angles was 0.933 for EACT and 0.264 for a control with different axes and phases. Across 36 configurations of 156-variable problems, joint synthesis used 2,060 controlled-Z gates compared with 2,504 for conventional separate rotations. In 27 configurations, the best feasible sample from the jointly synthesized circuit violated a restriction imposed by compilation. At matched entangling gate count and depth, the mean best normalized gap in 4,096 shots was 0.383 for this circuit and 0.444 for its zero-cost-angle control. Enforcing the compiled restrictions changed the mean gap difference from -0.061 to -0.039. The 95% paired interval for the change was [-0.024,0.068].",
+   "genre_ids": [
+    "nisq",
+    "hardware"
+   ]
+  },
+  {
+   "arxiv_id": "2612.34726",
+   "title": "Lipkin model described on photonic quantum computers using dual-rail, d-rail or qumode programming",
+   "authors": [
+    "Samira Baid",
+    "Denis Lacroix"
+   ],
+   "published_at": "2026-12-21T13:03:44Z",
+   "abstract": "The description of the Lipkin model with quantum computers based on photonic technology is discussed. Photons provide different ways to encode the problem, either using discrete variable (dual-rail or, more generally, d-rail) or continuous (qumode) variable programming. We show how the Lipkin model can be treated using these three encoding techniques to perform both non-equilibrium and equilibrium problems. Discussions are made on possible applications on current and future experimental photonic quantum processor units.",
+   "genre_ids": [
+    "sim",
+    "hardware"
+   ]
+  },
+  {
+   "arxiv_id": "2612.34569",
+   "title": "A Spin-Transduced Photonic Interface for Atomic Motion",
+   "authors": [
+    "Piotr T. Grochowski",
+    "Natalia Bruno",
+    "Stephan Welte",
+    "Radim Filip",
+    "Emanuele Distante"
+   ],
+   "published_at": "2026-12-21T11:35:44Z",
+   "abstract": "The quantized motion of a trapped atom can be utilized for quantum technologies, but connecting atomic oscillators with light can disturb their quantum states. We propose an interface in which an internal atomic qubit mediates between a traveling photon and motion. Cavity reflection couples the photon polarization to the internal atomic state, while encoding information in a motional mode transverse to the cavity axis reduces the interaction's detrimental sensitivity to that motion. Subsequent detection of the reflected photon heralds optical survival, with spontaneous emission into uncollected modes and unwanted cavity losses reducing the success probability. Next, a separately driven sideband pulse transfers the internal qubit into motion without requiring the cavity to resolve motional sidebands. Measuring the photon before this pulse stores its qubit, while retaining it creates photon--motion entanglement. Two such nodes can distribute motional Bell states through a two-photon measurement or sequential reflection of one photon. We describe a ytterbium-based implementation using a clock transition, sideband control, and a telecom-band cavity transition.",
+   "genre_ids": [
+    "hardware",
+    "network"
+   ]
+  },
   {
    "arxiv_id": "2612.31347",
    "title": "Highly correlated charge jumps in gamma-irradiated semiconductor quantum devices",

@@ -1,6 +1,33 @@
 {
- "generated_at": "2026-12-22T07:40:12Z",
+ "generated_at": "2026-12-22T11:12:03Z",
  "papers": [
+  {
+   "arxiv_id": "2612.33376",
+   "title": "On the Impact of Quantum-Safe Authentication for Safety-Critical V2X Communications",
+   "authors": [
+    "Muzamil Raheman Shaik",
+    "Muhammad Baqer Mollah",
+    "Yunpeng Zhang",
+    "Kyu In Lee"
+   ],
+   "published_at": "2026-12-20T15:15:43Z",
+   "abstract": "As connected and autonomous vehicles increasingly rely on 5G New Radio Vehicle-to-Everything (5G NR-V2X) direct sidelink communications for safety applications, transitioning to Post-Quantum Cryptography (PQC) is important to protect vehicular networks against potential future threats posed by quantum computers. However, PQC-based quantum-safe digital signatures introduce additional message payload overhead that may adversely affect communication reliability and timeliness, particularly in high-density vehicular scenarios. To this end, in this paper, we evaluate the impact of quantum-safe digital signature overhead on Basic Safety Messages (BSMs) dissemination in a highway scenario with varying vehicle densities. Specifically, we evaluate classical ECDSA P-256 with two lattice-based schemes, namely FN-DSA-512 (Falcon-512), selected by NIST for standardization, and ML-DSA-44 (CRYSTALS-Dilithium2), standardized under NIST FIPS 204. And, for this evaluation, we focus on three key performance metrics, including Packet Reception Ratio (PRR), Packet Inter-Reception (PIR) time, and Radio Link Control (RLC) latency, to present how different signature payload sizes affect message delivery reliability and timeliness under varying traffic densities. Finally, the results provide a comparative assessment of classical and post-quantum signature schemes that highlights the trade-offs between quantum-safe authentication and communication performance to offer practical insights into the integration and selection of PQC digital signatures for future connected and autonomous vehicles.",
+   "genre_ids": [
+    "pqc"
+   ]
+  },
+  {
+   "arxiv_id": "2612.32281",
+   "title": "Compact Assumption-Robust Post-Quantum Signatures",
+   "authors": [
+    "Anis Bkakria"
+   ],
+   "published_at": "2026-12-19T15:24:57Z",
+   "abstract": "Combining signatures based on different hardness assumptions reduces dependence on any one of them, but independent composition adds their signature lengths. We introduce quantized-target recovery (QTR), which embeds auxiliary signature material into a lattice signing target. The verifier recovers the embedded bytes and the first response polynomial without either being transmitted. With matching framing, salt/tag length and response encoding, full recovery adds no bytes to the lattice signature format. We develop a Gaussian preimage sampler with a common public normalization. In the refreshed-target experiment, both the accepted-response distribution and the trial success probability are publicly reproducible, enabling signing simulation without the trapdoor. Under explicit parameter and realization conditions, independent reductions establish existential unforgeability under chosen-message attacks if either the qualified ring inhomogeneous short integer solution problem is hard or the auxiliary scheme is unforgeable in the same model, even if the other component's secret key is disclosed. The lattice reduction in the quantum random oracle model uses one quadratic extraction factor and a separate disturbance term. With SQIsign, QTR recovers the entire 200-byte auxiliary signature in lattice-isogeny signatures of 535 and 557 bytes, with 979-byte public-key pairs. This instantiation inherits the either-assumption guarantee in the classical random oracle model and the lattice guarantee in the quantum model. Both profiles achieve sub-millisecond median lattice signing. The 557-byte profile is 34.9 percent smaller than the measured median for compressed Falcon composed with SQIsign, with median end-to-end signing and verification overheads of 7.8% and 3.9%, respectively. It is also smaller than our shared-parameter controls, with lower observed median signing and verification costs.",
+   "genre_ids": [
+    "pqc"
+   ]
+  },
   {
    "arxiv_id": "2612.32948",
    "title": "Multiplayer Lotteries Without Advanced Cryptography",

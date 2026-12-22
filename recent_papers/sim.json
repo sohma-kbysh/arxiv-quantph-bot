@@ -1,6 +1,127 @@
 {
- "generated_at": "2026-12-22T11:12:03Z",
+ "generated_at": "2026-12-22T14:55:25Z",
  "papers": [
+  {
+   "arxiv_id": "2612.35373",
+   "title": "Error-bounded adaptive quantum simulation of open quantum dynamics",
+   "authors": [
+    "Teng Ma",
+    "Shintaro Ae",
+    "Alexander Yosifov",
+    "Jinzhao Sun"
+   ],
+   "published_at": null,
+   "abstract": "In open-system simulations, local errors can relax or accumulate. So to what extent can a fixed local tolerance give long-time accuracy? Here, we establish a time-uniform error bound for variational simulation of open-system dynamics. We further identify how the decay rates and non-orthogonality of Liouvillian modes determine this bound, and give conditions under which it extends to the full state. To exploit this result algorithmically, we use orthogonal matching pursuit to select Pauli rotations from the residual (the mismatch between the circuit's motion and the master equation) with only one joint refit per addition. The error rate and curvature capture the linear and quadratic contributions used to propose the time step. A quadratic interpolation between successive circuit outputs provides a check of the residual throughout each step. For a time-independent Liouvillian with a bounded propagator and trajectories starting from the same state, a fixed tolerance on the continuous residual bounds the long-time error in decaying modes uniformly in time, even when errors initially grow. We test our algorithm by simulating excitation energy transfer in the Fenna-Matthews-Olson complex. At matched step counts, adaptive time stepping substantially reduces the global error relative to fixed time stepping in both the doubled-register and mixed-state encodings.",
+   "genre_ids": [
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.35013",
+   "title": "Full-colour parton showers on a quantum computer",
+   "authors": [
+    "Jack Y. Araz",
+    "Richard D. P. East",
+    "Jeffrey R. Forshaw",
+    "Maxence Grandadam",
+    "Ross Jenkinson",
+    "Maciej Koch-Janusz"
+   ],
+   "published_at": "2026-12-21T15:26:13Z",
+   "abstract": "In high-energy particle collisions, quarks and gluons (partons) radiate soft gluons coherently, with quantum interference governed by their joint colour state. The colour space grows exponentially with the number of gluons, and standard parton showers cannot fully capture the interference beyond the leading-colour approximation. Here we present a hybrid parton shower in which a classical processor samples momenta and a quantum processor evolves the full colour state. A single unitary interaction generates both gluon emission and the evolution of the colour state in the absence of emission. Measuring one qubit after each emission attempt yields a shower history of unit weight. The colour symmetry of the strong interaction reduces each attempt to one rotation per radiating colour line. Both the number of qubits and the gate count per attempt grow linearly with the number of partons. On the IBM Phoenix quantum computer, we reproduce the string effect and observe colour correlations developing between initially uncorrelated partons when no gluon is emitted, an effect that vanishes at leading colour. These are the first full-colour parton shower simulations on quantum hardware.",
+   "genre_ids": [
+    "other",
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.34473",
+   "title": "Gibbs-State Preparation with Flying Rydberg Atoms",
+   "authors": [
+    "Simeon Bentke",
+    "Mauro D'Arcangelo",
+    "Vittorio Vitale"
+   ],
+   "published_at": "2026-12-21T10:26:52Z",
+   "abstract": "Preparing quantum thermal states is a central task in quantum simulation, enabling the study of equilibrium properties. Dissipative preparation protocols based on repeated interactions with bath qubits require shaped couplings that are challenging to realize on analog hardware. We propose an implementation in Rydberg-atom arrays in which bath atoms fly along straight trajectories past stationary system atoms. The trajectories determine how the system exchanges energy with the bath through the distance-dependent van der Waals interaction, allowing the thermalization dynamics to be engineered through atomic motion. We derive the spectrum of the flyby coupling in closed form and optimize the trajectory parameters to approximate detailed balance at a prescribed temperature. For trajectories passing multiple system sites, we derive a phase-matching condition that preserves detailed-balance accuracy and enables faster convergence. Numerical simulations of transverse-field Ising models in one and two dimensions demonstrate preparation of states close to the target Gibbs state. In one-dimensional chains, phase-matched parallel flybys require an approximately size-independent number of preparation rounds over the sizes studied.",
+   "genre_ids": [
+    "sim",
+    "hardware"
+   ]
+  },
+  {
+   "arxiv_id": "2612.34225",
+   "title": "Time-Domain Quasiparticles from Complex-Frequency Excitation",
+   "authors": [
+    "Zhesen Yang",
+    "Jiangping Hu"
+   ],
+   "published_at": "2026-12-21T07:52:09Z",
+   "abstract": "All energy levels of a finite closed quantum system are real, hiding its decaying quasiparticles. Here we show that quasiparticles depend on both the Hamiltonian and the observation time scale: relative to a decaying drive (i.e., complex-frequency excitation), the response settles on metastable plateaus, each with its own time-domain quasiparticles, before the exact levels take over. In an interacting spin chain, such excitation reveals fine structure obscured by real-frequency driving. Our work establishes a new paradigm for studying quasiparticles, especially in strongly correlated systems.",
+   "genre_ids": [
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.33418",
+   "title": "The dimension factor in sample-based Lindbladian simulation is necessary for every protocol",
+   "authors": [
+    "Sebastian Senge (Independent Researcher)"
+   ],
+   "published_at": "2026-12-20T15:56:53Z",
+   "abstract": "In sample-based Lindbladian simulation, a jump operator $L$ on a $d$-dimensional system is given through copies of a program state that encodes $L$, and the task is to apply $e^{t\\mathcal{L}_L}$ to error $\\varepsilon$ in diamond distance. The best known protocol uses $O(d t^2/\\varepsilon)$ copies, while the best known lower bound for all protocols, $\\Omega(t^2/\\varepsilon)$, does not depend on $d$. We show that the factor $d$ cannot be avoided. The bounds cover every protocol that processes a fixed number $n$ of copies by one channel on the system and the $n$ program registers (joint processing, ancillas, adaptivity and memory included), in the worst case over rank-one jump operators. For $d\\ge3$, every such protocol needs at least $(d-2)(1-e^{-t})^2/(32\\varepsilon)$ copies whenever $\\varepsilon\\le(1-e^{-t})/8$. For $d\\ge2$ and high accuracy, every such protocol needs at least $\\frac{d-1}{4}(1-O(t)),t^2/\\varepsilon$ copies. For wave matrix Lindbladization (WML) we prove that $\\max\\{2dt,(d/2+e^{1/d})t^2/\\varepsilon}$ copies suffice, and a worst-case lower bound $(\\frac{d-1}{4}-o(1)),t^2/\\varepsilon$ as $\\varepsilon\\to0$. The first bound comes from a dual certificate for universal conjugation: the program of $L=|0\\rangle\\langle\\psi|$ carries $\\bar\\psi$, while the target needs $\\psi$. The scalar steps of the first bound and of the upper bound are checked in Lean.",
+   "genre_ids": [
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.32103",
+   "title": "Control Confounding and Accuracy-Cost Trade-offs in Matrix Product State Simulation of Classically Trained IQP Generative Models",
+   "authors": [
+    "Gerhard Hellstern",
+    "Danyal Maheshwari",
+    "Martin Zaefferer"
+   ],
+   "published_at": "2026-12-19T12:53:17Z",
+   "abstract": "Instantaneous Quantum Polynomial-time (IQP) Born machines can be trained classically via correlation losses before quantum-hardware sampling. Assessing whether trained states admit compact classical approximations is often obscured because tensor-network benchmarks conflate final-state entanglement, sequential gate contraction, and control design. We evaluate IQP circuits with up to four-body couplings trained on two-dimensional ferromagnetic Ising distributions using gate-by-gate Matrix Product State contraction, direct Tensor-Train Singular Value Decomposition (TT-SVD) on finer bond grids, all-cut Schmidt spectra, and causal ablations. On coarse bond grids, sequential contraction pushes trained and shuffled circuits to the full-rank cap, producing indistinguishable runtimes. Direct TT-SVD of the exact final statevector resolves this artifact: trained states saturate numerical Schmidt rank yet exhibit faster singular-value decay and lower, though still exponentially growing, approximate ranks than weight-stratified controls, though higher ranks than the phase-free target state $|\\sqrt{P_{\\mathrm{Ising}}}\\rangle$. The gap to the controls is consistent with global shuffling moving initialization angles near $\\pi/4$ onto multi-qubit gates and with higher-order angles co-adapting to pairwise couplings; the gap to the target is consistent with residual fit error and IQP phases. CNOT ladders compound gate-by-gate truncation errors. Exact fast Walsh-Hadamard evaluation remains feasible for $n \\le 20$, and exact pairwise Boltzmann fits beat every trained IQP model.",
+   "genre_ids": [
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.31398",
+   "title": "Multiplexed State Preparation by CORDIC Arithmetic for the Periodic Poisson Isometry",
+   "authors": [
+    "Krishnan Suresh"
+   ],
+   "published_at": "2026-11-02T12:16:16Z",
+   "abstract": "In a quantum linear solver for a two-dimensional periodic Poisson problem on an $N \\times N$ mesh of bilinear elements, preconditioned by the Laplacian, the preconditioned operator is block-encoded through a matrix $\\mat V$. Under the Fourier transform, $\\mat V$ is block diagonal, with one unit vector of length $8$ per wavenumber, given in closed form by trigonometric functions of the wavenumber. To block-encode $\\mat V$, we therefore need a multiplexed state preparation: a circuit that prepares this vector for all $N^2$ wavenumbers at once. In the two standard constructions of such a circuit, a multiplexor with $3N^2$ rotations and a lookup in a quantum read-only memory (QROM) with $O(N\\sqrt b)$ Toffoli gates for $b$-bit angles, the angles are tabulated classically, and the cost grows with $N$. In this paper, we give a circuit that computes the vector from the bits of the wavenumber instead of from a table. The circuit works in fixed-point arithmetic, in which each real number is represented by an integer $Z$ in a register and read as $Z/2^F$, so that the gate count depends only on the number $F$ of fractional bits, which is chosen for the required accuracy. In Part 1, the entries of the vector are computed as such integers with CORDIC rotation mode, which needs only shifts and additions. In Part 2, these integers are converted into amplitudes with two CORDIC vectorings, whose decision bits control the rotations directly, so that no division, square root, or angle register is needed. At $N = 32$ and $F = 32$, the circuit uses $23{,}089$ Toffoli gates and $65$ controlled rotations, with a measured error of $9.0 \\times 10^{-9}$. In every case we simulate, the error is at most $6N\\,2^{-F}$, and we prove that it is at most a constant times $F N\\,2^{-F}$.",
+   "genre_ids": [
+    "algo",
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.35351",
+   "title": "Fault-Tolerant Quantum Chemistry in Contextual Subspaces",
+   "authors": [
+    "Tim Weaving",
+    "Alexis Ralli",
+    "Peter J. Love",
+    "Peter V. Coveney",
+    "Gian-Luca R. Anselmetti",
+    "Matthias Degroote",
+    "Nikolaj Moll",
+    "Raffaele Santagati",
+    "Michael Streif"
+   ],
+   "published_at": null,
+   "abstract": "Accurate ground-state energies of strongly correlated molecules are often out of reach for classical methods and remain costly for fault-tolerant quantum algorithms. Reducing these costs is therefore essential for practical applications. The contextual subspace (CS) method projects a Hamiltonian onto a smaller subspace, lowering the resources needed to solve it on both classical and quantum hardware. The method has so far been developed for near-term quantum hardware. Here we extend it to the fault-tolerant setting, where it reduces the cost of block encodings and complements existing resource-reduction techniques. Cytochrome P450 is a natural application testbed, having been broadly adopted for assessing the circuit costs of quantum algorithms on future fault-tolerant hardware, with a sequence of works optimizing its resource estimates through low-rank Hamiltonian factorization and symmetry shifting that provide published figures against which to compare. We show that the CS method is compatible with heatbath CI and CCSD, and use these solvers to benchmark the quality of CS energies for active spaces of up to 101 spatial orbitals; we find the energy within a target active space can be matched by compressing a larger parent space below the size of the target, reducing the number of qubits needed. We apply block-invariant symmetry shifting to the CS Hamiltonians to further reduce the l1-norm, with an analysis of CS spectral ranges. Finally, we introduce contextual subspace double factorization (CS-DF), which exploits the block structure that stabilizers impose on the electron repulsion integrals. We estimate the resources required for qubitized phase estimation and show that, at matched energy, CS-DF requires fewer Toffoli gates and logical qubits than comparable double factorizations of the 58 spatial orbital model.",
+   "genre_ids": [
+    "ft",
+    "sim"
+   ]
+  },
   {
    "arxiv_id": "2612.35113",
    "title": "Time-Dependent Variational Principle for Locally Purified Density Operators",

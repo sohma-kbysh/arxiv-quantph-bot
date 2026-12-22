@@ -1,6 +1,93 @@
 {
- "generated_at": "2026-12-22T11:12:03Z",
+ "generated_at": "2026-12-22T14:55:25Z",
  "papers": [
+  {
+   "arxiv_id": "2612.35351",
+   "title": "Fault-Tolerant Quantum Chemistry in Contextual Subspaces",
+   "authors": [
+    "Tim Weaving",
+    "Alexis Ralli",
+    "Peter J. Love",
+    "Peter V. Coveney",
+    "Gian-Luca R. Anselmetti",
+    "Matthias Degroote",
+    "Nikolaj Moll",
+    "Raffaele Santagati",
+    "Michael Streif"
+   ],
+   "published_at": null,
+   "abstract": "Accurate ground-state energies of strongly correlated molecules are often out of reach for classical methods and remain costly for fault-tolerant quantum algorithms. Reducing these costs is therefore essential for practical applications. The contextual subspace (CS) method projects a Hamiltonian onto a smaller subspace, lowering the resources needed to solve it on both classical and quantum hardware. The method has so far been developed for near-term quantum hardware. Here we extend it to the fault-tolerant setting, where it reduces the cost of block encodings and complements existing resource-reduction techniques. Cytochrome P450 is a natural application testbed, having been broadly adopted for assessing the circuit costs of quantum algorithms on future fault-tolerant hardware, with a sequence of works optimizing its resource estimates through low-rank Hamiltonian factorization and symmetry shifting that provide published figures against which to compare. We show that the CS method is compatible with heatbath CI and CCSD, and use these solvers to benchmark the quality of CS energies for active spaces of up to 101 spatial orbitals; we find the energy within a target active space can be matched by compressing a larger parent space below the size of the target, reducing the number of qubits needed. We apply block-invariant symmetry shifting to the CS Hamiltonians to further reduce the l1-norm, with an analysis of CS spectral ranges. Finally, we introduce contextual subspace double factorization (CS-DF), which exploits the block structure that stabilizers impose on the electron repulsion integrals. We estimate the resources required for qubitized phase estimation and show that, at matched energy, CS-DF requires fewer Toffoli gates and logical qubits than comparable double factorizations of the 58 spatial orbital model.",
+   "genre_ids": [
+    "ft",
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.35166",
+   "title": "Low-latency surface-code decoding on an FPGA with local sparse matching and neural network fallback",
+   "authors": [
+    "Ziqi Li",
+    "Yuqing Wang",
+    "Angrui Du",
+    "Yujia Wu",
+    "Wenjun Zhang",
+    "Wenlan Chen"
+   ],
+   "published_at": null,
+   "abstract": "Quantum error correction with mid-circuit feedback requires decoders that are both fast and accurate. We present a hybrid surface-code decoder in which a simple local sparse matcher resolves most syndromes and a compact neural network decodes the rest. The network receives the matcher's intermediate state, which allows much smaller networks to approach the accuracy of minimum-weight perfect matching (MWPM) on the hardest records: at code distance d=7, a network with 0.8 million parameters is more accurate than detector-only networks with up to 251 million. On a field-programmable gate array (FPGA) at physical noise strength p=0.001, the decoder reaches mean latencies of 9-59ns for d=3,5,7. This is 1.7-4.5$\\times$ lower than SpinalHelios on the same device and an estimated 4.7-18$\\times$ lower than Micro Blossom, with a logical error probability close to that of MWPM.",
+   "genre_ids": [
+    "qec",
+    "ft"
+   ]
+  },
+  {
+   "arxiv_id": "2612.35071",
+   "title": "Theseus: An end-to-end architecture for continuously operating fault-tolerant neutral-atom quantum memory",
+   "authors": [
+    "Adrian Skasberg Aasen",
+    "Samuel Crew",
+    "Tom Hartweg",
+    "Stanimir S. Kondov",
+    "Laura Pecorari",
+    "Hugo Perrin",
+    "Asier Pi\\~neiro Orioli",
+    "Guido Pupillo",
+    "Shannon Whitlock"
+   ],
+   "published_at": null,
+   "abstract": "We present Theseus, an architecture for a continuously operating fault-tolerant quantum memory based on neutral atoms. The fundamental unit is a memory core storing several logical qubit patches that share interaction, readout and reload zones, and are repeatedly serviced through quantum error correction and loss-detection units that replace the atoms through teleportation. We consider a particular physical implementation based on $^{171}$Yb and compile a complete end-to-end error-correction and atom refresh cycle for the rotated surface code including atom transport, gates, imaging, reload, sorting, and reset. The timing and noise models of each operation are based on low-level atomic simulations and experimentally motivated parameters and include atom loss. The resulting service time is approximately $5$ to $8\\,\\mathrm{ms}$ over code distances $d=3$-$11$, mostly dominated by transport over gates, imaging or reset, and scaling approximately linearly with $d$. Using loss-aware decoding, we obtain logical error suppression factors of $\\Lambda_X=4.0$ and $\\Lambda_Z=6.5$ for the $X$- and $Z$-basis memories, respectively. In the configuration studied here, a single memory core can host up to nine $d=11$ patches with a lifetime of $1.8\\times10^4\\,\\mathrm{s}$ per logical qubit using $11.4\\,$W of peak trapping power. Extending the core with more patches increases storage idle time from queueing and degrades the performance, but only after 40 patches for $d=11$. Theseus thus connects a complete physical operating cycle to the lifetime and capacity of a continuously maintained logical memory.",
+   "genre_ids": [
+    "qec",
+    "ft"
+   ]
+  },
+  {
+   "arxiv_id": "2612.33990",
+   "title": "Single-loop nonadiabatic holonomic quantum gates in a three-level dressed state space",
+   "authors": [
+    "Fangzhou Jin",
+    "Hong Sun",
+    "and Hui Zhou"
+   ],
+   "published_at": "2026-12-21T04:26:25Z",
+   "abstract": "We investigate the implementation of single-loop nonadiabatic holonomic quantum gates (NHQGs) within a three-level dressed-state space, which inherently resists decoherence. Through numerical simulations, we demonstrate that these single-loop NHQGs exhibit superior resilience to decoherence errors compared to those constructed in the original three-level space. This work enhances the practical feasibility of fault-tolerant geometric quantum computation.",
+   "genre_ids": [
+    "ft"
+   ]
+  },
+  {
+   "arxiv_id": "2612.33713",
+   "title": "Thermally stable fracton orders in bootstrapped homological product codes",
+   "authors": [
+    "Meng-Yuan Li"
+   ],
+   "published_at": "2026-12-20T22:50:05Z",
+   "abstract": "Topological codes offer a promising route to protecting quantum information by encoding it in topologically ordered phases, yet pure topological order restricts the number of logical qubits to a constant on a fixed manifold. Fracton topological order lifts this constraint through a subextensively growing ground-state degeneracy, but whether fracton order can coexist with thermal stability remains an open question. In this Letter, we construct a family of thermally stable fracton stabilizer codes through the \\emph{bootstrapped homological product} (BHP), which enriches the homological product code construction with the bootstrap product. In particular, we present a five-dimensional model dubbed the \\emph{quintuple code}. On a five-torus $\\mathbb{T}^5$ of linear size $L$, it has parameters $[[9L^5,18L-9,L^2]]$, hosts spatially extended excitations with restricted mobility and deformability, and achieves a linear energy barrier $\\Delta=\\Theta(L)$. More generally, we establish thermal stability for a broad class of BHP codes, including the quintuple code and its generalizations to arbitrarily high dimensions, thereby providing a general platform for exploring thermally stable fracton orders.",
+   "genre_ids": [
+    "qec",
+    "ft"
+   ]
+  },
   {
    "arxiv_id": "2612.35472",
    "title": "Real-time scheduling of probabilistic syndrome extraction in maximally-modular quantum networks",

@@ -1,6 +1,116 @@
 {
- "generated_at": "2026-12-22T11:12:03Z",
+ "generated_at": "2026-12-22T14:55:25Z",
  "papers": [
+  {
+   "arxiv_id": "2612.35526",
+   "title": "Characterization and Compilation of Optical Loop-Based Time-Bin Interferometers",
+   "authors": [
+    "Frederik Rosendal Rytter",
+    "J{\\o}rgen Ellegaard Andersen"
+   ],
+   "published_at": null,
+   "abstract": "Using Gaussian boson sampling to solve computational problems requires encoding problem instances in input states and interferometer settings. For loop-based time-bin interferometers we study which unitary transformations can be implemented to better understand the restrictions imposed by the optical architecture. For divisible sequential composites, in which each loop length divides the next, we establish necessary and sufficient conditions for a target unitary to be implementable up to independent output phases. The conditions consist of vanishing entries and rank bounds on submatrices. They can be expressed as polynomial equations in the real and imaginary part of the matrix entries, identifying the implementable set as a real algebraic subset of $U(m)$. For strictly increasing loop lengths, we determine its real dimension, obtain the uniform bound $O(m\\log m)$, and prove that the set is nowhere dense and has Haar measure zero in $U(m)$ for $m \\geq 4$. Furthermore, we develop a compilation algorithm that decides implementability in exact arithmetic and, when the target is implementable, returns beamsplitter parameters that realizes it. For strictly increasing loop lengths, the algorithm can be implemented using $O(m^3)$ arithmetic operations and $O(m^2)$ memory. The results concern passive linear interferometers and are independent of the optical input state.",
+   "genre_ids": [
+    "algo"
+   ]
+  },
+  {
+   "arxiv_id": "2612.35061",
+   "title": "Improved Quantum Triangle Finding via Graph Collision",
+   "authors": [
+    "Arjan Cornelissen",
+    "Amin Shiraz Gilani",
+    "Subhasree Patro",
+    "Fran\\c{c}ois Le Gall",
+    "Xingyu Zhou"
+   ],
+   "published_at": "2026-12-21T15:48:46Z",
+   "abstract": "Triangle finding has played a central role in the development of quantum query algorithms, particularly those based on quantum walks and learning graphs. For an n-vertex graph given by an adjacency matrix oracle, the best previous quantum query exponent was 5/4, first achieved by Le Gall (FOCS 2014) and subsequently by Carette, Lauri\\`ere, and Magniez (STACS 2017). We give a quantum algorithm that finds a triangle or determines that none exists using $\\widetilde{O}(n^{5/4-\\delta})$ queries for some constant $\\delta > 0$. We obtain this improvement by combining recent advances in graph collision with the combinatorial structure of triangle finding. In particular, we introduce two natural variants of graph collision and give efficient quantum algorithms for both.",
+   "genre_ids": [
+    "algo"
+   ]
+  },
+  {
+   "arxiv_id": "2612.34074",
+   "title": "Quantum linear solvers for the Poisson equation: from query counts to Toffoli costs of a physical observable",
+   "authors": [
+    "Pedro C. S. Costa"
+   ],
+   "published_at": "2026-12-21T05:41:16Z",
+   "abstract": "Quantum linear-system algorithms are usually compared by the queries needed to prepare a solution state, which says little about the cost of computing a physical quantity. We benchmark three solvers with optimal query scaling (the discrete adiabatic quantum walk of Costa et al., Dalzell's kernel-reflection shortcut, and the Low--Su block-preconditioned QSVT solver) on finite-difference Poisson problems, and cost them end to end in logical Toffoli gates. At matched solution-state accuracy, the walk uses the fewest matrix queries on the one- and two-dimensional grids where all three were benchmarked. For $m$ points per axis, our Laplacian block encoding costs $O(\\log m)$ Toffolis per call. We bound the query cost of estimating a signed spatial average, including amplitude estimation and recovery of the solution norm. We also introduce a local box preconditioner and prove $\\kappa_2(P_R)\\leq C[(m+1)/(R+1)]^2$ for radius $R$. At $R=3$ it reduces the queries per signed whole-cube average by a factor of $17.8$ on the $8^3$ grid. The more expensive matrix oracle cancels this saving for left preconditioning; only a symmetry-compressed right-preconditioned form lowers the Toffoli count, by about a factor of two on the $16^2$ grid. When both quantum and classical costs are projected under grid refinement, the crossovers with conjugate-gradient methods occur only at runtimes of days or longer per average, even under optimistic hardware assumptions.",
+   "genre_ids": [
+    "algo"
+   ]
+  },
+  {
+   "arxiv_id": "2612.32995",
+   "title": "The One and the Many: Polynomial-Time Shadow Tomography",
+   "authors": [
+    "Dantong Li"
+   ],
+   "published_at": "2026-12-20T08:05:49Z",
+   "abstract": "Shadow tomography asks us to estimate the means of $M$ given observables on an unknown $n$-qubit state. Our polynomial-time algorithms estimate all $M$ observable means to additive error $\\varepsilon$ with probability at least $2/3$. For arbitrary Pauli lists we use $O(\\varepsilon^{-4}\\log^2 M)$ samples, at most two copies at a time, and $2n$ qubits including workspace. For general observables given by circuits we improve the polynomial-time sample bound from $O(\\varepsilon^{-2}\\sqrt M)$ to $O(\\varepsilon^{-2}\\log^5 M)$ in batches of $O(\\varepsilon^{-2}\\log^4 M)$. At fixed accuracy and polylogarithmic sample complexity, our worst-case batch sizes are optimal for Paulis and optimal up to logarithmic factors in general. Both algorithms exploit the uncertainty principle. The incompatibility that obstructs simultaneous measurement also constrains how the observable means can move. Our measurement is gentle in one direction. As we weakly measure the list, we protect the expectation of a single squared loss chosen by online learning from earlier readings. This limits the average squared drift across the list. To catch individual errors the average can still hide, we use Bell comparisons for Paulis and threshold tests for general observables. We apply both algorithms to gradient estimation in ADAPT-VQE.",
+   "genre_ids": [
+    "algo",
+    "nisq"
+   ]
+  },
+  {
+   "arxiv_id": "2612.31398",
+   "title": "Multiplexed State Preparation by CORDIC Arithmetic for the Periodic Poisson Isometry",
+   "authors": [
+    "Krishnan Suresh"
+   ],
+   "published_at": "2026-11-02T12:16:16Z",
+   "abstract": "In a quantum linear solver for a two-dimensional periodic Poisson problem on an $N \\times N$ mesh of bilinear elements, preconditioned by the Laplacian, the preconditioned operator is block-encoded through a matrix $\\mat V$. Under the Fourier transform, $\\mat V$ is block diagonal, with one unit vector of length $8$ per wavenumber, given in closed form by trigonometric functions of the wavenumber. To block-encode $\\mat V$, we therefore need a multiplexed state preparation: a circuit that prepares this vector for all $N^2$ wavenumbers at once. In the two standard constructions of such a circuit, a multiplexor with $3N^2$ rotations and a lookup in a quantum read-only memory (QROM) with $O(N\\sqrt b)$ Toffoli gates for $b$-bit angles, the angles are tabulated classically, and the cost grows with $N$. In this paper, we give a circuit that computes the vector from the bits of the wavenumber instead of from a table. The circuit works in fixed-point arithmetic, in which each real number is represented by an integer $Z$ in a register and read as $Z/2^F$, so that the gate count depends only on the number $F$ of fractional bits, which is chosen for the required accuracy. In Part 1, the entries of the vector are computed as such integers with CORDIC rotation mode, which needs only shifts and additions. In Part 2, these integers are converted into amplitudes with two CORDIC vectorings, whose decision bits control the rotations directly, so that no division, square root, or angle register is needed. At $N = 32$ and $F = 32$, the circuit uses $23{,}089$ Toffoli gates and $65$ controlled rotations, with a measured error of $9.0 \\times 10^{-9}$. In every case we simulate, the error is at most $6N\\,2^{-F}$, and we prove that it is at most a constant times $F N\\,2^{-F}$.",
+   "genre_ids": [
+    "algo",
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.34699",
+   "title": "A Refutation of #ETH via Ring CSPs, and Its Algorithmic Consequences",
+   "authors": [
+    "Serge Gaspers"
+   ],
+   "published_at": "2026-12-21T12:51:38Z",
+   "abstract": "We generalize recent subexponential-time algorithms for #$k$-SAT to Ring CSPs. We start with a short proof that refutes #ETH, then recover the running times of the original algorithms, and analyse the consequences for simplicity and generality. A Ring CSP gives every constraint a function into a commutative ring, and its partition function sums their product over all assignments. Our fastest algorithm computes the partition function of an instance whose constraint widths (logarithms of their numbers of assignments) are at most $B$ and sum to $L$ using $2^{O(L/\\sqrt{\\log(2+L/B)})}$ operations in polynomial space, with a division-free decomposition of the crossing test. This decomposition also writes the product of two sums of $N$ squares as a sum of $N^{\\sqrt2+o(1)}$ products of two bilinear forms with integer coefficients, an identity that holds over every commutative ring. A toolkit of reductions to Ring CSPs, often simpler than to CNF formulas, computes the chromatic number in time subexponential in the number of edges. For integer weights, we give deterministic algorithms whose running times are polynomial in the largest weight: for Weighted $k$-Set Cover, in the running time previously known without weights; for TSP on digraphs of any density, in time subexponential in the number of vertices; and for Maximum-Weight $d$-Set Packing, in time subexponential in the solution size and in polynomial space, partially answering an open question of Kundu, Panolan, Saurabh and Zehavi. Finally, we compute the amplitudes of quantum circuits with $m$ gates, each acting on a bounded number of qubits, exactly for gate entries in a fixed number field, and within any additive error $\\varepsilon$ for gates of operator norm at most 1 with efficiently approximable entries, in time $2^{O(m/\\sqrt{\\log m})}$ times a polynomial in the input size and $\\log(1/\\varepsilon)$.",
+   "genre_ids": [
+    "algo",
+    "complexity"
+   ]
+  },
+  {
+   "arxiv_id": "2612.35432",
+   "title": "Approximate quantum Fourier transform with linear gate complexity",
+   "authors": [
+    "Antonio A. Mele",
+    "Jens Eisert",
+    "Lennart Bittel"
+   ],
+   "published_at": null,
+   "abstract": "The quantum Fourier transform is a ubiquitous subroutine in quantum algorithms, yet the optimal gate complexity of approximating it has remained unknown. Here we give an adaptive circuit that approximates the $n$-qubit quantum Fourier transform to any fixed inverse-polynomial accuracy in diamond norm using $\\Theta(n)$ elementary quantum operations, which is asymptotically optimal. The algorithm has near-linear classical runtime and can be compiled into an adaptive Clifford+$T$ circuit with a linear total gate count. Our construction teleports the transform by injecting smaller QFT Choi states on $O(\\log n)$ qubits each, which we prepare at linear quantum cost by combining the cheaper preparation of imperfect copies with error correction, classical decoding, and recycling.",
+   "genre_ids": [
+    "algo",
+    "qec"
+   ]
+  },
+  {
+   "arxiv_id": "2612.31481",
+   "title": "Finite-size performance of decoded quantum interferometry",
+   "authors": [
+    "Amir Sasanfar",
+    "Daniel Heineken",
+    "Martin Kliesch"
+   ],
+   "published_at": "2026-12-18T19:00:01Z",
+   "abstract": "Decoded quantum interferometry (DQI) is a quantum algorithm for combinatorial optimization based on a duality between optimization and coding theory, whose application to the optimal polynomial intersection (OPI) problem suggests an advantage over classical algorithms. While its asymptotic performance is described by the so-called semicircle law, its behavior for finite-size instances has received less attention. In this work, we investigate this finite-size behavior by deriving explicit analytical bounds on the optimal performance of DQI. Under suitable decoding assumptions, the optimal expected performance of DQI is governed by the largest eigenvalue of a tridiagonal matrix. Although this eigenvalue can be computed numerically for any given instance, statements that hold for entire families of instances, such as performance guarantees for all sizes and convergence rates, require analytical bounds. Leveraging a connection to Kravchuk polynomials, we derive an analytical upper bound on this eigenvalue and construct an explicit sine-shaped trial vector yielding an elementary lower bound. Using an Airy-type expansion, we establish that as the number of constraints $m$ tends to infinity, the normalized largest eigenvalue approaches its semicircle-law limit with a leading correction of order $m^{-2/3}$. Our sine lower bound reproduces both this scaling and the parameter dependence of the leading correction, up to a universal constant factor. Applying these results to balanced OPI, we derive an analytical lower bound on the performance gap between DQI and Prange's algorithm. For an explicit family of finite instances over prime fields $\\mathbb{F}_p$, we certify an additive gap in the expected fraction of satisfied constraints exceeding $0.1$ for all primes $p \\geq 83$ and exceeding $0.15$ for all $p \\geq 1009$.",
+   "genre_ids": [
+    "qec",
+    "algo"
+   ]
+  },
   {
    "arxiv_id": "2612.35380",
    "title": "The Cost of Local Readout in Amplitude-Encoded Quantum Simulations",

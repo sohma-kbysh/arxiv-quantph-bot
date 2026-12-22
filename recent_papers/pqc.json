@@ -1,6 +1,50 @@
 {
- "generated_at": "2026-12-22T11:12:03Z",
+ "generated_at": "2026-12-22T14:55:25Z",
  "papers": [
+  {
+   "arxiv_id": "2612.35465",
+   "title": "Winter Solstice: A Compact Constant-Sum Winternitz One-Time Signature for Quantum-Secure Blockchains",
+   "authors": [
+    "Markus Jakobsson",
+    "Chanathip Namprempre",
+    "and Keir Finlow-Bates"
+   ],
+   "published_at": "2026-12-21T18:47:52Z",
+   "abstract": "We describe Winter Solstice, a quantum-secure signature scheme in the Winternitz One-Time Signature (WOTS) family, whose length and verification costs, when optimized based on the security needs associated with blockchain token transfers, approach those of ECDSA. Winter Solstice is based on a collection of technical constructions that provide enough security. For example, while it is imperative to base hash-based signature schemes on well-analyzed hash primitives (such as SHA-256), the security offered by such primitives vastly exceeds the security needs for the application considered: to authenticate and authorize a token transfer. Using a structure in which hash outputs are truncated to a length corresponding to a security parameter, and where public keys are only disclosed at the time of a transfer, we obtain a signature that meets the security needs to protect against forgery for a duration that conservatively exceeds the time between a signature being submitted to the mempool of a blockchain until the slowest plausible network having logged it. Furthermore, if each key pair is only used for one transaction, a practice advocated in the original Bitcoin white paper, additional benefits are obtained: One-time signature schemes result in a simplified structure, which in turn translates to reduced complexity and associated enhanced security. We provide a configuration with 198-byte signatures that would take more than 1.42 years to break by an adversary with a computational power around 1 ZettaHashes per second, an estimate exceeding the current collective hash rate; and a 227-byte version that would take 335 years for an adversary with the same computational power. The name of our scheme pays tribute to Winternitz, on whose initial structures the scheme is based, while also indicating the hope the authors have that it may signal the end of dark days for Bitcoin.",
+   "genre_ids": [
+    "pqc"
+   ]
+  },
+  {
+   "arxiv_id": "2612.33042",
+   "title": "CryptoCTBench: Can LLMs Write Correct, Constant-Time Cryptography? Evidence from ML-KEM and Ascon",
+   "authors": [
+    "Vijay Dahiphale (Binghamton University)"
+   ],
+   "published_at": "2026-12-20T09:07:01Z",
+   "abstract": "Large language models now generate cryptographic code, and NIST has standardized the post-quantum ML-KEM as FIPS 203 and the lightweight Ascon as SP 800-232, replacing the round-three Kyber and Ascon v1.2 submissions. With CryptoCTBench, a benchmark for LLM-generated implementations of both standards, we ask whether models implement the superseded versions, whether their correct code is constant-time on the processors it targets, whether prompting helps, and whether a passing self-test can hide a broken cipher. In short, the flagship models mostly write correct code, but correct is not the same as constant-time. We collected 780 generations of C code for Ascon-AEAD128 and ML-KEM-768 from 13 model entries under 3 prompt conditions, tested them against pinned vectors of both versions and for silent breakage, and checked the correct ones for divides on secret data per target, Valgrind taint and emulated Cortex-M0 cycle counts. The flagship models, chosen before the run, passed every official vector in 17 to 20 of 20 zero-shot samples, and none of the 556 samples that built and ran consistently implemented a superseded version. On an emulated Cortex-M0, 48.8% of the correct ML-KEM samples (-Os builds) had an input-dependent cycle count, and a rule for division on secret data found a divide that the Cortex-M0 keeps even at -O2 in 46.3% of them, where gcc on x86-64 keeps 1.7%; at -Os x86-64 keeps one in 52.9%. In the models that rarely wrote correct code, a passing self-test meant little: every sample of gpt-oss-120b and GPT-4o that passed its own test fails the official vectors, and 14 of gpt-oss-120b's 18 and 13 of GPT-4o's 13 such samples carry a breakage flag. We release the harness, prompts and data as CryptoCTBench, with the generated code marked as insecure.",
+   "genre_ids": [
+    "pqc"
+   ]
+  },
+  {
+   "arxiv_id": "2612.32581",
+   "title": "Message-Dependent Decryption Failure and an Equivariant Decoder for HQC-1 under Model 2",
+   "authors": [
+    "Joshua Bauer (Go Check Yourself",
+    "Canada)",
+    "Aur\\'elie Duriez (netHsys SARL",
+    "France)",
+    "Christophe Tommasini (Tommasini Conseil",
+    "France)"
+   ],
+   "published_at": "2026-12-19T21:02:01Z",
+   "abstract": "Under the correlated-hypergeometric Model 2 of HQC v5.1, we certify a separation between fixed-message and average decryption failure for the HQC-1 reference decoder. For a public fixed message the failure probability is at least $1.0463\\times 10^{-38}$. The mean over uniform messages is between $1.7448\\times 10^{-40}$ and $2.2897\\times 10^{-39}$. With the same code and reference Reed-Solomon decoder, a translation-equivariant nearest-neighbor rule in each inner block gives a full failure probability (failure to recover the transmitted message after concatenated decoding) between $2.26456\\times 10^{-40}$ and $2.26410\\times 10^{-39}$ for every message. This upper bound is below the HQC-1 cutoff in Table 8 and the Model 2 value in Table 16 of the HQC v5.1 specification. The original worst-message failure probability exceeds the modified one by a factor greater than $4.62$ under Model 2. We also prove a pointwise message-translation identity, which makes the modified PKE failure probability independent of the message at each key. The quantitative bounds use Model 2. The actual HQC noise law and KEM correctness require separate analysis.",
+   "genre_ids": [
+    "qec",
+    "pqc"
+   ]
+  },
   {
    "arxiv_id": "2612.33376",
    "title": "On the Impact of Quantum-Safe Authentication for Safety-Critical V2X Communications",

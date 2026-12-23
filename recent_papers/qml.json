@@ -1,6 +1,34 @@
 {
- "generated_at": "2026-12-23T11:17:41Z",
+ "generated_at": "2026-12-23T14:45:36Z",
  "papers": [
+  {
+   "arxiv_id": "2612.37092",
+   "title": "Hamiltonian-blind forecasting of quantum many-body observables with an in-context transformer propagator",
+   "authors": [
+    "Alessio Pecilli",
+    "Matteo Rosati"
+   ],
+   "published_at": null,
+   "abstract": "Machine-learning forecasters of quantum many-body dynamics are usually trained and tested on a single Hamiltonian, and in that setting it was found that a linear map from past to future observables is as accurate as a transformer. We study a setting in which this simplicity is lost: the Hamiltonian, its couplings and its interaction graph are unknown and change from one input to the next, while the forecaster sees only a short window, the context, of one- and two-qubit expectation values of the system it must predict. We introduce the Hamiltonian-blind in-context propagator (HaBICoP), a hybrid model in which a permutation-equivariant space-time transformer reads the context and builds a norm-preserving linear generator that propagates a learned latent state. On ten-qubit transverse-field Ising models on random graphs with unseen couplings, HaBICoP keeps the relative error of single-qubit expectations below 50% for 12-42 time steps, against 4-5 steps for dynamic mode decomposition (DMD), a linear predictor identified from the same context. Furthermore, a single HaBICoP model trained on six Hamiltonian families outperforms DMD on all of them without being told the family, and the same architecture forecasts open systems with unknown dissipation rates. Finally, we observe that in closed systems no forecaster, linear or learned, predicts two-qubit correlators point by point for more than a few steps; we argue that the obstacle is the reconstruction of the hidden quantum state rather than the identification of the Hamiltonian, and that models learning the state from the context are the way forward.",
+   "genre_ids": [
+    "qml",
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.36062",
+   "title": "QCeNN-Laya: Routing, Sampling, and Noise in Fixed Householder Circuits for Typed Decisions",
+   "authors": [
+    "Vahid Tavakkoli",
+    "Kabeh Mohsenzadegan",
+    "Kyandoghere Kyamakya"
+   ],
+   "published_at": null,
+   "abstract": "A small quantum register can encode many labels, but register width alone reveals little about predictive accuracy or implementation cost. This study evaluates fixed Householder circuits for categorical, ordinal, and binary decisions. A classical procedure fits the reflection vectors, and a deterministic decoder pools all measurement outcomes. The analysis derives exact gate counts and identifies when zero-padding leaves every class probability unchanged. On 2,000 synthetic decisions, noiseless simulation yielded 72.85% accuracy at seven qubits and 72.75% at eight. The paired 95% interval for the difference ranged from $-1.35$ to $1.50$ percentage points. Seven qubits required 50.6% fewer routed controlled-$Z$ gates on the selected subgraphs. On 3,080 Banking77 examples, expanding the register from seven to eight qubits with 127 hash buckets preserved every ideal prediction, while the dense implementation more than doubled its controlled-X count. Increasing the number of buckets to 255 at eight qubits raised ideal accuracy from 65.29% to 70.81%. A ten-qubit refit preserved all predictions at 255 buckets. With 1,023 buckets, ideal accuracy reached 75.62%, compared with 89.09% for logistic regression on the same features. On AG News, increasing both width and projection rank raised ideal accuracy by 2.68 points. At 4,096 shots, the sampled difference was $-0.14$ points. Under modeled gate errors, however, all three eight-qubit probes approached the class distribution of a maximally mixed register. These results separate the effects of feature dimension, circuit cost, sampling, and gate noise.",
+   "genre_ids": [
+    "qml"
+   ]
+  },
   {
    "arxiv_id": "2612.37745",
    "title": "Learning to Control Topological Correlations in Superconducting Neural Fields",

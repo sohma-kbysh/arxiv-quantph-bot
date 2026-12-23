@@ -1,6 +1,91 @@
 {
- "generated_at": "2026-12-23T11:17:41Z",
+ "generated_at": "2026-12-23T14:45:36Z",
  "papers": [
+  {
+   "arxiv_id": "2612.37351",
+   "title": "A Fully Black-Box Separation of Key Agreement from Ideal Secret-Key Pseudorandom Codes",
+   "authors": [
+    "Lizheng Wang",
+    "Yunhao Wang"
+   ],
+   "published_at": "2026-12-22T15:55:55Z",
+   "abstract": "A secret-key pseudorandom code (PRC) is a keyed error-correcting scheme in which any polynomial number of encodings are computationally indistinguishable from uniform. Most known constructions rely on structured assumptions, such as LPN or LWE, that also imply public-key encryption (PKE), whereas Garg, Gunn, and Wang (TCC 2025) showed that black-box access to generic primitives, including PKE, cannot yield PRCs tolerating a constant fraction of noise. This raises the converse question of whether secret-key PRCs imply public-key cryptography (Christ, 2026). We resolve this in the negative in the fully black-box model. We construct an oracle under which secret-key PRCs tolerating a constant fraction of noise exist, yet key agreement (KA), and hence PKE, is impossible. Our separation holds even for ideal secret-key PRCs (Alrabiah et al., STOC 2025), a strictly stronger notion of security against adversaries with access to both encoding and decoding. The main technical challenge arises from error correction itself. To enable efficient decoding, our oracle supports approximate Hamming search alongside exact lookup. Two parties might therefore exploit approximate search to correlate their views by recovering the same hidden entry through different queries and establish a shared key. Extending the impossibility results of Impagliazzo and Rudich (STOC 1989) and Barak and Mahmoody (CRYPTO 2009) to approximate search, we show that a single fixed oracle defeats every PPT (even nonuniform) key-agreement protocol: each admits a passive eavesdropper that predicts the output bit almost as reliably as the parties agree. We further strengthen our secret-key PRC constructions across functionality and security, showing that none of these stronger guarantees suffices to black-box imply KA or PKE.",
+   "genre_ids": [
+    "qec"
+   ]
+  },
+  {
+   "arxiv_id": "2612.37329",
+   "title": "Minimum-weight decoding of general qLDPC codes with linear expected sequential time and logarithmic expected parallel time",
+   "authors": [
+    "Yuanchen Zhao",
+    "Yi Yuan",
+    "Dong E. Liu"
+   ],
+   "published_at": null,
+   "abstract": "Minimum-weight decoding (MWD) is highly effective at suppressing logical errors in general quantum low-density parity-check (qLDPC) codes but can take exponential time in the worst case. Here, we introduce the Iterative Deepening Local Search (IDLS) decoder for MWD of general qLDPC codes. Under local stochastic noise below a constant threshold, its expected running time grows linearly with the code length in the sequential implementation and logarithmically in the parallel implementation. For code families with at least logarithmic distance, the standard results for MWD then imply that the logical error probability decays exponentially with the code distance under sufficiently weak noise. We also prove that both expected running times are asymptotically optimal among universal deterministic decoders for qLDPC codes. We also show that the probability of exceeding a given decoding time budget decreases at least polynomially with the budget. Our work establishes MWD as a universal decoding strategy for qLDPC codes with rigorous guarantees on both error suppression and average computational efficiency.",
+   "genre_ids": [
+    "qec"
+   ]
+  },
+  {
+   "arxiv_id": "2612.36297",
+   "title": "When Two Qubits Fail Together: Quantifying the Logical Cost of Correlation in Quantum Error Correction",
+   "authors": [
+    "Giacomo Pantaleoni",
+    "Remmy Zen",
+    "Omprakash Chandra",
+    "John Fidel Kam",
+    "Fazeleh Sadat Kazemian",
+    "Thomas M. Stace",
+    "Gavin K. Brennen",
+    "Kavan Modi",
+    "Angus Southwell"
+   ],
+   "published_at": null,
+   "abstract": "Noise in real quantum devices can lead to correlated errors, in which multiple qubits fail together through crosstalk, leakage, radiation, shared controls, and faulty couplers. Here, we are interested in how to capture the effects of correlations, beyond the simple increase in overall error intensity that correlations produce. We do this by answering a series of questions to elucidate the degree to which correlations per se degrade logical performance of different quantum error-correcting codes, compared to various models of independent noise. We find that the effects of structured noise on logical performance cannot be captured uniformly across disparate codes using a single simple independent-error model. Instead, the effect of correlated errors is very much dependent on the code itself. This conclusion strongly suggests that a performance advantage can be gained by selecting and optimising codes dependent on hardware-aware models of physical error processes.",
+   "genre_ids": [
+    "qec"
+   ]
+  },
+  {
+   "arxiv_id": "2612.35827",
+   "title": "OrcheQ: A Multi-Agent Orchestrated System for Quantum Circuit Code Generation, Optimization, and Verification",
+   "authors": [
+    "Sharmin Afrose",
+    "Nicholas Stapleton",
+    "Ethan Seefried",
+    "Vicente Leyton Ortega",
+    "Travis S. Humble",
+    "Tirthankar Ghosal"
+   ],
+   "published_at": null,
+   "abstract": "Large language models (LLMs) can write quantum programs, but existing systems usually handle a single subtask, such as generation or optimization, in a single programming framework, and few of them check their own output. We present OrcheQ, an eight-agent system built on CrewAI that takes a natural-language request through code generation, gate optimization, quantum error correction (QEC) analysis, verification, and simulation. A semantic router classifies the request, retrieval-augmented generation (RAG) draws on three domain-specific vector stores, and a four-layer verifier combines semantic similarity, syntax validation, intent keywords, and a critique from a second LLM. OrcheQ generates code for nine quantum programming frameworks and runs it on ten simulator backends exposed through a Model Context Protocol (MCP) server; runtime errors are returned to the generator for regeneration. On the 151-task Qiskit HumanEval benchmark, OrcheQ solves 64.2% of tasks on its first pass and 71.5% after re-running 11 stochastic failures, compared with 66.2% for zero-shot Claude Opus 4.6 and 56.3% for the best fine-tuned open model. On a new 70-circuit benchmark, the cross-LLM verifier reaches an F1 score of 0.70, the optimizer preserves the output distribution of 39 of 40 circuits, every one of the ten backends runs its framework-coverage circuit, and the QEC agent scores 5/5 on all ten error-correction cases.",
+   "genre_ids": [
+    "nisq",
+    "qec"
+   ]
+  },
+  {
+   "arxiv_id": "2612.37397",
+   "title": "Performing fault-tolerant logical measurements with little to no qubit overhead via dissection",
+   "authors": [
+    "Keller Blackwell",
+    "Parsa Bonderson",
+    "Andrew W. Cross",
+    "Bence Het\\'enyi",
+    "Ryan V. Mishmash",
+    "Balint Pato",
+    "Emily Pritchett",
+    "Theodore J. Yoder"
+   ],
+   "published_at": null,
+   "abstract": "We explore an extended design space for quantum code surgery in which a target logical Pauli operator is measured by dissecting it into a product of low-weight section checks. We find explicit examples where the right dissection needs no auxiliary qubits whatsoever to guarantee a phenomenological fault-distance of surgery equal to that of memory. When combined with the mid-cycle or morphing method for check measurements, no additional qubits are introduced for measuring the sections either, leaving the qubit count required for logical Pauli measurements exactly equal to that required for memory. This broader design space of quantum code surgery includes minimally-invasive surgery in which no checks other than those of the memory and the sections need to be measured, naturally keeping check weight low and favoring fixed-connectivity architectures. We combine surgery with a custom morphing circuit scheduling framework to optimize logical measurement circuits for codes in the bivariate bicycle code family that we benchmark using Pauli circuit noise simulation. This scheduling framework can also be used to mitigate the effect of defective components. Finally, we explore some of the many tradeoffs that exist in general dissection-based surgery with examples, including how many auxiliary qubits to use, whether to perform invasive or minimally-invasive surgery, and time-overhead versus logical error rate.",
+   "genre_ids": [
+    "ft",
+    "qec"
+   ]
+  },
   {
    "arxiv_id": "2612.35946",
    "title": "When Delsarte meets Regev: a quantum algorithm for sampling dual points from Homogeneous spaces",

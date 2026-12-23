@@ -1,6 +1,149 @@
 {
- "generated_at": "2026-12-22T14:55:25Z",
+ "generated_at": "2026-12-23T07:14:43Z",
  "papers": [
+  {
+   "arxiv_id": "2612.37683",
+   "title": "Quantum Noise Locking an All-fiber Squeezer with a Laser Actuator",
+   "authors": [
+    "Hilma Karlsson",
+    "Chathura P. Bandutunga",
+    "Erik A. T. Svanberg",
+    "Daniel Voigt",
+    "Vaishali Adya"
+   ],
+   "published_at": null,
+   "abstract": "We demonstrate quantum noise locking of a squeezed light source in which the laser frequency serves as the phase actuator. An effective delay between the squeezed and local oscillator paths of an all-fiber, single pass, type-0 PPLN waveguide squeezer at 1545 nm converts laser frequency tuning into homodyne angle control, eliminating the need for fiber stretchers, in-line phase modulators and auxiliary control fields. A loop with 40 Hz bandwidth locks to either quadrature, allowing for a direct measurement of 4.1 dB of squeezing and 12.1 dB of anti-squeezing from 1 MHz up to 1 GHz. Pump power scans for this measurement yield a total efficiency of 66\\% and 38.9 mrad of residual phase noise.",
+   "genre_ids": [
+    "sensing",
+    "hardware"
+   ]
+  },
+  {
+   "arxiv_id": "2612.37503",
+   "title": "Identifying and correcting finite-pulse-time errors in trapped-ion entangling gates via SPELL",
+   "authors": [
+    "Daniel Cohen",
+    "Michael Fromm",
+    "Theeraphot Sriarunothai",
+    "Koray Din\\c{c}er",
+    "Niklas Rohling",
+    "Christian Piltz",
+    "Martin Kliesch",
+    "Michael Johanning"
+   ],
+   "published_at": null,
+   "abstract": "Progress in quantum computing requires understanding the mechanisms that limit gate performance, devising schemes to suppress them, and validating them experimentally. Here, we demonstrate a diagnosis--repair--validation cycle for an entangling gate in a microwave-driven trapped-ion register with a static magnetic-field gradient. Compressive gate-set tomography (GST) reveals an unwanted qubit-qubit interaction and an incorrect entangling gate angle, both caused by the finite duration of dynamical-decoupling pulses, which are required to enter the high-fidelity regime. These pulses modify the effective interaction, making a single maximally entangling gate-time calibration insufficient for all input product states. We suppress the unwanted interaction while preserving the intended coupling by interleaving decoupling blocks with Hadamard sign patterns, a scheme we call the sign-patterned exchange-eliminating layer (SPELL). Implemented as virtual Z gates through drive-phase changes, this correction requires no additional pulses or gate time. GST on two qubits and robust phase estimation on up to four qubits confirm suppression to the noise floor and restoration of the target angle through the predicted timing correction, in quantitative agreement with a parameter-free model. These results establish finite pulse duration as a predictable and correctable error source in interaction-preserving dynamical decoupling entangling gates.",
+   "genre_ids": [
+    "hardware"
+   ]
+  },
+  {
+   "arxiv_id": "2612.37233",
+   "title": "Q-STEP: Scaling Distributed Quantum Execution via Depth-Aware Workload Decomposition",
+   "authors": [
+    "Shuwen Kan (Fordham University",
+    "Pacific Northwest National Laboratory)",
+    "Panayiotis Christou",
+    "Kaixun Hua",
+    "Samuel Stein",
+    "Rajkumar Buyya",
+    "Ying Mao"
+   ],
+   "published_at": null,
+   "abstract": "Distributed quantum computing (DQC) can execute circuits beyond the operating envelope of a single quantum processor. Circuit cutting supports this model by decomposing circuits for independent execution and classical reconstruction, but exponential sampling overhead and cut-minimization objectives that ignore execution constraints limit its utility. We propose Q-STEP (Quantum Scaling Technique for Execution-aware Partitioning), which jointly optimizes cut placement, hardware feasibility, and workload orchestration for heterogeneous cloud QPUs. Q-STEP minimizes a system-level execution surrogate that combines partition-specific sampling cost, subcircuit depth, and fixed job overhead. It integrates a hierarchical coarsening--refinement engine, a coupled width--depth feasibility model calibrated using IBM Quantum measurements, and an in-the-loop load-balancing scheduler. Across eight benchmark families, Q-STEP achieves sub-second optimization in 75% of evaluated cases and an average 66.9$\\times$ speedup, with peaks up to 276$\\times$, over Qiskit Addon Cutting (QAC). In multi-worker settings, Q-STEP reduces modeled execution overhead by an average of 8.59$\\times$ over heterogeneity-blind partitioning on heterogeneous pools and by a median of 4.3$\\times$ over FitCut on homogeneous pools. In the single-worker setting, it attains the lowest modeled overhead in 59.4% of instances against QAC, FitCut and CutQC. A GHZ-80 case study on ibm_fez evaluates an uncut reference and four independently produced plans through QPU execution and reconstruction. In one selected execution per method, Q-STEP achieves the highest observed mean pairwise correlation (0.479) and the lowest measured pipeline time among the cut workloads (9.7 s).",
+   "genre_ids": [
+    "hardware"
+   ]
+  },
+  {
+   "arxiv_id": "2612.36827",
+   "title": "Electrical stabilization of surface-induced charge noise for optically integrated quantum repeater nodes",
+   "authors": [
+    "Adil Han Dogan",
+    "Timo Steidl",
+    "Pierre Kuna",
+    "Rainer St\\\"ohr",
+    "Wolfgang Knolle Misagh Ghezellou",
+    "Jawad Ul-Hassan",
+    "J\\\"org Wrachtrup",
+    "Vadim Vorobyov"
+   ],
+   "published_at": null,
+   "abstract": "Solid-state color centers are a promising platform for multi-node quantum networks. They offer long coherence times, can serve as multi-qubit quantum repeater nodes with electron and auxiliary nuclear spin qubits, and can be integrated into nanophotonic structures with sub-wavelength light localization. However, fluctuating charges in the solid-state environment cause spectral diffusion, a universal challenge in solid-state quantum systems. The resulting random shifts of the optical transition frequency lead to spectral wandering and line broadening, particularly near material interfaces and in nanostructures. Here, we suppress spectral diffusion of single V2 centers in 4H-SiC nanopillars by using a Schottky contact placed close to the nanostructures to control the local charge environment. Under reverse bias, the drift rates between consecutive photoluminescence excitation scans stay below 0.7 MHz/s, comparable to those of bulk emitters. These low drift rates enable active feedback control, which limits the overall spectral wandering to about 40 MHz. This exceeds the spectral stability of group-IV color centers in diamond nanostructures, despite their inversion symmetry which grants them first-order insensitivity to electric fields. By combining electronic and photonic integration in a compact design, our approach establishes silicon carbide as a platform for quantum networks with distributed quantum repeater nodes, where spectral diffusion in nanophotonic structures is suppressed.",
+   "genre_ids": [
+    "hardware"
+   ]
+  },
+  {
+   "arxiv_id": "2612.36701",
+   "title": "Multistage switching of single-photon scattering via giant-atom coupling to a nonuniform waveguide",
+   "authors": [
+    "Jing Wang",
+    "Peng-Fei Wang",
+    "Lei Huang",
+    "Lei Huang",
+    "Jiang Zhu",
+    "Han-Xiao Zhang",
+    "Hong Yang",
+    "Dong Yan"
+   ],
+   "published_at": null,
+   "abstract": "We investigate single-photon scattering from a two-level giant atom coupled at two sites to a one-dimensional coupled-resonator waveguide with nonuniform hopping. Structural asymmetry and phase-controlled interference, together with atomic decay into non-waveguide modes, enable unified control of asymmetric reflection and nonreciprocal transmission. Both scattering functionalities can reach their ideal limits under suitable conditions. Within a fixed configuration, tuning a single hopping ratio enables directional reversal and multistage switching between these functions. Segment lengths and the coupling phase independently select the reflection and transmission directions, while suitable length design enhances reflection contrast and extends the switching sequence. The key novelty is that a static nonuniform-hopping segment, rather than external driving or intrinsic chirality, provides a structural degree of freedom that cooperates with giant-atom interference to unify asymmetric reflection and nonreciprocal transmission, and to realize multistage switching within a fixed configuration. This scheme provides a theoretical route to directional single-photon transport and multifunctional control in reconfigurable quantum devices and networks.",
+   "genre_ids": [
+    "hardware"
+   ]
+  },
+  {
+   "arxiv_id": "2612.36442",
+   "title": "Topological control of entanglement handedness via bound states in the continuum",
+   "authors": [
+    "Hamdi Barkaoui",
+    "Qinghai Song"
+   ],
+   "published_at": null,
+   "abstract": "We show theoretically that a polarization vortex in momentum space can control the handedness of an entangled state shared by two distant quantum emitters. In a C_4-symmetric photonic crystal, the topological charge of a bound state in the continuum (BIC) constrains the azimuthal phase of its coupling to a circularly polarized emitter. Tuning the emitters between BICs of opposite charge reverses the spatial phase winding of their quantum coherence. The resulting differential winding of two full turns is invariant under any position-dependent rephasing common to both channels.",
+   "genre_ids": [
+    "hardware"
+   ]
+  },
+  {
+   "arxiv_id": "2612.35688",
+   "title": "Optimally engineering two-photon bosonic states with heralded linear optics",
+   "authors": [
+    "Tommaso Francalanci",
+    "Massimo Palladini",
+    "Taira Giordani",
+    "Eugenio Caruccio",
+    "Nicol\\`o Spagnolo",
+    "Riccardo Albiero",
+    "Francesco Ceccarelli",
+    "Giacomo Corrielli",
+    "Roberto Osellame",
+    "Ulysse Chabaud",
+    "Fabio Sciarrino"
+   ],
+   "published_at": null,
+   "abstract": "Photonic platforms combining single-photon sources, programmable linear-optical circuits, and single-photon detectors offer a versatile route to engineer and control multiphoton states for quantum technologies. Measurement-induced nonlinearities extend the set of accessible multiphoton states beyond the manifolds reachable by linear optics within the total Fock space, called orbits, at the cost of a probabilistic preparation when targeting pure states. This leads to a trade-off between the fidelity with the target state and the probability that the preparation succeeds. While state-of-the-art implementations balance these quantities through global numerical optimization, predictive laws governing their interplay are largely missing. Here, we show that for two-photon states and any heralding scheme, the maximum achievable fidelity, the success probability, and the optimal trade-off between them are determined by the singular values in the Takagi decomposition of a matrix representation of the target state, and we derive closed-form expressions for vacuum heralding. We then experimentally test our results on a programmable integrated photonic processor, adopting a full quantum-state tomography framework to study state-preparation protocols capable of reaching states beyond the passive linear-optical orbit. For two-photon states in two and three modes, we compare passive and conditional preparation schemes on the same sets of random target states, and investigate the trade-off between fidelity and success probability. We find that schemes allowing exact state preparation are not necessarily the ones leading to optimal performance, already in a noiseless scenario and even more markedly in the presence of experimental imperfections. Overall, our results establish a practical framework for future implementations of heralded linear optics.",
+   "genre_ids": [
+    "hardware"
+   ]
+  },
+  {
+   "arxiv_id": "2612.37395",
+   "title": "All-Microwave CZ Gate for Dual-Rail Cavity Qubits via a Rabi-Driven Transmon",
+   "authors": [
+    "Natan Karaev",
+    "Guy Shemesh-Fried",
+    "Naman Shhade",
+    "Shay Hacohen-Gourgy"
+   ],
+   "published_at": null,
+   "abstract": "Dual-rail qubits encoded in superconducting cavities combine long lifetimes with photon loss that is detected as an erasure, an error that quantum error correction tolerates well. Entangling them requires a nonlinear element between the cavities. Here we experimentally demonstrate, between two cavity modes, a controlled-Z gate in which this element is a single fixed-frequency transmon, with no flux loop, and every interaction is activated by microwave drives. With a model validated by the experiment, we predict undetected errors at the $10^{-4}$ level on hardware with typical coherence. A continuous Rabi drive dresses the transmon, and displacing a cavity converts their static dispersive coupling into a switchable exchange of excitations. A composite sequence of such exchanges imprints the conditional phase while returning every state to itself. We implement the gate on an existing device with a $25~\\mu\\mathrm{s}$ transmon lifetime, whose weak coupling stretches the gate to a quarter of that lifetime. Even so, we measure a conditional phase of $0.96\\pi$ and a decoherence-limited process fidelity of $0.73$, close to the $0.78$ our model predicts from the measured device parameters. For dual-rail hardware with a $150~\\mu\\mathrm{s}$ transmon and $2~\\mathrm{ms}$ cavities, the same model gives a sub-microsecond gate with a total error of $0.36\\%$, of which $88\\%$ is detected as erasures, leaving an undetected error of only $4 \\times 10^{-4}$. On the hardware of a demonstrated flux-pumped dual-rail gate, the simulated gate reaches a comparable erasure rate and residual error.",
+   "genre_ids": [
+    "hardware",
+    "qec"
+   ]
+  },
   {
    "arxiv_id": "2612.35481",
    "title": "Super- to Subradiance - Catch and Release in a Programmable Atomic Array",

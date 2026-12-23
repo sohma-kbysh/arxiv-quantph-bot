@@ -1,6 +1,51 @@
 {
- "generated_at": "2026-12-22T14:55:25Z",
+ "generated_at": "2026-12-23T07:14:43Z",
  "papers": [
+  {
+   "arxiv_id": "2612.37575",
+   "title": "Single-shot universal computation with high-rate codes in the gigaquop regime",
+   "authors": [
+    "Ian Gill",
+    "Muzhou Ma",
+    "Hsin-Yuan Huang",
+    "John Preskill",
+    "Madelyn Cain"
+   ],
+   "published_at": null,
+   "abstract": "Quantum error correction is required for large-scale computation but comes with substantial overheads in both space and time. High-rate quantum low-density parity-check (qLDPC) codes reduce space overhead, but practical constructions for universal logic typically require O($d$) syndrome extraction rounds per gate, where $d$ is the code distance. Here, we use new finite instances of univariate quadracycle (UQ) codes to develop a high-rate fault-tolerant architecture supporting universal single-shot logic in which each required surgery and magic state injection may be performed in at most two syndrome extraction rounds. These new instances include codes with weight-$12$ checks and parameters $[[210,24,15]]$, $[[306,54,18]]$, and $[[510,54,24]]$, with the $[[306,54,18]]$ code obtaining a per-round memory error rate below $10^{-10}$ under circuit-level noise at a physical error rate of $p=0.1\\%$. For universal Clifford operations, we present path-graph surgery, a novel fast surgery technique well suited to single-shot codes, with which weight-one and weight-two logical Pauli measurements for the $[[306,54,18]]$ code achieve error rates of $\\lesssim 10^{-9}$ at $p=0.1\\%$. For non-Clifford gates, we construct single-shot magic state factories by concatenating the $[[8,3,2]]$ color code with novel tricycle codes supporting intra- or inter-code logical CCZ circuits. Under exact simulation, these factories prepare logical CCZ states of infidelity $\\sim 10^{-10}$ using physical $T$ gates. These states are transferred to high-distance UQ codes via a dimension-jump CNOT and can then be directly injected into target high-rate UQ codes via three $ZZ$ measurements implemented by path-graph surgery. We observe no failures in $10^9$ simulation shots of one such $ZZ$ measurement. Together, these results establish a practical route to fast universal quantum computation with high-rate codes.",
+   "genre_ids": [
+    "qec",
+    "ft"
+   ]
+  },
+  {
+   "arxiv_id": "2612.36532",
+   "title": "Reducing Measurement Overhead for Near-Term Quantum Error Correction Demonstrations",
+   "authors": [
+    "Pei-Hao Liou",
+    "Hsin-Yu Yao",
+    "Ching-Yi Lai"
+   ],
+   "published_at": null,
+   "abstract": "Repeated syndrome measurements are essential to fault-tolerant quantum error correction (QEC). However, the relatively long measurement durations on superconducting processors can lead to additional error accumulation on data qubits. This motivates the investigation of simplified QEC circuits that retain repeated parity-check interactions while omitting intermediate measurements and resets. Under matched local Pauli noise, we show that this circuit reduction preserves the terminal data-error distribution and spatial fault-correction radius. For repetition codes, we derive exact logical error probabilities and demonstrate that terminal decoding can outperform optimal decoding with intermediate syndrome records when measurement-induced idle errors are sufficiently large. The circuit reduction also extends to individual Pauli sectors of CSS codes. To facilitate QEC experiments on cloud quantum processors, we develop a QPU--HPC hybrid execution framework and a layout optimization algorithm that combines device calibration data with a geometric penalty to avoid densely folded qubit chains. Experiments on the Rigetti Cepheus-1-108Q processor with a distance-nine repetition code achieve a terminal logical bit-flip error rate of approximately $10^{-5}$ after executing 144 controlled-Z gates on 17 physical qubits. Our results provide a methodology for near-term QEC demonstrations with reduced measurement overhead while preserving selected error-correction properties.",
+   "genre_ids": [
+    "qec",
+    "ft"
+   ]
+  },
+  {
+   "arxiv_id": "2612.35645",
+   "title": "Sequence Dependence in the Partial Distillation of Graph States",
+   "authors": [
+    "Mingyuan Wang"
+   ],
+   "published_at": null,
+   "abstract": "Conventional graph state purification consumes multiple copies of the target. For large graphs, even a second copy can be difficult to prepare and distribute with sufficient fidelity. We use the term partial distillation for protocols that purify a single target with auxiliary states on small subgraphs. An auxiliary state on a vertex and its neighbors lets us check that vertex's stabilizer generator. Although the generators commute, reordering the checks can turn a fidelity loss into a gain. Even ideal circuits can transfer auxiliary-state errors after the last opportunity to detect them. Checking $n$ generators once each gives $n!$ sequences. Greedily maximizing immediate fidelity avoids exhaustive search but can eliminate every purifying sequence. Fidelity alone cannot reveal which errors remain detectable. To guide sequence selection, we develop PairMoment, a reduced model that uses pairwise stabilizer correlations to predict how postselection changes error probabilities. It reduces storage per candidate state from $2^n$ graph-basis coefficients to $O(n^2)$ moments. Exhaustive comparisons confirm that PairMoment achieves near-optimal output fidelity across graph topologies and noise levels. In our resource comparison, PairMoment yields higher mean fidelity than random selection while using fewer auxiliary qubits per accepted output on average. On larger graphs, our sequences raise the target fidelity even when every randomly sampled sequence lowers it. Check order thus provides an additional degree of freedom in protocol design.",
+   "genre_ids": [
+    "ft",
+    "qec"
+   ]
+  },
   {
    "arxiv_id": "2612.35351",
    "title": "Fault-Tolerant Quantum Chemistry in Contextual Subspaces",

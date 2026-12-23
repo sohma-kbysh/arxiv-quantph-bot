@@ -1,6 +1,63 @@
 {
- "generated_at": "2026-12-22T14:55:25Z",
+ "generated_at": "2026-12-23T07:14:43Z",
  "papers": [
+  {
+   "arxiv_id": "2612.37649",
+   "title": "Orthogonal quantum Krylov diagonalization with time evolution and its relation to quantum phase estimation",
+   "authors": [
+    "Alexandre Perrin",
+    "J\\'er\\'emie Messud",
+    "S\\'ebastien Burdin",
+    "Matthieu Sauban\\`ere"
+   ],
+   "published_at": null,
+   "abstract": "Quantum Krylov diagonalization (QKD) is a candidate for ground-state energy estimation on early fault-tolerant quantum computers, but suffers from an ill-conditioned generalized eigenvalue problem. Orthogonal QKD (OQKD) overcomes this challenge by preparing orthonormal Lanczos vectors, at the price of a block encoding of the Hamiltonian $H$. In this paper we propose an implementation of OQKD in which the only quantum operation is the unitary propagator $U=e^{-i\\tau H}$. Applied to $U$ instead of $H$, the Lanczos construction is driven by the Szeg\\H{o} recursion for orthogonal polynomials on the unit circle, with one complex expectation value per iteration. We call this approach orthogonal quantum Szeg\\H{o} diagonalization (OQSD). Interestingly, we show that quantum phase estimation (QPE) can be related to an OQSD recursion evaluated as if the time-evolved states were orthonormal, and that its outcome probabilities depend on the same spectral moments as the Szeg\\H{o} recursion. Practically, we show that a few iterations of OQSD can prepare a QPE initial state that reduces the total time of QPE by a factor of ten to a few hundred on a 14-site Hubbard chain and a $4\\times6$ $J_1$-$J_2$ model, without prior knowledge of the ground-state energy. OQSD and real-time QKD, which use the same propagator, are complementary: OQSD needs no threshold on small overlap-matrix eigenvalues and converges with shallower circuits, down to ground-state weights of $10^{-20}$, with a number of shots that can approach the $w_0^{-1}$ scaling of QPE, whereas real-time QKD needs fewer shots when the circuit depth is not limited.",
+   "genre_ids": [
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.37285",
+   "title": "Sample-Based Quantum Diagonalization of Similarity-Transformed Hamiltonians for Strongly Correlated Systems",
+   "authors": [
+    "Emanuele Ricci",
+    "Werner Dobrautz"
+   ],
+   "published_at": null,
+   "abstract": "Sample-based quantum diagonalization (SQD) uses a quantum processor to sample determinants from a correlated circuit and diagonalizes the Hamiltonian classically in the subspace they span. However, for strongly correlated systems both steps are limited. The circuits commonly used in SQD, unitary cluster Jastrow circuits with parameters taken from coupled-cluster amplitudes, return mostly the Hartree-Fock determinant, and the subspace needed for a given accuracy grows rapidly with the system size. We address both limitations with the transcorrelated (TC) similarity transformation of the Hubbard Hamiltonian, which leaves the spectrum unchanged and which we use at two values of its Jastrow parameter. A positive value spreads the state from which the circuit parameters are taken over more determinants, which enlarges the sampled space in a controlled way, while a negative value gives a compact Hamiltonian for the diagonalization. Since this Hamiltonian is not Hermitian, we extend SQD to non-Hermitian Hamiltonians, with a non-Hermitian solver in the sampled subspace and a configuration recovery based on the right eigenvector, so that SQD can also be applied to other non-Hermitian problems. On the same sampled determinants, the compact Hamiltonian gives a lower error in all our simulations and hardware runs, typically by an order of magnitude. The spread state needs about an order of magnitude fewer shots when sampled exactly and lowers the error by a similar factor with noiseless circuits at $U/t=1$. On IBM quantum processors with up to 44 qubits, TC-SQD lowers the error of standard SQD by one to three orders of magnitude for Hubbard rings with up to 22 sites and two-dimensional clusters with up to 18 sites. Both gains come without additional quantum resources, since the transformation changes only the parameters of the circuit and the Hamiltonian that is diagonalized classically.",
+   "genre_ids": [
+    "nisq",
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.35830",
+   "title": "Optimal Long-time Trotter Convergence for Many-body Coulomb Systems",
+   "authors": [
+    "Di Fang",
+    "Jiaqi Zhang"
+   ],
+   "published_at": null,
+   "abstract": "Simulating many-body Coulomb dynamics is central to quantum computational chemistry, yet the Coulomb singularity can cause severe order reduction in Trotter formulas. Even for the hydrogen ground state, the one-step error has order $5/4$ regardless of the formal order of the formula. Summing the local error bounds guarantees a global convergence rate of only $1/4$. Since the one-step estimate is sharp, the challenge is to quantify cancellation across time steps. In this work, we prove that Lie-Trotter splitting converges with order $3/4$ for every initial state in the domain of the many-body Hamiltonian. Our estimate retains the $N^{4.5}$ dependence on the particle number $N$. For a ground-state electron and a moving nucleus, we establish a matching global lower bound for every finite Trotter formula with fixed real coefficients and arbitrary formal order $p\\ge1$. Surprisingly, the first-order Trotter formula already attains the optimal convergence rate of $3/4$. The key is to identify a new error accumulation mechanism by tracking the Fourier phases generated by free propagation in the relative coordinate of each interacting pair. Over $L$ time steps, the resulting cancellation reduces the accumulation factor for the leading singular terms from $L$ to $\\sqrt{L}$. This mechanism may be of independent interest in the analysis of dispersive equations with singular potentials. Our results suggest that the continuum itself can serve as an algorithmic resource for quantum simulation.",
+   "genre_ids": [
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.35601",
+   "title": "Quench spectroscopy in conformal systems beyond quasiparticles",
+   "authors": [
+    "M\\'eabh I. L. Allen",
+    "Jack Kemp",
+    "Joel E. Moore",
+    "Benjamin B\\'eri"
+   ],
+   "published_at": null,
+   "abstract": "Extracting universal data from the dynamics of strongly correlated quantum critical systems is a key objective for quantum simulation. In (1+1)D conformally invariant systems, finite-temperature quenches can reveal scaling dimensions directly through relaxation rates. However, whether this approach extends to conformal systems without quasiparticles remains unclear. Here we address this question by developing quench protocols for conformal data extraction in single and coupled Sachdev--Ye--Kitaev models---strongly interacting and quantum-chaotic systems with emergent conformal symmetry in time. We demonstrate analytically and numerically that late-time relaxation rates encode the scaling dimensions of the infrared theory, including those of higher bosonic primaries and operators with continuously tunable dimensions. Ratios of relaxation rates yield universal data independent of temperature. Our results suggest that nonequilibrium relaxation offers a probe of conformal quantum criticality in a broad class of systems beyond the constrained (1+1)D setting.",
+   "genre_ids": [
+    "sim"
+   ]
+  },
   {
    "arxiv_id": "2612.35373",
    "title": "Error-bounded adaptive quantum simulation of open quantum dynamics",

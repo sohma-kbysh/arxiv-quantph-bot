@@ -1,6 +1,48 @@
 {
- "generated_at": "2026-12-22T14:55:25Z",
+ "generated_at": "2026-12-23T07:14:43Z",
  "papers": [
+  {
+   "arxiv_id": "2612.37381",
+   "title": "Entanglement window for optimally timed quantum annealing",
+   "authors": [
+    "Vishwabhushan Suresh Gholap",
+    "Siddhartha Santra"
+   ],
+   "published_at": null,
+   "abstract": "Quantum annealing seeks the solution of an optimization problem by slowly evolving a quantum system from a trivial initial state toward the ground state of a Hamiltonian encoding the problem. The slow evolution required for adiabatic quantum annealing on hard problems can outlast the coherence times of current devices, constraining its application in practice. Repeated annealing at diabatic timescales has been suggested as a remedy, although how to determine the optimal timescales in advance remains an open question. Using efficient Trotterized simulation of quantum annealing, we show that the first peak and the onset of the plateau of the final-state average single-qubit R\\'enyi-2 entropy bracket the optimal annealing time for the hard instances studied. We propose a practical protocol for annealing near the optimal annealing time. For the hardest instance studied, it reduces the time to solution by four orders of magnitude relative to adiabatic evolution, even with a realistic repetition overhead. Thus, for hard problems, the ability to repeat the anneal quickly, through fast state preparation and measurement, becomes as important as long coherence times.",
+   "genre_ids": [
+    "nisq"
+   ]
+  },
+  {
+   "arxiv_id": "2612.37285",
+   "title": "Sample-Based Quantum Diagonalization of Similarity-Transformed Hamiltonians for Strongly Correlated Systems",
+   "authors": [
+    "Emanuele Ricci",
+    "Werner Dobrautz"
+   ],
+   "published_at": null,
+   "abstract": "Sample-based quantum diagonalization (SQD) uses a quantum processor to sample determinants from a correlated circuit and diagonalizes the Hamiltonian classically in the subspace they span. However, for strongly correlated systems both steps are limited. The circuits commonly used in SQD, unitary cluster Jastrow circuits with parameters taken from coupled-cluster amplitudes, return mostly the Hartree-Fock determinant, and the subspace needed for a given accuracy grows rapidly with the system size. We address both limitations with the transcorrelated (TC) similarity transformation of the Hubbard Hamiltonian, which leaves the spectrum unchanged and which we use at two values of its Jastrow parameter. A positive value spreads the state from which the circuit parameters are taken over more determinants, which enlarges the sampled space in a controlled way, while a negative value gives a compact Hamiltonian for the diagonalization. Since this Hamiltonian is not Hermitian, we extend SQD to non-Hermitian Hamiltonians, with a non-Hermitian solver in the sampled subspace and a configuration recovery based on the right eigenvector, so that SQD can also be applied to other non-Hermitian problems. On the same sampled determinants, the compact Hamiltonian gives a lower error in all our simulations and hardware runs, typically by an order of magnitude. The spread state needs about an order of magnitude fewer shots when sampled exactly and lowers the error by a similar factor with noiseless circuits at $U/t=1$. On IBM quantum processors with up to 44 qubits, TC-SQD lowers the error of standard SQD by one to three orders of magnitude for Hubbard rings with up to 22 sites and two-dimensional clusters with up to 18 sites. Both gains come without additional quantum resources, since the transformation changes only the parameters of the circuit and the Hamiltonian that is diagonalized classically.",
+   "genre_ids": [
+    "nisq",
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.35604",
+   "title": "Theory of scaling laws for lazy training dynamics of neural quantum states",
+   "authors": [
+    "Tev\\v{z} Lotri\\v{c}",
+    "S. A. Parameswaran",
+    "Akshat Pandey"
+   ],
+   "published_at": null,
+   "abstract": "Large neural networks have been used as ans\\\"atze for ground states of quantum Hamiltonians, by optimising them with gradient descent on the variational energy. However, little is known about the dynamics of how properties of ground states are learned as a function of training time. In the setting of \"lazy\" wide networks, we study problems where the training dynamics can be understood in detail, and demonstrate that the network converges to the ground state as a power law in training time. This solvable reference allows us to build a picture of how neural networks learn quantum ground states for a variety of problems.",
+   "genre_ids": [
+    "nisq",
+    "qml"
+   ]
+  },
   {
    "arxiv_id": "2612.33563",
    "title": "Hardware Rescaling Sets the Gap Cost of One-Hot Penalties in Quantum Annealing",

@@ -1,6 +1,48 @@
 {
- "generated_at": "2026-12-23T14:45:36Z",
+ "generated_at": "2026-12-24T07:26:45Z",
  "papers": [
+  {
+   "arxiv_id": "2612.39224",
+   "title": "Quantum Machine Learning for Strong Gravitational Lens Finding: A Study of Image Encodings",
+   "authors": [
+    "Farida Farsian",
+    "Francesco Schillir\\`o",
+    "Andrea Bulgarelli",
+    "Carlo Burigana",
+    "Vincenzo Cardone",
+    "Massimo Meneghetti",
+    "Giuseppe Murante",
+    "Nicol\\`o Parmiggiani",
+    "Alessandro Rizzo",
+    "Giuseppe Sarracino",
+    "Roberto Scaramella",
+    "Vincenzo Testa",
+    "Tiziana Trombetti",
+    "Fabio Roberto Vitello"
+   ],
+   "published_at": null,
+   "abstract": "Quantum machine learning (QML) is frequently proposed for image classification, yet on realistic scientific imagery quantum models rarely match convolutional neural networks (CNNs). This work is, to our knowledge, the first to apply QML to image classification in the field of strong gravitational lens finding which is the binary classification of survey cutouts as lens or non-lens dataset. Because the way a classical image is mapped into a quantum state (the encoding) is the decisive design choice on near-term hardware, we carry out a systematic study of image encodings for this task. Holding a variational quantum classifier (VQC) fixed, we vary only the encoding across five strategies: amplitude encoding, matrix product state (MPS) encoding, raw-pixel principal-component encoding with data re-uploading, a wavelet encoding with supervised coefficient selection, and a quanvolutional layer with integrated encoding, and compare against classical CNN baselines and a quantum transfer-learning model. We find that performance is governed not by how faithfully an encoding reproduces the image, but by whether it exposes class-discriminative structure: high-fidelity reconstructions of the raw pixels classify no better than coarse ones. We introduce a cheap, cross-validated separability probe that ranks encodings without any circuit training and correctly predicts end-to-end behavior; guided by it, a VQC operating on learned features reaches 92.7% test accuracy, matching a strong Inception CNN 92.1% with only 240 trainable quantum parameters. We intend these results, and the public pipeline behind them, as a starting point for quantum lens finding in forthcoming surveys.",
+   "genre_ids": [
+    "qml"
+   ]
+  },
+  {
+   "arxiv_id": "2612.38735",
+   "title": "Deploying Tensor Network classifiers on IBM quantum computers",
+   "authors": [
+    "Maximilian R. Scharf",
+    "Carlo Divari",
+    "Gino Bishop",
+    "Timo Felser",
+    "Marco Trenti"
+   ],
+   "published_at": null,
+   "abstract": "We deploy a predictor for the full 10-class MNIST handwritten digits dataset and the Fashion-MNIST dataset on the latest Nighthawk R2 ibm_phoenix chip, setting a new record on reported test accuracies from quantum inference. To that end, we develop Quantum Tree Tensor Networks (QTTN) for standard Quantum Machine Learning (QML) applications, leveraging their unique architecture to enable dynamical reuse of qubits. This allows for trading circuit width against depth and consequently addressing quantum problems that were previously beyond the reach of NISQ hardware capabilities. As circuits are trained classically, keeping the QTTN's bond dimension low confines the depth of the transpiled circuits to practical bounds, albeit at the cost of the models' expressivity. Mapped to quantum hardware, we achieve test accuracies of 88.2% and 75.9%, for the MNIST and Fashion-MNIST dataset, respectively. To the best of our knowledge, these are the highest numbers reported to date achieved via quantum inference, indicating that QTTNs are a viable path for scaling QML beyond toy problems on current NISQ devices.",
+   "genre_ids": [
+    "qml",
+    "nisq"
+   ]
+  },
   {
    "arxiv_id": "2612.37092",
    "title": "Hamiltonian-blind forecasting of quantum many-body observables with an in-context transformer propagator",
@@ -305,32 +347,6 @@
    "abstract": "Weight sharing and equivariance organize many neural networks: one set of parameters is reused at many places, and each layer commutes with a symmetry of the task. We study both principles when the shared weight is a quantum state available in a single copy and the symmetry is dephasing, which has no inverse. First, reuse makes a quantum weight classical: for devices with arbitrary quantum memory that receive their inputs one after the other, the best error over many uses converges to the distance from layers that measure the weight once and keep only the outcome. For symmetries given by compact groups, respecting the symmetry adds no cost at any number of uses. Dephasing behaves differently. We construct layers, one for every odd prime $p$, that can be shared without error at every use, whereas every device that respects dephasing covariance at each use, jointly with the rest of the device, has an average error of at least $1-\\beta_p-1/\\sqrt n$ after $n$ uses, where $\\beta_p\\to0$. This bound is positive after a few uses and also holds for the worst-case error. The obstruction is that averaging, which makes group symmetries free, fails for dephasing: the best average that keeps populations and damps all coherences equally retains a fraction $1/(d-1)$ of them. The lost part lies entirely in coherences of the output. The principal quantitative bounds and the main separation statements are formally verified in the proof assistant Lean.",
    "genre_ids": [
     "qml"
-   ]
-  },
-  {
-   "arxiv_id": "2612.30513",
-   "title": "Learning Quantum Boltzmann Machines from Certified Phase-Estimation Gibbs Samplers",
-   "authors": [
-    "Kourosh Mirsohi"
-   ],
-   "published_at": null,
-   "abstract": "Training a fully visible quantum Boltzmann machine (QBM) whose Hamiltonian is linear in its parameters requires Gibbs-state expectation values at each gradient step. Finite-resolution quantum phase estimation (QPE) can bias these values, so sampler design affects both learning accuracy and resource cost. We express the accepted state of a windowed QPE sampler as a Gibbs state reweighted by an energy-dependent distortion. Its logarithmic spread controls trace distance and gradient bias, yielding projected-gradient guarantees with separate optimisation, sampler-bias and shot-noise terms. An autocorrelation formulation enables convex window design under throughput and far-leakage constraints. Dual bounds and interval arithmetic verify $18$ windows over a continuous spectral interval and certify $14$ within $25\\%$ of the constrained minimum log spread. Under explicit kernel conditions, standard decoding has a boundary-induced distortion floor; extended decoding reduces this obstruction. In small Ising and transverse-field Ising simulations, the tested smooth windows with extended decoding match exact-Gibbs training loss to the reported precision. In a four-qubit example, the expected ideal evolution-cost bound is within $5\\%$ of the trajectory-evaluated cost for the prescribed training budget, although the corresponding loss guarantee remains conservative.",
-   "genre_ids": [
-    "qml",
-    "sim"
-   ]
-  },
-  {
-   "arxiv_id": "2612.29639",
-   "title": "Neuroscience-inspired quantum-classical neural networks with the large-scale integration of tunneling memristors and superconductor-ionic quantum memory",
-   "authors": [
-    "Osama M. Nayfeh"
-   ],
-   "published_at": null,
-   "abstract": "Hybrid quantum-classical neuron technologies are critical for implementing advanced neuroscience-inspired quantum-neuromorphic systems for creating quantum neural processors. We therefore examined using advanced simulations guided from experiments of hardware neurons, the large-scale action of networks formed with larger-scale integration of tunneling memristors and superconductor-ionic quantum memories. We start the analysis ranging from their experimental ability to produce a wide range of neuroscience types of time dependent spiking patterns (burst, tonic, resonant, adaptive, chaotic, hybrid, etc.) and that when networked to 50 neural units with calibrated non-volatility, resemble a transition from individual to brain wave neuroscience inspired activity as evidenced from the time and frequency dependent responses and synchronization. We analyze the training and learning operations occurring when small signal stimulus signals are injected and we provide an approach on how these large-scale properties are integrated in the development of quantum-classical brain inspired networks in the quantum regime where neuron-qubit memory effects are apparent in the response of experimental networks- and this guides us in performing calculations and comparing with open-system dissipative mean field quantum master equation and semiclassical Keldysh quantum field theory models- and we analyzed the levels of recallable associative neural memory, and reconfigurability of the attractor engrams for larger networks increasing in scale to 120 of the hybrid quantum-classical neurons; providing a way of performing advanced neural quantum processing where problems are directly mappable to the neural network's learned Hamiltonian parameters and we apply this to language generation functions with synaptic network activity and qubit states created from hardware defined quantum neural states.",
-   "genre_ids": [
-    "qml",
-    "hardware"
    ]
   }
  ]

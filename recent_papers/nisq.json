@@ -1,6 +1,39 @@
 {
- "generated_at": "2026-12-23T14:45:36Z",
+ "generated_at": "2026-12-24T07:26:45Z",
  "papers": [
+  {
+   "arxiv_id": "2612.38417",
+   "title": "Conservation Laws in Parameterized Quantum Circuits: Complete Characterizations and Rank Separation",
+   "authors": [
+    "Viet Nguyen",
+    "Tung Dao",
+    "Hoang Ta",
+    "Nhat Ho",
+    "Tuan Quang Dam"
+   ],
+   "published_at": null,
+   "abstract": "Conservation laws provide a precise description of parameter combinations that cannot change under gradient flow. While such invariants have been studied extensively in classical neural networks, their role in parameterized quantum circuits (PQCs) is substantially less understood because the trainable unitary, the measurement observable, and the circuit architecture jointly determine which parameter directions are visible to optimization. We develop a geometric theory of local smooth data-independent conservation laws for PQCs and use it to characterize the active training dimension of widely used Basic Entangler and Strongly Entangling architectures. Using the differential geometry of the measurement map, we expose two distinct sources of inactive directions: unitary-parametrization redundancies and nontrivial unitary motions that are invisible to the readout observable. For commuting trainable blocks, we show that all conservation laws arise from linear invariants associated with a fixed matrix nullspace, yielding a complete characterization of Basic Entangler circuits at arbitrary width and depth. For noncommuting circuits, we derive stabilizer-induced laws and establish completeness for two-layer Strongly Entangling circuits and a class of two-layer circuits with Clifford entanglers under explicit readout and support conditions. We further construct circuits whose Lie closure rank exceeds the instantaneous Jacobian rank by an amount that grows with circuit width, showing that invisible directions at a single point can overestimate the number of conservation laws. Experiments on synthetic data and CIFAR-10 confirm the predicted invariants during training.",
+   "genre_ids": [
+    "nisq"
+   ]
+  },
+  {
+   "arxiv_id": "2612.38735",
+   "title": "Deploying Tensor Network classifiers on IBM quantum computers",
+   "authors": [
+    "Maximilian R. Scharf",
+    "Carlo Divari",
+    "Gino Bishop",
+    "Timo Felser",
+    "Marco Trenti"
+   ],
+   "published_at": null,
+   "abstract": "We deploy a predictor for the full 10-class MNIST handwritten digits dataset and the Fashion-MNIST dataset on the latest Nighthawk R2 ibm_phoenix chip, setting a new record on reported test accuracies from quantum inference. To that end, we develop Quantum Tree Tensor Networks (QTTN) for standard Quantum Machine Learning (QML) applications, leveraging their unique architecture to enable dynamical reuse of qubits. This allows for trading circuit width against depth and consequently addressing quantum problems that were previously beyond the reach of NISQ hardware capabilities. As circuits are trained classically, keeping the QTTN's bond dimension low confines the depth of the transpiled circuits to practical bounds, albeit at the cost of the models' expressivity. Mapped to quantum hardware, we achieve test accuracies of 88.2% and 75.9%, for the MNIST and Fashion-MNIST dataset, respectively. To the best of our knowledge, these are the highest numbers reported to date achieved via quantum inference, indicating that QTTNs are a viable path for scaling QML beyond toy problems on current NISQ devices.",
+   "genre_ids": [
+    "qml",
+    "nisq"
+   ]
+  },
   {
    "arxiv_id": "2612.36322",
    "title": "Unitary designs in quantum computing: applications, constructions, and certification",
@@ -384,19 +417,6 @@
    "abstract": "Quantum error correction safeguards computations through repeated correction rounds, although each round constitutes a noisy circuit. Determining the frequency of corrections is a fundamental design decision in fault-tolerant quantum computing. A recent experiment involving neutral atoms characterized the error of a logical gate at a specific code distance using a straightforward two-term law, which considers the correction interval as the number of logical gates between two rounds. This study examines the applicability of this law across various code distances and explores its implications. The law incorporates the fault content of a single logical gate and that of a single correction round, with an exponent determined by the code distance. Through randomized benchmarking of two logical qubits in simulated color codes across six distances, we demonstrate that the law accurately describes error over a broad range of intervals. The law provides the optimal interval in a closed form, which decreases as the code size increases, due to the heightened sensitivity of larger codes to faults accumulating between rounds. A correction round incurs a cost equivalent to multiple logical gates, attributed to check faults propagating to data qubits. When gate noise is altered independently, the optimal interval adjusts as predicted by the law, which is applicable to decoders utilizing the complete syndrome history. We envision that this law, whose two parameters can be measured on current hardware, will serve as a practical rule for scheduling error correction as fault-tolerant quantum computers scale to larger codes.",
    "genre_ids": [
     "ft",
-    "nisq"
-   ]
-  },
-  {
-   "arxiv_id": "2612.30961",
-   "title": "Qubit-Efficient Continuous Optimization with Pauli Correlation Encoding: No Free Lunch for Qubit Compression",
-   "authors": [
-    "Jacobo Pad\\'in-Mart\\'inez"
-   ],
-   "published_at": null,
-   "abstract": "Pauli Correlation Encoding (PCE) encodes the variables of an optimization problem in the expectation values of Pauli strings, so that the number of qubits scales sublinearly with the number of variables. Since these expectation values are real numbers in $[-1,1]$, a natural question is whether PCE can also solve real-variable optimization problems. We show that the direct encoding $x_i=\\langle\\Pi_i\\rangle$ cannot reach every point of the solution space $[-1,1]^m$: uncertainty relations and product relations among the strings forbid part of it. Encoding the variables as $\\langle\\Pi_i\\rangle=\\gamma x_i$ with a scaling factor $\\gamma\\leq1$ restores the whole solution space. We establish the conditions that $\\gamma$ must satisfy and compute it for different families of Pauli strings. From these results we prove that a scaling factor $\\gamma<1$ is necessary not only to reach the whole solution space, but also to keep the sublinear scaling of PCE: $\\gamma=1$ is only possible with at least one qubit per variable.",
-   "genre_ids": [
-    "algo",
     "nisq"
    ]
   }

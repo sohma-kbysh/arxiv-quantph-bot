@@ -1,6 +1,46 @@
 {
- "generated_at": "2026-12-23T14:45:36Z",
+ "generated_at": "2026-12-24T07:26:45Z",
  "papers": [
+  {
+   "arxiv_id": "2612.38484",
+   "title": "Adaptive Extraction Window Length for Quantum Random Number Generators under Non-Stationary Min-Entropy",
+   "authors": [
+    "Ki-soon Yu",
+    "Chang Nyoung Song",
+    "Minseop Choi"
+   ],
+   "published_at": "2026-12-23T07:24:01Z",
+   "abstract": "In a quantum random number generator, a fixed-window method keeps the observation and extraction window sizes constant even when the entropy source's statistical properties change. If the source's min-entropy per bit decreases, the observation-window estimate can exceed the true value for the current extraction window, potentially leading to an excessive output length. This study aims to increase the total number of output bits while suppressing excessive output lengths. To this end, we compute a between-block heterogeneity index from blocks preceding the current extraction window by comparing differences among their min-entropy estimates with estimation error. Based on this index, we propose a window-switching method that selects the next observation and extraction window sizes, and an output-length correction term that adjusts the current extraction window's output length. We compare the proposed and fixed-window methods using eight types of simulated data in which the source's statistical properties remain constant or vary over time. The evaluation metrics are the total output length over accepted windows and the fraction of windows flagged for over-extraction. For all eight types, the proposed method's total accepted output exceeded that of the fixed-window method by 7.2% to 12.1%, but its fraction of flagged windows was higher for two. When we compared the same extraction windows before and after applying the proposed method's correction term, the largest absolute percentage change in the total accepted output across types was approximately 1.1%, and the total number of windows flagged for over-extraction decreased from 282 to 130.",
+   "genre_ids": [
+    "crypto"
+   ]
+  },
+  {
+   "arxiv_id": "2612.39500",
+   "title": "Finite-key modeling of satellite-to-ground decoy-state BB84 protocol with a nonideal passive receiver",
+   "authors": [
+    "Anantha Kedar Sarma Inampudi",
+    "Saikrishna Reddy Konatham",
+    "Prometheus DasMahapatra"
+   ],
+   "published_at": null,
+   "abstract": "We model the finite-key performance of three-intensity, polarization-encoded decoy-state BB84 over a satellite-to-ground optical downlink with a passive receiver. The simulation combines time-dependent link loss, timing-gate acceptance, and detector noise to generate click statistics for four threshold detectors. It models basis-routing imbalance, finite polarizing beamsplitter (PBS) extinction, and unequal photon-detection efficiencies. We process each pass as single finite-key block, combining decoy-state estimation with a receiver-dependent bound on the $Z-$basis phase-error rate. We compare receiver configurations and evaluate how receiver aperture and timing-gate width affect the quantum bit error rates and the pass-average secret-key rate. We also compare placing the same attenuation in the transmission channel and inside the characterized transmitter. The two placements give the same simulated click statistics but different finite-key bounds.",
+   "genre_ids": [
+    "crypto"
+   ]
+  },
+  {
+   "arxiv_id": "2612.37764",
+   "title": "Statistical intrusion detection in quantum key distribution through calibrated tests of channel integrity",
+   "authors": [
+    "Jose Luis Rosales"
+   ],
+   "published_at": null,
+   "abstract": "An intruder can disturb the quantum correlations used for key generation while the receivers continue to register detections at the expected rate. We present a statistical method for detecting such intrusions in quantum key distribution (QKD) links. An initial calibration under trusted conditions establishes the expected measurement statistics of each link. We compare new records with this reference, control the probability of false alarms across the network and calculate the probability of detecting a specified intervention for a given sample size. For partial intercept--resend in BBM92 and BB84, the excess error rates in two complementary bases determine the fraction of signals intercepted and the intruder's basis preference under the calibrated response model. We derive the conditions for this reconstruction with general projective measurements and identify the corresponding observables and limits for E91, B92, measurement-device-independent and continuous-variable QKD.",
+   "genre_ids": [
+    "crypto"
+   ]
+  },
   {
    "arxiv_id": "2612.37114",
    "title": "Maximal prepare-and-measure randomness in every finite dimension",
@@ -383,59 +423,6 @@
    "abstract": "Random numbers play a critical role in cryptography and are essential for ensuring the security of consumer multimedia data, including digital images and videos. Recently, artificial neural networks (ANNs) have been adopted for pseudo random sequence generation due to their ability to capture nonlinear dynamic. However, in ANNs, the learning process depends only on the data. Physics Informed Neural Networks (PINNs) provide a framework for incorporating physical knowledge into the learning process. This work investigates whether a learned PINN model can capture the chaotic characteristics of the Henon Heiles system to serve as a pseudo-random number generator and its application to multi image cross encryption. In this approach, we employ a PINN whose initial weights and bias are deterministically generated, which provides an additional layer of security to the proposed scheme. It is trained by minimizing the Hamiltonian equations and an energy conservation loss. After training, the learned network's phase space dynamics are numerically integrated using the fourth order Runge Kutta algorithm to generate the required pseudo random numbers for image encryption. The secret initial state and the shuffling parameters of every encryption stage are derived from a quantum key distribution (QKD) master key and a per image nonce using SHAKE256. The generated random sequence is evaluated using NIST, autocorrelation, and 0 1 tests. The encryption performance is evaluated using entropy, histogram, NPCR, UACI, correlation, PSNR and SSIM.",
    "genre_ids": [
     "crypto"
-   ]
-  },
-  {
-   "arxiv_id": "2612.31358",
-   "title": "4-round (resp. 5-round) Luby-Rackoff Construction is--indeed--a qPRP (resp. qSPRP)",
-   "authors": [
-    "Ritam Bhaumik"
-   ],
-   "published_at": "2026-12-18T18:58:44Z",
-   "abstract": "The Feistel network is one of the most widely studied construction techniques in symmetric-key cryptography, useful both for domain extension of a primitive and for constructing a permutation from an arbitrary (possibly non-invertible) round function. The first security proof was given by Luby and Rackoff (SICOMP '88), who showed that the balanced Feistel network with independent random round functions is a pseudorandom permutation (PRP) with three rounds and a strong pseudorandom permutation (SPRP) with four. The study of its security against quantum adversaries making superposition queries began much later, when the three-round construction was broken with only forward queries (Kuwakado and Morii, ISIT '10). This attack was later extended to four rounds when both forward and inverse queries are available (Ito et al., CT-RSA '19). On the proof side, Hosoyamada and Iwata (Asiacrypt '19) published a proof that four rounds are a quantum pseudorandom permutation (qPRP), but Bhaumik et al. (Asiacrypt '24) found a gap in it, and could recover only non-adaptive security. Adaptive security of four rounds has been open since. We show that four rounds suffice for adaptive qPRP security and five for quantum strong pseudorandomness (qSPRP). Both round counts are optimal. Specifically, for a balanced Feistel network on b-bit halves, we show that an adversary making q forward superposition queries distinguishes four rounds from a uniformly random permutation with advantage at most 1000(q+1)^3/2^(b/2), while for five rounds, an adversary making q queries, with the direction of each query in superposition, has advantage at most 104q^2/2^(b/2). Together with the known distinguishers, these results show that superposition access costs exactly one additional Feistel round in each model. The optimal number of queries for distinguishing either construction remains open.",
-   "genre_ids": [
-    "pqc",
-    "crypto"
-   ]
-  },
-  {
-   "arxiv_id": "2612.30662",
-   "title": "Variational Certification of Randomness in Quantum Networks",
-   "authors": [
-    "Diogo Duarte",
-    "Alberto Palhares",
-    "Tailan S. Sarubi",
-    "Jonatan Bohr Brask",
-    "Jo\\~ao Medeiros de Ara\\'ujo",
-    "Rafael Chaves"
-   ],
-   "published_at": null,
-   "abstract": "Certifying randomness requires determining how well an eavesdropper can guess the outcomes while remaining compatible with the observed correlations. Semidefinite-programming hierarchies provide powerful tools for bounding the eavesdroppers optimal guessing probability, particularly in standard Bell scenarios. However, quantum networks pose a fundamental difficulty since their correlations are subject to non-convex constraints, most notably those arising from the independence of distinct sources, which standard SDP relaxations cannot, in general, faithfully reproduce. Here, we introduce a complementary variational approach in which quantum states, measurements, and adversarial operations are parametrized by variational quantum circuits designed to satisfy the relevant physical and causal constraints by construction. Each optimized circuit provides an explicit adversarial strategy, yielding an achievable lower bound on Eves optimal guessing probability. We benchmark this approach in standard Bell scenarios and dimension-bounded prepare-and-measure protocols, and apply it to bilocal and triangle networks under different adversarial models. Our results establish variational optimization as a constructive complement to SDP relaxations, providing access to explicit adversarial strategies while respecting the non-convex structure of increasingly complex quantum networks.",
-   "genre_ids": [
-    "network",
-    "crypto"
-   ]
-  },
-  {
-   "arxiv_id": "2612.29768",
-   "title": "Robust Quantum Communication with Energy-Time Entanglement",
-   "authors": [
-    "Markus Leipe",
-    "Manasa Vannadil Surendran",
-    "Nicolas Tangarife Villamizar",
-    "Yugant Hadiyal",
-    "Sebastiano Cocchi",
-    "Carlos Sevilla-Guti\\'errez",
-    "Karin Burger",
-    "Carlos Andres Melo Luna",
-    "Meritxell Cabrejo-Ponce",
-    "Fabian Steinlechner"
-   ],
-   "published_at": null,
-   "abstract": "Scaling quantum networks requires protocols that tolerate environmental fluctuations with minimal alignment. Polarization-based protocols require tracking of polarization transformations during transmission, whereas energy-time encodings require interferometric phase stabilization between distant parties. Reference-Frame-Independent Quantum Key Distribution relaxes this need for a shared reference frame, but has been mostly investigated in polarization or prepare-and-measure schemes. We extend it to energy-time entanglement analyzed entirely in the time domain, and demonstrate it on a deployed 1.7 km free-space link. Our analyzer measures in two mutually unbiased time-superposition bases in a single interferometer, which eliminates remaining phase stabilization requirements in this protocol. We obtain quantum bit error rates of 4.9% and asymptotic key rates of 4.76 kbit/s in daylight. The correlation parameter $C$ stays at 0.9, under drift speeds of up to 0.29 rad/s, higher than expected from Doppler-induced drifts in most satellite scenarios. This establishes energy-time entanglement as a practical alternative to polarization for satellite links and heterogeneous quantum networks.",
-   "genre_ids": [
-    "crypto",
-    "network"
    ]
   }
  ]

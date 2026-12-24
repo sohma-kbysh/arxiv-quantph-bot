@@ -1,6 +1,47 @@
 {
- "generated_at": "2026-12-23T14:45:36Z",
+ "generated_at": "2026-12-24T07:26:45Z",
  "papers": [
+  {
+   "arxiv_id": "2612.39406",
+   "title": "Trees and Frames: Cutting the CNOT Cost of Loading Large Data Sets with QROMs",
+   "authors": [
+    "Athena Caesura",
+    "Joseph Peetz"
+   ],
+   "published_at": null,
+   "abstract": "A unary-iteration QROM pays one CNOT for every set bit of the table it loads. We give three techniques that reduce this cost and combine to halve it on a large QROM used in chemistry simulations. Tree sharing places CNOTs along other selector ancillae so that a single CNOT can serve multiple addresses. An algorithm borrowed from phylogenetics places the CNOTs optimally along a tree graph on which each node represents an ancilla. The other two techniques are one construction applied twice. We call a pair of CNOTs around a set of write CNOTs a frame. Output frames place the pair on the output register, so that one write CNOT serves several correlated output bits. Ancilla frames place the pair on the selector tree's ancillae, so that one set of write CNOTs serves several nodes. This requires keeping ancillae alive longer, which costs CNOTs and qubits but no additional Toffolis. On the inner PREP table of a DFTHC block encoding, tree sharing and output frames reduce the whole-circuit CNOT count from 24,054 to 14,734, a 38.7% reduction with no additional qubits. Adding ancilla frames halves it to 12,107 for 57 additional qubits, a 49.7% reduction in CNOTs for an 18.8% increase in qubit count. We derive an analytic model of the savings on random tables, and with explicitly built circuits we show that substituting this construction for the unary-iteration QROMs inside SelectCopy reduces its cost by up to 41%.",
+   "genre_ids": [
+    "algo",
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.38993",
+   "title": "Stroboscopic revivals in continuous-time quantum walks with modulated phases on star graphs",
+   "authors": [
+    "Pablo G. M. Dantas",
+    "Rafael Vieira",
+    "Edgard P. M. Amorim"
+   ],
+   "published_at": null,
+   "abstract": "We investigate dynamical confinement and periodic recovery of quantum states in continuous-time quantum walks on one-dimensional chains and extended star graphs with time-dependent hopping phases. A unitary transformation to a rotating frame establishes the equivalence with a static Wannier--Stark Hamiltonian, relating bounded spreading and state revivals to Bloch oscillations. We extend this mechanism to stars with an arbitrary number of arms divided into two groups with opposite phase orientations. An exact weighted reduction maps the hub-accessible sector onto a bilateral chain whose hub return probability is independent of the number of arms at fixed central coupling norms, even for finite networks. Matching both norms to the internal hopping strength makes the effective chain uniform. In the infinite-arm-length limit, the analytical Bessel solution gives perfect stroboscopic revivals of every state in the hub-accessible sector. For finite arms, numerical results suggest the empirical condition $\\omega\\gtrsim 5J_0/(N\\hbar)$ for high one-period hub return probability, where $N$ is the arm length and $J_0$ the internal hopping energy; residual phase errors can accumulate over multiple periods. Opposite phase orientations remove the junction boundary from the effective dynamics. Static central-coupling errors preserve the weighted reduction, allowing exact collective compensation; increasing arm multiplicity suppresses random fluctuations, but a systematic mismatch can persist unless the couplings are normalized. We further characterize coherent recovery of an arbitrary qubit and its intermediate distribution over the branches, including a logical multipartite single-excitation encoding. These results provide a mechanism for controlled spreading and coherent state retrieval in branched quantum networks.",
+   "genre_ids": [
+    "algo"
+   ]
+  },
+  {
+   "arxiv_id": "2612.38598",
+   "title": "Instaneous uniform mixing on circulant graphs",
+   "authors": [
+    "Xiwang Cao",
+    "Gaojun Luo"
+   ],
+   "published_at": null,
+   "abstract": "We study instantaneous uniform mixing of continuous-time quantum walks on simple undirected circulant graphs. We prove that every simple undirected circulant graph admitting instantaneous uniform mixing is integral, that is, every eigenvalue of its adjacency matrix is an integer. As a consequence, a simple undirected circulant graph on at least two vertices admits instantaneous uniform mixing if and only if it is isomorphic to $K_2$, $K_3$, $C_4$, or $K_4$, and we determine all mixing times for each of these graphs. In particular, $C_3$ and $C_4$ are the only cycles admitting instantaneous uniform mixing. The proof combines Fourier autocorrelation identities and Schanuel's theorem for complex exponentials to extract a monic common polynomial factor with unit constant term, which is then ruled out by analyzing the local cyclotomic Galois action at an exact prime-power divisor of the order.",
+   "genre_ids": [
+    "algo"
+   ]
+  },
   {
    "arxiv_id": "2612.37284",
    "title": "Efficient Quantum Hahn and Jacobi Transforms via Clebsch-Gordan Coupling",
@@ -440,56 +481,6 @@
    "published_at": null,
    "abstract": "Quantum algorithms for partial differential equations are among the most promising applications of fault-tolerant quantum computers. Since they usually encode the solution in the amplitudes of an $n$-qubit state, reading it out by sampling requires a number of measurements exponential in $n$, which can cancel the speedup. Although the solution is unknown, its regularity can often be predicted from the problem itself, without solving it. Using only this a priori information, we introduce quantum Legendre readout (QLR), which reconstructs the solution from its overlaps with quantum states encoding Legendre polynomials. For a complex-valued function sampled on a uniform grid of $2^{n}$ points, whose $k$-th derivative has bounded variation, QLR returns an $\\varepsilon$-approximation with $\\tilde{O}(\\varepsilon^{-1-3/(2k+1)})$ queries to the solver in the 2-norm and $\\tilde{O}(\\varepsilon^{-1-5/(2k-1)})$ in the uniform norm, using $O(n+\\log\\varepsilon^{-1})$ ancillas in both cases. Unlike other efficient methods in the literature, QLR requires no periodicity, sign or particular boundary conditions. It extends to functions of $d$ variables with square-integrable mixed derivatives of order $k$, using $\\tilde{O}(k^{3d/2}\\varepsilon^{-1-3/(2k)})$ queries and $O(dn+\\log\\varepsilon^{-1})$ ancillas. The exponent of $\\varepsilon$ is thus independent of the dimension $d$, whereas the best previously proved exponent grows linearly with it. Finally, we test QLR on published three-dimensional direct numerical simulations of three wall-bounded turbulent flows (channel, Couette and duct), at Reynolds numbers up to $Re_\\tau=5186$. These are canonical models of the turbulence that causes friction drag on vehicles and in pipelines. To read their mean velocities, QLR needs at least $130$ times fewer queries than the best published method at $\\varepsilon=10^{-3}$, and up to $4100$ times fewer at $10^{-4}$.",
    "genre_ids": [
-    "algo"
-   ]
-  },
-  {
-   "arxiv_id": "2612.30961",
-   "title": "Qubit-Efficient Continuous Optimization with Pauli Correlation Encoding: No Free Lunch for Qubit Compression",
-   "authors": [
-    "Jacobo Pad\\'in-Mart\\'inez"
-   ],
-   "published_at": null,
-   "abstract": "Pauli Correlation Encoding (PCE) encodes the variables of an optimization problem in the expectation values of Pauli strings, so that the number of qubits scales sublinearly with the number of variables. Since these expectation values are real numbers in $[-1,1]$, a natural question is whether PCE can also solve real-variable optimization problems. We show that the direct encoding $x_i=\\langle\\Pi_i\\rangle$ cannot reach every point of the solution space $[-1,1]^m$: uncertainty relations and product relations among the strings forbid part of it. Encoding the variables as $\\langle\\Pi_i\\rangle=\\gamma x_i$ with a scaling factor $\\gamma\\leq1$ restores the whole solution space. We establish the conditions that $\\gamma$ must satisfy and compute it for different families of Pauli strings. From these results we prove that a scaling factor $\\gamma<1$ is necessary not only to reach the whole solution space, but also to keep the sublinear scaling of PCE: $\\gamma=1$ is only possible with at least one qubit per variable.",
-   "genre_ids": [
-    "algo",
-    "nisq"
-   ]
-  },
-  {
-   "arxiv_id": "2612.30469",
-   "title": "Accelerated quantum Zeno dragging for ground state preparation of frustration-free Hamiltonians",
-   "authors": [
-    "Artem Mamichev",
-    "Thilo Scharnhorst",
-    "Yipei Zhang",
-    "Tathagata Karmakar",
-    "Alain Sarlette",
-    "Birgitta Whaley"
-   ],
-   "published_at": null,
-   "abstract": "Quantum Zeno dragging (QZD) provides a quantum computing paradigm in which a quantum state is steered toward the solution of a computational problem by progressively sharpening the resolution implied by a set of measured observables. We extend QZD here beyond classical constraint-satisfaction problems to the quantum ground-state preparation of general frustration-free Hamiltonians that also allow entangled solutions. Furthermore, we develop an ancilla-assisted accelerated QZD algorithm for frustration-free Hamiltonians that exploits spectral-gap amplification, yielding a square-root improvement over the canonical QZD time-to-solution. We achieve this acceleration with a set of measurement operators that remains frustration-free throughout the evolution, allowing gap amplification to persist along the full preparation path. The resulting end-to-end runtime scales as $\\widetilde{\\mathcal{O}}(1/\\sqrt{\\Delta})$, where $\\Delta$ denotes the minimum spectral gap along the path. We compare this with the $\\widetilde{\\mathcal{O}}(1/\\Delta_{\\mathrm{QA}})$ scaling for the standard transverse-field quantum annealing (QA) path. Numerical simulations on random 3-SAT instances indicate shorter time-to-solution for accelerated QZD on the hardest sampled cases, suggesting it may be a competitive algorithm.",
-   "genre_ids": [
-    "algo"
-   ]
-  },
-  {
-   "arxiv_id": "2612.29786",
-   "title": "Low-Weight Codewords as a Shared Resource for Decoded Quantum Interferometry and Classical Optimization",
-   "authors": [
-    "Yair Be'ery",
-    "Sergei V. Isakov",
-    "Nir Weinberger",
-    "Ohad Aharon",
-    "Ishay Be'ery",
-    "Tomer Raviv",
-    "Eliran Elisha",
-    "Stephen P. Jordan"
-   ],
-   "published_at": null,
-   "abstract": "Decoded quantum interferometry (DQI) reduces max-XORSAT optimization to decoding a dual linear code. As the matrix defining the optimization problem and its dual decoding problem becomes denser, both problems typically become harder. However, it was shown by Bossert and Hergert in 1986 that one can decode a code with dense parity check matrices at relatively high error rate given knowledge of low-Hamming weight codewords of its dual. Here, we investigate whether DQI, using BH decoding, can achieve quantum advantage in this scenario. Although we wish to address algebraically unstructured problems, we use BCH codes as our test case, because the algebraic structure of the codes makes it computationally feasible for us to find the necessary low Hamming weight codewords. Subsequently, our DQI algorithm and the classical optimization heuristics that we compete it against make no further use of the algebraic structure of the BCH codes; they only exploit the list of low weight codewords. We find that DQI with Bossert-Hergert decoding is able in some cases to surpass the satisfaction fraction achieved by simulated annealing with standard single bit flip moves. However, it does not surpass Prange's algorithm. Furthermore, we show that the low weight codewords can be used as cluster moves in simulated annealing, and a cluster-move-assisted simulated annealing heuristic outperforms both single bit flip simulated annealing and DQI. To further improve the performance of DQI we develop a variant of BH decoding assisted by beam search, and we introduce a refinement of DQI in which the DQI polynomial is specifically optimized to exploit the observed success rate of a decoder as a function of error Hamming weight. Although neither of these improvements suffice to yield quantum advantage in our test cases, they should be of independent interest.",
-   "genre_ids": [
-    "qec",
     "algo"
    ]
   }

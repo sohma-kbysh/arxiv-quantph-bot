@@ -1,6 +1,18 @@
 {
- "generated_at": "2026-12-23T14:45:36Z",
+ "generated_at": "2026-12-24T07:26:45Z",
  "papers": [
+  {
+   "arxiv_id": "2612.38273",
+   "title": "Testing Security Conditions for Bitcoin's Post-Quantum Migration: Spending Paths, Adoption and Residual Access",
+   "authors": [
+    "Nazmus Salehin Sammo"
+   ],
+   "published_at": "2026-12-23T04:02:02Z",
+   "abstract": "Bitcoin's transition to post-quantum (PQ) signatures can expose coins during coexistence and strand owners when older spending paths retire. We define six consensus states with separate authorisation and continued-access conditions. In Tamarin models, a hybrid spend can disclose a curve key that still unlocks a live curve-only leaf, including in outputs built on the Waystone proposal if a wallet shares one P-521 key across both paths. In the enumerated leaf language, no fixed policy both resists a joint break of the curves and leaves a usable signing set after loss of its sole PQ credential. We replay 3,393 days of historical fees on 169.86 million outputs at height 900,000. With assumed 18 per cent dormancy, 109 virtual bytes (vB) per migrated input and a 10 per cent fee budget, 45.20 per cent of original outputs move. Outputs of exactly 546 satoshis make up 29 per cent of that population. A 25 per cent budget reaches an illustrative target of 80 per cent of value and 60 per cent of outputs on day 3,244. It misses that target when the fee record is reversed and within the 550 days of fees after the snapshot. At that crossing, only 38.252 per cent of originals can individually fund a later 2,136-vB PQ spend at 0.5 sat/vB. We also test our own experimental rules in patched Bitcoin Core on regtest. A cutoff that checked only the witness version accepted a migration into an output that could no longer be spent. A holder of the compromised legacy key registered a rival recovery claim and recovered the coins. A transaction admitted under our relaxed relay policy broke block-template construction at activation. Later test rules fixed the destination and template faults, but the ownership conflict remained. The findings apply to the stated symbolic models, adoption and fee assumptions and isolated regtest chains.",
+   "genre_ids": [
+    "pqc"
+   ]
+  },
   {
    "arxiv_id": "2612.35946",
    "title": "When Delsarte meets Regev: a quantum algorithm for sampling dual points from Homogeneous spaces",
@@ -112,19 +124,6 @@
    "abstract": "Tournament lotteries select winners on chain using players' secrets: two players settle a duel by commit-reveal, and winners advance through a bracket with aggregate weight. We study fairness with multiple prizes, weighted stakes, adaptive pairings, and players who join, top up, or exit. For multiple prizes, fairness in expectation leaves a coalition's winnings distribution unconstrained. We define coalition dominance: for every coalition and threshold, its probability of collecting at least that amount is no greater than in the ideal lottery. We show that natural multi-winner designs (single tournaments or networks with several survivors, and parallel tournaments) violate this property. Sequential rounds, in which a win removes one ticket rather than the whole player, satisfy it when tickets are fixed before round one. With joins, top-ups, exits, or trades, we obtain fairness in expectation only. A composition theorem shows that a duel fair up to error e yields an n-player lottery fair up to about (n-1)e per prize, under adaptive pairing, late joins, top-ups, and early exits, with stake shares measured against a total-stake cap. We instantiate it with a hash-only duel whose commitments bind each secret to its lottery, duel, and role. We prove fairness in the random-oracle and quantum random-oracle models, assuming bounded transaction-inclusion delay. For an ideal oracle, 512-bit secrets and commitments, and up to 2^64 queries, e < 2^-186. A reverse hash chain lets each player commit once. The composition theorem (apart from its local-to-global lemma), multi-winner analysis, and classical random-oracle proofs are machine-checked in Lean 4, with stated exceptions. Quantum proofs are by hand; extraction and one-way-to-hiding lemmas are formalization hypotheses. We implement and test the smart contract on the Sui blockchain and report its execution costs.",
    "genre_ids": [
     "pqc"
-   ]
-  },
-  {
-   "arxiv_id": "2612.31358",
-   "title": "4-round (resp. 5-round) Luby-Rackoff Construction is--indeed--a qPRP (resp. qSPRP)",
-   "authors": [
-    "Ritam Bhaumik"
-   ],
-   "published_at": "2026-12-18T18:58:44Z",
-   "abstract": "The Feistel network is one of the most widely studied construction techniques in symmetric-key cryptography, useful both for domain extension of a primitive and for constructing a permutation from an arbitrary (possibly non-invertible) round function. The first security proof was given by Luby and Rackoff (SICOMP '88), who showed that the balanced Feistel network with independent random round functions is a pseudorandom permutation (PRP) with three rounds and a strong pseudorandom permutation (SPRP) with four. The study of its security against quantum adversaries making superposition queries began much later, when the three-round construction was broken with only forward queries (Kuwakado and Morii, ISIT '10). This attack was later extended to four rounds when both forward and inverse queries are available (Ito et al., CT-RSA '19). On the proof side, Hosoyamada and Iwata (Asiacrypt '19) published a proof that four rounds are a quantum pseudorandom permutation (qPRP), but Bhaumik et al. (Asiacrypt '24) found a gap in it, and could recover only non-adaptive security. Adaptive security of four rounds has been open since. We show that four rounds suffice for adaptive qPRP security and five for quantum strong pseudorandomness (qSPRP). Both round counts are optimal. Specifically, for a balanced Feistel network on b-bit halves, we show that an adversary making q forward superposition queries distinguishes four rounds from a uniformly random permutation with advantage at most 1000(q+1)^3/2^(b/2), while for five rounds, an adversary making q queries, with the direction of each query in superposition, has advantage at most 104q^2/2^(b/2). Together with the known distinguishers, these results show that superposition access costs exactly one additional Feistel round in each model. The optimal number of queries for distinguishing either construction remains open.",
-   "genre_ids": [
-    "pqc",
-    "crypto"
    ]
   }
  ]

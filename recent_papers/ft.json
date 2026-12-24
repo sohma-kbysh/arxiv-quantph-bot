@@ -1,6 +1,48 @@
 {
- "generated_at": "2026-12-23T14:45:36Z",
+ "generated_at": "2026-12-24T07:26:45Z",
  "papers": [
+  {
+   "arxiv_id": "2612.38797",
+   "title": "Stacked-plane neutral-atom architecture for efficient fault-tolerant execution: Instruction-set-level capabilities of a megaquop instance",
+   "authors": [
+    "Antoine Cornillot",
+    "Paul Rousset-Rouard",
+    "Evan Philip",
+    "Henrique Silverio",
+    "Pauline Mathiot",
+    "Victor Onofre",
+    "Igor O. Sokolov",
+    "Fran\\c{c}ois-Marie Le R\\'egent",
+    "Loic Henriet",
+    "Mourad Beji",
+    "Philippe Faist",
+    "Pascal Scholl",
+    "Louis Vignoli"
+   ],
+   "published_at": null,
+   "abstract": "Fault-tolerant quantum computers perform syndrome extraction continuously. We propose a neutral-atom architecture designed to make the syndrome extraction cycle simple, efficient, and scalable. Atoms sit in planes stacked along the third dimension, each plane equipped with its own set of controls, which spatially separates atom loading, readout, and processing. Every ancilla then makes the same short hop between planes, whatever the size of the array. Instead of fixed zones, selective sequential illumination of strips of atoms enables high-fidelity entangling gates with strip-level addressability. The architecture is independent of the error-correcting code used for fault-tolerant execution. We describe a concrete instance of the architecture, a megaquop-capable processor holding up to 100 distance-7 surface-code patches, and define its programming layer with a companion logical instruction set architecture (ISA). With this ISA, we evaluate the fault-tolerant arithmetic capability of the processor: we compile adders and magic-state factories at increasing levels of detail, from Clifford+T logical circuits to synchronized ISA programs, and find the largest computation allowed by the processor. Within a failure probability of $10^{-2}$, the processor runs a 22-bit adder in 3.6s. The same methodology applies to any architecture described by such an ISA. Because the architecture is independent of the code, high-rate codes would make the processor more cost-efficient.",
+   "genre_ids": [
+    "ft",
+    "qec"
+   ]
+  },
+  {
+   "arxiv_id": "2612.37820",
+   "title": "Stabilization of a Dissipative Cat Qubit from Ultrastrong Light-Matter Coupling",
+   "authors": [
+    "Alberto Mercurio",
+    "Filippo Ferrari",
+    "Andrea Lanteri",
+    "Lorenzo Fioroni",
+    "Vincenzo Savona"
+   ],
+   "published_at": null,
+   "abstract": "Standard dissipative cat qubits rely on strong pumps to activate a two-to-one photon exchange between a storage and a buffer mode, at a cost in hardware and heating. We show that a two-level system, ultrastrongly coupled to both modes, provides this exchange statically through its virtual excitations: no pump is needed, only a weak resonant drive that feeds the buffer. We derive the induced nonlinearities in closed form and find that the unwanted ones are weak when the ratio between the longitudinal and the transverse coupling is close to the one that maximizes the exchange. In this regime, the bit-flip time grows exponentially with the photon number, until it is capped by the rare real excitations of the two-level system. For a storage quality factor of $5\\times10^{6}$, it exceeds two hours with ten photons at 50~mK, for dephasing times of the two-level system as short as $0.5\\,\\mu$s. The scheme is platform independent and turns ultrastrong light-matter coupling into a resource for pump-free, hardware-efficient bosonic qubits.",
+   "genre_ids": [
+    "hardware",
+    "ft"
+   ]
+  },
   {
    "arxiv_id": "2612.37397",
    "title": "Performing fault-tolerant logical measurements with little to no qubit overhead via dissection",
@@ -566,54 +608,6 @@
    "genre_ids": [
     "ft",
     "qec"
-   ]
-  },
-  {
-   "arxiv_id": "2612.30843",
-   "title": "Practical Quantum Error Correction Decoding with Neutral-Atom Loss",
-   "authors": [
-    "Ryan Liu",
-    "Zachary Mann",
-    "Lucas Tecot",
-    "Muzhou Ma",
-    "Cho-Jui Hsieh",
-    "Hsin-Yuan Huang",
-    "Aditya Bhardwaj"
-   ],
-   "published_at": null,
-   "abstract": "Decoding on neutral-atom quantum processors faces two challenges. Atom loss is a major error channel and induces correlations that are hard to model efficiently. Real-time sliding-window decoding requires a worst-case latency per window bounded by the $O$(1 ms) syndrome extraction cycle time. We address both with the Belief propagation Layered between Transformer (BLT) decoder. To model atom loss, we derive a loss-aware factor graph for belief propagation that treats the possible locations of each heralded loss as mutually exclusive. We also design a recurrence-free training framework that lets neural sliding-window decoders and belief propagation hand off in either direction at any window, so a neural decoder bounds the latency. BLT combines algorithmic and neural decoders into a practical design for real-time loss-aware sliding-window decoding. On [[144,12,12]] gross-code memories, BLT sustains a logical error rate per round below $10^{-9}$ over $10^6$ rounds at $p=0.1\\%$ under circuit-level noise with atom loss.",
-   "genre_ids": [
-    "qec",
-    "ft"
-   ]
-  },
-  {
-   "arxiv_id": "2612.29978",
-   "title": "Exact stabilizer lengths for addressable transversal phase gates",
-   "authors": [
-    "Qiwei Zhang (University of Melbourne)",
-    "Weijian Liu (Georgia Institute of Technology)"
-   ],
-   "published_at": null,
-   "abstract": "A transversal $T$ gate on a whole block depends only on the logical Hamming weight modulo eight. Independent control of groups splits these eigenspaces. For $k$ logical qubits in $g$ independently addressable groups, the minimum binary stabilizer code length for single-qubit error detection is $3k+4g+4+3\\epsilon$, where $\\epsilon=1$ if any group has odd size and $\\epsilon=0$ otherwise. We derive the lower bound from the joint logical spectrum, allowing arbitrary one-qubit gates and any fixed encoding. A separate overlap count proves that the $3k+8$ columns of Bravyi--Haah triorthogonal matrices are optimal for even $k$ at $Z$-distance at least two. Coherent storage of group weights gives general codes with $n\\le k+2g+o(k)$ for $2\\le d=o(k)$. At these lengths, if physical powers of $T$ implement the requests, every exact Clifford+$T$ encoder requires at least $3k/44-o(k)$ gates $T^{\\pm1}$ per nonzero branch. For individual control, stabilizer codes need at least $7k+4$ physical qubits for protected error detection even with arbitrary gauge qubits. With unrestricted connectivity, our linear-distance codes have bounded-weight commuting checks and use at most $(3+\\eta)k$ live qubits including recovery ancillas for fixed $\\eta>0$ and large $k$. Below a constant circuit-level local stochastic noise threshold, the half diamond distance from the ideal channel after $m$ prescribed layers is at most $m e^{-\\Omega(k)}$ with encoded input, one noisy recovery round per layer, and ideal final recovery.",
-   "genre_ids": [
-    "qec",
-    "ft"
-   ]
-  },
-  {
-   "arxiv_id": "2612.29507",
-   "title": "Stabilizer R\\'enyi entropies for approximate state preparation cost",
-   "authors": [
-    "Edoardo Alessandroni",
-    "Annarita Scocco",
-    "Tobias Haug"
-   ],
-   "published_at": null,
-   "abstract": "Stabilizer R\\'enyi entropies (SREs) quantify the magic of quantum states. Here, we use SREs to bound the worst-case and average numbers of $T$-gates required to approximately prepare pure states. Surprisingly, the bounds depend non-monotonically on the R\\'enyi order $\\alpha$ of the SRE, where we can gain a exponential improvement by letting $\\alpha$ grow with the qubit number $n$. In particular, for half-filled Dicke states and $\\eta$-pairing eigenstates of the Hubbard model at fixed state preparation fidelity, the bound for fixed $\\alpha$ is logarithmic, whereas for $\\alpha\\sim n/\\log n$ it is extensive. We obtain even larger gaps for a translation-invariant ground state of the Majumdar-Ghosh chain, for which fixed orders yield only a constant bound while $\\alpha\\sim n/2$ gives an extensive one. In contrast, for the critical Ising ground state and for Dicke states away from half-filling, fixed orders already give an extensive bound, but only growing orders reach the optimal prefactor. Our results connect many-body magic to approximate state preparation and show that the R\\'enyi order must sometimes grow with the system size to obtain strong bounds.",
-   "genre_ids": [
-    "ft",
-    "qit"
    ]
   }
  ]

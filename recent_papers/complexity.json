@@ -1,6 +1,31 @@
 {
- "generated_at": "2026-12-23T14:45:36Z",
+ "generated_at": "2026-12-24T07:26:45Z",
  "papers": [
+  {
+   "arxiv_id": "2612.39674",
+   "title": "Complexity of Real-Time Quantum Impurity Dynamics",
+   "authors": [
+    "Aaron Trowbridge"
+   ],
+   "published_at": null,
+   "abstract": "Static properties of quantum impurity models are classically polynomial-time, whereas general real-time evolution is BQP-complete. We locate the boundary for real-time correlators in the correlated thermal state. For O(1) orbitals and piecewise-analytic fermionic baths, we give a $2^{O(\\log^2((t+\\beta)/\\delta))}$-time algorithm at all temperatures (including driven models) and an $\\Omega(\\log^2)$ gapless $T=0$ mode lower bound. Contractive Bethe-lattice DMFT runs unconditionally--without smooth iterates, which fail at $U=0$--in time $((1+\\Lambda_{\\mathrm{imp}}+t_*)L_{\\mathcal{C}}/\\delta)^{O(\\log(1/\\delta)/\\log\\log(1/\\delta))}$. The cost is polynomial for gapped $T=0$ baths, Gaussian baths at any fixed $\\beta\\ge 0$, and short-time discrete baths, and quasipolynomial for gapped discrete ground states. For bounded impurities in smooth bosonic baths, we give a $2^{O(\\log^3 X)}$ algorithm for quenches, statics ($r>0$), and correlated dynamics ($r\\ge 1$). Conversely, for time-independent $L$-level Hamiltonians at $\\beta=\\mathrm{poly}(L)$, equilibrium Green's functions are BQP-complete already for the single-orbital Anderson model ($N_{\\mathrm{orb}}=1$, $U n_\\uparrow n_\\downarrow$, even with $E/\\Delta=\\mathrm{poly}(L)$ and $1/\\mathrm{poly}(L)$-wide Lorentzians) and a $\\le 4$-wave $12$-mode bosonic impurity; at $\\beta=0$ they are DQC1-complete with $O(\\log L)$ orbitals. Smooth baths are NP-/QMA-hard in $N_{\\mathrm{orb}}$ at low $T$ and BQP-complete for many-fold OTOCs or aperiodic drives. All theorems, algorithms, runtimes, and hardness proofs are verified in Lean 4.",
+   "genre_ids": [
+    "complexity",
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.38288",
+   "title": "Size-accuracy tradeoffs for constant-depth multi-controlled Toffolis with fanouts",
+   "authors": [
+    "Hengyun Zhou"
+   ],
+   "published_at": null,
+   "abstract": "Reducing the depth of quantum circuits is of both fundamental and practical interest: shallow circuits probe the limits of parallel quantum computation while minimizing execution time. Recent work has shown that, with unbounded quantum fanout, any quantum unitary can be implemented in constant depth; however, the spacetime efficiency of such constructions, captured by total circuit size, remains poorly understood. Here, we establish size-accuracy tradeoffs for implementing $n$-qubit multi-controlled Toffoli gates (equivalently, quantum OR gates), a key algorithmic subroutine and foundational building block, in the $\\mathrm{QNC}_f^0$ model of constant-depth quantum circuits with unbounded fanout. For exact implementations and approximations with exponentially small error, we prove a superlinear lower bound on total gate arity, even with unrestricted clean ancillas. Our proof generalizes the light-cone argument by expanding large fanouts into branch histories, isolating many disjoint light cones with few history dependencies, and constructing a witness that separates the circuit from the target gate. Conversely, for superpolynomially small coherent error, we construct constant-depth circuits with linear total gate arity via a linear-size compression to a sublinear-size exact OR based on quantum analogs of locally computable small-bias generators. These results resolve open questions of Hoyer and Spalek and of Takahashi and Tani, revealing tradeoffs between circuit size and accuracy in constant-depth quantum computation.",
+   "genre_ids": [
+    "complexity"
+   ]
+  },
   {
    "arxiv_id": "2612.37740",
    "title": "Fast Quantum Algorithms for Collision Finding Require Exponential Memory",
@@ -176,18 +201,6 @@
    "genre_ids": [
     "complexity",
     "sim"
-   ]
-  },
-  {
-   "arxiv_id": "2612.31234",
-   "title": "Postselection in Thermal Correlations: The Sign of Spin Influence in the Ising Model at Fixed Temperature",
-   "authors": [
-    "Ryu Hayakawa"
-   ],
-   "published_at": null,
-   "abstract": "We study the complexity of determining the sign of spin influence in the zero-field Ising model (equivalently, whether two specified spins are more likely to agree or to disagree). We establish completeness results for postselected classical computation and a computational phase transition coinciding with the tree uniqueness threshold. (i) At inverse temperature $\\beta=1$, the problem is Promise-PostBPP-complete for every fixed promise gap on graphs of bounded degree with couplings $J_e\\in\\{-1,+1\\}$. (ii) Completeness holds even on regular graphs of fixed degree with $J_e=-1$ on every edge and influence of magnitude at least $0.98$. (iii) On cubic graphs with $J_e=-1$, we establish a computational phase transition that coincides with the Gibbs uniqueness transition on the infinite cubic tree. For $\\beta\\le\\beta_c=\\frac{1}{2}\\log 3$, a deterministic polynomial-time algorithm determines the sign of a single influence for every fixed promise gap. For each $\\beta>\\beta_c$, the problem is Promise-PostBPP-complete for some fixed gap under randomized reductions. Our reduction encodes postselection on a possibly exponentially rare event in an unconditional two-spin correlation. In (ii), one Gibbs sample suffices even with total variation error $0.1$. Efficient classical sampling would thus imply $\\mathsf{PostBPP}=\\mathsf{BPP}$, and efficient quantum sampling would imply $\\mathsf{PostBPP}\\subseteq\\mathsf{BQP}$.",
-   "genre_ids": [
-    "complexity"
    ]
   }
  ]

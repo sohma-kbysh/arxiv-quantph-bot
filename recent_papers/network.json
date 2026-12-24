@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T14:45:36Z",
+ "generated_at": "2026-12-24T07:26:45Z",
  "papers": [
   {
    "arxiv_id": "2612.36816",
@@ -303,81 +303,6 @@
    "genre_ids": [
     "network",
     "qec"
-   ]
-  },
-  {
-   "arxiv_id": "2612.31116",
-   "title": "Quantum repeater false heralds: high-loss channel impacts",
-   "authors": [
-    "Arash Ahmadi",
-    "Jasminder S. Sidhu",
-    "Patrick M. Ledingham",
-    "Markus Krutzik",
-    "Daniel K. L. Oi",
-    "Mustafa G\\\"undo\\u{g}an"
-   ],
-   "published_at": null,
-   "abstract": "Heralding the arrival of photonic qubits at remote quantum memories is a crucial operation in many quantum repeater architectures. Here we investigate the largely overlooked impact of false arrival heralds in highly lossy channels. Falsely confirmed links with missing photons can propagate through successive nesting levels, leading to failed swaps and repeated link preparation. Together with the additional memory modes occupied by false heralds, this imposes more stringent requirements on quantum memories. For a four-link repeater with 32 dB loss per arm and a pair generation probability of 0.02 per trial, we find that a false herald probability of $10^{-3}$ reduces the detected rate by nearly five orders of magnitude, even with unlimited memory capacity and no retrieval decay. At fixed pair rate and false herald probability per trial, lower pair probabilities require higher pump repetition rates or more multiplexed channels, increasing false heralds and memory demand. Our findings highlight the advantages of near-deterministic entanglement sources and the importance of reliable arrival heralding in highly lossy channels.",
-   "genre_ids": [
-    "network"
-   ]
-  },
-  {
-   "arxiv_id": "2612.30042",
-   "title": "A Framework for Compositional Verification of LOCC Quantum Protocols",
-   "authors": [
-    "Le Chang",
-    "Kevin Ye",
-    "Junyi Liu",
-    "Xiaodi Wu",
-    "Mingsheng Ying",
-    "Runzhou Tao"
-   ],
-   "published_at": null,
-   "abstract": "Local Operations and Classical Communication (LOCC) protocols are fundamental to distributed quantum computation and quantum networking. In LOCC, parties may share entangled qubits in advance, perform quantum operations on their own qubits, and coordinate only through classical messages. Such protocols enable quantum-state transfer and entanglement-assisted gates between remote quantum processors. Verifying these protocols is essential, and it requires showing that the local actions of all parties, in every order the messages permit, jointly establish the intended global properties. Existing approaches verify communicating processes through behavioral equivalence or compose proofs of input-output properties for computation and communication steps under mutually exclusive Boolean guards. We propose LocQHL, a compositional Hoare logic that combines proofs of computation and communication to establish quantitative input-output guarantees under nondeterministic communication choices. Our distributed operational semantics separates scheduling nondeterminism from quantum measurement branching. On top of this semantics, we develop a proof system using classical-quantum (cq) assertions for local reasoning even when the global state is entangled. We prove soundness for both partial and total correctness. We also establish relative completeness under a compatibility condition that allows overlapping guards. We demonstrate the framework on canonical LOCC benchmarks, including quantum teleportation, entanglement swapping, and BBPSSW entanglement distillation. VeriLocQ, the first automated verifier for a Hoare logic of LOCC protocols, derives the Hoare triples of these protocols from their annotated programs. A Rocq artifact mechanizes the semantics, the proof rules, the soundness and completeness theorems, and the protocol proofs.",
-   "genre_ids": [
-    "qit",
-    "network"
-   ]
-  },
-  {
-   "arxiv_id": "2612.30662",
-   "title": "Variational Certification of Randomness in Quantum Networks",
-   "authors": [
-    "Diogo Duarte",
-    "Alberto Palhares",
-    "Tailan S. Sarubi",
-    "Jonatan Bohr Brask",
-    "Jo\\~ao Medeiros de Ara\\'ujo",
-    "Rafael Chaves"
-   ],
-   "published_at": null,
-   "abstract": "Certifying randomness requires determining how well an eavesdropper can guess the outcomes while remaining compatible with the observed correlations. Semidefinite-programming hierarchies provide powerful tools for bounding the eavesdroppers optimal guessing probability, particularly in standard Bell scenarios. However, quantum networks pose a fundamental difficulty since their correlations are subject to non-convex constraints, most notably those arising from the independence of distinct sources, which standard SDP relaxations cannot, in general, faithfully reproduce. Here, we introduce a complementary variational approach in which quantum states, measurements, and adversarial operations are parametrized by variational quantum circuits designed to satisfy the relevant physical and causal constraints by construction. Each optimized circuit provides an explicit adversarial strategy, yielding an achievable lower bound on Eves optimal guessing probability. We benchmark this approach in standard Bell scenarios and dimension-bounded prepare-and-measure protocols, and apply it to bilocal and triangle networks under different adversarial models. Our results establish variational optimization as a constructive complement to SDP relaxations, providing access to explicit adversarial strategies while respecting the non-convex structure of increasingly complex quantum networks.",
-   "genre_ids": [
-    "network",
-    "crypto"
-   ]
-  },
-  {
-   "arxiv_id": "2612.29768",
-   "title": "Robust Quantum Communication with Energy-Time Entanglement",
-   "authors": [
-    "Markus Leipe",
-    "Manasa Vannadil Surendran",
-    "Nicolas Tangarife Villamizar",
-    "Yugant Hadiyal",
-    "Sebastiano Cocchi",
-    "Carlos Sevilla-Guti\\'errez",
-    "Karin Burger",
-    "Carlos Andres Melo Luna",
-    "Meritxell Cabrejo-Ponce",
-    "Fabian Steinlechner"
-   ],
-   "published_at": null,
-   "abstract": "Scaling quantum networks requires protocols that tolerate environmental fluctuations with minimal alignment. Polarization-based protocols require tracking of polarization transformations during transmission, whereas energy-time encodings require interferometric phase stabilization between distant parties. Reference-Frame-Independent Quantum Key Distribution relaxes this need for a shared reference frame, but has been mostly investigated in polarization or prepare-and-measure schemes. We extend it to energy-time entanglement analyzed entirely in the time domain, and demonstrate it on a deployed 1.7 km free-space link. Our analyzer measures in two mutually unbiased time-superposition bases in a single interferometer, which eliminates remaining phase stabilization requirements in this protocol. We obtain quantum bit error rates of 4.9% and asymptotic key rates of 4.76 kbit/s in daylight. The correlation parameter $C$ stays at 0.9, under drift speeds of up to 0.29 rad/s, higher than expected from Doppler-induced drifts in most satellite scenarios. This establishes energy-time entanglement as a practical alternative to polarization for satellite links and heterogeneous quantum networks.",
-   "genre_ids": [
-    "crypto",
-    "network"
    ]
   }
  ]

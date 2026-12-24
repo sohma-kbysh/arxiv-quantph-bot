@@ -1,6 +1,646 @@
 {
- "generated_at": "2026-12-23T14:45:36Z",
+ "generated_at": "2026-12-24T07:26:45Z",
  "papers": [
+  {
+   "arxiv_id": "2612.38273",
+   "title": "Testing Security Conditions for Bitcoin's Post-Quantum Migration: Spending Paths, Adoption and Residual Access",
+   "authors": [
+    "Nazmus Salehin Sammo"
+   ],
+   "published_at": "2026-12-23T04:02:02Z",
+   "abstract": "Bitcoin's transition to post-quantum (PQ) signatures can expose coins during coexistence and strand owners when older spending paths retire. We define six consensus states with separate authorisation and continued-access conditions. In Tamarin models, a hybrid spend can disclose a curve key that still unlocks a live curve-only leaf, including in outputs built on the Waystone proposal if a wallet shares one P-521 key across both paths. In the enumerated leaf language, no fixed policy both resists a joint break of the curves and leaves a usable signing set after loss of its sole PQ credential. We replay 3,393 days of historical fees on 169.86 million outputs at height 900,000. With assumed 18 per cent dormancy, 109 virtual bytes (vB) per migrated input and a 10 per cent fee budget, 45.20 per cent of original outputs move. Outputs of exactly 546 satoshis make up 29 per cent of that population. A 25 per cent budget reaches an illustrative target of 80 per cent of value and 60 per cent of outputs on day 3,244. It misses that target when the fee record is reversed and within the 550 days of fees after the snapshot. At that crossing, only 38.252 per cent of originals can individually fund a later 2,136-vB PQ spend at 0.5 sat/vB. We also test our own experimental rules in patched Bitcoin Core on regtest. A cutoff that checked only the witness version accepted a migration into an output that could no longer be spent. A holder of the compromised legacy key registered a rival recovery claim and recovered the coins. A transaction admitted under our relaxed relay policy broke block-template construction at activation. Later test rules fixed the destination and template faults, but the ownership conflict remained. The findings apply to the stated symbolic models, adoption and fee assumptions and isolated regtest chains.",
+   "genre_ids": [
+    "pqc"
+   ]
+  },
+  {
+   "arxiv_id": "2612.38484",
+   "title": "Adaptive Extraction Window Length for Quantum Random Number Generators under Non-Stationary Min-Entropy",
+   "authors": [
+    "Ki-soon Yu",
+    "Chang Nyoung Song",
+    "Minseop Choi"
+   ],
+   "published_at": "2026-12-23T07:24:01Z",
+   "abstract": "In a quantum random number generator, a fixed-window method keeps the observation and extraction window sizes constant even when the entropy source's statistical properties change. If the source's min-entropy per bit decreases, the observation-window estimate can exceed the true value for the current extraction window, potentially leading to an excessive output length. This study aims to increase the total number of output bits while suppressing excessive output lengths. To this end, we compute a between-block heterogeneity index from blocks preceding the current extraction window by comparing differences among their min-entropy estimates with estimation error. Based on this index, we propose a window-switching method that selects the next observation and extraction window sizes, and an output-length correction term that adjusts the current extraction window's output length. We compare the proposed and fixed-window methods using eight types of simulated data in which the source's statistical properties remain constant or vary over time. The evaluation metrics are the total output length over accepted windows and the fraction of windows flagged for over-extraction. For all eight types, the proposed method's total accepted output exceeded that of the fixed-window method by 7.2% to 12.1%, but its fraction of flagged windows was higher for two. When we compared the same extraction windows before and after applying the proposed method's correction term, the largest absolute percentage change in the total accepted output across types was approximately 1.1%, and the total number of windows flagged for over-extraction decreased from 282 to 130.",
+   "genre_ids": [
+    "crypto"
+   ]
+  },
+  {
+   "arxiv_id": "2612.39247",
+   "title": "Calibration tolerance for a counterdiabatic Landau--Zener sweep",
+   "authors": [
+    "A. V. Flegel",
+    "Liang-Wen Pi",
+    "M. V. Frolov"
+   ],
+   "published_at": null,
+   "abstract": "We determine how accurately the amplitude of a counterdiabatic pulse must be set to suppress excitation in a Landau-Zener sweep. For a known gap and a fixed pulse shape, the ideal amplitude cancels transitions throughout the sweep. Equal deviations above and below this amplitude give the same final excitation probability at every sweep rate. A hundredfold reduction relative to the sweep without the pulse allows an amplitude error of $9.55\\%$ in the slow limit and $6.38\\%$ in the fast limit. The tolerance is wider in a slow sweep because transition amplitudes accumulated at different times partly cancel. We obtain the curvature of the final excited population at the ideal amplitude from a single integral. The resulting tolerance estimate has relative error $O(r)$ as the target fraction $r$ of the bare excitation tends to zero, uniformly in the dimensionless sweep rate $\\delta$. For $r=0.01$ the relative error is below $0.2\\%$ at the sampled sweep rates. At $\\delta=2$ the estimate gives $8.288\\%$, compared with $8.299\\%$ from direct propagation. For slow sweeps we also derive the prefactor of the exponentially small excitation probability and its first correction, of order $\\delta^{2/3}$, with an $O(\\delta)$ relative remainder uniform as the ideal amplitude is approached.",
+   "genre_ids": [
+    "other"
+   ]
+  },
+  {
+   "arxiv_id": "2612.39011",
+   "title": "Hawking-induced enhancement of quantum battery capacity near an Einstein-Bumblebee black hole",
+   "authors": [
+    "Xiao-Li Huang",
+    "Si-Yu Liu",
+    "Xin-Ze Song",
+    "Xiang-Yue Yu",
+    "Shu-Min Wu"
+   ],
+   "published_at": null,
+   "abstract": "Hawking radiation from an Einstein-Bumblebee black hole can enhance the capacity of a two-qubit quantum battery while degrading the entanglement between the qubits in Lorentz-violating spacetime. We derive an analytical expression for the battery capacity of two effective qubits subject to independent Dirac-field channels. The capacity quantifies the range of mean energies accessible through global unitary operations and, for an Ising interaction, is determined by the sum of the two largest eigenvalues of the reduced density matrix. For an even-parity Bell state, an eigenvalue crossing gives rise to a minimum in capacity when the two Hawking mixing probabilities coincide. For a single-excitation Bell state mixed with white noise, the capacity increases monotonically with either mixing probability, even after the concurrence vanishes. At fixed radial positions and local mode frequencies, increasing the Lorentz-violation parameter weakens Hawking mixing and suppresses the capacity enhancement for these mixed states. This counterintuitive enhancement of quantum battery capacity could serve as an indirect experimental signature of the Hawking effect.",
+   "genre_ids": [
+    "other"
+   ]
+  },
+  {
+   "arxiv_id": "2612.38611",
+   "title": "Quantum limits on retaining nonlinear flow states and measuring energy transfer",
+   "authors": [
+    "Chuang-Chao Ye",
+    "Teng-Yang Ma",
+    "Meng-Han Dou",
+    "Zhao-Yun Chen",
+    "Guo-Ping Guo"
+   ],
+   "published_at": null,
+   "abstract": "A simulation can be asked to return a velocity state for further processing and a classical record of energy transfer from the same input. We determine the tradeoff between these outputs for copies of a real amplitude encoding of a perturbed flow. With exact reproduction at the reference, retaining a linear state response $B$ leaves a positive matrix $I-B^TB$ for reading quadratic responses. We characterize all attainable leading errors, construct the instruments and solve the simultaneous readout problem on a two-dimensional tangent plane. For Taylor--Green flux at the initial time, a state error allowance $\\epsilon$ gives a minimum normalized readout cost $(2\\sqrt\\epsilon-\\epsilon)^{-1}$. On a smooth Euler interval, as the cutoff grows with the square root of the Reynolds number, a sharp spectral boundary makes the calibrated cost of instantaneous flux diverge. Yet the extra cost of retaining the state at the same time vanishes at leading order after flux normalization. At the initial instant with unit state gain the normalized extra cost decays as $\\mathrm{Re}^{-1/3}$. With a smooth filter it can have a strictly positive limit. We also derive the joint first-order limit without exact reproduction at the reference. Calculations at Reynolds number 1600 test both outputs on the same perturbations. The bounds concern unknown inputs and ideal operations. Computational runtime is a separate resource.",
+   "genre_ids": [
+    "other"
+   ]
+  },
+  {
+   "arxiv_id": "2612.38197",
+   "title": "Time-optimal control of periodic quantum systems",
+   "authors": [
+    "Anna Makarevich",
+    "Maxim Mazanov",
+    "Andrei A. Stepanenko",
+    "Maxim A. Gorlach"
+   ],
+   "published_at": null,
+   "abstract": "We derive a family of time-optimal protocols enabling the fastest possible control of Bloch-like quantum states in spatially periodic lattices with the constrained couplings which cyclically vary in time. We illustrate this methodology for the Su-Schrieffer-Heeger model by analytically deriving the time-optimal solutions corresponding to the loops on the generalized Bloch sphere. Some of these loops accumulate a $\\pi$ phase shift over a single driving period, possess nontrivial Floquet spectral winding and feature quantized nonadiabatic transport. Furthermore, we prove global time optimality of a space-periodic $- i \\hat{\\sigma}_z$ gate and other continuous gate families acting within a prescribed Bloch sector.",
+   "genre_ids": [
+    "other"
+   ]
+  },
+  {
+   "arxiv_id": "2612.37782",
+   "title": "Local St\\v{r}eda Approach to Many-Body Polarization in Interacting Thouless Pumps",
+   "authors": [
+    "Lucila Peralta Gavensky",
+    "Anton A. Markov",
+    "Andrey M. Nikishin",
+    "Nathan Goldman",
+    "Pablo S. Cornaglia"
+   ],
+   "published_at": null,
+   "abstract": "The quantized charge transported by a Thouless pump is usually accessed through dynamical probes, such as time-integrated currents or center-of-mass displacements. Here we show that it is encoded in the equilibrium density of a single unit cell in the bulk, through its response to a static spatial deformation of the pumping coordinate, resolving in real space a global thermodynamic relation due to Niu. This local St\\v{r}eda response defines a real-space marker of the pumped charge: integrated over a complete cycle, it yields the many-body Chern number, while partial-cycle integrals in inequivalent unit cells resolve the polarization contributions associated with different bonds. We demonstrate these features in the interacting Rice-Mele-Hubbard model, opening the way to site-resolved measurements of pumped charge and polarization in quantum-engineered platforms. The same St\\v{r}eda approach also provides a route to a Green's function formulation of the response. A controlled Wigner-Moyal expansion yields an exact decomposition of the many-body Chern number into a Green's-function winding number $N_3[\\mathbf{G}]$, previously proposed to capture changes in many-body polarization, and additional many-body contributions, so far overlooked in one dimension. Deep in the Mott regime, we find $N_3[\\mathbf{G}]=-2$ while no charge is pumped, an explicit example in which Green's-function invariants fail to capture the pumped charge.",
+   "genre_ids": [
+    "other"
+   ]
+  },
+  {
+   "arxiv_id": "2612.39180",
+   "title": "Mpemba Effect in Quantum Chaotic Systems: Mechanisms from Typical Thermalization to State-Resolved Relaxation",
+   "authors": [
+    "Yavor M. Yordanov",
+    "Venelin P. Pavlov",
+    "Peter A. Ivanov",
+    "Charlie Nation"
+   ],
+   "published_at": null,
+   "abstract": "The presence or absence of thermalization from a non-equilibrium initial state in a closed quantum system is well captured by adherence to the eigenstate thermalization hypothesis (ETH), which can be understood via an effective description of a system in terms of random matrix theory (RMT). Of more recent interest has been describing the key mechanisms that control the timescales of thermalization. The quantum Mpemba effect (QME) occurs precisely when these timescales vary in a counter-intuitive manner, whereby initially further from equilibrium 'hotter' states equilibrate faster than 'cooler' states. We show that for two RMT descriptions valid in different regimes, differing mechanisms for the Mpemba effect can be identified. Typical thermalization, which completely randomizes the eigenvectors and keeps only the energy distribution of the preparation, predicts that local observables relax according to the same law as the survival probability of the initial state; it then also relates the trace-distance QME to its intrinsic, information-geometric counterpart. Beyond the typicality regime, for broader preparations, or those with strongly structured energy distributions, we develop a state-resolved RMT description of the Mpemba effect through the energy-dependent local density of states and its overlap with the initial state. Our results are numerically tested on spin systems achievable in trapped-ion experiments, namely the multimode quantum Rabi model and a long-range Ising model.",
+   "genre_ids": [
+    "foundations"
+   ]
+  },
+  {
+   "arxiv_id": "2612.38944",
+   "title": "Front-Loaded Relaxation-Time Allocation for Quantum-State Preparation in a Finite-Memory Collision Model",
+   "authors": [
+    "Amin Mohammadi"
+   ],
+   "published_at": null,
+   "abstract": "We analyze a fixed-budget timing problem in a four-qubit finite-memory collision model of quantum cooling. The compression permutation and collision operations are prescribed, while the target and two retained memories undergo finite-temperature relaxation between cycles. At a finite-collision reference point, optimizing the allocation of relaxation time over all candidate memory-selection sequences raises the five-cycle target polarization from $0.901741$, obtained by distributing the same budget uniformly over the same sequence, to $0.908467$---an absolute gain of $6.73\\times10^{-3}$. A two-interval front-loaded policy recovers $99.77\\%$ of this gain, and in the equal-memory-rate case the optimum collapses to a single first-interval wait. All optima are computed with adjoint gradients validated against finite differences to below $10^{-9}$. The result is a model-specific finite-horizon effect, not a new heat-bath algorithmic cooling bound or an advantage over partner-pairing algorithmic cooling.",
+   "genre_ids": [
+    "foundations"
+   ]
+  },
+  {
+   "arxiv_id": "2612.38624",
+   "title": "Testing quantum mechanics with single photons in integrated photonic circuits",
+   "authors": [
+    "Josef Hlou\\v{s}ek",
+    "Yigit Erarslan",
+    "Julian Gasteiger",
+    "Tommaso Faleo",
+    "Sebastian Gstir",
+    "Gregor Weihs",
+    "Robert Keil"
+   ],
+   "published_at": null,
+   "abstract": "The fundamental postulates and mathematical formalism of quantum mechanics determine which phenomena the theory can describe and predict, yet their validity must ultimately be assessed experimentally. Here, we directly test two foundational assumptions, the complex-number structure of quantum theory and Born's rule, through the three-path Peres and Sorkin tests, respectively. The ability of such tests to place stringent constraints on possible violations depends critically on suppressing systematic imperfections that can mimic genuine deviations, which remains a central challenge in current experiments. To meet this requirement, we designed and characterized a fully integrated, reconfigurable three-path waveguide interferometer for joint single-photon Peres and Sorkin tests. Using heralded single photons, we report the first interferometric realization of the three-path Peres test in the quantum regime and achieve the highest accuracy reported to date. We quantify dominant error sources affecting both tests and establish a route toward integrated multipath interferometers capable of pushing both tests to higher levels of precision within a single experiment.",
+   "genre_ids": [
+    "foundations"
+   ]
+  },
+  {
+   "arxiv_id": "2612.37974",
+   "title": "Dynamical Imprints of Topology and Fermi Points on Bulk Entanglement Spectra",
+   "authors": [
+    "Yuta Nakatsu",
+    "Shion Yamashika",
+    "Ryogo Hara",
+    "Shimpei Endo"
+   ],
+   "published_at": null,
+   "abstract": "We study how band topology constrains the bulk entanglement spectra of one-dimensional two-band topological insulators after quantum quenches, going beyond the boundary zero modes reflecting the bulk-edge correspondence. We derive an exact asymptotic expression for the entanglement spectral density in the hydrodynamic limit, thereby providing a spectrally resolved quasiparticle picture of entanglement growth. For band-insulating initial states, this expression yields a lower bound on the density of zero modes proportional to the change in the topological numbers, enforcing a gapless bulk spectrum for quenches across a topological phase boundary. For metallic initial states, in contrast, the bulk spectrum is always gapless irrespective of the band topology, owing to the occupation discontinuities that entangled quasiparticle pairs inherit from the Fermi points of the initial state. Our results establish band topology and the insulating or metallic nature of the initial state as two key ingredients governing bulk entanglement far from equilibrium.",
+   "genre_ids": [
+    "foundations"
+   ]
+  },
+  {
+   "arxiv_id": "2612.37370",
+   "title": "Lanczos Coefficients: Precision Numerics and Perturbation Theory",
+   "authors": [
+    "Bao-ning Du",
+    "Min-xin Huang"
+   ],
+   "published_at": null,
+   "abstract": "Krylov complexity of a quantum system is determined by the growth of the Lanczos coefficients. For the harmonic oscillator, the Lanczos chain of the position operator ends after two sites. A weak perturbation $gx^4$ extends it to infinitely many blocks of $2,4,6,\\ldots$ sites. The Lanczos coefficients $b_{k(k+1)}$ between blocks vanish linearly with $g$ for $k\\geq1$, while the internal coefficients approach temperature-independent limits. Taking $g\\to0^+$ before $n\\to\\infty$, we find that the first coefficient in a large block nearly reaches the $4\\sqrt n$ upper envelope and the second is exponentially small. At fixed $g>0$ the coefficients are unbounded. In two Calabi--Yau models, $e^x$ has finite Wightman norm precisely for $\\beta>2$. High-precision numerics show nearly linear growth over the resolved range. For the PT-symmetric negative quartic, the same coordinate and spectrum give $b_1\\to2$ in the contour metric and $b_1\\sim2e^{-\\beta}\\sqrt{|g|}$ in the Jones--Mateo metric.",
+   "genre_ids": [
+    "foundations"
+   ]
+  },
+  {
+   "arxiv_id": "2612.39635",
+   "title": "Maximally universal quantum protocols",
+   "authors": [
+    "Bjarne Bergh",
+    "Nicholas LaRacuente"
+   ],
+   "published_at": null,
+   "abstract": "Asymptotic rates in quantum information theory are usually derived for i.i.d. sources $\\rho^{\\otimes n}$ of a known state $\\rho$, but protocols can often be made robust either against uncertainty in $\\rho$, or a relaxation of the i.i.d. assumption. We ask, for a given task and rate: What is the largest class of sources, closed under permutations of the sites, on which a single universal protocol succeeds? For many tasks this has a surprisingly simple answer: It contains all (possibly non-i.i.d.) sources whose de Finetti measure after a random permutation is asymptotically supported on states for which the task is possible at the given rate in the i.i.d. setting. In particular, we show that an optimal universal protocol exists on this entire class that cannot be beaten by any protocol fine-tuned to individual sources, as long as one requires protocols to succeed equally on all permutations of a source. These results apply to: quantum data compression, purity distillation, quantum state merging (for classes closed under random permutations), classical compression with quantum side information, quantum hypothesis testing (also against composite alternative hypotheses, as in the generalised quantum Stein's lemma) and, under a measure-and-prepare condition, the distillation of golden units in a general resource theory. The main idea is a general relation between the de Finetti support of a source, and the tails of the statistics of weak Schur sampling, which turn out to control the success probability of these protocols. This can be seen as a one-sided form of typicality. We additionally study truly universal variable-rate protocols, which need no rate input at all, but determine their own rate by a measurement. For all of the above tasks, we establish either the existence or impossibility of such an optimal variable-rate protocol.",
+   "genre_ids": [
+    "qit"
+   ]
+  },
+  {
+   "arxiv_id": "2612.39274",
+   "title": "Separating Squashed Entanglement from Conditional Entanglement of Mutual Information",
+   "authors": [
+    "Xingze Qiu",
+    "Yunguang Han",
+    "Jinfu Gu"
+   ],
+   "published_at": null,
+   "abstract": "Squashed entanglement conditions bipartite correlations on one joint quantum memory, whereas conditional entanglement of mutual information (CEMI) assigns separate memories to each party and subtracts their mutual information. Both additive measures agree on pure states, yet unrestricted memory dimensions have left open when they differ on mixed states. We prove that they coincide if and only if a finite classical record attains squashed entanglement, with a stability bound independent of both memory dimensions. For two qubits, equality holds precisely for pure or separable states; every mixed entangled pair therefore exhibits strict separation and catalytic irreversibility. In any finite dimension, separation holds whenever an entangled state misses at most one dimension from its marginal support product. On $d$-dimensional antisymmetric states, simultaneous recovery on both memories certifies relative separation growing at least as $d/\\log d$. This yields distillable sequences with vanishing catalytic yield yet diverging formation cost, and fixes the exact CEMI sharing range even at arbitrarily small collective squashed entanglement. These classical and shareability methods replace separate-memory lower bounds to certify catalytic loss and entanglement sharing.",
+   "genre_ids": [
+    "qit"
+   ]
+  },
+  {
+   "arxiv_id": "2612.38999",
+   "title": "Quantum Information Geometry of State Trajectories",
+   "authors": [
+    "Anders M. Buvarp",
+    "Stefan Werner"
+   ],
+   "published_at": null,
+   "abstract": "Quantum channels modify the distinguishability of encoded quantum states, with information loss that can depend on direction within the state manifold. We investigate channel-dependent information geometry using continuous encoding trajectories of pure qutrit states. Local distinguishability is characterized by quantum Fisher information (QFI), while global distinguishability is measured by the minimum trace distance between states associated with sufficiently separated information parameters. Trajectories are optimized under a common input-state QFI path length constraint and evaluated across channels with matched mean directional QFI ratios but different anisotropic properties. Within the investigated 11-parameter trajectory family, channel specific optimization improves global distinguishability relative to the unrotated depolarizing-channel reference. At {\\lambda} = 0.9 and {\\delta} = 0.1, the minimum trace distance increases by 41.9%, while integrated local QFI increases by only 0.20%. A fixed SU(3) rotation of the reference trajectory increases the combined objective by 30.5% relative to the channel specific solution, with a substantial contribution from local QFI. Objective weight and cross-channel comparisons further reveal that local sensitivity and global distinguishability are complementary design criteria. Theoretical bounds clarify the relationship between QFI path length and global state separation without guaranteeing positive distinguishability from local geometry alone.",
+   "genre_ids": [
+    "qit"
+   ]
+  },
+  {
+   "arxiv_id": "2612.38877",
+   "title": "Maximal steered coherence in the black hole quantum atmosphere",
+   "authors": [
+    "Johann Gil",
+    "Adam Z. Kaczmarek",
+    "Dominik Szcz\\k{e}\\'sniak"
+   ],
+   "published_at": null,
+   "abstract": "Quantum steering provides a way to remotely prepare quantum coherence in a distant subsystem by local measurements. However, the influence of spacetime geometry on this capability is yet to be fully understood. In this work, we investigate these aspects using maximal steered coherence (MSC). We consider a maximally entangled state of fermionic modes shared between two observers, Alice and Bob, one asymptotically far from the black hole and the other positioned at some distance from it. Within the quantum atmosphere argument, we model the spatially dependent influence of the black hole through the local Hartle-Hawking temperature and examine MSC across three subsystems: physically accessible (Alice-Bob), inaccessible (Alice-Anti-Bob), and the exterior-interior (Bob-Anti-Bob, in the Bob $\\rightarrow$ Anti-Bob direction). Our results reveal characteristic radial variations of MSC associated with the quantum atmosphere, with the most visible changes occurring where the local temperature reaches its maximum. Since MSC depends on Bob's position only through the local temperature, remote coherence preparation becomes insensitive to Bob's placement far from that region. The results obtained here establish MSC as a viable operational resource for steering-based remote coherence preparation in curved spacetime.",
+   "genre_ids": [
+    "qit"
+   ]
+  },
+  {
+   "arxiv_id": "2612.38743",
+   "title": "Non-entangling capacity of the thermal-loss channel",
+   "authors": [
+    "Giuseppe Ortolano",
+    "Stefano Pirandola"
+   ],
+   "published_at": null,
+   "abstract": "We determine the entanglement-distribution and private-state generation capacities of the memoryless thermal-loss channel under adaptive non-entangling operations. Below the entanglement-breaking threshold, both capacities equal the relative entropy between the actual and threshold thermal environments. At or above the threshold, both capacities vanish. The converse uses no teleportation simulation and applies to any memoryless channel whose environment family contains an entanglement-breaking member. For thermal loss, thermal amplification and additive Gaussian noise the resulting rate bound is the PLOB bound, which the argument therefore recovers for LOCC and extends to non-entangling assistance. The converse holds at every block length, where it is an explicit Neyman--Pearson value, and it implies the strong converse. For thermal loss, the photon counter that implements the Neyman--Pearson test achieves the same rate under non-entangling assistance, and we determine the exact exponential decay of the optimal squared fidelity above capacity. Together with known distillers for the other two channels, which are non-entangling as well, this gives the non-entangling capacities of all three phase-insensitive single-mode Gaussian channels: in each case they equal the PLOB bound.",
+   "genre_ids": [
+    "qit"
+   ]
+  },
+  {
+   "arxiv_id": "2612.37973",
+   "title": "The Resource Cost of Qubit-to-Oscillator State Transfer in Hybrid Quantum Processors",
+   "authors": [
+    "Jim Furches",
+    "Carlos Ortiz Marrero"
+   ],
+   "published_at": null,
+   "abstract": "Hybrid quantum processors pair discrete qubits with oscillator modes for protocols such as the bosonic quantum Fourier transform, bosonic error correction, and quantum transduction. Transfer-based implementations require encoding an unknown multi-qubit state into these modes. Combining quantum data compression with photon-number truncation, this work establishes a lower bound on the average photon number needed for approximate state transfer under any encoding or decoding protocol. For a maximally mixed input and fixed error, this minimum mean photon number grows exponentially with the number of qubits encoded per mode. For fixed qubits per mode, the bound is tight in the many-mode limit, matching the lowest-energy Fock-state encoding. This energy lower bound directly translates into circuit cost: without squeezing or high-energy initial states, standard unitary hybrid gate sets require exponentially large displacement amplitudes or sideband gate counts. An explicit circuit encoding qubits across both oscillator quadratures matches this displacement scaling, and numerical simulations of native hybrid circuits confirm these trade-offs. Active inline squeezing proportional to the qubits per mode reduces transfer time to polynomial scaling, yet cannot reduce the final mean photon number. Scalable transfer-based hybrid protocols must therefore scale the number of oscillator modes with the number of transferred qubits.",
+   "genre_ids": [
+    "qit"
+   ]
+  },
+  {
+   "arxiv_id": "2612.37801",
+   "title": "Symmetry-protected multipartite entanglement detects SPTs",
+   "authors": [
+    "Michele Del Zotto",
+    "Abhijit Gadde",
+    "Pavel Putrov",
+    "Rajath Radhakrishnan"
+   ],
+   "published_at": null,
+   "abstract": "The ground state of a symmetry-protected topological (SPT) phase carries no long-range entanglement, yet it is not trivial. In this paper we identify what it carries instead: symmetry-protected genuine multipartite entanglement, which cannot be assembled from fewer parties respecting the global symmetry. We detect it by the ratio of a replica multi-invariant with and without symmetry insertions. For 1+1d $G$-SPTs with $G$ any finite group and ground states given by injective matrix product states, we prove that this tripartite signal reproduces the partition functions of the infrared invertible TQFT on surfaces with flat $G$-bundles, and that finitely many of them fix the phase completely. We conjecture the analogous statement in all dimensions.",
+   "genre_ids": [
+    "qit"
+   ]
+  },
+  {
+   "arxiv_id": "2612.39324",
+   "title": "Optimal nonequilibrium state preparation for bipartite Gaussian entanglement",
+   "authors": [
+    "Kaspar Schmerling",
+    "Klemens Winkler",
+    "Uros Delic",
+    "Andreas Kugi",
+    "Andreas Deutschmann-Olek"
+   ],
+   "published_at": null,
+   "abstract": "Parametric driving and feedback control provide powerful means of preparing nonclassical states in continuously monitored quantum systems. However, even when the quantum state conditioned on the measurement record exhibits strong entanglement, averaging over measurement outcomes can render the resulting unconditional state separable. Preserving entanglement through feedback remains particularly challenging when experimental constraints limit the available actuation. Here, we develop a general framework for jointly optimizing parametric driving and measurement-based feedback in continuously monitored Gaussian quantum systems. By exploiting a variational char- acterization of symplectic eigenvalues, we formulate entanglement maximization as a deterministic optimal control problem. We demonstrate the approach on two examples. For two Coulomb-coupled levitated nanoparticles, we show that maximizing conditional entanglement can be detrimental to unconditional state preparation. Jointly optimized protocols overcome this limitation by sacrificing conditional entanglement to accommodate constraints on feedback actuation. This enables uncon- ditional entanglement under experimentally accessible conditions at a detection efficiency of 35%, using a single feedback field acting on both particles. We further demonstrate the applicability of our framework to larger systems by optimizing bipartite entanglement in multimode star networks.",
+   "genre_ids": [
+    "sensing"
+   ]
+  },
+  {
+   "arxiv_id": "2612.38566",
+   "title": "Surface participation of superconducting circuits from two capacitance calculations",
+   "authors": [
+    "Joseph Yaker",
+    "Nicolas Dirnegger"
+   ],
+   "published_at": null,
+   "abstract": "The contribution of a thin dielectric layer to loss in a superconducting circuit is proportional to its surface participation, the fraction of electric energy stored in the layer. Direct evaluation typically requires resolving nanometer-scale features in millimeter-scale circuits. We instead infer surface participation from the sensitivity of capacitance to small displacements of the metal edges. This sensitivity and the electric energy stored near the edges depend on the same integral of the squared edge-field amplitude. We obtain the sensitivity from two capacitance calculations by expanding and contracting the metal pattern by about 1 micrometer. The one remaining length, an inner cutoff set by the edge profile, is calibrated once for each interface and fabrication process. For six complete qubit layouts, the predicted metal-substrate participations agree with boundary-element calculations to within 4%. Together, the two finite-element calculations take about a minute. A learned capacitance model reduces this time to about a second, with participation estimates within 10% of boundary-element values for six rectangular-pad layouts. The same sensitivity predicts frequency shifts due to over-etching, allowing layouts of equal capacitance to be compared in terms of surface participation and etch tolerance.",
+   "genre_ids": [
+    "hardware"
+   ]
+  },
+  {
+   "arxiv_id": "2612.38320",
+   "title": "Spectrally multiplexed and scalable sources of pure single photons in thin-film lithium niobate",
+   "authors": [
+    "Jiayu Yang",
+    "C. J. Xin",
+    "Donald Witt",
+    "Tong Ge",
+    "Matthew Yeh",
+    "Shengyuan Lu",
+    "Nicholas Townsend",
+    "Chang Jin",
+    "Yunxiang Song",
+    "Let\\'icia S. Magalh\\~aes",
+    "Andrea Cordaro",
+    "Xinrui Zhu",
+    "Jack H. Lichtman",
+    "Arthur McClelland",
+    "Amirhassan Shams-Ansari",
+    "Michael G. Raymer",
+    "Brian J. Smith",
+    "Neil Sinclair",
+    "Marko Lon\\v{c}ar"
+   ],
+   "published_at": null,
+   "abstract": "Pure and indistinguishable single photons are essential for optical quantum communication, computing, and networking. Spontaneous photon-pair generation offers a versatile route to heralded single photons, but spectral correlations, multiphoton emission and limited scalability have hindered its use in large-scale quantum systems. Here we demonstrate high-purity and spectrally multiplexed heralded single-photon sources on a wafer-scale thin-film lithium niobate (TFLN) platform, at telecommunication wavelengths. Up to four spectral channels are realized by combining ferroelectric domain engineering with integrated polarization beam splitter-rotators for efficient photon separation and photonic wire bonds for robust optical interfacing. Our sources exhibit a state-of-the-art heralded second-order correlation of $g_h^{(2)}(0)=3.6\\times10^{-4}$ and a large coincidence-to-accidental ratio of 9290, while maintaining an on-chip aggregated pair generation rate of 39.6 kHz across four spectral channels under low pump power, thus revealing the multiplexing advantage. Unheralded second-order correlations indicate a high spectral purity of 99.0%, while heralded photons from independently fabricated chips are highly indistinguishable with Hong-Ou-Mandel interference visibility of 84.4%. By uniting high-purity photon generation, spectral multiplexing and chip-to-chip reproducibility on a TFLN platform capable of spectral, temporal and polarization control of light, this work enables widespread application of photonic quantum information technologies.",
+   "genre_ids": [
+    "hardware"
+   ]
+  },
+  {
+   "arxiv_id": "2612.38224",
+   "title": "RESQALE: Reducing Bit Precision in Superconducting Qubit Readout",
+   "authors": [
+    "Maxwell Phillips",
+    "Chaithanya Naik Mude",
+    "Swamit Tannu"
+   ],
+   "published_at": null,
+   "abstract": "Frequency-division multiplexing lets superconducting qubits share a readout line. The controller must separate the qubit tones in every sample, yet it classifies each qubit only once per readout. In our five-qubit reference design, demodulation requires about 15$\\times$ as many multiplications as the five neural networks combined for a 1000 ns readout. We ask, how many bits per sample does the controller need? Since the classifier draws evidence from an entire trace of noisy samples, readout is tolerant to small errors in individual samples. RESQALE exploits this property to reduce bit precision throughout the readout pipeline,from digitization and demodulation to filtering and classification. Compared with 14-bit ADCs and floating-point processing, RESQALE uses 6-bit ADCs to cut the data rate by 57%, replaces general multiplications in digital demodulation with bit-wise operations, and reduces combined storage for filter coefficients and network weights by up to 73%. Replaying experimental five-qubit recordings [1], we find classification accuracy reduces by only 0.14 percentage points at 1000 ns and by 0.31 percentage points at 250 ns.",
+   "genre_ids": [
+    "hardware"
+   ]
+  },
+  {
+   "arxiv_id": "2612.38054",
+   "title": "A scanning Purcell camera monitoring neutral atoms in an optical-tweezer array",
+   "authors": [
+    "Matthias Seubert",
+    "Emanuele Distante",
+    "Gerhard Rempe",
+    "Stephan Welte"
+   ],
+   "published_at": null,
+   "abstract": "The operation of a quantum machine requires measurements faster than its quantum resources are depleted, whether through loss of coherence or loss of the qubits. In neutral-atom systems, measurements are conventionally performed by imaging a set of atoms, and the efficiency of photon collection determines the duration. In free space, only a few photons are collected by the imaging optics, requiring each atom to scatter many photons to produce a detectable signal, which makes imaging inherently slow. As each scattered photon imparts recoil, this also induces atom loss. Here, we overcome these limitations by employing a combination of an optical cavity and a movable, tightly focused resonant laser beam as a fast readout tool for an array of tweezer-trapped $^{87}\\mathrm{Rb}$ atoms. Instead of taking a picture of the entire atom array in parallel, the beam sequentially illuminates each trap. Efficient Purcell-enhanced fluorescence collection enables high-fidelity ($F\\geq99.9\\%$) atom detection within at most $15\\,\\mu\\mathrm{s}$ per trap. Using this information, subsequent atom rearrangements enable the generation of defect-free atom arrays without using a standard camera. The new imaging technique is fast and exhibits a low single-shot atom-loss probability in the $10^{-4}$ range.",
+   "genre_ids": [
+    "hardware"
+   ]
+  },
+  {
+   "arxiv_id": "2612.38417",
+   "title": "Conservation Laws in Parameterized Quantum Circuits: Complete Characterizations and Rank Separation",
+   "authors": [
+    "Viet Nguyen",
+    "Tung Dao",
+    "Hoang Ta",
+    "Nhat Ho",
+    "Tuan Quang Dam"
+   ],
+   "published_at": null,
+   "abstract": "Conservation laws provide a precise description of parameter combinations that cannot change under gradient flow. While such invariants have been studied extensively in classical neural networks, their role in parameterized quantum circuits (PQCs) is substantially less understood because the trainable unitary, the measurement observable, and the circuit architecture jointly determine which parameter directions are visible to optimization. We develop a geometric theory of local smooth data-independent conservation laws for PQCs and use it to characterize the active training dimension of widely used Basic Entangler and Strongly Entangling architectures. Using the differential geometry of the measurement map, we expose two distinct sources of inactive directions: unitary-parametrization redundancies and nontrivial unitary motions that are invisible to the readout observable. For commuting trainable blocks, we show that all conservation laws arise from linear invariants associated with a fixed matrix nullspace, yielding a complete characterization of Basic Entangler circuits at arbitrary width and depth. For noncommuting circuits, we derive stabilizer-induced laws and establish completeness for two-layer Strongly Entangling circuits and a class of two-layer circuits with Clifford entanglers under explicit readout and support conditions. We further construct circuits whose Lie closure rank exceeds the instantaneous Jacobian rank by an amount that grows with circuit width, showing that invisible directions at a single point can overestimate the number of conservation laws. Experiments on synthetic data and CIFAR-10 confirm the predicted invariants during training.",
+   "genre_ids": [
+    "nisq"
+   ]
+  },
+  {
+   "arxiv_id": "2612.39709",
+   "title": "Classical Simulation of Quantum Annealing via Coherent Cores",
+   "authors": [
+    "Federico Tom\\'as B. P\\'erez",
+    "Pablo Bermejo",
+    "M. Cerezo"
+   ],
+   "published_at": null,
+   "abstract": "We employ coherent-core simulation (CCS) to study the dynamics of disordered quantum Ising magnets realized on D-Wave's Advantage2 processor. The idea behind CCS is that predicting a physical quantity may only require retaining a subset of the quantum correlations generated during the evolution. Here, we investigate to what extent spin correlations can be recovered from the quantum dynamics of smaller regions of the lattice. At short annealing times, we reconstruct the correlators from independent simulations of overlapping regions by exploiting representations in which the correlations exhibit a more local structure. For a 64-spin lattice at annealing times of 2 and 7ns, we obtain mean relative errors below $0.43\\%$ with respect to high-bond-dimension matrix product state reference calculations performed on supercomputers. At longer annealing times, we find it beneficial to couple the regions through compressed quantum baths, obtaining mean relative errors between $1.05\\%$ and $1.67\\%$ across three lattices. Remarkably, all our simulations are performed on a laptop, with representative calculations taking less than 16 seconds at short annealing times and less than 36 minutes at longer times, recorded peak host memory usage below 500MiB, and estimated speedups of up to 184-fold over previously reported tensor-network techniques. Across all five benchmarks and every disorder realization, our predictions are closer to the reference calculations than the measurements obtained with Advantage2. Our results establish CCS as a promising framework for simulating quantum annealing and highlight the importance of quantity-specific simulation techniques when assessing claims of quantum advantage.",
+   "genre_ids": [
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.38483",
+   "title": "Non-equilibrium dynamics of multi-entropy in quantum many-body systems",
+   "authors": [
+    "Takanori Anegawa",
+    "Akihiro Miyata",
+    "Shota Suzuki",
+    "Kotaro Tamaoka"
+   ],
+   "published_at": null,
+   "abstract": "We study the time evolution of multi-entropy in thermofield double (TFD) states for various quantum many-body systems. In holographic CFTs, the genuine multi-entropy can grow linearly even after all the entanglement entropies have saturated, probing the continued growth of the Einstein-Rosen bridge. In the free Dirac fermion CFT at high temperature, each connected overlap of two intervals in the quasi-particle picture contributes a universal constant to the second R\\'enyi genuine multi-entropy. We confirm this numerically by extending the correlation matrix method to canonical purifications and time-evolved TFD states. We also observe appreciable growth of this quantity in both an interacting integrable spin chain and the quartic SYK model. This paper is the extended version of arXiv:2609.18225 and presents many new physical results. These include a universal relation between holographic multi-entropy and the entanglement wedge cross section, a link between stepwise changes in the growth rate and the black hole interior, and asynchronous evolution of the genuine multi-entropy and mutual information beyond holography, among others.",
+   "genre_ids": [
+    "sim",
+    "foundations"
+   ]
+  },
+  {
+   "arxiv_id": "2612.38153",
+   "title": "Adaptive thermal-state preparation with qubits and qumodes",
+   "authors": [
+    "Gloria Tejedor-Garc\\'ia",
+    "Dimitrios Athanasakos",
+    "Mafalda Ram\\^oa",
+    "Bharath Sambasivam",
+    "Sophia E. Economou",
+    "Felix Ringer"
+   ],
+   "published_at": null,
+   "abstract": "Thermal fluctuations and quantum correlations shape the physics of interacting bosons, lattice field theories, and coupled light-matter systems. Simulating these systems at finite temperature on quantum devices requires preparing thermal ensembles rather than individual ground and excited eigenstates. We develop an adaptive approach to thermal-state preparation that combines qubits with bosonic modes, or qumodes. A central ingredient is a family of qubit-controlled loading circuits that encodes finite-rank thermal mixtures while respecting the symmetries of the physical system. Starting from these reference ensembles, the algorithm adaptively constructs a circuit that captures interactions by minimizing the physical free energy. We consider several representative lattice models, such as the Bose-Hubbard model across different interaction regimes, as well as hybrid light-matter systems such as the Jaynes-Cummings-Hubbard model and a molecule coupled to an optical cavity. We obtain efficient circuits and accurate finite-rank thermal states in both bosonic (qumode) and hybrid (qubit-qumode) settings. We further use the prepared states to compute time-dependent thermal correlation functions, including autocorrelations and out-of-time-ordered correlators, testing the thermal states on dynamical observables that are not included in the optimization objective. Together, these developments establish an efficient framework for investigating equilibrium properties and finite-temperature dynamics with qubit-qumode hybrid platforms.",
+   "genre_ids": [
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.38001",
+   "title": "Bound states, resonances and scattering phase shifts in real-time quantum simulations",
+   "authors": [
+    "Peng Guo",
+    "Anto Shibu"
+   ],
+   "published_at": null,
+   "abstract": "In the present work, we explore the cost and feasibility of extracting bound states, resonances and scattering phase shifts in real-time quantum simulations from the integrated correlation function approach. A $1+1$D fermion field theory model is adopted to simulate the bound state and resonance effects. Numerical techniques for extracting scattering phase shifts, bound states and resonance peaks from integrated correlation functions are discussed. The synthetic real-time quantum simulation data used for numerical analysis are generated on classical computers with built-in $2\\%$ random noise.",
+   "genre_ids": [
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.37793",
+   "title": "Classical Versus Quantum Bitstring Selection for Sample-Based Krylov Diagonalization",
+   "authors": [
+    "Emil Otis Rosanowski",
+    "Jurek Eisinger",
+    "Johann Ostmeyer",
+    "Lena Funcke",
+    "Tobias Hartung",
+    "Ferdinand Schmidt-Kaler"
+   ],
+   "published_at": null,
+   "abstract": "Sample-based Krylov quantum diagonalization (SKQD) uses quantum real-time evolution to identify computational basis states, onto which the Hamiltonian is then projected and diagonalized classically. While SKQD provably converges in polynomial time under assumptions on ground-state sparsity, initial-state overlap and the spectral gap, it remains unclear whether similar performance could not be achieved with a fully classical algorithm. To address this, we introduce the Bitstring-based Algorithm for Recursive Krylov Space Sampling (BARK), a simple graph-search algorithm building the subspace based on the connectivity structure of the Hamiltonian. It is physically motivated through imaginary-time evolution, which, unlike the real-time evolution in SKQD, explicitly drives towards the ground state. We show that BARK achieves lower median infidelities and a higher convergence rate and follows the optimal ordering of bitstrings more closely for various Heisenberg Hamiltonians, while showing less dependence on the choice of the initial state. As a practical example, we include the 49-qubit Hamiltonian of Kirby et al. (arXiv:2603.03496) to show BARK outperforming SKQD. Overall, for the physically motivated Hamiltonians studied here, we find no benefit from SKQD's quantum time evolution, and recommend classical algorithms.",
+   "genre_ids": [
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.39406",
+   "title": "Trees and Frames: Cutting the CNOT Cost of Loading Large Data Sets with QROMs",
+   "authors": [
+    "Athena Caesura",
+    "Joseph Peetz"
+   ],
+   "published_at": null,
+   "abstract": "A unary-iteration QROM pays one CNOT for every set bit of the table it loads. We give three techniques that reduce this cost and combine to halve it on a large QROM used in chemistry simulations. Tree sharing places CNOTs along other selector ancillae so that a single CNOT can serve multiple addresses. An algorithm borrowed from phylogenetics places the CNOTs optimally along a tree graph on which each node represents an ancilla. The other two techniques are one construction applied twice. We call a pair of CNOTs around a set of write CNOTs a frame. Output frames place the pair on the output register, so that one write CNOT serves several correlated output bits. Ancilla frames place the pair on the selector tree's ancillae, so that one set of write CNOTs serves several nodes. This requires keeping ancillae alive longer, which costs CNOTs and qubits but no additional Toffolis. On the inner PREP table of a DFTHC block encoding, tree sharing and output frames reduce the whole-circuit CNOT count from 24,054 to 14,734, a 38.7% reduction with no additional qubits. Adding ancilla frames halves it to 12,107 for 57 additional qubits, a 49.7% reduction in CNOTs for an 18.8% increase in qubit count. We derive an analytic model of the savings on random tables, and with explicitly built circuits we show that substituting this construction for the unary-iteration QROMs inside SelectCopy reduces its cost by up to 41%.",
+   "genre_ids": [
+    "algo",
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.38993",
+   "title": "Stroboscopic revivals in continuous-time quantum walks with modulated phases on star graphs",
+   "authors": [
+    "Pablo G. M. Dantas",
+    "Rafael Vieira",
+    "Edgard P. M. Amorim"
+   ],
+   "published_at": null,
+   "abstract": "We investigate dynamical confinement and periodic recovery of quantum states in continuous-time quantum walks on one-dimensional chains and extended star graphs with time-dependent hopping phases. A unitary transformation to a rotating frame establishes the equivalence with a static Wannier--Stark Hamiltonian, relating bounded spreading and state revivals to Bloch oscillations. We extend this mechanism to stars with an arbitrary number of arms divided into two groups with opposite phase orientations. An exact weighted reduction maps the hub-accessible sector onto a bilateral chain whose hub return probability is independent of the number of arms at fixed central coupling norms, even for finite networks. Matching both norms to the internal hopping strength makes the effective chain uniform. In the infinite-arm-length limit, the analytical Bessel solution gives perfect stroboscopic revivals of every state in the hub-accessible sector. For finite arms, numerical results suggest the empirical condition $\\omega\\gtrsim 5J_0/(N\\hbar)$ for high one-period hub return probability, where $N$ is the arm length and $J_0$ the internal hopping energy; residual phase errors can accumulate over multiple periods. Opposite phase orientations remove the junction boundary from the effective dynamics. Static central-coupling errors preserve the weighted reduction, allowing exact collective compensation; increasing arm multiplicity suppresses random fluctuations, but a systematic mismatch can persist unless the couplings are normalized. We further characterize coherent recovery of an arbitrary qubit and its intermediate distribution over the branches, including a logical multipartite single-excitation encoding. These results provide a mechanism for controlled spreading and coherent state retrieval in branched quantum networks.",
+   "genre_ids": [
+    "algo"
+   ]
+  },
+  {
+   "arxiv_id": "2612.38598",
+   "title": "Instaneous uniform mixing on circulant graphs",
+   "authors": [
+    "Xiwang Cao",
+    "Gaojun Luo"
+   ],
+   "published_at": null,
+   "abstract": "We study instantaneous uniform mixing of continuous-time quantum walks on simple undirected circulant graphs. We prove that every simple undirected circulant graph admitting instantaneous uniform mixing is integral, that is, every eigenvalue of its adjacency matrix is an integer. As a consequence, a simple undirected circulant graph on at least two vertices admits instantaneous uniform mixing if and only if it is isomorphic to $K_2$, $K_3$, $C_4$, or $K_4$, and we determine all mixing times for each of these graphs. In particular, $C_3$ and $C_4$ are the only cycles admitting instantaneous uniform mixing. The proof combines Fourier autocorrelation identities and Schanuel's theorem for complex exponentials to extract a monic common polynomial factor with unit constant term, which is then ruled out by analyzing the local cyclotomic Galois action at an exact prime-power divisor of the order.",
+   "genre_ids": [
+    "algo"
+   ]
+  },
+  {
+   "arxiv_id": "2612.39500",
+   "title": "Finite-key modeling of satellite-to-ground decoy-state BB84 protocol with a nonideal passive receiver",
+   "authors": [
+    "Anantha Kedar Sarma Inampudi",
+    "Saikrishna Reddy Konatham",
+    "Prometheus DasMahapatra"
+   ],
+   "published_at": null,
+   "abstract": "We model the finite-key performance of three-intensity, polarization-encoded decoy-state BB84 over a satellite-to-ground optical downlink with a passive receiver. The simulation combines time-dependent link loss, timing-gate acceptance, and detector noise to generate click statistics for four threshold detectors. It models basis-routing imbalance, finite polarizing beamsplitter (PBS) extinction, and unequal photon-detection efficiencies. We process each pass as single finite-key block, combining decoy-state estimation with a receiver-dependent bound on the $Z-$basis phase-error rate. We compare receiver configurations and evaluate how receiver aperture and timing-gate width affect the quantum bit error rates and the pass-average secret-key rate. We also compare placing the same attenuation in the transmission channel and inside the characterized transmitter. The two placements give the same simulated click statistics but different finite-key bounds.",
+   "genre_ids": [
+    "crypto"
+   ]
+  },
+  {
+   "arxiv_id": "2612.37764",
+   "title": "Statistical intrusion detection in quantum key distribution through calibrated tests of channel integrity",
+   "authors": [
+    "Jose Luis Rosales"
+   ],
+   "published_at": null,
+   "abstract": "An intruder can disturb the quantum correlations used for key generation while the receivers continue to register detections at the expected rate. We present a statistical method for detecting such intrusions in quantum key distribution (QKD) links. An initial calibration under trusted conditions establishes the expected measurement statistics of each link. We compare new records with this reference, control the probability of false alarms across the network and calculate the probability of detecting a specified intervention for a given sample size. For partial intercept--resend in BBM92 and BB84, the excess error rates in two complementary bases determine the fraction of signals intercepted and the intruder's basis preference under the calibrated response model. We derive the conditions for this reconstruction with general projective measurements and identify the corresponding observables and limits for E91, B92, measurement-device-independent and continuous-variable QKD.",
+   "genre_ids": [
+    "crypto"
+   ]
+  },
+  {
+   "arxiv_id": "2612.39224",
+   "title": "Quantum Machine Learning for Strong Gravitational Lens Finding: A Study of Image Encodings",
+   "authors": [
+    "Farida Farsian",
+    "Francesco Schillir\\`o",
+    "Andrea Bulgarelli",
+    "Carlo Burigana",
+    "Vincenzo Cardone",
+    "Massimo Meneghetti",
+    "Giuseppe Murante",
+    "Nicol\\`o Parmiggiani",
+    "Alessandro Rizzo",
+    "Giuseppe Sarracino",
+    "Roberto Scaramella",
+    "Vincenzo Testa",
+    "Tiziana Trombetti",
+    "Fabio Roberto Vitello"
+   ],
+   "published_at": null,
+   "abstract": "Quantum machine learning (QML) is frequently proposed for image classification, yet on realistic scientific imagery quantum models rarely match convolutional neural networks (CNNs). This work is, to our knowledge, the first to apply QML to image classification in the field of strong gravitational lens finding which is the binary classification of survey cutouts as lens or non-lens dataset. Because the way a classical image is mapped into a quantum state (the encoding) is the decisive design choice on near-term hardware, we carry out a systematic study of image encodings for this task. Holding a variational quantum classifier (VQC) fixed, we vary only the encoding across five strategies: amplitude encoding, matrix product state (MPS) encoding, raw-pixel principal-component encoding with data re-uploading, a wavelet encoding with supervised coefficient selection, and a quanvolutional layer with integrated encoding, and compare against classical CNN baselines and a quantum transfer-learning model. We find that performance is governed not by how faithfully an encoding reproduces the image, but by whether it exposes class-discriminative structure: high-fidelity reconstructions of the raw pixels classify no better than coarse ones. We introduce a cheap, cross-validated separability probe that ranks encodings without any circuit training and correctly predicts end-to-end behavior; guided by it, a VQC operating on learned features reaches 92.7% test accuracy, matching a strong Inception CNN 92.1% with only 240 trainable quantum parameters. We intend these results, and the public pipeline behind them, as a starting point for quantum lens finding in forthcoming surveys.",
+   "genre_ids": [
+    "qml"
+   ]
+  },
+  {
+   "arxiv_id": "2612.38735",
+   "title": "Deploying Tensor Network classifiers on IBM quantum computers",
+   "authors": [
+    "Maximilian R. Scharf",
+    "Carlo Divari",
+    "Gino Bishop",
+    "Timo Felser",
+    "Marco Trenti"
+   ],
+   "published_at": null,
+   "abstract": "We deploy a predictor for the full 10-class MNIST handwritten digits dataset and the Fashion-MNIST dataset on the latest Nighthawk R2 ibm_phoenix chip, setting a new record on reported test accuracies from quantum inference. To that end, we develop Quantum Tree Tensor Networks (QTTN) for standard Quantum Machine Learning (QML) applications, leveraging their unique architecture to enable dynamical reuse of qubits. This allows for trading circuit width against depth and consequently addressing quantum problems that were previously beyond the reach of NISQ hardware capabilities. As circuits are trained classically, keeping the QTTN's bond dimension low confines the depth of the transpiled circuits to practical bounds, albeit at the cost of the models' expressivity. Mapped to quantum hardware, we achieve test accuracies of 88.2% and 75.9%, for the MNIST and Fashion-MNIST dataset, respectively. To the best of our knowledge, these are the highest numbers reported to date achieved via quantum inference, indicating that QTTNs are a viable path for scaling QML beyond toy problems on current NISQ devices.",
+   "genre_ids": [
+    "qml",
+    "nisq"
+   ]
+  },
+  {
+   "arxiv_id": "2612.39674",
+   "title": "Complexity of Real-Time Quantum Impurity Dynamics",
+   "authors": [
+    "Aaron Trowbridge"
+   ],
+   "published_at": null,
+   "abstract": "Static properties of quantum impurity models are classically polynomial-time, whereas general real-time evolution is BQP-complete. We locate the boundary for real-time correlators in the correlated thermal state. For O(1) orbitals and piecewise-analytic fermionic baths, we give a $2^{O(\\log^2((t+\\beta)/\\delta))}$-time algorithm at all temperatures (including driven models) and an $\\Omega(\\log^2)$ gapless $T=0$ mode lower bound. Contractive Bethe-lattice DMFT runs unconditionally--without smooth iterates, which fail at $U=0$--in time $((1+\\Lambda_{\\mathrm{imp}}+t_*)L_{\\mathcal{C}}/\\delta)^{O(\\log(1/\\delta)/\\log\\log(1/\\delta))}$. The cost is polynomial for gapped $T=0$ baths, Gaussian baths at any fixed $\\beta\\ge 0$, and short-time discrete baths, and quasipolynomial for gapped discrete ground states. For bounded impurities in smooth bosonic baths, we give a $2^{O(\\log^3 X)}$ algorithm for quenches, statics ($r>0$), and correlated dynamics ($r\\ge 1$). Conversely, for time-independent $L$-level Hamiltonians at $\\beta=\\mathrm{poly}(L)$, equilibrium Green's functions are BQP-complete already for the single-orbital Anderson model ($N_{\\mathrm{orb}}=1$, $U n_\\uparrow n_\\downarrow$, even with $E/\\Delta=\\mathrm{poly}(L)$ and $1/\\mathrm{poly}(L)$-wide Lorentzians) and a $\\le 4$-wave $12$-mode bosonic impurity; at $\\beta=0$ they are DQC1-complete with $O(\\log L)$ orbitals. Smooth baths are NP-/QMA-hard in $N_{\\mathrm{orb}}$ at low $T$ and BQP-complete for many-fold OTOCs or aperiodic drives. All theorems, algorithms, runtimes, and hardness proofs are verified in Lean 4.",
+   "genre_ids": [
+    "complexity",
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.38288",
+   "title": "Size-accuracy tradeoffs for constant-depth multi-controlled Toffolis with fanouts",
+   "authors": [
+    "Hengyun Zhou"
+   ],
+   "published_at": null,
+   "abstract": "Reducing the depth of quantum circuits is of both fundamental and practical interest: shallow circuits probe the limits of parallel quantum computation while minimizing execution time. Recent work has shown that, with unbounded quantum fanout, any quantum unitary can be implemented in constant depth; however, the spacetime efficiency of such constructions, captured by total circuit size, remains poorly understood. Here, we establish size-accuracy tradeoffs for implementing $n$-qubit multi-controlled Toffoli gates (equivalently, quantum OR gates), a key algorithmic subroutine and foundational building block, in the $\\mathrm{QNC}_f^0$ model of constant-depth quantum circuits with unbounded fanout. For exact implementations and approximations with exponentially small error, we prove a superlinear lower bound on total gate arity, even with unrestricted clean ancillas. Our proof generalizes the light-cone argument by expanding large fanouts into branch histories, isolating many disjoint light cones with few history dependencies, and constructing a witness that separates the circuit from the target gate. Conversely, for superpolynomially small coherent error, we construct constant-depth circuits with linear total gate arity via a linear-size compression to a sublinear-size exact OR based on quantum analogs of locally computable small-bias generators. These results resolve open questions of Hoyer and Spalek and of Takahashi and Tani, revealing tradeoffs between circuit size and accuracy in constant-depth quantum computation.",
+   "genre_ids": [
+    "complexity"
+   ]
+  },
+  {
+   "arxiv_id": "2612.38381",
+   "title": "Quantum Error Correction in Quiver Gauge Theories",
+   "authors": [
+    "Mark Raugas"
+   ],
+   "published_at": null,
+   "abstract": "Motivated by recent work relating non-stabilizerness (\"magic\") to back-reaction in holographic codes, we ask what happens in a skewed stabilizer code when its skew, the small rotation that gives it magic, is gauged. The skew is absorbed into a Gauss constraint, and a non-abelian constraint supplies the area operator of tensor networks with bulk gauge symmetry. We consider quiver gauge theories of D3-branes at Calabi-Yau singularities, where the Gauss law and F-term conditions select the protected chiral operators, and we take the space they span as a code, defined for every quiver gauge theory. The simplest codes with a non-abelian constraint are spaces of intertwiners: exact codes with a logical area operator. At rank two, quiver code states are superpositions of spin networks. We define non-local magic without a Pauli group as the tripartite part $\\mathfrak m$ of the skew. The proto-area depends on the logical entropy at second order in the skew; when the skew leaves the supports of the reference state, this comes from sectors that state does not occupy. On the bonds of a tensor network, quiver cells give a Ryu-Takayanagi formula whose state-dependent part sums the area operators of the cut cells. An orbifold quiver taken as a lattice gives a radial direction within one code, in which the skew of a region follows the number of its plaquettes rather than its boundary, numerically. Seiberg duality can change the correctable errors and wall crossing changes the code. For $\\mathbb C^3/\\mathbb Z_3$ the Berry curvature of the codes over the marginal deformation is given at leading order by a closed formula, has Chern numbers independent of the rank and is not of $tt^*$ type. In a skewed code the defect of the JLMS relation is the Bregman divergence of minus the proto-area, and the response of the proto-area to a skew differs in form and in order from the displacement of an extremal cut.",
+   "genre_ids": [
+    "qec"
+   ]
+  },
+  {
+   "arxiv_id": "2612.38797",
+   "title": "Stacked-plane neutral-atom architecture for efficient fault-tolerant execution: Instruction-set-level capabilities of a megaquop instance",
+   "authors": [
+    "Antoine Cornillot",
+    "Paul Rousset-Rouard",
+    "Evan Philip",
+    "Henrique Silverio",
+    "Pauline Mathiot",
+    "Victor Onofre",
+    "Igor O. Sokolov",
+    "Fran\\c{c}ois-Marie Le R\\'egent",
+    "Loic Henriet",
+    "Mourad Beji",
+    "Philippe Faist",
+    "Pascal Scholl",
+    "Louis Vignoli"
+   ],
+   "published_at": null,
+   "abstract": "Fault-tolerant quantum computers perform syndrome extraction continuously. We propose a neutral-atom architecture designed to make the syndrome extraction cycle simple, efficient, and scalable. Atoms sit in planes stacked along the third dimension, each plane equipped with its own set of controls, which spatially separates atom loading, readout, and processing. Every ancilla then makes the same short hop between planes, whatever the size of the array. Instead of fixed zones, selective sequential illumination of strips of atoms enables high-fidelity entangling gates with strip-level addressability. The architecture is independent of the error-correcting code used for fault-tolerant execution. We describe a concrete instance of the architecture, a megaquop-capable processor holding up to 100 distance-7 surface-code patches, and define its programming layer with a companion logical instruction set architecture (ISA). With this ISA, we evaluate the fault-tolerant arithmetic capability of the processor: we compile adders and magic-state factories at increasing levels of detail, from Clifford+T logical circuits to synchronized ISA programs, and find the largest computation allowed by the processor. Within a failure probability of $10^{-2}$, the processor runs a 22-bit adder in 3.6s. The same methodology applies to any architecture described by such an ISA. Because the architecture is independent of the code, high-rate codes would make the processor more cost-efficient.",
+   "genre_ids": [
+    "ft",
+    "qec"
+   ]
+  },
+  {
+   "arxiv_id": "2612.37820",
+   "title": "Stabilization of a Dissipative Cat Qubit from Ultrastrong Light-Matter Coupling",
+   "authors": [
+    "Alberto Mercurio",
+    "Filippo Ferrari",
+    "Andrea Lanteri",
+    "Lorenzo Fioroni",
+    "Vincenzo Savona"
+   ],
+   "published_at": null,
+   "abstract": "Standard dissipative cat qubits rely on strong pumps to activate a two-to-one photon exchange between a storage and a buffer mode, at a cost in hardware and heating. We show that a two-level system, ultrastrongly coupled to both modes, provides this exchange statically through its virtual excitations: no pump is needed, only a weak resonant drive that feeds the buffer. We derive the induced nonlinearities in closed form and find that the unwanted ones are weak when the ratio between the longitudinal and the transverse coupling is close to the one that maximizes the exchange. In this regime, the bit-flip time grows exponentially with the photon number, until it is capped by the rare real excitations of the two-level system. For a storage quality factor of $5\\times10^{6}$, it exceeds two hours with ten photons at 50~mK, for dephasing times of the two-level system as short as $0.5\\,\\mu$s. The scheme is platform independent and turns ultrastrong light-matter coupling into a resource for pump-free, hardware-efficient bosonic qubits.",
+   "genre_ids": [
+    "hardware",
+    "ft"
+   ]
+  },
   {
    "arxiv_id": "2612.37351",
    "title": "A Fully Black-Box Separation of Key Agreement from Ideal Secret-Key Pseudorandom Codes",
@@ -7169,661 +7809,6 @@
    "genre_ids": [
     "ft",
     "qec"
-   ]
-  },
-  {
-   "arxiv_id": "2612.31358",
-   "title": "4-round (resp. 5-round) Luby-Rackoff Construction is--indeed--a qPRP (resp. qSPRP)",
-   "authors": [
-    "Ritam Bhaumik"
-   ],
-   "published_at": "2026-12-18T18:58:44Z",
-   "abstract": "The Feistel network is one of the most widely studied construction techniques in symmetric-key cryptography, useful both for domain extension of a primitive and for constructing a permutation from an arbitrary (possibly non-invertible) round function. The first security proof was given by Luby and Rackoff (SICOMP '88), who showed that the balanced Feistel network with independent random round functions is a pseudorandom permutation (PRP) with three rounds and a strong pseudorandom permutation (SPRP) with four. The study of its security against quantum adversaries making superposition queries began much later, when the three-round construction was broken with only forward queries (Kuwakado and Morii, ISIT '10). This attack was later extended to four rounds when both forward and inverse queries are available (Ito et al., CT-RSA '19). On the proof side, Hosoyamada and Iwata (Asiacrypt '19) published a proof that four rounds are a quantum pseudorandom permutation (qPRP), but Bhaumik et al. (Asiacrypt '24) found a gap in it, and could recover only non-adaptive security. Adaptive security of four rounds has been open since. We show that four rounds suffice for adaptive qPRP security and five for quantum strong pseudorandomness (qSPRP). Both round counts are optimal. Specifically, for a balanced Feistel network on b-bit halves, we show that an adversary making q forward superposition queries distinguishes four rounds from a uniformly random permutation with advantage at most 1000(q+1)^3/2^(b/2), while for five rounds, an adversary making q queries, with the direction of each query in superposition, has advantage at most 104q^2/2^(b/2). Together with the known distinguishers, these results show that superposition access costs exactly one additional Feistel round in each model. The optimal number of queries for distinguishing either construction remains open.",
-   "genre_ids": [
-    "pqc",
-    "crypto"
-   ]
-  },
-  {
-   "arxiv_id": "2612.30993",
-   "title": "When do different routes agree? A multiscale invariant of noisy directed networks",
-   "authors": [
-    "Kaiyue He",
-    "Guo-Wei Wei"
-   ],
-   "published_at": null,
-   "abstract": "Data on a network often consist of a linear map for every arrow of a quiver. Two paths with the same source and target then give two composite maps, and when the maps come from measurements, the composites agree only approximately. We ask at which tolerance they agree. For each tolerance, we impose on the path algebra the relations between pairs of parallel paths that agree at that tolerance, and we follow the Tor groups of the resulting algebras as the tolerance grows. This yields a barcode, the persistent Tor of the quiver. We prove that the barcode is stable under perturbations of the data and that it is not determined by the numbers of classes of paths. In degree one, with constant coefficients, a bar is a cycle of the underlying graph formed by two parallel paths, and it ends at the tolerance at which the two paths agree. In degree two, with coefficients in simple modules, a bar is a relation between two paths that does not follow from relations between shorter paths. At a fixed tolerance, these groups are described by results of Webb; our results concern their dependence on the tolerance. We work out an example from the calibration of quantum gates: two matrices on a quiver and a copy of them with errors. The long bars of degree two recover the identities between products of the exact matrices, and each identity receives a basis-independent measure of its violation. Finally, we outline applications to freight transport, materials synthesis, and quantum simulation.",
-   "genre_ids": [
-    "other"
-   ]
-  },
-  {
-   "arxiv_id": "2612.30425",
-   "title": "Two-fluid hydrodynamics with fermionic quasiparticles in a superfluid Fermi gas",
-   "authors": [
-    "Pierre-Louis Taillat",
-    "Hadrien Kurkjian"
-   ],
-   "published_at": null,
-   "abstract": "We derive the transport coefficients of two-fluid hydrodynamics in a superfluid Fermi gas including second-order effects in the scattering length $a$. We first dress the fermionic atoms into Landau quasiparticles, which renormalizes their mass and interactions. In the superfluid phase, the Landau quasiparticles turn into Bogoliubov quasiparticles (bogolons) which form the dominant contribution to the normal fluid in the Bardeen-Cooper-Schrieffer (BCS) regime. In the hydrodynamic limit, the superfluid in local equilibrium is entirely described by its phase $\\theta$ and the relaxation arises through collisions among bogolons. The non-conservation of the bogolon number gives rise to a phase viscosity $\\zeta_{\\rm s}$ (or $\\zeta_3$), which relaxes the gradients of the superfluid counterflow. Treating the collision integral without a relaxation-time approximation, we derive systematic expressions for $\\zeta_{\\rm s}$ (along with the shear viscosity $\\eta$ and thermal conductivity $\\kappa$, already present in the normal phase) as functions of temperature. Near $T_{\\rm c}$, $\\zeta_{\\rm s}$ diverges as $1/\\sqrt{T_{\\rm c}-T}$ revealing the progressive restoration of the quasiparticle-number conservation, while $\\eta$ and $\\kappa$ exhibit cusps. These behaviors are observable in the attenuation of second sound, and can serve as a points of comparison for measurements performed at unitarity.",
-   "genre_ids": [
-    "other"
-   ]
-  },
-  {
-   "arxiv_id": "2612.30141",
-   "title": "Stiefel--Whitney Parents of Anomalous Floquet Phases",
-   "authors": [
-    "Volker Karle"
-   ],
-   "published_at": null,
-   "abstract": "Anomalous Floquet phases host chiral edge modes in every quasienergy gap despite vanishing band Chern numbers, and the gap closings that separate them from trivial phases are generically accidental and occur one gap at a time. We show that they can descend from a gapless parent of the stroboscopic operator, the cyclic Floquet metal, in which these closings are enforced: its second Stiefel--Whitney number forces an odd number of Dirac cones between every pair of neighboring quasienergy bands, for any number of bands, a configuration forbidden in static band structures by the fermion doubling theorem. A suitable mass term that breaks the protecting symmetry gaps all cones together and, depending on its sign, turns the metal into a trivial or an anomalous Floquet insulator. The Stiefel--Whitney number also fixes the parity of the accompanying jumps in the quantized Floquet magnetization and axion coupling. We construct explicit drives, including a nearest-neighbor kagome protocol for three bands.",
-   "genre_ids": [
-    "other"
-   ]
-  },
-  {
-   "arxiv_id": "2612.29354",
-   "title": "Search for a gapped $\\mathbb{Z}_2$ spin liquid at the stripe-to-spiral transition of the triangular-lattice $J_1$-$J_2$ Heisenberg antiferromagnet",
-   "authors": [
-    "Philipp Schmoll",
-    "Jan Naumann",
-    "Roberto Losada",
-    "Jens Eisert",
-    "Yasir Iqbal"
-   ],
-   "published_at": null,
-   "abstract": "Large-$N$ theory predicts that a noncollinear magnet disordered by quantum fluctuations can become a gapped $\\mathbb{Z}_2$ spin liquid. Field-theoretical arguments place this state next to incommensurate spiral order, near the boundary with a collinear phase. Establishing such a ground state in a simple spin-rotation-invariant Heisenberg model remains an open problem. We examine one such candidate, the spin-$1/2$ $J_1$-$J_2$ Heisenberg antiferromagnet on the triangular lattice for $J_2/J_1\\geq1$, where collinear stripe order gives way continuously to an incommensurate spiral in the classical limit. Early spin-wave studies disagreed on whether magnetic order survives at this transition, and the incommensurate pitch is difficult to resolve on finite clusters or with fixed unit cells. Using a three-site coarse-grained spiral projected entangled-pair state ansatz, we determine the ordering wave vector $\\mathbf{k}=(0,k)$ variationally by minimizing the energy directly in the thermodynamic limit. Stripe order with $\\mathbf{k}=(0,\\pi)$ persists up to $J_2/J_1\\simeq1.45$, well beyond the classical boundary at $J_2/J_1=1$. The optimized wave vector then evolves smoothly towards $\\mathbf{k}=(0,2\\pi/3)$, which describes coplanar $120^\\circ$ order on three decoupled triangular sublattices in the limit $J_2/J_1\\rightarrow\\infty$. Finite-bond-dimension extrapolations give an ordered moment of about $60\\%$ of its classical value throughout $1\\leq J_2/J_1\\leq2$, with a shallow minimum near the stripe-to-spiral transition. We find no evidence for an intervening nonmagnetic phase. The persistence of magnetic order is consistent with the stripe state softening along only one lattice direction.",
-   "genre_ids": [
-    "other"
-   ]
-  },
-  {
-   "arxiv_id": "2612.31186",
-   "title": "Algebraic approach to decoherence: why boundary terms are harmless",
-   "authors": [
-    "Jules Mas",
-    "Lucas Pinol",
-    "Vincent Vennin"
-   ],
-   "published_at": null,
-   "abstract": "Decoherence is usually described by tracing out an environment, which presupposes that the system is a tensor factor of the global Hilbert space. This assumption fails, or becomes ambiguous, in many situations, from identical particles to gauge theories. It already does for two harmonic oscillators: a boundary term in the action leaves the dynamics unchanged but redefines the canonical momenta, and thereby changes the purity obtained by partial trace. We formulate decoherence instead in terms of the algebra generated by the accessible observables. The reduced state is then a classical distribution over sectors labelled by the centre of this algebra, each carrying a quantum state, so that purity and entropy split into classical and quantum contributions. We apply this framework to coupled qubits and oscillators. Defining the system through its position and velocity yields results free of boundary-term ambiguities. For interactions non-linear in the velocity, a variable that one would naively assign to the environment now enters the algebra as a classical variable, and decoherence indicators reflect its statistical spread.",
-   "genre_ids": [
-    "foundations"
-   ]
-  },
-  {
-   "arxiv_id": "2612.31086",
-   "title": "Boundary and gate dependence of the dephasing response in kicked Ising circuits",
-   "authors": [
-    "Longhui Shen",
-    "Fangzhou Jin"
-   ],
-   "published_at": null,
-   "abstract": "Weak dephasing can either enhance or suppress the staggered magnetization remaining after a kicked Ising quench. Here we determine what controls the sign of this linear response for a \\Neel{} state on a square lattice subject to independent Pauli errors after each gate. After three kicks, the local response at any spin depends on at most 13 sites, so counting boundary and interior neighborhoods yields the exact lattice-size dependence of the spatial mean. When each transverse rotation is decomposed into two Hadamard gates flanking a phase rotation, the spatial mean reverses sign between open $8\\times8$ and $10\\times10$ lattices because dephasing between the Hadamards acts as an effective transverse fault and overwhelms two nearly canceling bulk sublattice contributions. Replacing that sequence with a direct transverse rotation restores a positive bulk response at the same rotation angles and total single-qubit error weight. To distinguish genuine sign reversals from numerical artifacts near a cancellation, we derive deterministic truncation bounds on the response derivatives during backward Pauli propagation. These bounds resolve the three-kick boundary crossover and, for a second parameter set, establish a positive dephasing response after five kicks on both 100- and 144-spin open lattices.",
-   "genre_ids": [
-    "foundations"
-   ]
-  },
-  {
-   "arxiv_id": "2612.30464",
-   "title": "Self-testing all pure entangled states in a standard Bell experiment",
-   "authors": [
-    "Yunguang Han",
-    "Xingyuan Bu"
-   ],
-   "published_at": null,
-   "abstract": "Self-testing certifies a quantum state from correlations between distant laboratories without prior knowledge of the measuring devices. Previous results cover all bipartite pure entangled states and all pure entangled states with one target qubit per party. Here we show that every pure entangled state of finitely many parties in arbitrary finite local dimensions admits a self-test in a standard Bell experiment. No additional observers or auxiliary entanglement are required. In higher dimensions, different partners may probe different subspaces of the same local system. Joint outcomes at two sites relate these subspaces at a third, where common measurement settings reveal interference between levels probed by different partners. For any prescribed finite family of local projective measurements on the reduced supports, we construct a finite Bell experiment whose exact correlations certify the state and the measurements under the same local isometries. The result holds for every finite-dimensional realization and allows a possibly coherent choice of complex conjugation shared within each entangled factor.",
-   "genre_ids": [
-    "foundations"
-   ]
-  },
-  {
-   "arxiv_id": "2612.29974",
-   "title": "Bipartite Nonsignalling Resources and Tripartite Quantum States Are Not Universal for Tripartite Nonsignalling Correlations",
-   "authors": [
-    "Claude Cr\\'epeau",
-    "R\\'emi Ligez",
-    "Gurleen Padda",
-    "Dave Touchette"
-   ],
-   "published_at": null,
-   "abstract": "A central question in the study of Bell nonlocal correlations is whether there exists a universal unit of nonlocality, by which any nonsignalling (NS) correlation can be simulated using local operations and shared randomness. The Popescu-Rohrlich (PR) box was proposed as a candidate unit, and while it can approximate all bipartite NS correlations, it is known to be insufficient for reproducing certain tripartite quantum correlations. Motivated by the observation that PR boxes cannot be used to reproduce quantum teleportation, we study a resource set that contains all bipartite NS resources and tripartite quantum states, which can be used to simulate classical-quantum PR boxes and tripartite quantum states. We show that there exists a three-player nonlocal game that cannot be won perfectly using a finite number of bipartite NS resources and tripartite quantum states, and we identify a black-box tripartite NS resource that can win this game perfectly. Consequently, there exists a tripartite NS correlation that cannot be perfectly simulated by the aforementioned resource set.",
-   "genre_ids": [
-    "foundations"
-   ]
-  },
-  {
-   "arxiv_id": "2612.29702",
-   "title": "Reconstructing rotational coherence with nonresonant ultrafast pulses: Interferometric suppression of single-population readout bias",
-   "authors": [
-    "J. Martin Berglund",
-    "J. A. Franco-Villafa\\~ne"
-   ],
-   "published_at": null,
-   "abstract": "Nonresonant ultrafast pulses convert molecular rotational coherence into a measurable state population, but the same broadband interaction transfers population beyond the states whose coherence is sought. We examine the reconstruction of an initially unknown, possibly mixed coherence between $\\ket{J=0,m=0}$ and $\\ket{J=2,m=0}$ from one state-resolved population recorded in three settings. A calibrated rotor propagator makes this measurement informationally complete even in the presence of laser-induced leakage: leakage alone does not bias ideal tomography. The systematic limitation instead arises when a population detector retains an incompletely characterized response to the leaked rotational states. For a calibrated population-sensitive readout we derive a sharp bound $|\\Delta\\rho_{02}|\\leq G\\delta$, where $G$ depends only on the pulse sequence and a single dimensionless tolerance $\\delta$ characterizes the residual readout response; no detection efficiency is assigned. Interference between two pulses suppresses the leading $J=2\\rightarrow4$ transfer while retaining sensitivity to the initial coherence. In a rigid-rotor calculation using MgH$^+$ to set laboratory scales, a balanced pair of 50-fs Gaussian pulses reduces $G$ from $0.448$ to $0.0196$ relative to an optimized single pulse at a common intrinsic counting-cost ceiling. The mechanism and bound apply to nonresonantly driven linear rigid rotors with nonzero polarizability anisotropy, independently of whether the molecule is neutral or ionic. We distinguish the assumed initial-state support and optical feasibility from claims established by the rotational model.",
-   "genre_ids": [
-    "foundations"
-   ]
-  },
-  {
-   "arxiv_id": "2612.31349",
-   "title": "An exponential gap in fixed-block estimates of quantum capacity",
-   "authors": [
-    "Yuyao Jian"
-   ],
-   "published_at": null,
-   "abstract": "The quantum capacity of a noisy channel is the largest rate at which it can reliably transmit quantum states. Computing this rate generally requires optimizing the coherent information over blocks of channel uses. In some families no fixed block length suffices even to detect positive capacity. Here we show that a single use can locate the transmission threshold exactly while giving an exponentially poor estimate of the rate. We consider a qubit erasure channel in which a partial measurement leaks information to the environment whenever the qubit survives. As the erasure probability approaches one half from below, the capacity vanishes quadratically in the distance to threshold. At every fixed block length the maximum coherent information per use stays positive but vanishes exponentially in the inverse distance. For one member of this family, even the optimal two-use input gives less than $10^{-14}$ of capacity. A mixture of the vacuum and a single excitation spread over 1,805 sites gives more than 85 per cent. Removing coherence between the sites preserves all one-site states but makes the coherent information negative.",
-   "genre_ids": [
-    "qit"
-   ]
-  },
-  {
-   "arxiv_id": "2612.31076",
-   "title": "The double category of quantum functions and relations",
-   "authors": [
-    "Adina Goldberg"
-   ],
-   "published_at": null,
-   "abstract": "We introduce a framework for reasoning about finite quantum structures: The double category $\\mathbb{Q}\\textbf{Rel}$ of finite quantum sets, functions, and binary relations builds on the work of Weaver, Kornell, Musto, Reutter, and Verdon. It is a candidate for a $\\dagger$-compact double category in the sense that there is a $\\dagger$ structure on squares that is compatible with the duals structure. The 2-categories $\\textbf{QSet}$ of finite quantum sets and quantum functions, and $\\textbf{qRel}$ of finite quantum sets and binary relations arise as the vertical and horizontal 2-categories of $\\mathbb{Q}\\textbf{Rel}$ and a subcategory $\\mathbb{Q}\\textbf{Rel}_1$ respectively. Restricting to classical objects, morphisms, and squares recovers the double category $\\mathbb{R}\\textbf{el}$ of finite sets, functions, and binary relations. We suggest initial applications to the theories of quantum graphs (from operator algebras) and quantum games (from quantum information theory).",
-   "genre_ids": [
-    "qit"
-   ]
-  },
-  {
-   "arxiv_id": "2612.30566",
-   "title": "Quantifying Entanglement Structure via Schmidt Uniformity: A Gini-Based Approach",
-   "authors": [
-    "Xue Yang",
-    "Yun-Tong Xu",
-    "Shao-Ming Fei",
-    "Ming-Xing Luo"
-   ],
-   "published_at": null,
-   "abstract": "Entanglement measures based solely on the von Neumann entropy, as well as certain existing concurrence-type entanglement quantifiers, may diverge or saturate asymptotically with the increasing local dimension, while also failing to distinguish states with identical entropy but different Schmidt spectral distributions. To address this limitation, we introduce a new entanglement measure, the Gini-Uniformity entanglement, constructed from the Schmidt coefficients of bipartite pure states. We verify that it satisfies all the axioms of a legitimate entanglement measure and quantifies the uniformity of the Schmidt spectrum. We further derive an analytical lower bound for the Gini-Uniformity entanglement based on the positive partial transpose and realignment criteria. Moreover, we establish monogamy relations for the Gini-Uniformity entanglement, showing the distinct features from that of known entanglement measures. We present a many-body entanglement indicator from Gini-Uniformity entanglement, which detects the genuine tripartite entanglement even when the conventional tangle fails.",
-   "genre_ids": [
-    "qit"
-   ]
-  },
-  {
-   "arxiv_id": "2612.30440",
-   "title": "Parallel Composition of Quantum Differential Privacy: The Role of Measurement Restrictions",
-   "authors": [
-    "Ji Guan",
-    "Yecheng Qin"
-   ],
-   "published_at": null,
-   "abstract": "Parallel composition is a basic principle of classical differential privacy: mechanisms acting on disjoint parts of a dataset admit a joint guarantee that is exactly as strong as the weakest component. For quantum channels, independently acting components may receive entangled inputs, and their outputs may be read by collective measurements, so whether the classical maximum rule survives is not clear. We study this question under Aaronson and Rothblum's local-operation notion of neighboring states, a natural quantum extension of classical single-record adjacency, and use the full privacy profile, which captures pure and approximate quantum differential privacy at once. When the changed input register is a qubit, we characterize the profile exactly through semidefinite programs on two-dimensional subspaces of the unchanged registers, with dual certificates that verify privacy without searching over inputs. We prove that the entire profile obeys the maximum rule against product, LOCC, separable, and PPT measurements for arbitrary entangled inputs and with no privacy assumption. In particular, the composite is exactly as pure-private as its least private component. Against unrestricted global measurements, the rule fails even for two copies of the depolarizing channel with parameter $1/5$. We bound the loss by an explicit factor determined by the pure-privacy factors of the unchanged channels, and recover the maximum rule whenever these factors are at most $2$, which for depolarizing channels is exactly the entanglement-breaking regime $p\\geq2/3$. At $\\varepsilon=0$, the privacy profile is the dual of a quantum transport norm on states. We compute this dual via four-dimensional semidefinite programs, and the norm contracts under every tensor product of qubit channels by a coefficient we determine exactly, which sharpens a recent condition for noisy circuits to forget their input.",
-   "genre_ids": [
-    "qit"
-   ]
-  },
-  {
-   "arxiv_id": "2612.30092",
-   "title": "Wigner entropy production in Gaussian continuous-variable systems: Geometric decomposition and relaxation time bound",
-   "authors": [
-    "Hao Xu",
-    "Ziyu Xie",
-    "Junjie Liu"
-   ],
-   "published_at": null,
-   "abstract": "Although the dynamics of Gaussian systems is fully determined by the first-order and second-order moments, how each moment contributes to the overall entropy production has remained unclear. We show that the Wigner entropy production, a phase-space measure of irreversibility for Gaussian continuous-variable systems, decomposes into two terms that depend separately on the first-order and second-order moments and have clear geometric interpretations. Specifically, the first-moment term captures the displacement of the center of the Wigner function during the evolution, whereas the second-moment term captures its deformation. Both contributions are nonnegative and decay monotonically, yielding a geometric decomposition of the Wigner entropy production. Moreover, using the monotonic decay of these two contributions, we introduce the mean relaxation times of the two channels to characterize the relaxation timescales of the corresponding Gaussian relaxation dynamics. We further derive upper and lower bounds on the mean relaxation times of the two channels. These bounds connect the relaxation timescales to diffusion and steady-state fluctuations. We illustrate these results in three representative models. Our findings provide a geometric description of Gaussian relaxation and relate its irreversible character to the displacement and deformation processes in the phase space.",
-   "genre_ids": [
-    "qit"
-   ]
-  },
-  {
-   "arxiv_id": "2612.29887",
-   "title": "Sequential LOCC Operation of Networked Quantum Batteries: Ising Criticality and Coherent versus Dissipative Feedback",
-   "authors": [
-    "Md Shoyib Hassan",
-    "Hasibul Hasan"
-   ],
-   "published_at": null,
-   "abstract": "Networks of two-qubit quantum-energy-teleportation cells, prepared in the top eigenstate of the coupled Hamiltonian (fully charged) and operated by one-way local operations and classical communication (LOCC), are analyzed for path, star and ring topologies. Path and ring networks map exactly onto a dimerized transverse-field Ising chain, so the fully charged state has an Ising transition at a critical intercell coupling; equal field and couplings lie in the ordered phase. In this protocol class, sequential schedules reduce to information patterns, receiver operations that ignore the outcomes never raise a local energy, and the optimal feedback given neighboring outcomes is a closed-form measure-and-prepare map. Up to the critical point, where the fully charged state is unique, coherent own-outcome feedback falls to 29.95% of the single-cell optimum at criticality, whereas dissipative neighbor-outcome feedback retains 77.75% (bulk, equal field and intracell coupling). An exact identity assigns the coherent-dissipative difference on the same outcomes to conditional-state impurity. Above the critical point, the results depend on whether the state is a parity-cat eigenstate or symmetry broken. Noise-model simulations of a preparation-independent witness indicate that the communication advantage of one cell could be certified under explicit assumptions, but not yet that of a coupled network.",
-   "genre_ids": [
-    "qit"
-   ]
-  },
-  {
-   "arxiv_id": "2612.31332",
-   "title": "Investigation of single graphene quantum dots - hexagonal boron nitride heterostructures",
-   "authors": [
-    "Suman Sarkar",
-    "Hugo Levy-Falk",
-    "Oc\\'eane Capelle",
-    "Daniel Medina-Lopez",
-    "Cynthia Banga-Kpako",
-    "Kenji Watanabe",
-    "Takashi Taniguchi",
-    "Yannick Chassagneux",
-    "Christophe Voisin",
-    "St\\'ephane Campidelli",
-    "Jean-S\\'ebastien Lauret"
-   ],
-   "published_at": null,
-   "abstract": "hBN is a promising surface for hosting single emitters, particularly for quantum sensing applications. Here, we show that it is possible to isolate single graphene quantum dots, quantum emitters with high fluorescence quantum yield and dipole moment, at the surface of hexagonal Boron Nitride. Their optical properties are investigated both at room and cryogenic temperatures. Linewidths close to the resolution of our setup (hundreds of $\\mu$eV) are reported. A statistical study of hundreds of individual objects shows that the local environment of graphene quantum dots on the surface of hBN is highly diverse and that this diversity evolves with temperature. Finally, the observation of a modification in the vibronic coupling of graphene quantum dots at specific surface sites paves the way to engineering their optical properties by controlling hBN defects.",
-   "genre_ids": [
-    "sensing"
-   ]
-  },
-  {
-   "arxiv_id": "2612.31104",
-   "title": "Field-Resolved Terahertz Superbunching Driven by Bright Squeezed Vacuum",
-   "authors": [
-    "Xu Sun",
-    "Zhihui Lyu",
-    "Yuxuan Zhang",
-    "Mingyue Wang",
-    "Haizhong Wu",
-    "Tao Jiang",
-    "Jinlei Liu",
-    "Xiaowei Wang",
-    "Jing Zhao",
-    "Dongwen Zhang",
-    "Zengxiu Zhao"
-   ],
-   "published_at": null,
-   "abstract": "The photon-number fluctuations of bright squeezed vacuum (BSV) can strongly influence the yield and photon statistics of nonlinear optical processes. Here, we investigate how these fluctuations manifest themselves in both the photon statistics and the electric-field waveforms of terahertz (THz) pulses generated by optical rectification of BSV. Using single-shot electro-optic sampling, we reconstruct the electric-field waveform of each THz pulse. As the pump bunching increases, the THz second-order intensity correlation function $g_T^{(2)}$ rises from 1.5 to 11.3 and is broadly consistent with predictions from the second- and fourth-order photon-number moments of the pump. Substantial changes in THz bunching are observed even at nearly constant mean peak field. In the most strongly bunched ensemble, the pulses in the top 0.1% by peak field have a mean peak field 10.4 times the ensemble mean. After amplitude normalization and temporal alignment, THz waveforms remain highly similar within each ensemble. Single-shot measurements further resolve femtosecond-scale relative delays and indicate residual spectral-phase variations at high fields. The ability to control photon statistics and resolve individual electric-field waveforms opens a route to investigating the role of rare high-field events in nonlinear THz spectroscopy.",
-   "genre_ids": [
-    "sensing"
-   ]
-  },
-  {
-   "arxiv_id": "2612.30802",
-   "title": "Gravimetry from a moving platform using a strapdown cold-atom interferometer",
-   "authors": [
-    "Yannick Bidel",
-    "Alexandre Mainos",
-    "Sarah Darmon",
-    "C\\'edric Blanchard",
-    "Nassim Zahzam",
-    "Alexandre Bresson",
-    "Alexis Bonnin",
-    "Sylvain Schwartz",
-    "Malo Cadoret",
-    "Benoit Kaczmarczuk",
-    "Quentin Beaufils",
-    "Franck Pereira dos Santos",
-    "Laura Faure",
-    "C\\'edric Majek",
-    "Thibaut Dufour",
-    "Fagher Wahab",
-    "Tim Enzlberger Jensen"
-   ],
-   "published_at": null,
-   "abstract": "Atom interferometry is a promising technology for marine and airborne gravimetry, as it requires no calibration and is inherently drift-free. However, its implementation typically relies on a bulky gyro-stabilized platform to maintain the instrument's alignment with the gravity vector despite carrier motion. Here, we present an onboard cold-atom gravimeter capable of operating without such a platform, thereby significantly reducing its size, weight, and power consumption. The instrument is based on the hybridization of a cold-atom interferometer with classical accelerometers and gyroscopes. Using a hexapod to reproduce simulated carrier motions, we performed gravity measurements with root-mean-square (RMS) errors of 0.14 mGal under airborne motion conditions and 0.33 mGal under marine motion conditions. Compared with a gyro-stabilized atom gravimeter operating under the same conditions, our instrument achieves comparable precision under marine motion and a twofold improvement under airborne motion. This work paves the way for the development of miniaturized onboard cold-atom inertial sensors for geodesy, geophysics, and navigation.",
-   "genre_ids": [
-    "sensing"
-   ]
-  },
-  {
-   "arxiv_id": "2612.30100",
-   "title": "Moment-constrained certification of bosonic superposition states",
-   "authors": [
-    "\\v{S}imon Br\\\"auer",
-    "Jan Provaz\\'ik",
-    "Michal Matul\\'ik",
-    "Petr Marek",
-    "Jarom\\'ir Fiur\\'a\\v{s}ek"
-   ],
-   "published_at": null,
-   "abstract": "We introduce a simple framework for certifying bosonic superposition states without full quantum-state tomography. A vanishing expectation value of a suitably designed positive semi-definite operator $\\hat{C}$ restricts the state to a low-dimensional subspace, the kernel of $\\hat{C}$, and the expectation value of one additional operator faithfully and reliably resolves the desired superposition within this subspace. We develop this construction for coherent cat states, superpositions of oppositely squeezed vacua, and superpositions of Fock states. Our constructions employ operators whose expectation values are experimentally easily accessible in a typical quantum-optical setting. For imperfect state preparation, we show how to obtain bounds on fidelity and symmetry observables through convex optimization. Our results reveal that highly non-classical states with infinite stellar rank can be reliably characterized using a small targeted set of experimentally accessible operator expectation values.",
-   "genre_ids": [
-    "sensing"
-   ]
-  },
-  {
-   "arxiv_id": "2612.28593",
-   "title": "Squeezed Gravitons as a probe of Quantum Gravity",
-   "authors": [
-    "Panagiotis Dorlis",
-    "Nick E. Mavromatos",
-    "Sarben Sarkar"
-   ],
-   "published_at": null,
-   "abstract": "Despite decades of serious theoretical work, Quantum Gravity still eludes us. The quantum nature of the gravitational interaction, if any, remains experimentally untested. One major challenge is the difficulty of detecting individual gravitons, the hypothetical quantum particles of the gravitational field. Dyson argued that such a detection might be fundamentally impossible, since a detector sensitive enough to register a single graviton could collapse into a black hole. However, this does not necessarily rule out the possibility of detecting quantum effects of gravity through collective phenomena. Recently we have presented an astrophysical mechanism whereby rotating black holes surrounded by clouds of massive axion-like particles can generate large numbers of correlated squeezed gravitons. In this talk, we explore how the above quantum gravitational effects might manifest themselves in gravitational-wave detectors through quantum ``noise'' in the state of the squeezed gravitons, whose statistical properties reflect the underlying quantum state of the gravitational field. Under suitable conditions, these could give rise to gravitational-wave signals exhibiting non-classical features, such as sub-Poissonian statistics and entanglement between polarisation states. For an illustrative long-lived-cloud benchmark, we estimate a strong suppression of squeezed-graviton occupation in the soft-partner momentum region associated with coherent resonance, compared with the dominant squeezed-vacuum channel. We conclude with a brief discussion of the mathematical framework for identifying these signatures in future interferometric detectors and of the prospects for their experimental detection.",
-   "genre_ids": [
-    "other",
-    "sensing"
-   ]
-  },
-  {
-   "arxiv_id": "2612.31012",
-   "title": "All-microwave CNOT through a strongly $ZZ$-coupled mediator transmon with hardware-aware optimal control",
-   "authors": [
-    "Aviv Glezer Moshe",
-    "Guido Menichetti",
-    "Marco Riccardi",
-    "Giuseppe Colletta",
-    "Daniele De Bernardis",
-    "Mos\\`e Guerini",
-    "Rossella Balice",
-    "Aldo Tarascio",
-    "Vittorio Giovannetti",
-    "Marco Polini",
-    "Francesco Caravelli",
-    "Daniel Szombati"
-   ],
-   "published_at": null,
-   "abstract": "Globally driven architectures reduce the wiring of superconducting processors by driving groups of qubits with shared pulses. We demonstrate their entangling gate: an all-microwave CNOT between the edge transmons of a three-transmon chain with fixed couplings. The middle transmon mediates it through $ZZ$ couplings of $-10.8$ and $-182$~MHz; the direct coupling is $-1.6$~MHz. The edge qubits share one pulse envelope, optimized with the measured drive-line responses. The 120-ns gate, 0.38 of the direct-coupling limit, has a fidelity of $0.950\\pm0.011$ over 25 tomography runs, heralded on the mediator.",
-   "genre_ids": [
-    "hardware"
-   ]
-  },
-  {
-   "arxiv_id": "2612.30733",
-   "title": "Superfluorescence emission in a YPO$_4$:Er$^{3+}$ single crystal at a telecommunication wavelength",
-   "authors": [
-    "K. I. Gerasimov",
-    "M. M. Minnegaliev",
-    "I. V. Brekotkin",
-    "S. A. Moiseev",
-    "M. N. Popova",
-    "M. C. Chou"
-   ],
-   "published_at": null,
-   "abstract": "This work presents an investigation of superfluorescence of YPO$_{4}$:Er$^{3+}$ single crystal at temperatures of 3.5-18 K. Strong telecom wavelength ($\\sim$ 1.5 $\\mu$m) superfluorescence emission at various wavelength of laser pumping was demonstrated. Different modes of superfluorescence were observed for pulsed and continuous pumping. The superfluorescence demonstrated ringing regime at pulsed pumping. Dependencies of time delay, peak power, energy of all superfluorescence, temporal duration of pulse and their fluctuations from the energy of the pumping pulse were investigated and analyzed. With continuous pumping, we found that superfluorescence can be transformed into Dicke laser generation. Two distinct emission regimes of superfluorescence have been established experimentally: a new oscillatory mode, arising under continuous pumping of an excited, superfluorescence atomic level, and an unusual giant-pulse formation mode, triggered by abrupt turn-off of that pumping. The physical causes of this effect are discussed. Theoretical and numerical studies of superfluorescence were carried out and its main physical properties are discussed.",
-   "genre_ids": [
-    "hardware"
-   ]
-  },
-  {
-   "arxiv_id": "2612.29250",
-   "title": "Optimizing Majorana parity qubits in hybrid quantum-dot-based Kitaev chains",
-   "authors": [
-    "Miguel Alvarado",
-    "D. Michel Pino",
-    "Maria Jos\\'e Calder\\'on",
-    "Rub\\'en Seoane Souto",
-    "Ram\\'on Aguado"
-   ],
-   "published_at": null,
-   "abstract": "Artificial Kitaev chains, built from quantum-dots coupled through superconductor-semiconductor hybrid segments, offer a bottom-up route to Majorana zero modes. Recent experiments have demonstrated sweet-spots, single-shot parity readout and coherent parity oscillations between two chains, realizing the first Majorana parity qubit. As qubit operations are not topologically protected, the coupler between the chains is critical for coherence. We develop a microscopic framework for hybrid quantum-dot arrays including $1/f$ charge noise, linking qubit dynamics and dephasing directly to experimental gate voltages. We uncover the distinct dephasing regimes and their underlying microscopic mechanisms, and show that replacing a normal quantum-dot coupler with a proximitized hybrid segment introduces noise sweet-spots and suppresses near-resonance dephasing. Together with holistic, noise-aware optimization of the Majorana sweet spots, this architecture enables fast ($\\sim 100$ MHz) coherent operations with quality factors above $10^2$ in extended chains.",
-   "genre_ids": [
-    "hardware"
-   ]
-  },
-  {
-   "arxiv_id": "2612.31274",
-   "title": "Primitive Gates for $\\Sigma(36\\times 3)$ on a Heterogeneous Qudit Architecture",
-   "authors": [
-    "Denis Bitnaya",
-    "Henry Lamm",
-    "Edison M. Murairi"
-   ],
-   "published_at": null,
-   "abstract": "We construct the primitive gates for simulations of pure SU(3) gauge theory with the 108-element discrete subgroup $\\Sigma(36\\times3)$ on a register of a quheptacosadit ($d=27$) and a ququart ($d=4$). As native gates we take SNAP and displacement gates on each bosonic mode and, as the entangling gate, a joint SNAP gate on two modes. The multiplication gate needs this gate on two $d=27$ modes, which has not been demonstrated. We compile every piece into layers of these gates, with fidelities evaluated on 120 Fock levels. One Trotter step of a single plaquette then requires 2437 layers when the total infidelity of the compiled pieces is at most $10^{-3}$. These numbers set targets for hardware. With the fastest measured SNAP gates one Trotter step takes milliseconds, and a total error of 1\\% per step requires a hardware error per layer of about $4\\times10^{-6}$. For photon loss alone in the register that is acted on, this means a cavity lifetime of about 5~s at a layer time of $1.55~\\mu$s, which assumes a simulated fast SNAP gate, and about 20~s if the idle registers lose photons at the same rate.",
-   "genre_ids": [
-    "sim",
-    "hardware"
-   ]
-  },
-  {
-   "arxiv_id": "2612.30780",
-   "title": "Frame-based simulation of Lindblad dynamics via continuous-time Markov chains",
-   "authors": [
-    "Sam Slezak",
-    "Omar Fawzi",
-    "Tony Jin",
-    "Daniel Stilck Fran\\c{c}a",
-    "Mischa Woods"
-   ],
-   "published_at": null,
-   "abstract": "Classical Monte Carlo simulation of quantum dynamics is limited by a sign problem whose severity depends on the chosen representation. Frame theory has recently appeared as a promising direction to unify a broad class of classical simulation strategies for noisy quantum circuits into a single quasiprobability Monte Carlo scheme. We extend this formalism to continuous time and show that the relevant quantity for computability is a frame- and gauge-dependent bound on the growth of stochastic trajectory weights. We then introduce a new frame, which we call the Pauli parity frame, and derive within it a necessary and sufficient criterion for this growth rate to vanish. In particular, for unital local noise, this implies that there is a threshold value for the noise above which Pauli sparse observable estimation through classical Monte Carlo sampling is efficient by Gillespie's algorithm, with rigorous polynomial sample-complexity and runtime bounds. We illustrate this with various numerical experiments demonstrating that even when the noise is weak enough that our guarantees do not apply, the algorithm can still track the evolution of local observables through to equilibrium, and with a demonstration that in the certified regime the technique still simulates evolutions with significant entanglement and magic. Finally, we show that, surprisingly, there exists a noisy metrology protocol with noise above the threshold for our method to be efficient at all times where local Heisenberg scaling can still be achieved.",
-   "genre_ids": [
-    "sim"
-   ]
-  },
-  {
-   "arxiv_id": "2612.29881",
-   "title": "Area-Law Embedding of Volume-Law Chaos in an Ergodic Sea",
-   "authors": [
-    "Peng-Fei Zhou",
-    "Shi-Ju Ran"
-   ],
-   "published_at": null,
-   "abstract": "Exponentially large chaotic subspaces inside an ergodic sea evade single-state tensor networks and global spectral probes. We show that embedding complexity decouples from eigenstate entanglement: shallow-circuit partial isometries and effective Hamiltonians remain area-law for volume-law eigenstates. On a spin ladder ($N\\le 80$; local dynamics $N\\le 20$) and $\\mathbb{Z}_2$ lattice gauge theory ($N\\le 31$), compression predicts un-postselected local observables and restricted equilibrium past eigenstate melting and resolves hidden crossovers and spatial doorways without diagonalization.",
-   "genre_ids": [
-    "sim"
-   ]
-  },
-  {
-   "arxiv_id": "2612.29531",
-   "title": "Pushing tensor networks to the limit: 1 million qubits quantum annealing simulation",
-   "authors": [
-    "Ilia A. Luchnikov",
-    "Stefano Carrazza",
-    "Leandro Aolita"
-   ],
-   "published_at": null,
-   "abstract": "Belief propagation (BP) has turned graph tensor networks into a practical tool for simulating the dynamics of large quantum systems with nontrivial geometry. In existing implementations, however, BP and the gauging and truncation routines built on top of it are executed tensor by tensor, which leaves modern accelerators idle and limits practical system sizes to a few thousand qubits. We show that these routines can be compiled into a short, size-independent sequence of batched operations: tensors of equal degree are stacked into one tall tensor, all messages into one tall message, and every BP sweep, gauge transformation, gate layer and truncation becomes a handful of batched contractions and decompositions executed on a GPU in parallel. A layer of commuting diagonal two-qubit gates, such as the ZZ gates of Trotterized annealing, is applied by a new simple update algorithm for messages, which, unlike the conventional sequential simple update algorithm for the Vidal gauge, runs on the GPU in parallel over all bonds. This allows us to approximately simulate Trotterized adiabatic quantum annealing, within the BP approximation at fixed bond dimension, on random 3-regular graphs with up to one million qubits and 1.5*1e10 two-qubit gates on a single GPU, two to four orders of magnitude more qubits than in typical TN simulations of quantum dynamics.",
-   "genre_ids": [
-    "sim"
-   ]
-  },
-  {
-   "arxiv_id": "2612.30961",
-   "title": "Qubit-Efficient Continuous Optimization with Pauli Correlation Encoding: No Free Lunch for Qubit Compression",
-   "authors": [
-    "Jacobo Pad\\'in-Mart\\'inez"
-   ],
-   "published_at": null,
-   "abstract": "Pauli Correlation Encoding (PCE) encodes the variables of an optimization problem in the expectation values of Pauli strings, so that the number of qubits scales sublinearly with the number of variables. Since these expectation values are real numbers in $[-1,1]$, a natural question is whether PCE can also solve real-variable optimization problems. We show that the direct encoding $x_i=\\langle\\Pi_i\\rangle$ cannot reach every point of the solution space $[-1,1]^m$: uncertainty relations and product relations among the strings forbid part of it. Encoding the variables as $\\langle\\Pi_i\\rangle=\\gamma x_i$ with a scaling factor $\\gamma\\leq1$ restores the whole solution space. We establish the conditions that $\\gamma$ must satisfy and compute it for different families of Pauli strings. From these results we prove that a scaling factor $\\gamma<1$ is necessary not only to reach the whole solution space, but also to keep the sublinear scaling of PCE: $\\gamma=1$ is only possible with at least one qubit per variable.",
-   "genre_ids": [
-    "algo",
-    "nisq"
-   ]
-  },
-  {
-   "arxiv_id": "2612.30469",
-   "title": "Accelerated quantum Zeno dragging for ground state preparation of frustration-free Hamiltonians",
-   "authors": [
-    "Artem Mamichev",
-    "Thilo Scharnhorst",
-    "Yipei Zhang",
-    "Tathagata Karmakar",
-    "Alain Sarlette",
-    "Birgitta Whaley"
-   ],
-   "published_at": null,
-   "abstract": "Quantum Zeno dragging (QZD) provides a quantum computing paradigm in which a quantum state is steered toward the solution of a computational problem by progressively sharpening the resolution implied by a set of measured observables. We extend QZD here beyond classical constraint-satisfaction problems to the quantum ground-state preparation of general frustration-free Hamiltonians that also allow entangled solutions. Furthermore, we develop an ancilla-assisted accelerated QZD algorithm for frustration-free Hamiltonians that exploits spectral-gap amplification, yielding a square-root improvement over the canonical QZD time-to-solution. We achieve this acceleration with a set of measurement operators that remains frustration-free throughout the evolution, allowing gap amplification to persist along the full preparation path. The resulting end-to-end runtime scales as $\\widetilde{\\mathcal{O}}(1/\\sqrt{\\Delta})$, where $\\Delta$ denotes the minimum spectral gap along the path. We compare this with the $\\widetilde{\\mathcal{O}}(1/\\Delta_{\\mathrm{QA}})$ scaling for the standard transverse-field quantum annealing (QA) path. Numerical simulations on random 3-SAT instances indicate shorter time-to-solution for accelerated QZD on the hardest sampled cases, suggesting it may be a competitive algorithm.",
-   "genre_ids": [
-    "algo"
-   ]
-  },
-  {
-   "arxiv_id": "2612.31116",
-   "title": "Quantum repeater false heralds: high-loss channel impacts",
-   "authors": [
-    "Arash Ahmadi",
-    "Jasminder S. Sidhu",
-    "Patrick M. Ledingham",
-    "Markus Krutzik",
-    "Daniel K. L. Oi",
-    "Mustafa G\\\"undo\\u{g}an"
-   ],
-   "published_at": null,
-   "abstract": "Heralding the arrival of photonic qubits at remote quantum memories is a crucial operation in many quantum repeater architectures. Here we investigate the largely overlooked impact of false arrival heralds in highly lossy channels. Falsely confirmed links with missing photons can propagate through successive nesting levels, leading to failed swaps and repeated link preparation. Together with the additional memory modes occupied by false heralds, this imposes more stringent requirements on quantum memories. For a four-link repeater with 32 dB loss per arm and a pair generation probability of 0.02 per trial, we find that a false herald probability of $10^{-3}$ reduces the detected rate by nearly five orders of magnitude, even with unlimited memory capacity and no retrieval decay. At fixed pair rate and false herald probability per trial, lower pair probabilities require higher pump repetition rates or more multiplexed channels, increasing false heralds and memory demand. Our findings highlight the advantages of near-deterministic entanglement sources and the importance of reliable arrival heralding in highly lossy channels.",
-   "genre_ids": [
-    "network"
-   ]
-  },
-  {
-   "arxiv_id": "2612.30042",
-   "title": "A Framework for Compositional Verification of LOCC Quantum Protocols",
-   "authors": [
-    "Le Chang",
-    "Kevin Ye",
-    "Junyi Liu",
-    "Xiaodi Wu",
-    "Mingsheng Ying",
-    "Runzhou Tao"
-   ],
-   "published_at": null,
-   "abstract": "Local Operations and Classical Communication (LOCC) protocols are fundamental to distributed quantum computation and quantum networking. In LOCC, parties may share entangled qubits in advance, perform quantum operations on their own qubits, and coordinate only through classical messages. Such protocols enable quantum-state transfer and entanglement-assisted gates between remote quantum processors. Verifying these protocols is essential, and it requires showing that the local actions of all parties, in every order the messages permit, jointly establish the intended global properties. Existing approaches verify communicating processes through behavioral equivalence or compose proofs of input-output properties for computation and communication steps under mutually exclusive Boolean guards. We propose LocQHL, a compositional Hoare logic that combines proofs of computation and communication to establish quantitative input-output guarantees under nondeterministic communication choices. Our distributed operational semantics separates scheduling nondeterminism from quantum measurement branching. On top of this semantics, we develop a proof system using classical-quantum (cq) assertions for local reasoning even when the global state is entangled. We prove soundness for both partial and total correctness. We also establish relative completeness under a compatibility condition that allows overlapping guards. We demonstrate the framework on canonical LOCC benchmarks, including quantum teleportation, entanglement swapping, and BBPSSW entanglement distillation. VeriLocQ, the first automated verifier for a Hoare logic of LOCC protocols, derives the Hoare triples of these protocols from their annotated programs. A Rocq artifact mechanizes the semantics, the proof rules, the soundness and completeness theorems, and the protocol proofs.",
-   "genre_ids": [
-    "qit",
-    "network"
-   ]
-  },
-  {
-   "arxiv_id": "2612.30662",
-   "title": "Variational Certification of Randomness in Quantum Networks",
-   "authors": [
-    "Diogo Duarte",
-    "Alberto Palhares",
-    "Tailan S. Sarubi",
-    "Jonatan Bohr Brask",
-    "Jo\\~ao Medeiros de Ara\\'ujo",
-    "Rafael Chaves"
-   ],
-   "published_at": null,
-   "abstract": "Certifying randomness requires determining how well an eavesdropper can guess the outcomes while remaining compatible with the observed correlations. Semidefinite-programming hierarchies provide powerful tools for bounding the eavesdroppers optimal guessing probability, particularly in standard Bell scenarios. However, quantum networks pose a fundamental difficulty since their correlations are subject to non-convex constraints, most notably those arising from the independence of distinct sources, which standard SDP relaxations cannot, in general, faithfully reproduce. Here, we introduce a complementary variational approach in which quantum states, measurements, and adversarial operations are parametrized by variational quantum circuits designed to satisfy the relevant physical and causal constraints by construction. Each optimized circuit provides an explicit adversarial strategy, yielding an achievable lower bound on Eves optimal guessing probability. We benchmark this approach in standard Bell scenarios and dimension-bounded prepare-and-measure protocols, and apply it to bilocal and triangle networks under different adversarial models. Our results establish variational optimization as a constructive complement to SDP relaxations, providing access to explicit adversarial strategies while respecting the non-convex structure of increasingly complex quantum networks.",
-   "genre_ids": [
-    "network",
-    "crypto"
-   ]
-  },
-  {
-   "arxiv_id": "2612.29768",
-   "title": "Robust Quantum Communication with Energy-Time Entanglement",
-   "authors": [
-    "Markus Leipe",
-    "Manasa Vannadil Surendran",
-    "Nicolas Tangarife Villamizar",
-    "Yugant Hadiyal",
-    "Sebastiano Cocchi",
-    "Carlos Sevilla-Guti\\'errez",
-    "Karin Burger",
-    "Carlos Andres Melo Luna",
-    "Meritxell Cabrejo-Ponce",
-    "Fabian Steinlechner"
-   ],
-   "published_at": null,
-   "abstract": "Scaling quantum networks requires protocols that tolerate environmental fluctuations with minimal alignment. Polarization-based protocols require tracking of polarization transformations during transmission, whereas energy-time encodings require interferometric phase stabilization between distant parties. Reference-Frame-Independent Quantum Key Distribution relaxes this need for a shared reference frame, but has been mostly investigated in polarization or prepare-and-measure schemes. We extend it to energy-time entanglement analyzed entirely in the time domain, and demonstrate it on a deployed 1.7 km free-space link. Our analyzer measures in two mutually unbiased time-superposition bases in a single interferometer, which eliminates remaining phase stabilization requirements in this protocol. We obtain quantum bit error rates of 4.9% and asymptotic key rates of 4.76 kbit/s in daylight. The correlation parameter $C$ stays at 0.9, under drift speeds of up to 0.29 rad/s, higher than expected from Doppler-induced drifts in most satellite scenarios. This establishes energy-time entanglement as a practical alternative to polarization for satellite links and heterogeneous quantum networks.",
-   "genre_ids": [
-    "crypto",
-    "network"
-   ]
-  },
-  {
-   "arxiv_id": "2612.30513",
-   "title": "Learning Quantum Boltzmann Machines from Certified Phase-Estimation Gibbs Samplers",
-   "authors": [
-    "Kourosh Mirsohi"
-   ],
-   "published_at": null,
-   "abstract": "Training a fully visible quantum Boltzmann machine (QBM) whose Hamiltonian is linear in its parameters requires Gibbs-state expectation values at each gradient step. Finite-resolution quantum phase estimation (QPE) can bias these values, so sampler design affects both learning accuracy and resource cost. We express the accepted state of a windowed QPE sampler as a Gibbs state reweighted by an energy-dependent distortion. Its logarithmic spread controls trace distance and gradient bias, yielding projected-gradient guarantees with separate optimisation, sampler-bias and shot-noise terms. An autocorrelation formulation enables convex window design under throughput and far-leakage constraints. Dual bounds and interval arithmetic verify $18$ windows over a continuous spectral interval and certify $14$ within $25\\%$ of the constrained minimum log spread. Under explicit kernel conditions, standard decoding has a boundary-induced distortion floor; extended decoding reduces this obstruction. In small Ising and transverse-field Ising simulations, the tested smooth windows with extended decoding match exact-Gibbs training loss to the reported precision. In a four-qubit example, the expected ideal evolution-cost bound is within $5\\%$ of the trajectory-evaluated cost for the prescribed training budget, although the corresponding loss guarantee remains conservative.",
-   "genre_ids": [
-    "qml",
-    "sim"
-   ]
-  },
-  {
-   "arxiv_id": "2612.29639",
-   "title": "Neuroscience-inspired quantum-classical neural networks with the large-scale integration of tunneling memristors and superconductor-ionic quantum memory",
-   "authors": [
-    "Osama M. Nayfeh"
-   ],
-   "published_at": null,
-   "abstract": "Hybrid quantum-classical neuron technologies are critical for implementing advanced neuroscience-inspired quantum-neuromorphic systems for creating quantum neural processors. We therefore examined using advanced simulations guided from experiments of hardware neurons, the large-scale action of networks formed with larger-scale integration of tunneling memristors and superconductor-ionic quantum memories. We start the analysis ranging from their experimental ability to produce a wide range of neuroscience types of time dependent spiking patterns (burst, tonic, resonant, adaptive, chaotic, hybrid, etc.) and that when networked to 50 neural units with calibrated non-volatility, resemble a transition from individual to brain wave neuroscience inspired activity as evidenced from the time and frequency dependent responses and synchronization. We analyze the training and learning operations occurring when small signal stimulus signals are injected and we provide an approach on how these large-scale properties are integrated in the development of quantum-classical brain inspired networks in the quantum regime where neuron-qubit memory effects are apparent in the response of experimental networks- and this guides us in performing calculations and comparing with open-system dissipative mean field quantum master equation and semiclassical Keldysh quantum field theory models- and we analyzed the levels of recallable associative neural memory, and reconfigurability of the attractor engrams for larger networks increasing in scale to 120 of the hybrid quantum-classical neurons; providing a way of performing advanced neural quantum processing where problems are directly mappable to the neural network's learned Hamiltonian parameters and we apply this to language generation functions with synaptic network activity and qubit states created from hardware defined quantum neural states.",
-   "genre_ids": [
-    "qml",
-    "hardware"
-   ]
-  },
-  {
-   "arxiv_id": "2612.31234",
-   "title": "Postselection in Thermal Correlations: The Sign of Spin Influence in the Ising Model at Fixed Temperature",
-   "authors": [
-    "Ryu Hayakawa"
-   ],
-   "published_at": null,
-   "abstract": "We study the complexity of determining the sign of spin influence in the zero-field Ising model (equivalently, whether two specified spins are more likely to agree or to disagree). We establish completeness results for postselected classical computation and a computational phase transition coinciding with the tree uniqueness threshold. (i) At inverse temperature $\\beta=1$, the problem is Promise-PostBPP-complete for every fixed promise gap on graphs of bounded degree with couplings $J_e\\in\\{-1,+1\\}$. (ii) Completeness holds even on regular graphs of fixed degree with $J_e=-1$ on every edge and influence of magnitude at least $0.98$. (iii) On cubic graphs with $J_e=-1$, we establish a computational phase transition that coincides with the Gibbs uniqueness transition on the infinite cubic tree. For $\\beta\\le\\beta_c=\\frac{1}{2}\\log 3$, a deterministic polynomial-time algorithm determines the sign of a single influence for every fixed promise gap. For each $\\beta>\\beta_c$, the problem is Promise-PostBPP-complete for some fixed gap under randomized reductions. Our reduction encodes postselection on a possibly exponentially rare event in an unconditional two-spin correlation. In (ii), one Gibbs sample suffices even with total variation error $0.1$. Efficient classical sampling would thus imply $\\mathsf{PostBPP}=\\mathsf{BPP}$, and efficient quantum sampling would imply $\\mathsf{PostBPP}\\subseteq\\mathsf{BQP}$.",
-   "genre_ids": [
-    "complexity"
-   ]
-  },
-  {
-   "arxiv_id": "2612.30645",
-   "title": "Singleton Bounds and Optimal Stabilizer Constructions for Quantum Rank-Metric Codes",
-   "authors": [
-    "Ryutaroh Matsumoto",
-    "Ferruh \\\"Ozbudak"
-   ],
-   "published_at": null,
-   "abstract": "Let $q$ be a power of a prime $p$. We measure Pauli errors on $n$ layers of $m$ qudits of dimension $q$ by the rank over $\\mathbb{F}_q$ of their $n \\times 2m$ label matrices. Minimum rank distance $d \\geq 1$ occurs at some dimension $K > 1$ exactly when $\\max(n, 2m)(d - 1) < mn$. The largest $K$ over all quantum codes is then $q^{mn - \\max(n, 2m)(d - 1)}$. For $d \\geq 2$, a stabilizer code of distance $d$ attains this dimension exactly when its check space is an additive maximum rank distance (MRD) code. For these distances we obtain optimal $\\mathbb{F}_q$-linear checks on every feasible layout by expanding Hermitian ($n \\leq 2m$) or symplectic ($n \\geq 2m$) self-orthogonal Gabidulin codes with a common scaled-trace coordinate rule. For each integer $K$ with $2 \\leq K \\leq q^{mn}$, the largest distance is $1 + \\lfloor (mn - \\log_q K)/\\max(n, 2m) \\rfloor$. For additive Calderbank-Shor-Steane (CSS) codes with sector distances $d_X, d_Z$, we prove $\\log_q K \\leq mn - \\max(m, n)(d_X + d_Z - 2)$, with equality exactly when each nonzero sector check space is MRD. Equality can occur even when a sector check space is not $\\mathbb{F}_q$-linear. For every feasible $d \\geq 2$, the general dimension bound is attained by a stabilizer code whose check space does not split as $C_X \\times C_Z$ in the given coordinates. At that distance an additive CSS code attaining the general bound exists if and only if $n \\leq m$. For the same feasible $d \\geq 2$, the column bound of Kim and coauthors is attained by a stabilizer code exactly when $d$ is odd and $n \\geq 2m$, or $d = 2$ and $n \\leq 2m$.",
-   "genre_ids": [
-    "qec"
-   ]
-  },
-  {
-   "arxiv_id": "2612.29786",
-   "title": "Low-Weight Codewords as a Shared Resource for Decoded Quantum Interferometry and Classical Optimization",
-   "authors": [
-    "Yair Be'ery",
-    "Sergei V. Isakov",
-    "Nir Weinberger",
-    "Ohad Aharon",
-    "Ishay Be'ery",
-    "Tomer Raviv",
-    "Eliran Elisha",
-    "Stephen P. Jordan"
-   ],
-   "published_at": null,
-   "abstract": "Decoded quantum interferometry (DQI) reduces max-XORSAT optimization to decoding a dual linear code. As the matrix defining the optimization problem and its dual decoding problem becomes denser, both problems typically become harder. However, it was shown by Bossert and Hergert in 1986 that one can decode a code with dense parity check matrices at relatively high error rate given knowledge of low-Hamming weight codewords of its dual. Here, we investigate whether DQI, using BH decoding, can achieve quantum advantage in this scenario. Although we wish to address algebraically unstructured problems, we use BCH codes as our test case, because the algebraic structure of the codes makes it computationally feasible for us to find the necessary low Hamming weight codewords. Subsequently, our DQI algorithm and the classical optimization heuristics that we compete it against make no further use of the algebraic structure of the BCH codes; they only exploit the list of low weight codewords. We find that DQI with Bossert-Hergert decoding is able in some cases to surpass the satisfaction fraction achieved by simulated annealing with standard single bit flip moves. However, it does not surpass Prange's algorithm. Furthermore, we show that the low weight codewords can be used as cluster moves in simulated annealing, and a cluster-move-assisted simulated annealing heuristic outperforms both single bit flip simulated annealing and DQI. To further improve the performance of DQI we develop a variant of BH decoding assisted by beam search, and we introduce a refinement of DQI in which the DQI polynomial is specifically optimized to exploit the observed success rate of a decoder as a function of error Hamming weight. Although neither of these improvements suffice to yield quantum advantage in our test cases, they should be of independent interest.",
-   "genre_ids": [
-    "qec",
-    "algo"
-   ]
-  },
-  {
-   "arxiv_id": "2612.30843",
-   "title": "Practical Quantum Error Correction Decoding with Neutral-Atom Loss",
-   "authors": [
-    "Ryan Liu",
-    "Zachary Mann",
-    "Lucas Tecot",
-    "Muzhou Ma",
-    "Cho-Jui Hsieh",
-    "Hsin-Yuan Huang",
-    "Aditya Bhardwaj"
-   ],
-   "published_at": null,
-   "abstract": "Decoding on neutral-atom quantum processors faces two challenges. Atom loss is a major error channel and induces correlations that are hard to model efficiently. Real-time sliding-window decoding requires a worst-case latency per window bounded by the $O$(1 ms) syndrome extraction cycle time. We address both with the Belief propagation Layered between Transformer (BLT) decoder. To model atom loss, we derive a loss-aware factor graph for belief propagation that treats the possible locations of each heralded loss as mutually exclusive. We also design a recurrence-free training framework that lets neural sliding-window decoders and belief propagation hand off in either direction at any window, so a neural decoder bounds the latency. BLT combines algorithmic and neural decoders into a practical design for real-time loss-aware sliding-window decoding. On [[144,12,12]] gross-code memories, BLT sustains a logical error rate per round below $10^{-9}$ over $10^6$ rounds at $p=0.1\\%$ under circuit-level noise with atom loss.",
-   "genre_ids": [
-    "qec",
-    "ft"
-   ]
-  },
-  {
-   "arxiv_id": "2612.29978",
-   "title": "Exact stabilizer lengths for addressable transversal phase gates",
-   "authors": [
-    "Qiwei Zhang (University of Melbourne)",
-    "Weijian Liu (Georgia Institute of Technology)"
-   ],
-   "published_at": null,
-   "abstract": "A transversal $T$ gate on a whole block depends only on the logical Hamming weight modulo eight. Independent control of groups splits these eigenspaces. For $k$ logical qubits in $g$ independently addressable groups, the minimum binary stabilizer code length for single-qubit error detection is $3k+4g+4+3\\epsilon$, where $\\epsilon=1$ if any group has odd size and $\\epsilon=0$ otherwise. We derive the lower bound from the joint logical spectrum, allowing arbitrary one-qubit gates and any fixed encoding. A separate overlap count proves that the $3k+8$ columns of Bravyi--Haah triorthogonal matrices are optimal for even $k$ at $Z$-distance at least two. Coherent storage of group weights gives general codes with $n\\le k+2g+o(k)$ for $2\\le d=o(k)$. At these lengths, if physical powers of $T$ implement the requests, every exact Clifford+$T$ encoder requires at least $3k/44-o(k)$ gates $T^{\\pm1}$ per nonzero branch. For individual control, stabilizer codes need at least $7k+4$ physical qubits for protected error detection even with arbitrary gauge qubits. With unrestricted connectivity, our linear-distance codes have bounded-weight commuting checks and use at most $(3+\\eta)k$ live qubits including recovery ancillas for fixed $\\eta>0$ and large $k$. Below a constant circuit-level local stochastic noise threshold, the half diamond distance from the ideal channel after $m$ prescribed layers is at most $m e^{-\\Omega(k)}$ with encoded input, one noisy recovery round per layer, and ideal final recovery.",
-   "genre_ids": [
-    "qec",
-    "ft"
-   ]
-  },
-  {
-   "arxiv_id": "2612.29507",
-   "title": "Stabilizer R\\'enyi entropies for approximate state preparation cost",
-   "authors": [
-    "Edoardo Alessandroni",
-    "Annarita Scocco",
-    "Tobias Haug"
-   ],
-   "published_at": null,
-   "abstract": "Stabilizer R\\'enyi entropies (SREs) quantify the magic of quantum states. Here, we use SREs to bound the worst-case and average numbers of $T$-gates required to approximately prepare pure states. Surprisingly, the bounds depend non-monotonically on the R\\'enyi order $\\alpha$ of the SRE, where we can gain a exponential improvement by letting $\\alpha$ grow with the qubit number $n$. In particular, for half-filled Dicke states and $\\eta$-pairing eigenstates of the Hubbard model at fixed state preparation fidelity, the bound for fixed $\\alpha$ is logarithmic, whereas for $\\alpha\\sim n/\\log n$ it is extensive. We obtain even larger gaps for a translation-invariant ground state of the Majumdar-Ghosh chain, for which fixed orders yield only a constant bound while $\\alpha\\sim n/2$ gives an extensive one. In contrast, for the critical Ising ground state and for Dicke states away from half-filling, fixed orders already give an extensive bound, but only growing orders reach the optimal prefactor. Our results connect many-body magic to approximate state preparation and show that the R\\'enyi order must sometimes grow with the system size to obtain strong bounds.",
-   "genre_ids": [
-    "ft",
-    "qit"
    ]
   }
  ]

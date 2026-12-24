@@ -1,6 +1,110 @@
 {
- "generated_at": "2026-12-23T14:45:36Z",
+ "generated_at": "2026-12-24T07:26:45Z",
  "papers": [
+  {
+   "arxiv_id": "2612.39709",
+   "title": "Classical Simulation of Quantum Annealing via Coherent Cores",
+   "authors": [
+    "Federico Tom\\'as B. P\\'erez",
+    "Pablo Bermejo",
+    "M. Cerezo"
+   ],
+   "published_at": null,
+   "abstract": "We employ coherent-core simulation (CCS) to study the dynamics of disordered quantum Ising magnets realized on D-Wave's Advantage2 processor. The idea behind CCS is that predicting a physical quantity may only require retaining a subset of the quantum correlations generated during the evolution. Here, we investigate to what extent spin correlations can be recovered from the quantum dynamics of smaller regions of the lattice. At short annealing times, we reconstruct the correlators from independent simulations of overlapping regions by exploiting representations in which the correlations exhibit a more local structure. For a 64-spin lattice at annealing times of 2 and 7ns, we obtain mean relative errors below $0.43\\%$ with respect to high-bond-dimension matrix product state reference calculations performed on supercomputers. At longer annealing times, we find it beneficial to couple the regions through compressed quantum baths, obtaining mean relative errors between $1.05\\%$ and $1.67\\%$ across three lattices. Remarkably, all our simulations are performed on a laptop, with representative calculations taking less than 16 seconds at short annealing times and less than 36 minutes at longer times, recorded peak host memory usage below 500MiB, and estimated speedups of up to 184-fold over previously reported tensor-network techniques. Across all five benchmarks and every disorder realization, our predictions are closer to the reference calculations than the measurements obtained with Advantage2. Our results establish CCS as a promising framework for simulating quantum annealing and highlight the importance of quantity-specific simulation techniques when assessing claims of quantum advantage.",
+   "genre_ids": [
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.38483",
+   "title": "Non-equilibrium dynamics of multi-entropy in quantum many-body systems",
+   "authors": [
+    "Takanori Anegawa",
+    "Akihiro Miyata",
+    "Shota Suzuki",
+    "Kotaro Tamaoka"
+   ],
+   "published_at": null,
+   "abstract": "We study the time evolution of multi-entropy in thermofield double (TFD) states for various quantum many-body systems. In holographic CFTs, the genuine multi-entropy can grow linearly even after all the entanglement entropies have saturated, probing the continued growth of the Einstein-Rosen bridge. In the free Dirac fermion CFT at high temperature, each connected overlap of two intervals in the quasi-particle picture contributes a universal constant to the second R\\'enyi genuine multi-entropy. We confirm this numerically by extending the correlation matrix method to canonical purifications and time-evolved TFD states. We also observe appreciable growth of this quantity in both an interacting integrable spin chain and the quartic SYK model. This paper is the extended version of arXiv:2609.18225 and presents many new physical results. These include a universal relation between holographic multi-entropy and the entanglement wedge cross section, a link between stepwise changes in the growth rate and the black hole interior, and asynchronous evolution of the genuine multi-entropy and mutual information beyond holography, among others.",
+   "genre_ids": [
+    "sim",
+    "foundations"
+   ]
+  },
+  {
+   "arxiv_id": "2612.38153",
+   "title": "Adaptive thermal-state preparation with qubits and qumodes",
+   "authors": [
+    "Gloria Tejedor-Garc\\'ia",
+    "Dimitrios Athanasakos",
+    "Mafalda Ram\\^oa",
+    "Bharath Sambasivam",
+    "Sophia E. Economou",
+    "Felix Ringer"
+   ],
+   "published_at": null,
+   "abstract": "Thermal fluctuations and quantum correlations shape the physics of interacting bosons, lattice field theories, and coupled light-matter systems. Simulating these systems at finite temperature on quantum devices requires preparing thermal ensembles rather than individual ground and excited eigenstates. We develop an adaptive approach to thermal-state preparation that combines qubits with bosonic modes, or qumodes. A central ingredient is a family of qubit-controlled loading circuits that encodes finite-rank thermal mixtures while respecting the symmetries of the physical system. Starting from these reference ensembles, the algorithm adaptively constructs a circuit that captures interactions by minimizing the physical free energy. We consider several representative lattice models, such as the Bose-Hubbard model across different interaction regimes, as well as hybrid light-matter systems such as the Jaynes-Cummings-Hubbard model and a molecule coupled to an optical cavity. We obtain efficient circuits and accurate finite-rank thermal states in both bosonic (qumode) and hybrid (qubit-qumode) settings. We further use the prepared states to compute time-dependent thermal correlation functions, including autocorrelations and out-of-time-ordered correlators, testing the thermal states on dynamical observables that are not included in the optimization objective. Together, these developments establish an efficient framework for investigating equilibrium properties and finite-temperature dynamics with qubit-qumode hybrid platforms.",
+   "genre_ids": [
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.38001",
+   "title": "Bound states, resonances and scattering phase shifts in real-time quantum simulations",
+   "authors": [
+    "Peng Guo",
+    "Anto Shibu"
+   ],
+   "published_at": null,
+   "abstract": "In the present work, we explore the cost and feasibility of extracting bound states, resonances and scattering phase shifts in real-time quantum simulations from the integrated correlation function approach. A $1+1$D fermion field theory model is adopted to simulate the bound state and resonance effects. Numerical techniques for extracting scattering phase shifts, bound states and resonance peaks from integrated correlation functions are discussed. The synthetic real-time quantum simulation data used for numerical analysis are generated on classical computers with built-in $2\\%$ random noise.",
+   "genre_ids": [
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.37793",
+   "title": "Classical Versus Quantum Bitstring Selection for Sample-Based Krylov Diagonalization",
+   "authors": [
+    "Emil Otis Rosanowski",
+    "Jurek Eisinger",
+    "Johann Ostmeyer",
+    "Lena Funcke",
+    "Tobias Hartung",
+    "Ferdinand Schmidt-Kaler"
+   ],
+   "published_at": null,
+   "abstract": "Sample-based Krylov quantum diagonalization (SKQD) uses quantum real-time evolution to identify computational basis states, onto which the Hamiltonian is then projected and diagonalized classically. While SKQD provably converges in polynomial time under assumptions on ground-state sparsity, initial-state overlap and the spectral gap, it remains unclear whether similar performance could not be achieved with a fully classical algorithm. To address this, we introduce the Bitstring-based Algorithm for Recursive Krylov Space Sampling (BARK), a simple graph-search algorithm building the subspace based on the connectivity structure of the Hamiltonian. It is physically motivated through imaginary-time evolution, which, unlike the real-time evolution in SKQD, explicitly drives towards the ground state. We show that BARK achieves lower median infidelities and a higher convergence rate and follows the optimal ordering of bitstrings more closely for various Heisenberg Hamiltonians, while showing less dependence on the choice of the initial state. As a practical example, we include the 49-qubit Hamiltonian of Kirby et al. (arXiv:2603.03496) to show BARK outperforming SKQD. Overall, for the physically motivated Hamiltonians studied here, we find no benefit from SKQD's quantum time evolution, and recommend classical algorithms.",
+   "genre_ids": [
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.39406",
+   "title": "Trees and Frames: Cutting the CNOT Cost of Loading Large Data Sets with QROMs",
+   "authors": [
+    "Athena Caesura",
+    "Joseph Peetz"
+   ],
+   "published_at": null,
+   "abstract": "A unary-iteration QROM pays one CNOT for every set bit of the table it loads. We give three techniques that reduce this cost and combine to halve it on a large QROM used in chemistry simulations. Tree sharing places CNOTs along other selector ancillae so that a single CNOT can serve multiple addresses. An algorithm borrowed from phylogenetics places the CNOTs optimally along a tree graph on which each node represents an ancilla. The other two techniques are one construction applied twice. We call a pair of CNOTs around a set of write CNOTs a frame. Output frames place the pair on the output register, so that one write CNOT serves several correlated output bits. Ancilla frames place the pair on the selector tree's ancillae, so that one set of write CNOTs serves several nodes. This requires keeping ancillae alive longer, which costs CNOTs and qubits but no additional Toffolis. On the inner PREP table of a DFTHC block encoding, tree sharing and output frames reduce the whole-circuit CNOT count from 24,054 to 14,734, a 38.7% reduction with no additional qubits. Adding ancilla frames halves it to 12,107 for 57 additional qubits, a 49.7% reduction in CNOTs for an 18.8% increase in qubit count. We derive an analytic model of the savings on random tables, and with explicitly built circuits we show that substituting this construction for the unary-iteration QROMs inside SelectCopy reduces its cost by up to 41%.",
+   "genre_ids": [
+    "algo",
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.39674",
+   "title": "Complexity of Real-Time Quantum Impurity Dynamics",
+   "authors": [
+    "Aaron Trowbridge"
+   ],
+   "published_at": null,
+   "abstract": "Static properties of quantum impurity models are classically polynomial-time, whereas general real-time evolution is BQP-complete. We locate the boundary for real-time correlators in the correlated thermal state. For O(1) orbitals and piecewise-analytic fermionic baths, we give a $2^{O(\\log^2((t+\\beta)/\\delta))}$-time algorithm at all temperatures (including driven models) and an $\\Omega(\\log^2)$ gapless $T=0$ mode lower bound. Contractive Bethe-lattice DMFT runs unconditionally--without smooth iterates, which fail at $U=0$--in time $((1+\\Lambda_{\\mathrm{imp}}+t_*)L_{\\mathcal{C}}/\\delta)^{O(\\log(1/\\delta)/\\log\\log(1/\\delta))}$. The cost is polynomial for gapped $T=0$ baths, Gaussian baths at any fixed $\\beta\\ge 0$, and short-time discrete baths, and quasipolynomial for gapped discrete ground states. For bounded impurities in smooth bosonic baths, we give a $2^{O(\\log^3 X)}$ algorithm for quenches, statics ($r>0$), and correlated dynamics ($r\\ge 1$). Conversely, for time-independent $L$-level Hamiltonians at $\\beta=\\mathrm{poly}(L)$, equilibrium Green's functions are BQP-complete already for the single-orbital Anderson model ($N_{\\mathrm{orb}}=1$, $U n_\\uparrow n_\\downarrow$, even with $E/\\Delta=\\mathrm{poly}(L)$ and $1/\\mathrm{poly}(L)$-wide Lorentzians) and a $\\le 4$-wave $12$-mode bosonic impurity; at $\\beta=0$ they are DQC1-complete with $O(\\log L)$ orbitals. Smooth baths are NP-/QMA-hard in $N_{\\mathrm{orb}}$ at low $T$ and BQP-complete for many-fold OTOCs or aperiodic drives. All theorems, algorithms, runtimes, and hardness proofs are verified in Lean 4.",
+   "genre_ids": [
+    "complexity",
+    "sim"
+   ]
+  },
   {
    "arxiv_id": "2612.37606",
    "title": "Palindromic Dirac Walks: Quantum Circuits for Atoms and Molecules",
@@ -729,77 +833,6 @@
    "abstract": "Sample-based quantum diagonalization (SQD) methods estimate ground-state energies by classically diagonalizing a Hamiltonian in a subspace spanned by configurations sampled from a quantum computer. One such algorithm, sample-based Krylov quantum diagonalization (SKQD), admits a convergence guarantee under conditions similar to those for quantum phase estimation, with the additional requirement that the ground state be approximately sparse in a known product basis. This sparsity condition raises the question of whether such methods can outperform classical algorithms for approximating ground states. Here we construct a family of local Hamiltonians for which estimating the ground-state energy to a specified inverse-polynomial accuracy is at least as hard as integer factoring, and show that SKQD achieves that accuracy in polynomial time. More generally, we show that finding a polynomially sized set of configurations on which classical diagonalization certifies low energy is solvable by SKQD and complete for $\\mathsf{FNP} \\cap \\mathsf{FBQP}$, the class of search problems solvable on a quantum computer and verifiable on a classical one. Thus SKQD achieves the full computational power of sample-based methods and can realize any instance of classically verifiable quantum advantage. These hard instances illustrate problem features that can lead to SKQD outperforming classical solvers. We characterize corresponding parameter regimes in which our improved convergence bounds guarantee inverse-polynomial accuracy for SKQD but only constant accuracy for a classical analogue of SKQD, the truncated power method.",
    "genre_ids": [
     "complexity",
-    "sim"
-   ]
-  },
-  {
-   "arxiv_id": "2612.31274",
-   "title": "Primitive Gates for $\\Sigma(36\\times 3)$ on a Heterogeneous Qudit Architecture",
-   "authors": [
-    "Denis Bitnaya",
-    "Henry Lamm",
-    "Edison M. Murairi"
-   ],
-   "published_at": null,
-   "abstract": "We construct the primitive gates for simulations of pure SU(3) gauge theory with the 108-element discrete subgroup $\\Sigma(36\\times3)$ on a register of a quheptacosadit ($d=27$) and a ququart ($d=4$). As native gates we take SNAP and displacement gates on each bosonic mode and, as the entangling gate, a joint SNAP gate on two modes. The multiplication gate needs this gate on two $d=27$ modes, which has not been demonstrated. We compile every piece into layers of these gates, with fidelities evaluated on 120 Fock levels. One Trotter step of a single plaquette then requires 2437 layers when the total infidelity of the compiled pieces is at most $10^{-3}$. These numbers set targets for hardware. With the fastest measured SNAP gates one Trotter step takes milliseconds, and a total error of 1\\% per step requires a hardware error per layer of about $4\\times10^{-6}$. For photon loss alone in the register that is acted on, this means a cavity lifetime of about 5~s at a layer time of $1.55~\\mu$s, which assumes a simulated fast SNAP gate, and about 20~s if the idle registers lose photons at the same rate.",
-   "genre_ids": [
-    "sim",
-    "hardware"
-   ]
-  },
-  {
-   "arxiv_id": "2612.30780",
-   "title": "Frame-based simulation of Lindblad dynamics via continuous-time Markov chains",
-   "authors": [
-    "Sam Slezak",
-    "Omar Fawzi",
-    "Tony Jin",
-    "Daniel Stilck Fran\\c{c}a",
-    "Mischa Woods"
-   ],
-   "published_at": null,
-   "abstract": "Classical Monte Carlo simulation of quantum dynamics is limited by a sign problem whose severity depends on the chosen representation. Frame theory has recently appeared as a promising direction to unify a broad class of classical simulation strategies for noisy quantum circuits into a single quasiprobability Monte Carlo scheme. We extend this formalism to continuous time and show that the relevant quantity for computability is a frame- and gauge-dependent bound on the growth of stochastic trajectory weights. We then introduce a new frame, which we call the Pauli parity frame, and derive within it a necessary and sufficient criterion for this growth rate to vanish. In particular, for unital local noise, this implies that there is a threshold value for the noise above which Pauli sparse observable estimation through classical Monte Carlo sampling is efficient by Gillespie's algorithm, with rigorous polynomial sample-complexity and runtime bounds. We illustrate this with various numerical experiments demonstrating that even when the noise is weak enough that our guarantees do not apply, the algorithm can still track the evolution of local observables through to equilibrium, and with a demonstration that in the certified regime the technique still simulates evolutions with significant entanglement and magic. Finally, we show that, surprisingly, there exists a noisy metrology protocol with noise above the threshold for our method to be efficient at all times where local Heisenberg scaling can still be achieved.",
-   "genre_ids": [
-    "sim"
-   ]
-  },
-  {
-   "arxiv_id": "2612.29881",
-   "title": "Area-Law Embedding of Volume-Law Chaos in an Ergodic Sea",
-   "authors": [
-    "Peng-Fei Zhou",
-    "Shi-Ju Ran"
-   ],
-   "published_at": null,
-   "abstract": "Exponentially large chaotic subspaces inside an ergodic sea evade single-state tensor networks and global spectral probes. We show that embedding complexity decouples from eigenstate entanglement: shallow-circuit partial isometries and effective Hamiltonians remain area-law for volume-law eigenstates. On a spin ladder ($N\\le 80$; local dynamics $N\\le 20$) and $\\mathbb{Z}_2$ lattice gauge theory ($N\\le 31$), compression predicts un-postselected local observables and restricted equilibrium past eigenstate melting and resolves hidden crossovers and spatial doorways without diagonalization.",
-   "genre_ids": [
-    "sim"
-   ]
-  },
-  {
-   "arxiv_id": "2612.29531",
-   "title": "Pushing tensor networks to the limit: 1 million qubits quantum annealing simulation",
-   "authors": [
-    "Ilia A. Luchnikov",
-    "Stefano Carrazza",
-    "Leandro Aolita"
-   ],
-   "published_at": null,
-   "abstract": "Belief propagation (BP) has turned graph tensor networks into a practical tool for simulating the dynamics of large quantum systems with nontrivial geometry. In existing implementations, however, BP and the gauging and truncation routines built on top of it are executed tensor by tensor, which leaves modern accelerators idle and limits practical system sizes to a few thousand qubits. We show that these routines can be compiled into a short, size-independent sequence of batched operations: tensors of equal degree are stacked into one tall tensor, all messages into one tall message, and every BP sweep, gauge transformation, gate layer and truncation becomes a handful of batched contractions and decompositions executed on a GPU in parallel. A layer of commuting diagonal two-qubit gates, such as the ZZ gates of Trotterized annealing, is applied by a new simple update algorithm for messages, which, unlike the conventional sequential simple update algorithm for the Vidal gauge, runs on the GPU in parallel over all bonds. This allows us to approximately simulate Trotterized adiabatic quantum annealing, within the BP approximation at fixed bond dimension, on random 3-regular graphs with up to one million qubits and 1.5*1e10 two-qubit gates on a single GPU, two to four orders of magnitude more qubits than in typical TN simulations of quantum dynamics.",
-   "genre_ids": [
-    "sim"
-   ]
-  },
-  {
-   "arxiv_id": "2612.30513",
-   "title": "Learning Quantum Boltzmann Machines from Certified Phase-Estimation Gibbs Samplers",
-   "authors": [
-    "Kourosh Mirsohi"
-   ],
-   "published_at": null,
-   "abstract": "Training a fully visible quantum Boltzmann machine (QBM) whose Hamiltonian is linear in its parameters requires Gibbs-state expectation values at each gradient step. Finite-resolution quantum phase estimation (QPE) can bias these values, so sampler design affects both learning accuracy and resource cost. We express the accepted state of a windowed QPE sampler as a Gibbs state reweighted by an energy-dependent distortion. Its logarithmic spread controls trace distance and gradient bias, yielding projected-gradient guarantees with separate optimisation, sampler-bias and shot-noise terms. An autocorrelation formulation enables convex window design under throughput and far-leakage constraints. Dual bounds and interval arithmetic verify $18$ windows over a continuous spectral interval and certify $14$ within $25\\%$ of the constrained minimum log spread. Under explicit kernel conditions, standard decoding has a boundary-induced distortion floor; extended decoding reduces this obstruction. In small Ising and transverse-field Ising simulations, the tested smooth windows with extended decoding match exact-Gibbs training loss to the reported precision. In a four-qubit example, the expected ideal evolution-cost bound is within $5\\%$ of the trajectory-evaluated cost for the prescribed training budget, although the corresponding loss guarantee remains conservative.",
-   "genre_ids": [
-    "qml",
     "sim"
    ]
   }

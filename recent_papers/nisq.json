@@ -1,6 +1,73 @@
 {
- "generated_at": "2026-12-24T11:16:11Z",
+ "generated_at": "2026-12-24T14:45:27Z",
  "papers": [
+  {
+   "arxiv_id": "2612.39638",
+   "title": "When convergence tests mislead: Truncated simulations of the 127-qubit kicked-Ising circuit graded against exact values through ten steps",
+   "authors": [
+    "Roberto dos Reis"
+   ],
+   "published_at": null,
+   "abstract": "How reliably does agreement between simulations predict accuracy? We use numerically exact values of $\\langle Z_{62}\\rangle$ through ten steps of the 127-qubit kicked-Ising circuit to grade the first estimate a stopping rule would return. On a dense sequence of Pauli term caps, three successive runs agree within $0.02$ at every interior angle yet give an inaccurate answer at five of six tested depths. Starting the same sweep at $10^5$ terms gives two wrong answers and one abstention. In a separate comparison, disagreement with a tensor network using belief-propagation readout flags inaccurate Pauli grids even when both methods fail. This check also rejects some accurate estimates. We report both the fraction of estimates accepted and the fraction of accepted estimates outside tolerance. We provide the reference grids and code to evaluate other stopping rules.",
+   "genre_ids": [
+    "nisq"
+   ]
+  },
+  {
+   "arxiv_id": "2612.38341",
+   "title": "Bayesian MPC for Two-Qubit Bell-State Preparation under Decoherence and Exchange-Coupling Uncertainty",
+   "authors": [
+    "Thanana Nuchkrua",
+    "Sudchai Boonto",
+    "Xiaoqi Liu",
+    "Woraphrut Kornmaneesang"
+   ],
+   "published_at": null,
+   "abstract": "Preparing a two-qubit Bell state by a fixed deadline is hard when decoherence acts and the exchange coupling is known only through finite-shot data. We develop Bayesian model predictive control (BMPC) that learns the coupling while it prepares the state. Multinomial shot batches update a coupling posterior. Exact Lindblad propagation over each control interval then predicts how one bounded control sequence performs across the plausible couplings. A trace-distance sensitivity bound limits the regularized cost that a globally optimal Bayesian plan can lose. The comparison is with a globally optimal known-coupling plan at the same decision instant and state. Under local regularity assumptions, a second bound limits how far the sequence departs from a local known-coupling solution. This bound includes scenario compression and solver stationarity error. In simulations at a low and a high coupling mismatch, BMPC improves the mean terminal fidelity over nominal MPC at both. Comparisons with fixed-prior ensemble and certainty-equivalent MPC show that the gains come mainly from updating the posterior, not from averaging over scenarios. Robust non-learning designs gain more at the high mismatch but lose at the low one. Only the controllers that update their posterior beat nominal MPC at both.",
+   "genre_ids": [
+    "nisq"
+   ]
+  },
+  {
+   "arxiv_id": "2612.37819",
+   "title": "Scaling up quantum-classical Monte Carlo with symmetry-adapted randomized measurements",
+   "authors": [
+    "Francesco Nappi",
+    "Mirko Arienzo",
+    "David C. Malaspina",
+    "Matthew Kiser",
+    "Martin Kliesch",
+    "Fedor S\\v{i}mkovic IV"
+   ],
+   "published_at": null,
+   "abstract": "Quantum computers can prepare trial states that guide classical auxiliary-field quantum Monte Carlo and thereby reduce its bias. The trial state enters only through its overlaps with Slater determinants, which are estimated from randomized measurements. So far, this readout has been the bottleneck: its classical post-processing becomes prohibitively expensive beyond a few tens of qubits. Here, we show that random orbital rotations, which conserve the particle number, yield complex-valued overlaps without ancillary qubits and admit error mitigation with rigorous guarantees. Rotating the two spin species separately further halves the number of gates and allows errors to be detected in each spin sector. At equal statistical accuracy, these measurements reduce the classical cost by up to three orders of magnitude compared to previous approaches, with the largest gains achieved when few electrons occupy many orbitals. On a superconducting quantum processor, we perform the largest quantum--classical Monte Carlo calculation to date in which the measurement data directly guide the walkers, computing the barrier of a Diels--Alder reaction from trial states prepared on $36$ qubits in a basis of $552$ orbitals. These results pave the way for quantum-enhanced simulations of larger molecules.",
+   "genre_ids": [
+    "sim",
+    "nisq"
+   ]
+  },
+  {
+   "arxiv_id": "2612.38474",
+   "title": "QSVM-MHTK: Quantum Support Vector Machine with Multi-Scale Hierarchical Tree-Structured Kernel",
+   "authors": [
+    "Dongmei Wei",
+    "Ke Lin",
+    "Yirui Chen",
+    "Hanxiu Xu",
+    "Yifeng Xu",
+    "Jiaying Wu",
+    "Jia Luo",
+    "Muhammet Deveci",
+    "Shuifei Zeng",
+    "Lei Shi"
+   ],
+   "published_at": null,
+   "abstract": "Image classification poses increasing challenges to the hierarchical representation of features. Owing to the single-kernel architectures, the classical support vector machine struggles to effectively capture the multi-scale hierarchical features in images. The Quantum Support Vector Machine (QSVM) suffers from insufficient quantum kernel expressiveness and excessive circuit depth, limiting its computational efficiency and practicality on Noisy Intermediate-Scale Quantum (NISQ) devices. In this paper, we propose a Quantum Support Vector Machine with Multi-scale Hierarchical Tree-structured Kernel (QSVM-MHTK). To improve the ability to capture features in complex images, we construct MHTK by designing the tree depths that match feature scales and employing the bottom-up recursive fusion strategy. Meanwhile, we present a binary-tree entanglement circuit that significantly reduces the time complexity of quantum gate operations, thereby improving computational efficiency. Furthermore, our model requires only 8 qubits, making it highly compatible with NISQ hardware. Experimental results on three benchmark datasets show that our model outperforms the existing comparable models by 1.1%-10.4%, 5.1%-16.7%, and 2.0%-62.8% in test accuracy, and improves the computational efficiency over the typical quantum kernel methods by 21.1%-48.1%, 20.6%-47.7%, and 21.1%-61.1%. Our work paves the way for practical QSVM deployment on NISQ devices and offers new insights into kernel methods in hybrid quantum-classical frameworks.",
+   "genre_ids": [
+    "qml",
+    "nisq"
+   ]
+  },
   {
    "arxiv_id": "2612.39378",
    "title": "Variational quantum optimization with qudit correlation encoding",
@@ -451,58 +518,6 @@
    "genre_ids": [
     "nisq",
     "sim"
-   ]
-  },
-  {
-   "arxiv_id": "2612.30844",
-   "title": "Measured quantum attack kernels on superconducting processors: a pre-registered prediction study and its pairing with code-level cryptographic inventories",
-   "authors": [
-    "Aniket Mohan Tapre"
-   ],
-   "published_at": "2026-12-18T14:23:34Z",
-   "abstract": "Migration away from quantum-vulnerable public-key cryptography is planned against published fault-tolerant resource estimates, while hardware demonstrations of small Shor and Grover circuits are reported separately. We report a pre-registered study that measures textbook-scale cryptographic kernels (Grover search, toy-cipher key search, order finding and small discrete logarithms) on two 156-qubit IBM Heron r2 processors through the free IBM Quantum Open Plan, and asks whether their success can be predicted before they run. Across four rounds on 2026-12-17 and 2026-12-18 (239 seconds of processor time; 244 circuit runs), each model was frozen, hashed and signed with ML-DSA-65 before its test circuits existed, and every outcome is reported. A Grover-trained model failed (20 of 28 runs within 0.05; 23 required). A calibration-informed model passed two same-day sessions, but its files were lost and it cannot be audited. A rebuilt model failed a fresh test (18 of 30; simulator 22) because one processor drifted from its calibration. A revision that rescales noise with four in-job anchor circuits passed one fresh test (27 of 30; simulator 20), while the failed model scored 28 on the same runs. The measurements do not change any published estimate of when RSA-2048 or 256-bit elliptic curve keys could be attacked. We pair them with code-level cryptographic inventories through a migration deadline based on Mosca's inequality, applied to 100 popular permissively licensed repositories scanned at pinned commits. Outside test, example and vendored paths, 106 uses of RSA, elliptic curve, Diffie-Hellman or DSA occur in 15 repositories, 61 of them in one; a single-annotator check judged 47 of 50 sampled findings correct. Under illustrative inputs, 64% of these uses should start migrating now, a share set by their use mix, not by measured risk. We will release the benchmark, JadeBench-Q, openly.",
-   "genre_ids": [
-    "nisq"
-   ]
-  },
-  {
-   "arxiv_id": "2612.30331",
-   "title": "Variational Quantum Eigensolver Potential Energy Curves of Dicarbon and Thioformaldehyde: Role of the Active Space, Reference Determinant, and Orbital Choice",
-   "authors": [
-    "Nambury Surendra Babu"
-   ],
-   "published_at": null,
-   "abstract": "The variational quantum eigensolver (VQE) with a unitary coupled-cluster singles and doubles (UCCSD) ansatz was applied to the ground-state potential energy curves of dicarbon (C2) and thioformaldehyde (CH2S), two benchmarks for strong static correlation. Active-space Hamiltonians were mapped to qubits using the Jordan-Wigner transformation and simulated with an exact statevector simulator, analytic adjoint gradients, and L-BFGS-B. Validation on H2, LiH, and H2O gave deviations <= 0.0003 mEh from active-space-exact references. CASCI screening showed that a (4e,4o) space incorrectly predicts a triplet ground state for C2, whereas symmetric (6e,6o) and (8e,8o) spaces give the correct singlet. For (6e,6o) with RHF orbitals, VQE agrees with CASCI within 0.43-1.33 mEh for R(C-C) <= 1.5 Angstrom, but the error increases at longer distances because of a symmetry-broken RHF determinant. CASSCF natural orbitals reduce the VQE error to 0.43-1.61 mEh for C2 and 0.09-1.02 mEh for the C-S stretch of CH2S. With cc-pVDZ, VQE gives re = 1.2598 Angstrom and we = 1871 cm^-1 for C2 and re(C-S) = 1.6367 Angstrom for CH2S. The 12-qubit UCCSD circuit requires 9672 CX gates with all-to-all connectivity; routing on a 127-qubit heavy-hex device increases circuit depth substantially, highlighting the need for compact ansatze and error mitigation.",
-   "genre_ids": [
-    "nisq"
-   ]
-  },
-  {
-   "arxiv_id": "2612.30468",
-   "title": "Quantum Computing of Ground- and Excited-State Electronic Properties of Donor-Acceptor Organic Photovoltaic Materials Using VQE and qEOM",
-   "authors": [
-    "Nambury Surendra Babu"
-   ],
-   "published_at": null,
-   "abstract": "We report a quantum-computing simulation of ground- and excited-state properties of a donor-acceptor organic photovoltaic model based on 3-methylthiophene (P3MT), benzo[c][1,2,5]oxadiazole (BzOx), and 4,7-bis(thienyl)benzo[c][1,2,5]oxadiazole (T-BzOx-T) as a donor-acceptor-donor (D-A-D) repeat-unit proxy. Hartree-Fock calculations with the STO-3G basis were used to construct a two-electron/two-orbital (2e,2o) active space containing the HOMO and LUMO. The fermionic Hamiltonian was mapped using the ParityMapper with two-qubit symmetry reduction. Ground-state energies were obtained with a UCCSD-based variational quantum eigensolver (VQE), and low-lying excitation energies with quantum Equation-of-Motion (qEOM). VQE energies agree with exact diagonalization of identical reduced Hamiltonians within 0.000231 mHartree for the D-A-D system. The lowest singlet excitation energy decreases from 4.7262 eV for P3MT to 3.0362 eV for BzOx and 2.9778 eV for T-BzOx-T, corresponding to a red shift from about 262 to 416 nm. The D-A-D system has a larger ground-state dipole moment (3.3770 D), lower ionization potential (4.7655 eV), and lower triplet excitation energy (2.0171 eV) than the isolated donor. Expanding the active space from (2e,2o) to (4e,4o) lowers the D-A-D ground-state energy by about 2.0 mHartree (0.055 eV). A Scharber-model workflow gives an estimated open-circuit voltage of 2.42 V, treated only as a molecular-level methodological estimate. Runtime benchmarking shows that statevector VQE is about three times slower than exact diagonalization at two qubits and about 73 times slower at six qubits; therefore, no quantum advantage is claimed. The study provides a reproducible workflow linking molecular electronic structure, excited-state spectroscopy, and photovoltaic descriptors, while identifying active-space, basis-set, and solid-state limitations for quantitative materials prediction.",
-   "genre_ids": [
-    "nisq",
-    "sim"
-   ]
-  },
-  {
-   "arxiv_id": "2612.29986",
-   "title": "A scaling law for logical gate error in color codes",
-   "authors": [
-    "Ziqing Guo",
-    "Ziwen Pan",
-    "Jan Balewski"
-   ],
-   "published_at": null,
-   "abstract": "Quantum error correction safeguards computations through repeated correction rounds, although each round constitutes a noisy circuit. Determining the frequency of corrections is a fundamental design decision in fault-tolerant quantum computing. A recent experiment involving neutral atoms characterized the error of a logical gate at a specific code distance using a straightforward two-term law, which considers the correction interval as the number of logical gates between two rounds. This study examines the applicability of this law across various code distances and explores its implications. The law incorporates the fault content of a single logical gate and that of a single correction round, with an exponent determined by the code distance. Through randomized benchmarking of two logical qubits in simulated color codes across six distances, we demonstrate that the law accurately describes error over a broad range of intervals. The law provides the optimal interval in a closed form, which decreases as the code size increases, due to the heightened sensitivity of larger codes to faults accumulating between rounds. A correction round incurs a cost equivalent to multiple logical gates, attributed to check faults propagating to data qubits. When gate noise is altered independently, the optimal interval adjusts as predicted by the law, which is applicable to decoders utilizing the complete syndrome history. We envision that this law, whose two parameters can be measured on current hardware, will serve as a practical rule for scheduling error correction as fault-tolerant quantum computers scale to larger codes.",
-   "genre_ids": [
-    "ft",
-    "nisq"
    ]
   }
  ]

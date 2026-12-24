@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T11:16:11Z",
+ "generated_at": "2026-12-24T14:45:27Z",
  "papers": [
   {
    "arxiv_id": "2612.36816",
@@ -255,54 +255,6 @@
    "genre_ids": [
     "network",
     "qit"
-   ]
-  },
-  {
-   "arxiv_id": "2612.30250",
-   "title": "Competing nonlinearities in atom-based quantum transduction",
-   "authors": [
-    "James C. Bainbridge",
-    "Thomas B. Smith",
-    "Gargi Tyagi",
-    "John G. Bartholomew",
-    "Andrew C. Doherty",
-    "Michael J. Steel",
-    "Mikolaj K. Schmidt"
-   ],
-   "published_at": null,
-   "abstract": "Efficient and high-fidelity transduction of quantum information between microwave and optical frequencies would enable novel architectures for large-scale quantum computing and networking. Quantum transducers that employ atomic ensembles in solids (e.g. Er$^{3+}$ or Yb$^{3+}$) require a strong optical drive to bridge the large spectral gap between the two frequency regimes. However, this drive can induce unwanted parasitic processes that limit the quality of transduction. Here we present a compact, generalized framework, based on a multi-parameter Schrieffer-Wolff method, that allows us to characterize the effective microwave-optical interaction terms of an atom-based transducer to arbitrary order. We focus on the impact of off-resonant two-mode squeezing, and a family of Kerr-like nonlinearities. We investigate their impact on the efficiency and fidelity of transduction of number states, coherent states, and Gottesman-Kitaev-Preskill states, identifying parameter regimes where these effects may be mitigated. Our work provides deeper insights into the challenges to be faced in realizing atom-based transducers, as well as future opportunities for sharing large-scale photonic resource states across widely-separated frequency regimes.",
-   "genre_ids": [
-    "network"
-   ]
-  },
-  {
-   "arxiv_id": "2612.30850",
-   "title": "Design and Implementation of a Multi-Level Compiler Infrastructure for Quantum Internet Programs running on the Qoala Runtime",
-   "authors": [
-    "Sacha Bernheim",
-    "Bart van der Vecht",
-    "Davide Ferrari",
-    "Diego Rivera",
-    "Stephanie Wehner"
-   ],
-   "published_at": null,
-   "abstract": "Quantum internet applications integrate classical control, local quantum operations, and entanglement and classical communication across loosely integrated nodes under strict protocol-level ordering constraints. While Qoala and QNodeOS provide programming and execution abstractions for such applications, there is no compiler infrastructure that systematically lowers Qoala programs to executable node-level code while enabling optimization. We present the first end-to-end compiler pipeline for Qoala quantum internet programs, built on an MLIR-based multi-IR architecture aligned with the Qoala execution model. On top of this pipeline we implement optimization passes and static analyses that target the dominant fidelity-loss mechanism in this setting --- qubit idle time during entanglement generation and classical communication. We evaluate the compiler on a rotation-merging benchmark, blind quantum computing with both teleportation and remote state preparation, a ping-pong teleportation benchmark, and a multi-node GHZ-state generation benchmark, using density-matrix simulation and correlating the simulated success probability or correlation rate with our static metrics. Block reordering yields measurable fidelity gains in latency-dominated regimes, where qubit idle time during entanglement generation dominates the error budget, while compilation overhead remains modest. The IR-derived ESP reproduces the qualitative optimized vs unoptimized gap observed in simulation, making static analysis a practical proxy when comparing compilation strategies before running full-stack simulation.",
-   "genre_ids": [
-    "network",
-    "crypto"
-   ]
-  },
-  {
-   "arxiv_id": "2612.31034",
-   "title": "Quantum Networks beyond Graph States",
-   "authors": [
-    "Alexander Pirker"
-   ],
-   "published_at": null,
-   "abstract": "We present a protocol to distribute any quantum state in a quantum network. First, we identify requests to distribute a quantum state with a quantum circuit acting on a known, fixed, input state. Next, we divide the circuit into Clifford and Non-Clifford parts. We associate each sub-circuit with entangled states by using results from measurement-based quantum computing. As a consequence, preparing a quantum state in a network corresponds to executing a distributed circuit via MBQC by consuming entanglement in the network. Using our results we find that graph states suffice to distribute any quantum state, motivating entanglement-based quantum networks based on graph states. For such networks the maximum storage of each node scales linear in the number of nodes of the network. As an application we study distributed quantum computing (DQC), and find that the overall storage in the network scales quadratically in the number of nodes and linear in the nesting-depth of Clifford operations.",
-   "genre_ids": [
-    "network",
-    "qec"
    ]
   }
  ]

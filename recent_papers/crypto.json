@@ -1,6 +1,19 @@
 {
- "generated_at": "2026-12-24T11:16:11Z",
+ "generated_at": "2026-12-24T14:45:27Z",
  "papers": [
+  {
+   "arxiv_id": "2612.38534",
+   "title": "Bell's Inequalities: From Curiosity to Security",
+   "authors": [
+    "Artur Ekert"
+   ],
+   "published_at": null,
+   "abstract": "These lecture notes weave together two narratives. The first is curiosity-driven research into the nature of randomness in quantum theory: Bell inequalities, the CHSH game, Tsirelson's bound, and what experimental violations tell us about local realism. The second is the age-old desire to protect information and to design a perfect cipher: how to quantify randomness and secrecy, and how an eavesdropper's knowledge can be bounded. Their fusion gives device-independent quantum cryptography, in which the security of key distribution and randomness generation follows from observed Bell violations alone, without trusting the inner workings of the devices. Along the way we develop the necessary tools, including density operators, quantum channels, entropies and state discrimination. We close with recent proof-of-principle experiments that have taken device-independent protocols from abstract constructs towards practical technology. The notes are based on lectures given at the Okinawa School in Physics in September 2026.",
+   "genre_ids": [
+    "crypto",
+    "foundations"
+   ]
+  },
   {
    "arxiv_id": "2612.37813",
    "title": "Generating global randomness and hiding nonlocal magic with quantum dynamics on local subsystems",
@@ -406,38 +419,6 @@
    "abstract": "Quantum-inspired Kolmogorov-Arnold networks (QKANs) use efficiently simulable single-qubit data re-uploading circuits to construct learnable edge functions. Building on this approach, we introduce FockQKAN, a photonic extension that implements these functions through data re-uploading in fixed-photon-number Fock space. The architecture alternates trainable linear-optical interferometers with mode-dependent phase encoding while preserving the edge-based structure of QKAN. In the single-photon regime, a photon distributed across $M$ optical modes encodes a $d=M$ qudit, providing a setting for investigating how Hilbert-space dimension shapes the spectral inductive bias of the activation functions. For the fixed phase-encoding scheme considered here, Fourier analysis gives a maximum candidate frequency of $rN(M-1)$ for $N$ photons, $M$ modes, and $r$ encoding stages. Photon number and mode count therefore provide complementary resources for broadening the candidate spectrum at fixed encoding depth, while attainable Fourier coefficients remain constrained by the input state, optical transformations, and observable. Exact classical simulations on three Feynman regression benchmarks and experimental datasets for quantum key distribution and quantum sensing show task-dependent predictive improvements for selected configurations. On the sensing benchmark, single-photon FockQKAN achieves 7.82% and 6.34% lower mean interpolation RMSE than approximately parameter-matched qubit QKAN and B-spline KAN baselines, respectively. These results extend the QKAN approach to higher-dimensional photonic activation models, providing a numerical foundation for future experimental investigations on optical quantum hardware.",
    "genre_ids": [
     "qml",
-    "crypto"
-   ]
-  },
-  {
-   "arxiv_id": "2612.30850",
-   "title": "Design and Implementation of a Multi-Level Compiler Infrastructure for Quantum Internet Programs running on the Qoala Runtime",
-   "authors": [
-    "Sacha Bernheim",
-    "Bart van der Vecht",
-    "Davide Ferrari",
-    "Diego Rivera",
-    "Stephanie Wehner"
-   ],
-   "published_at": null,
-   "abstract": "Quantum internet applications integrate classical control, local quantum operations, and entanglement and classical communication across loosely integrated nodes under strict protocol-level ordering constraints. While Qoala and QNodeOS provide programming and execution abstractions for such applications, there is no compiler infrastructure that systematically lowers Qoala programs to executable node-level code while enabling optimization. We present the first end-to-end compiler pipeline for Qoala quantum internet programs, built on an MLIR-based multi-IR architecture aligned with the Qoala execution model. On top of this pipeline we implement optimization passes and static analyses that target the dominant fidelity-loss mechanism in this setting --- qubit idle time during entanglement generation and classical communication. We evaluate the compiler on a rotation-merging benchmark, blind quantum computing with both teleportation and remote state preparation, a ping-pong teleportation benchmark, and a multi-node GHZ-state generation benchmark, using density-matrix simulation and correlating the simulated success probability or correlation rate with our static metrics. Block reordering yields measurable fidelity gains in latency-dominated regimes, where qubit idle time during entanglement generation dominates the error budget, while compilation overhead remains modest. The IR-derived ESP reproduces the qualitative optimized vs unoptimized gap observed in simulation, making static analysis a practical proxy when comparing compilation strategies before running full-stack simulation.",
-   "genre_ids": [
-    "network",
-    "crypto"
-   ]
-  },
-  {
-   "arxiv_id": "2612.29908",
-   "title": "Physics Informed Neural Surrogate of Henon Heiles Dynamics for QKD Assisted Pseudo-Random Number Generation and Its Application to Cross Image Encryption",
-   "authors": [
-    "Subhadip Rana",
-    "Arinjay Bhowmick",
-    "Abhipsa Paul",
-    "Mrinal Kanti Mandal"
-   ],
-   "published_at": null,
-   "abstract": "Random numbers play a critical role in cryptography and are essential for ensuring the security of consumer multimedia data, including digital images and videos. Recently, artificial neural networks (ANNs) have been adopted for pseudo random sequence generation due to their ability to capture nonlinear dynamic. However, in ANNs, the learning process depends only on the data. Physics Informed Neural Networks (PINNs) provide a framework for incorporating physical knowledge into the learning process. This work investigates whether a learned PINN model can capture the chaotic characteristics of the Henon Heiles system to serve as a pseudo-random number generator and its application to multi image cross encryption. In this approach, we employ a PINN whose initial weights and bias are deterministically generated, which provides an additional layer of security to the proposed scheme. It is trained by minimizing the Hamiltonian equations and an energy conservation loss. After training, the learned network's phase space dynamics are numerically integrated using the fourth order Runge Kutta algorithm to generate the required pseudo random numbers for image encryption. The secret initial state and the shuffling parameters of every encryption stage are derived from a quantum key distribution (QKD) master key and a per image nonce using SHAKE256. The generated random sequence is evaluated using NIST, autocorrelation, and 0 1 tests. The encryption performance is evaluated using entropy, histogram, NPCR, UACI, correlation, PSNR and SSIM.",
-   "genre_ids": [
     "crypto"
    ]
   }

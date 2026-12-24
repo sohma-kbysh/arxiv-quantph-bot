@@ -1,6 +1,57 @@
 {
- "generated_at": "2026-12-24T11:16:11Z",
+ "generated_at": "2026-12-24T14:45:27Z",
  "papers": [
+  {
+   "arxiv_id": "2612.39519",
+   "title": "Quantum-kernel diagnostics for multivariate time-series forecasting",
+   "authors": [
+    "Bruna G. M. Ara\\'ujo",
+    "Jenny Holzbauer",
+    "Mitchell Bordelon",
+    "Jean Utke",
+    "David E. Bernal Neira"
+   ],
+   "published_at": null,
+   "abstract": "Quantum kernel methods map classical data into high-dimensional quantum state spaces for prediction, and geometric diagnostics have been proposed to screen promising circuits before training. Geometric difference measures how strongly a quantum similarity matrix departs from a classical reference, yet its reliability on real-world time series under regularization and hardware noise remains unclear. Here we show across five electricity markets, multi-season tests, and IBM superconducting processors that geometric difference fails to rank time-series forecasters and inverts against accuracy when regularized or minimized over rich classical kernel families. Spectral bounds and synthetic controls link this inversion to unit-diagonal trace conservation and exponential quantum-state concentration, whereas target-aware alignment preserves shortlist quality and a Weyl bound with finite-shot and Bloch-vector diagnostics quantifies how measurement perturbations inflate geometric difference without degrading accuracy. These results establish target-subspace alignment, temporal baselines, and perturbation checks as essential foundations for evaluating quantum kernels on sequential data.62 pages, 10 figures, including Supplementary Information",
+   "genre_ids": [
+    "qml"
+   ]
+  },
+  {
+   "arxiv_id": "2612.39042",
+   "title": "Quantum Information Geometry under Quantum Channels for Kernel Learning",
+   "authors": [
+    "Anders M. Buvarp",
+    "Stefan Werner"
+   ],
+   "published_at": null,
+   "abstract": "Quantum feature maps embed classical data into quantum states whose distinguishability is altered by noise. We investigate how channel-dependent quantum information geometry influences kernel-based classification using parameterized qutrit representations. We compare feature maps optimized for kernel alignment, local quantum Fisher information (QFI) preservation, and class discriminative state distinguishability under depolarizing, dephasing, and mixed quantum channels. We show how a channel reshapes the centered kernel through a quadratic form on the traceless operator space. Under depolarization, the relative QFI objective is independent of the feature map parameters, whereas kernel alignment is not. Using exact density matrix simulation, channel-aware optimization improves test balanced accuracy by 0.24 percentage points on average under anisotropic channels, while a classical radial basis function kernel remains more accurate. In pilot experiments with a fixed optimization budget, maximizing relative QFI preservation or class mean trace distance gives lower mean accuracy than kernel alignment. These findings indicate that preserving quantum information differs from preserving information relevant to classification, and they clarify the limitations of local and global quantum distinguishability as learning objectives.",
+   "genre_ids": [
+    "qml"
+   ]
+  },
+  {
+   "arxiv_id": "2612.38474",
+   "title": "QSVM-MHTK: Quantum Support Vector Machine with Multi-Scale Hierarchical Tree-Structured Kernel",
+   "authors": [
+    "Dongmei Wei",
+    "Ke Lin",
+    "Yirui Chen",
+    "Hanxiu Xu",
+    "Yifeng Xu",
+    "Jiaying Wu",
+    "Jia Luo",
+    "Muhammet Deveci",
+    "Shuifei Zeng",
+    "Lei Shi"
+   ],
+   "published_at": null,
+   "abstract": "Image classification poses increasing challenges to the hierarchical representation of features. Owing to the single-kernel architectures, the classical support vector machine struggles to effectively capture the multi-scale hierarchical features in images. The Quantum Support Vector Machine (QSVM) suffers from insufficient quantum kernel expressiveness and excessive circuit depth, limiting its computational efficiency and practicality on Noisy Intermediate-Scale Quantum (NISQ) devices. In this paper, we propose a Quantum Support Vector Machine with Multi-scale Hierarchical Tree-structured Kernel (QSVM-MHTK). To improve the ability to capture features in complex images, we construct MHTK by designing the tree depths that match feature scales and employing the bottom-up recursive fusion strategy. Meanwhile, we present a binary-tree entanglement circuit that significantly reduces the time complexity of quantum gate operations, thereby improving computational efficiency. Furthermore, our model requires only 8 qubits, making it highly compatible with NISQ hardware. Experimental results on three benchmark datasets show that our model outperforms the existing comparable models by 1.1%-10.4%, 5.1%-16.7%, and 2.0%-62.8% in test accuracy, and improves the computational efficiency over the typical quantum kernel methods by 21.1%-48.1%, 20.6%-47.7%, and 21.1%-61.1%. Our work paves the way for practical QSVM deployment on NISQ devices and offers new insights into kernel methods in hybrid quantum-classical frameworks.",
+   "genre_ids": [
+    "qml",
+    "nisq"
+   ]
+  },
   {
    "arxiv_id": "2612.39327",
    "title": "Measurement-efficient hybrid quantum-classical reservoir computing on a Rydberg processor",
@@ -368,32 +419,6 @@
    ],
    "published_at": null,
    "abstract": "In high-energy collider experiments, jet tagging identifies the type of particle that initiated a jet. Recent advances in quantum hardware have motivated the exploration of quantum machine learning for jet tagging, in which a jet is typically encoded into a register of multiple qubits. We present a quantum circuit that performs jet tagging using a single qubit. The kinematics of each jet constituent are encoded as rotations of the qubit, allowing the circuit to use all constituents without being limited by the register width of present quantum devices. We demonstrate that our approach outperforms existing quantum machine learning jet taggers in both top quark tagging and quark--gluon tagging. In top quark tagging, our approach also exceeds the published performance of two classical deep-learning jet taggers while using $10^4$ times fewer trainable parameters, making it, to our knowledge, the first quantum jet tagger to exceed the published benchmark performance of classical deep-learning taggers.",
-   "genre_ids": [
-    "qml"
-   ]
-  },
-  {
-   "arxiv_id": "2612.30698",
-   "title": "When Does Grammar Help Quantum Natural Language Processing? A Controlled Study of Hindi Sentiment and Negation",
-   "authors": [
-    "Gautami Sanjay Naik",
-    "Krishna Bhatia",
-    "Aswath Babu"
-   ],
-   "published_at": null,
-   "abstract": "Quantum natural language processing (QNLP) in the DisCoCat tradition uses grammatical reductions to compose word representations. Whether that structure improves prediction, rather than merely defining a circuit, remains an empirical question. We examine Hindi sentiment using 700 manually typed sentences across seven constructions, of which 696 pass grammatical verification. A fixed-width hybrid classifier couples a frozen lexical model to a grammar-conditioned quantum residual. Across five seeds, two qubit widths and eight evaluation settings, none of 96 matched comparisons detects a grammar benefit. Thirty negation pairs likewise show no improvement. The lexical classifier alone lies within 0.01 macro-F1 of the hybrids, while the circuit encodes only 16--26 distinct interaction patterns. We prove a prediction-stability bound for the residual design: only 13.4\\% of evaluated inputs lie within the band in which the circuit can change the base decision. Direct DisCoCat classifiers also perform poorly on the main corpus, where held-out vocabulary coverage is limited. In closed-vocabulary diagnostics, grammar-aware quantum models distinguish grammatical roles: for sentiment conditioned on whether a woman was harmed, accuracy reaches 99.1\\%, compared with 91.4\\% for sequential and 90.8\\% for bag-of-words quantum models. A classical word-pair classifier reaches 100\\%, so these results do not establish quantum-specific improvement. Hardware comparisons on three IBM processors show inconsistent directions of grammar effects. These findings distinguish conditions under which grammatical information matters from evidence that a quantum implementation is necessary.",
-   "genre_ids": [
-    "qml"
-   ]
-  },
-  {
-   "arxiv_id": "2612.30114",
-   "title": "Symmetry without inverses: sharing a quantum weight in equivariant quantum neural networks",
-   "authors": [
-    "Quoc Chuong Nguyen"
-   ],
-   "published_at": null,
-   "abstract": "Weight sharing and equivariance organize many neural networks: one set of parameters is reused at many places, and each layer commutes with a symmetry of the task. We study both principles when the shared weight is a quantum state available in a single copy and the symmetry is dephasing, which has no inverse. First, reuse makes a quantum weight classical: for devices with arbitrary quantum memory that receive their inputs one after the other, the best error over many uses converges to the distance from layers that measure the weight once and keep only the outcome. For symmetries given by compact groups, respecting the symmetry adds no cost at any number of uses. Dephasing behaves differently. We construct layers, one for every odd prime $p$, that can be shared without error at every use, whereas every device that respects dephasing covariance at each use, jointly with the rest of the device, has an average error of at least $1-\\beta_p-1/\\sqrt n$ after $n$ uses, where $\\beta_p\\to0$. This bound is positive after a few uses and also holds for the worst-case error. The obstruction is that averaging, which makes group symmetries free, fails for dephasing: the best average that keeps populations and damps all coherences equally retains a fraction $1/(d-1)$ of them. The lost part lies entirely in coherences of the output. The principal quantitative bounds and the main separation statements are formally verified in the proof assistant Lean.",
    "genre_ids": [
     "qml"
    ]

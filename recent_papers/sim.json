@@ -1,6 +1,69 @@
 {
- "generated_at": "2026-12-24T11:16:11Z",
+ "generated_at": "2026-12-24T14:45:27Z",
  "papers": [
+  {
+   "arxiv_id": "2612.38839",
+   "title": "On polynomial mappings and spectral measures supported on multiple disjoint intervals: operator growth and adiabatic gauge potential",
+   "authors": [
+    "Ankit Gill",
+    "Kunal Pal",
+    "Kuntal Pal"
+   ],
+   "published_at": null,
+   "abstract": "The autocorrelation function of a quantum mechanical operator has information of the Lanczos coefficients, which in turn characterise the growth of that initial operator under time evolution. On the other hand, the time-dependent part of this correlation function also determines the sensitivity of the eigenstates of a Hamiltonian, as captured by the adiabatic gauge potential, when the operator is added as a perturbation to the Hamiltonian. In the frequency space, the Lanczos coefficients can be determined from the spectral measure associated with this correlation function, while the continuous part of this measure is related to the norm of the adiabatic gauge potential. In this work, we utilise this observation to compute and relate the operator growth of a specific class of operators, namely the derivative of a one-parameter class of Hamiltonians with respect to this parameter, as quantified by the corresponding Lanczos coefficients, to the norm of the adiabatic gauge potential. As an example, we focus on a class of one-parameter local random matrix Hamiltonians whose density of states shows a gap-closing transition at a specific value of the parameter. The associated spectral measure is directly related to the density of states, and also has, for generic values of this parameter, support over two disjoint intervals on the real line. We use the theory of polynomial mappings to compute the analytical expressions for the Lanczos coefficients and the norm of the adiabatic gauge potential, and show that both of these quantities capture the gap-closing phase transition in the spectrum, respectively, through the closing of the staggering in the Lanczos spectrum and divergence in the adiabatic gauge potential norm.",
+   "genre_ids": [
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.38475",
+   "title": "Mixing of Quantum Gibbs Samplers Across the Phase Transition of the Transverse-Field Ising Model",
+   "authors": [
+    "Hongrui Chen",
+    "Zhiyan Ding",
+    "Jianfeng Lu"
+   ],
+   "published_at": null,
+   "abstract": "Efficiently implementable quantum Gibbs samplers based on Lindblad dynamics are available for general Hamiltonians. For noncommuting Hamiltonians in two or more dimensions, however, most known rapid-mixing results are perturbative. We determine how the mixing time of the Gaussian CKG sampler, proposed in [CKBG, Nature, 2025], depends on the phase of the ferromagnetic transverse-field Ising model (TFIM) at fixed dimensionless transverse field $g>0$. With order-one update strength per site, we prove that, in every dimension $d\\ge2$, the sampler satisfies a modified logarithmic Sobolev inequality (MLSI) with a size-independent rate throughout the disordered phase, implying a mixing time of $O(\\log N)$ for $N$ spins at fixed accuracy. In two dimensions, we complete the mixing phase diagram by proving polynomial mixing along the critical curve and a mixing time of $e^{\\Theta(\\sqrt N)}$ throughout the ordered phase.",
+   "genre_ids": [
+    "sim",
+    "foundations"
+   ]
+  },
+  {
+   "arxiv_id": "2612.38137",
+   "title": "Multivariate Quantum Signal Processing on Commuting Hermitian Operators",
+   "authors": [
+    "Chao Wang",
+    "Xi-Ning Zhuang",
+    "Menghan Dou",
+    "Zhao-Yun Chen",
+    "Guo-Ping Guo"
+   ],
+   "published_at": null,
+   "abstract": "Quantum signal processing links polynomial degree directly to query complexity for one block-encoded operator, yet the multivariate case for commuting Hermitian operators $H_1,\\ldots,H_m$ ($\\|H_j\\|\\le 1$) remains open. We establish tight query bounds, algebraic criteria, and compact circuits for implementing $p(H_1,\\ldots,H_m)/C$, where $\\deg p\\le d$ and $M=\\max_{x\\in[-1,1]^m}|p(x)|>0$ is the optimal scale. Under coherent indexed access to arbitrary exact block encodings of $H_j$ and their inverses, exact synthesis at $C=2M$ has worst-case cost $\\Theta(md)$ for $d\\ge 3$: an $\\mathcal{O}(md)$ upper bound holds independent of coefficient size, while positive real polynomials with $\\mathcal{O}(m)$ Chebyshev terms require $\\Omega(md)$ queries. Bounding the Chebyshev coefficient sum of $p/M$ by $K$ ($d\\ge 3$) reveals a sharp threshold at $K=2$: $d$ queries suffice for $1\\le K\\le 2$, whereas for $2<K\\le 3$ and error $0\\le\\epsilon\\le 1/8$ the worst-case cost is $\\Theta(d[1+\\min\\{m,\\log_+((K-2)/\\epsilon)\\}])$, jumping discontinuously in $m$ from $d$ to $\\Theta(md)$ at $\\epsilon=0$. At optimal scale $C=M$, finite-query exact synthesis is equivalent to a weighted sum-of-squares certificate for $1-|p/M|^2$ on $[-1,1]^m$. Exact circuits can fail even for $1-(1-x)(1-y)/4$, giving worst-case scaling $\\Theta_{m,d}((\\epsilon+\\delta)^{-1/4})$ at fixed $m,d\\ge 2$ as error $\\epsilon$ and slack $\\delta$ vanish. We also give a fixed-budget SDP gate test, geometric tests for real quadratics and normal matrices, optimal 3-to-5-query linear-sum circuits, and a 4-query, 5-angle reflection encoding triangular-lattice spin-1/2 Ising and anisotropic spin-1 Hamiltonians $F$ at unit scale; alternating it with the signal reflection encodes $T_t(F)$ in $4t$ queries with an exponential normalization advantage over direct Pauli and color-sublattice bipartite expansions.",
+   "genre_ids": [
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.37819",
+   "title": "Scaling up quantum-classical Monte Carlo with symmetry-adapted randomized measurements",
+   "authors": [
+    "Francesco Nappi",
+    "Mirko Arienzo",
+    "David C. Malaspina",
+    "Matthew Kiser",
+    "Martin Kliesch",
+    "Fedor S\\v{i}mkovic IV"
+   ],
+   "published_at": null,
+   "abstract": "Quantum computers can prepare trial states that guide classical auxiliary-field quantum Monte Carlo and thereby reduce its bias. The trial state enters only through its overlaps with Slater determinants, which are estimated from randomized measurements. So far, this readout has been the bottleneck: its classical post-processing becomes prohibitively expensive beyond a few tens of qubits. Here, we show that random orbital rotations, which conserve the particle number, yield complex-valued overlaps without ancillary qubits and admit error mitigation with rigorous guarantees. Rotating the two spin species separately further halves the number of gates and allows errors to be detected in each spin sector. At equal statistical accuracy, these measurements reduce the classical cost by up to three orders of magnitude compared to previous approaches, with the largest gains achieved when few electrons occupy many orbitals. On a superconducting quantum processor, we perform the largest quantum--classical Monte Carlo calculation to date in which the measurement data directly guide the walkers, computing the barrier of a Diels--Alder reaction from trial states prepared on $36$ qubits in a basis of $552$ orbitals. These results pave the way for quantum-enhanced simulations of larger molecules.",
+   "genre_ids": [
+    "sim",
+    "nisq"
+   ]
+  },
   {
    "arxiv_id": "2612.39759",
    "title": "Explicit logarithmic-depth block encodings of the Fermi-Hubbard model",
@@ -837,87 +900,6 @@
    "abstract": "We present quantum_info, the quantum information module of Qibo, an open-source, full-stack framework for quantum simulation, hardware control, and calibration. It provides random ensembles of states, unitaries, and channels; figures of merit for states, channels, and parametrised circuits; entropies and entanglement measures; conversions among six channel representations; quantum networks; and backend-agnostic linear algebra. We also describe two simulators built around it: the CliffordBackend, which evolves stabiliser tableaux, and the HammingWeightBackend, which efficiently simulates Hamming-weight-preserving circuits. Almost every function is written once against the Qibo backend interface and runs unchanged on multi-threaded CPUs, GPUs, and differentiable backends. We describe the design, illustrate each component with short examples, and benchmark against other open-source libraries. Finally, we demonstrate these components in three applications: a 150-qubit portfolio optimisation, the prediction of barren plateaus from dynamical Lie algebras, and the certification of noisy Greenberger--Horne--Zeilinger states on thousands of qubits.",
    "genre_ids": [
     "nisq",
-    "sim"
-   ]
-  },
-  {
-   "arxiv_id": "2612.31134",
-   "title": "Compression of 2D quantum circuits with belief propagation",
-   "authors": [
-    "Sean Casey",
-    "Niall F. Robertson"
-   ],
-   "published_at": null,
-   "abstract": "Variational compression with matrix product operators (MPOs) is an established way to reduce depth in one-dimensional (1D) quantum circuits, but quasi-1D methods do not carry over at scale in two-dimensional (2D) circuits. To allow variational compression to take full advantage of the 2D connectivity in existing quantum hardware, we introduce a method that uses tensor network operators (TNOs) -- higher-dimensional generalisations of MPOs -- to create a general bridge from the existing 1D algorithms to 2D circuit compression. We use belief propagation (BP) to approximate the contractions and introduce a number of techniques to create a scalable algorithm for computing the relevant cost function and its gradient efficiently. These techniques are amalgamated into a single ``BP cost-and-gradient oracle'' that can be applied with a variety of optimisation algorithms developed and analysed in the 1D circuit compression literature. We demonstrate the algorithm by achieving significant compression of the time evolution of the Ising and XXZ models on a $10\\times 10$ square grid.",
-   "genre_ids": [
-    "sim"
-   ]
-  },
-  {
-   "arxiv_id": "2612.30468",
-   "title": "Quantum Computing of Ground- and Excited-State Electronic Properties of Donor-Acceptor Organic Photovoltaic Materials Using VQE and qEOM",
-   "authors": [
-    "Nambury Surendra Babu"
-   ],
-   "published_at": null,
-   "abstract": "We report a quantum-computing simulation of ground- and excited-state properties of a donor-acceptor organic photovoltaic model based on 3-methylthiophene (P3MT), benzo[c][1,2,5]oxadiazole (BzOx), and 4,7-bis(thienyl)benzo[c][1,2,5]oxadiazole (T-BzOx-T) as a donor-acceptor-donor (D-A-D) repeat-unit proxy. Hartree-Fock calculations with the STO-3G basis were used to construct a two-electron/two-orbital (2e,2o) active space containing the HOMO and LUMO. The fermionic Hamiltonian was mapped using the ParityMapper with two-qubit symmetry reduction. Ground-state energies were obtained with a UCCSD-based variational quantum eigensolver (VQE), and low-lying excitation energies with quantum Equation-of-Motion (qEOM). VQE energies agree with exact diagonalization of identical reduced Hamiltonians within 0.000231 mHartree for the D-A-D system. The lowest singlet excitation energy decreases from 4.7262 eV for P3MT to 3.0362 eV for BzOx and 2.9778 eV for T-BzOx-T, corresponding to a red shift from about 262 to 416 nm. The D-A-D system has a larger ground-state dipole moment (3.3770 D), lower ionization potential (4.7655 eV), and lower triplet excitation energy (2.0171 eV) than the isolated donor. Expanding the active space from (2e,2o) to (4e,4o) lowers the D-A-D ground-state energy by about 2.0 mHartree (0.055 eV). A Scharber-model workflow gives an estimated open-circuit voltage of 2.42 V, treated only as a molecular-level methodological estimate. Runtime benchmarking shows that statevector VQE is about three times slower than exact diagonalization at two qubits and about 73 times slower at six qubits; therefore, no quantum advantage is claimed. The study provides a reproducible workflow linking molecular electronic structure, excited-state spectroscopy, and photovoltaic descriptors, while identifying active-space, basis-set, and solid-state limitations for quantitative materials prediction.",
-   "genre_ids": [
-    "nisq",
-    "sim"
-   ]
-  },
-  {
-   "arxiv_id": "2612.29543",
-   "title": "Efficient Codesigned Bravyi--Kitaev Superfast Circuits for Fermionic Simulation on Heavy-Hex Hardware",
-   "authors": [
-    "Francesco Paganelli",
-    "Michele Grossi",
-    "Joana Fraxanet",
-    "Pedro Rivero",
-    "Vedran Dunjko",
-    "Jordi Tura",
-    "Enrique Rico"
-   ],
-   "published_at": null,
-   "abstract": "Simulating the real-time evolution of two-dimensional fermionic systems on qubits requires a fermion-to-qubit mapping compatible with the hardware connectivity. The Jordan-Wigner transformation produces Pauli strings, or fermionic SWAP overheads, that grow with system size, while local fermionic encodings bound the Pauli weight at the cost of additional qubits, a benefit that is lost when the encoded terms do not match the coupling graph and must be routed. Here we show that codesigning the encoding with the device can restore this benefit. We map the Bravyi-Kitaev superfast encoding of the honeycomb lattice onto the heavy-hex connectivity of IBM processors, placing data qubits on the edge sites and using the vertex sites as parity ancillas. We prove that ordering the edges by a proper edge coloring minimizes the maximum Pauli weight of the hopping terms, and construct circuits that implement a second-order Trotter step without SWAP gates, with a two-qubit depth of 36 independent of system size and a gate count linear in the number of modes. At 62 modes, this uses 3.6 times fewer gates and a depth 37 times smaller than generic routing, and the depth falls below that of Jordan-Wigner fermionic-SWAP networks beyond about 100 modes. We demonstrate the approach on ibm\\_boston, simulating the dynamics of the spinless t-V model on 62 modes with 144 qubits, in circuits of up to 6,479 CZ gates at depth 189. Because the codesigned circuits are shallow, they retain enough signal for error mitigation, combining dynamical decoupling, Pauli twirling, readout mitigation, and training with fermionic linear optics, to reduce the deviation from tensor-network references by a factor of 6 to 12 and recover the dynamics of the sublattice imbalance, the interaction energy, and the particle current. These results show that codesign makes local fermionic encodings practical on current quantum hardware.",
-   "genre_ids": [
-    "sim",
-    "hardware"
-   ]
-  },
-  {
-   "arxiv_id": "2612.29406",
-   "title": "Bridging classically selected and quantum-sampled configuration interaction through spin projection and orbital optimization",
-   "authors": [
-    "Nikhil Kodali",
-    "Soham Bhandary",
-    "Debasmita Bhoumik",
-    "Dhinakaran Vinayagamurthy",
-    "Phani Motamarri"
-   ],
-   "published_at": null,
-   "abstract": "Selected configuration interaction (SCI) approximates molecular electronic wavefunctions in a subset of Slater determinants, chosen classically or drawn from quantum measurements. A central challenge in SCI is achieving high accuracy within computationally tractable determinant spaces. While considerable effort has focused on improving determinant selection, a complementary approach is to improve the accuracy achievable with a given number of determinants. To this end, we introduce PrOSCI, a spin-projected, orbital-optimized SCI method that selects the important determinants from given occupation strings, alternates selection with orbital updates, adds a closed-form second-order correction to the spin-projected energy and extrapolates that energy to zero correction. Across seven representative molecular Hamiltonians, orbital optimization gives up to 4.2$\\times$ lower errors in the variational energy. For iron--sulfur clusters, spin projection with the proposed correction gives up to 19$\\times$ lower errors than those of the Epstein--Nesbet-corrected variational energy. Extrapolations reproduce exact [2Fe-2S] and N$_2$ energies within 0.06 millihartree. Combined with PrOSCI, heat-bath CI and TrimCI reach up to 11$\\times$ and 64$\\times$ lower errors in the second-order-corrected energy than in stand-alone runs. For [4Fe-4S] with $3\\times10^6$ determinants, the extrapolated energy of PrOSCI lies 3.1 millihartree above the near-exact density matrix renormalization group estimate. Its second-order-corrected energy has a 1.4$\\times$ lower error than that of stand-alone TrimCI from localized orbitals with the same number of determinants and 2.8$\\times$ lower than that of stand-alone heat-bath CI with $9.7\\times10^6$ determinants. With strings sampled from local unitary cluster Jastrow circuits on an IBM Nighthawk quantum processor, PrOSCI matches these accuracies within 0.1 millihartree.",
-   "genre_ids": [
-    "sim"
-   ]
-  },
-  {
-   "arxiv_id": "2612.31330",
-   "title": "Computational complexity of sample-based quantum diagonalization",
-   "authors": [
-    "Joel Rajakumar",
-    "Su-un Lee",
-    "Riccardo Molteni",
-    "Leo Zhou",
-    "Javier Robledo-Moreno",
-    "Kunal Sharma",
-    "Will Kirby",
-    "Abhinav Deshpande"
-   ],
-   "published_at": null,
-   "abstract": "Sample-based quantum diagonalization (SQD) methods estimate ground-state energies by classically diagonalizing a Hamiltonian in a subspace spanned by configurations sampled from a quantum computer. One such algorithm, sample-based Krylov quantum diagonalization (SKQD), admits a convergence guarantee under conditions similar to those for quantum phase estimation, with the additional requirement that the ground state be approximately sparse in a known product basis. This sparsity condition raises the question of whether such methods can outperform classical algorithms for approximating ground states. Here we construct a family of local Hamiltonians for which estimating the ground-state energy to a specified inverse-polynomial accuracy is at least as hard as integer factoring, and show that SKQD achieves that accuracy in polynomial time. More generally, we show that finding a polynomially sized set of configurations on which classical diagonalization certifies low energy is solvable by SKQD and complete for $\\mathsf{FNP} \\cap \\mathsf{FBQP}$, the class of search problems solvable on a quantum computer and verifiable on a classical one. Thus SKQD achieves the full computational power of sample-based methods and can realize any instance of classically verifiable quantum advantage. These hard instances illustrate problem features that can lead to SKQD outperforming classical solvers. We characterize corresponding parameter regimes in which our improved convergence bounds guarantee inverse-polynomial accuracy for SKQD but only constant accuracy for a classical analogue of SKQD, the truncated power method.",
-   "genre_ids": [
-    "complexity",
     "sim"
    ]
   }

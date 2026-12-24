@@ -1,6 +1,60 @@
 {
- "generated_at": "2026-12-24T11:16:11Z",
+ "generated_at": "2026-12-24T14:45:27Z",
  "papers": [
+  {
+   "arxiv_id": "2612.39580",
+   "title": "Approximate Nash equilibria in zero-sum games via Heisenberg-scaling quantum estimation",
+   "authors": [
+    "Antonio Sannia",
+    "Barbara Jasser",
+    "Seth Lloyd",
+    "Roberto Menta"
+   ],
+   "published_at": null,
+   "abstract": "Approximate Nash equilibria of zero-sum games underlie linear programming, robust optimization and adversarial learning, with equilibrium error measured by the duality gap, the sum of the players' maximal gains from unilateral deviation. By exploiting the Heisenberg scaling of quantum expectation value estimation, we give a hybrid classical-quantum algorithm that computes an $\\epsilon$-approximate equilibrium of an $n\\times m$ bounded-entry game with $\\tilde{O}((n+m)\\epsilon^{-4/3})$ entry queries. To our knowledge, this is the first entry-query algorithm for general bounded-entry zero-sum games to improve on the $\\epsilon^{-2}$ accuracy dependence of classical sampling in a regime where its query bound is sublinear in $nm$. We also show that any quantum entry-oracle algorithm returning classical $\\epsilon$-approximate equilibria requires $\\Omega(\\sqrt{\\max(n,m)\\min(n,m,1/\\epsilon)})$ entry queries in the worst case.",
+   "genre_ids": [
+    "algo"
+   ]
+  },
+  {
+   "arxiv_id": "2612.39346",
+   "title": "Multi-Copy Inversion of an Unknown Qubit Unitary",
+   "authors": [
+    "Yu-Ao Chen"
+   ],
+   "published_at": null,
+   "abstract": "Given only forward access to an unknown qubit unitary $U\\in\\mathrm{SU}(2)$, we study the exact and deterministic implementation of $(U^\\dagger)^{\\otimes n}$. We prove that for circuits in fixed causal order with all $n$ inputs available together, the minimum worst-case number of forward queries is $n+\\ln n+\\Theta((\\ln n)^{1/3})$. The optimal query cost per copy thus tends to one, compared with three when each output must be delivered before the next input arrives under a fixed query schedule. On the fully symmetric subspace, any exact inversion circuit can be made covariant without additional queries, and the state between queries is then a superposition of partial inversions. Building on this structure, we design a recursive algorithm in which a quantum walk allows these components to interfere. We control this interference by explicitly constructing the weight distribution at each step and deriving the relative phases that realize it. Conversely, we bound the mean progress of each query in an arbitrary covariant realization. Treating the queries separately yields the logarithmic overhead, while requiring consecutive queries to share the same intermediate weight distribution forces the additional cube-root term.",
+   "genre_ids": [
+    "qit",
+    "algo"
+   ]
+  },
+  {
+   "arxiv_id": "2612.38905",
+   "title": "Quadratic quantum speedups for static AND/OR search in polynomial space",
+   "authors": [
+    "Mathurin Verclytte",
+    "Johannes Jakubik"
+   ],
+   "published_at": null,
+   "abstract": "Many polynomial-space exact algorithms for constraint optimisation search an AND/OR tree. They fix variables until the instance splits into independent sub-problems, solve these recursively and add their optima. Examples are AND/OR search over pseudo-trees and the fastest such algorithms for Max-Cut on sparse graphs. Quantum backtracking searches a single tree in the square root of its size, but it cannot add the optima of independent sub-problems. We show that when the branching depends only on the constraint graph and the tree is searched in full, a quantum algorithm takes the square root of the classical time up to a polynomial factor, with bounded error and in polynomial space, for every height and bit length. The key ingredient is an exact maximum-finding transducer whose cost is independent of the bit length, composed with a constant factor only where the sub-problem size at least halves, at most $\\log_2 n$ times along a path. Given a pseudo-tree of depth $t$ and fixed $k$, weighted Max $k$-CSP thus takes quantum time $r^{t/2}\\mathrm{poly}(n,b,r)$ for $n$ variables with $r$ values and $b$-bit integer scores. With independent black-box sub-problems, depth $d$ needs $\\Omega(r^{d/2})$ queries. As an application, Edwards' separator trees with Gaspers' bisections give weighted Max-Cut on cubic graphs in time $1.0642^n\\mathrm{poly}(b)$, the square root of the best known polynomial-space bound among classical algorithms polynomial in the bit length.",
+   "genre_ids": [
+    "algo"
+   ]
+  },
+  {
+   "arxiv_id": "2612.38080",
+   "title": "Multipartite entanglement generation with frozen language models. A spectral objective for quantum circuit search",
+   "authors": [
+    "Adriano Macarone-Palmieri"
+   ],
+   "published_at": null,
+   "abstract": "How strongly is each pair of qubits entangled with the rest of a register? For a pure state, the answer can vary from pair to pair even when every individual qubit is maximally mixed. We use this variation to guide circuit search. We weight each edge of a graph by the linear entropy of the corresponding two-qubit state and combine the graph's algebraic connectivity with the Meyer--Wallach measure. For pure states of at least three qubits, we prove that the normalized connectivity vanishes exactly for fully separable states and reaches one exactly for 2-uniform states. A frozen language model revises earlier circuits using feedback from a state-vector simulator. In two settings with 20 qubits, 35 gates and 45 proposals per run, all 80 retained circuits scored above 0.9. None of 100 simulated annealing runs reached 0.9 at the same evaluation budget. In 32 of the 80 circuits, all 190 two-qubit purities lay within $10^{-3}$ of their minimum of $1/4$. We also bound the error in estimating the score from randomized single-qubit measurements.",
+   "genre_ids": [
+    "qit",
+    "algo"
+   ]
+  },
   {
    "arxiv_id": "2612.39553",
    "title": "Quantum signal processing by nondemolition measurements",
@@ -525,32 +579,6 @@
    ],
    "published_at": null,
    "abstract": "A primitive quantum speedup becomes an end-to-end advantage only if it survives the costs of constructing, loading, running and reading out the computation, relative to a classical procedure for the same task. End-to-end analyses have exposed these costs for particular applications, but charging both procedures by the same rules and deciding what incomplete bounds support have not been combined in a general procedure. This work derives an end-to-end cost model from classical and quantum computational workflows. On a common reference machine, the model separates construction, per-run execution and classical postprocessing, charges each at its required frequency, accounts for reuse and runs of unequal cost, and applies one formula to both procedures. An assessment framework built on this model fixes a comparable task contract, infers speedup bounds from upper and lower cost bounds, assigns a scoped verdict with a speedup type or ceiling, diagnoses the limiting mechanism and names the evidence missing from undecided comparisons. Two analytical results give task-wide ceilings: an interface ceiling, and a transfer of randomized query lower bounds to hybrid procedures whose input reaches the quantum processor only through classical reads. A manual audit of 100 algorithm-contract records establishes 16 advantages, all query separations, bounds 28 records by ceilings, and finds that the available evidence leaves every end-to-end speedup type undetermined. Written as a frozen prompt and applied blind, the rules reproduce 82 of the 100 audited verdicts (Cohen's $\\kappa=0.77$) and yield contract-scoped assessments of the 96 entries of the Quantum Algorithm Zoo.",
-   "genre_ids": [
-    "algo"
-   ]
-  },
-  {
-   "arxiv_id": "2612.30689",
-   "title": "Quantum Algorithms for Risk-Sensitive Bandits: Matching Upper and Lower Bounds for Quantum CVaR Estimation",
-   "authors": [
-    "Vidur Jannapureddy",
-    "Huan-Hsin Tseng"
-   ],
-   "published_at": null,
-   "abstract": "Multi-armed bandit algorithms decide which option to try next when each choice both yields an outcome and reveals information. Standard methods rank options by average reward, but finance, medicine, and safety-critical control care about lower-tail performance, average performance in the worst $\\alpha$ fraction of cases, formalized by the conditional value-at-risk. Quantum algorithms accelerate average-reward bandits, and risk-sensitive bandit theory is well developed classically, but the intersection has been empty. We give the first quantum algorithms for risk-sensitive bandits, with matching lower bounds. Our core primitive estimates conditional value-at-risk using quadratically fewer oracle queries than the analyzed classical sampling baseline, and an amplitude-aware refinement adds a further square-root advantage in the tail level by exploiting the fact that the estimated quantity is intrinsically small deep in the tail. Building on it we obtain best-arm identification that improves quadratically in the arm gap, a coherent variant whose query complexity matches our worst-case lower bound up to logarithmic factors, and regret with no polynomial gap dependence, with high probability and in expectation. Adversary-method lower bounds show the estimator is optimal in both parameters.",
-   "genre_ids": [
-    "algo"
-   ]
-  },
-  {
-   "arxiv_id": "2612.29527",
-   "title": "Efficient Quantum Legendre Readout of Differentiable Functions and Applications to Partial Differential Equations",
-   "authors": [
-    "David Aguirre",
-    "Mikel Sanz"
-   ],
-   "published_at": null,
-   "abstract": "Quantum algorithms for partial differential equations are among the most promising applications of fault-tolerant quantum computers. Since they usually encode the solution in the amplitudes of an $n$-qubit state, reading it out by sampling requires a number of measurements exponential in $n$, which can cancel the speedup. Although the solution is unknown, its regularity can often be predicted from the problem itself, without solving it. Using only this a priori information, we introduce quantum Legendre readout (QLR), which reconstructs the solution from its overlaps with quantum states encoding Legendre polynomials. For a complex-valued function sampled on a uniform grid of $2^{n}$ points, whose $k$-th derivative has bounded variation, QLR returns an $\\varepsilon$-approximation with $\\tilde{O}(\\varepsilon^{-1-3/(2k+1)})$ queries to the solver in the 2-norm and $\\tilde{O}(\\varepsilon^{-1-5/(2k-1)})$ in the uniform norm, using $O(n+\\log\\varepsilon^{-1})$ ancillas in both cases. Unlike other efficient methods in the literature, QLR requires no periodicity, sign or particular boundary conditions. It extends to functions of $d$ variables with square-integrable mixed derivatives of order $k$, using $\\tilde{O}(k^{3d/2}\\varepsilon^{-1-3/(2k)})$ queries and $O(dn+\\log\\varepsilon^{-1})$ ancillas. The exponent of $\\varepsilon$ is thus independent of the dimension $d$, whereas the best previously proved exponent grows linearly with it. Finally, we test QLR on published three-dimensional direct numerical simulations of three wall-bounded turbulent flows (channel, Couette and duct), at Reynolds numbers up to $Re_\\tau=5186$. These are canonical models of the turbulence that causes friction drag on vehicles and in pipelines. To read their mean velocities, QLR needs at least $130$ times fewer queries than the best published method at $\\varepsilon=10^{-3}$, and up to $4100$ times fewer at $10^{-4}$.",
    "genre_ids": [
     "algo"
    ]

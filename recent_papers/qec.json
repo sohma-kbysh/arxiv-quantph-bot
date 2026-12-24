@@ -1,6 +1,37 @@
 {
- "generated_at": "2026-12-24T11:16:11Z",
+ "generated_at": "2026-12-24T14:45:27Z",
  "papers": [
+  {
+   "arxiv_id": "2612.39574",
+   "title": "Euclidean tensor geometry bounds fidelity of post-selected circuits",
+   "authors": [
+    "Xiang Rao"
+   ],
+   "published_at": "2026-12-23T17:31:59Z",
+   "abstract": "Planar and 3D quantum processors combine mid-circuit measurement, classical feedforward, heralded post-selection, and coherent superpositions of shallow circuits, including linear combinations of unitaries (LCU) and branch-controlled operations, to overcome static light-cone limits. Existing invariants fail in this regime: bipartite von Neumann entropy loses monotonicity under post-selection, spatial Schmidt-rank cuts blow up on multi-orientation superpositions, non-planar cuts saturate at depth $D=1$, and tensor ranks or quantum functionals miss Euclidean distance beyond $n=3$ and are discontinuous in norm. Building on Euclidean and arithmetic tensor geometry (OpenAI, 2026), we derive a Euclidean spectral fidelity law: any $K$-branch post-selected LCU approximating a shared-label target $Y$ obeys $F \\le \\sum_{\\mu=1}^{K} 2^{-(w(Y)-\\mathcal{P}_d(T_\\mu))/\\Delta(P)}$, governed by the convex-hull mean width $\\Delta(P)$ ($O(\\sqrt{n})$ in 2D, $O(n^{1/3})$ in 3D) and invariant under joint-fidelity Bell/GHZ catalysis. This forces exponential process-fidelity decay in 2D cross-quadrant routing ($F_{\\mathrm{ent}} \\le 0.432$ on $4\\times 4$ qubits; $8.5\\times 10^{-27}$ on $30\\times 30$) and exponential state-fidelity decay in 3D 4-GHZ webs ($3.3\\times 10^{-11}$ on $12^3$ qubits). For CSS codes, parity-check spectral weights yield adaptive-LCU preparation bounds separating logical-zero $X$-stabilizer states of Bivariate Bicycle qLDPC codes (up to $2.91\\times$ matched folded toric codes, persisting under 2D simulated-annealing layouts) and four finite hypergraph-product instances from $O(1)$ local surface and toric codes. In the coordinate-free setting, variational $\\mathbb{R}^d$ embeddings certify single-copy fidelity ceilings for qudit plaquette-RVB states ($N \\ge 6$) and a 12-site 3D icosahedral construction beating both $2/\\pi$ and all 2047 bipartitions.",
+   "genre_ids": [
+    "complexity",
+    "qec",
+    "ft"
+   ]
+  },
+  {
+   "arxiv_id": "2612.39619",
+   "title": "Addressable T Gates on Good Quantum LDPC Codes via p-adic Chern--Simons Theory",
+   "authors": [
+    "Yiming Li",
+    "Zimu Li",
+    "Zhengyi Han",
+    "Han Zheng",
+    "Zi-Wen Liu"
+   ],
+   "published_at": null,
+   "abstract": "We construct asymptotically good quantum LDPC and quantum locally testable codes supporting a linear number of parallelizable and addressable transversal $R_\\ell$ phase gates at any level $\\ell \\ge 2$ of the Clifford hierarchy. Conceptually, the construction realizes a non-Archimedean abelian Chern--Simons theory with Kaluza--Klein compactification. Taking a compact Bott tower carrying the odd self-intersection of $\\CP$ as the internal space, we fiber it over a Ramanujan cubical complex and tensor with a sheaf of $\\SL_2$ spin representations, importing the self-intersection into the code complex. Iterated Pontryagin squaring realizes this self-intersection as a modulo-$2^\\ell$ phase, yielding a single logical $R_\\ell$ gate on a fixed base complex. We then amplify this gate using congruence covers of increasing degree: covering symmetries supply global sections on the cover, and decoupling the induced phases gives linearly many independently addressable logical $R_\\ell$ gates.",
+   "genre_ids": [
+    "qec",
+    "ft"
+   ]
+  },
   {
    "arxiv_id": "2612.38422",
    "title": "Statistical Mechanics of Quantum Weight Enumerator Polynomials: Spin Mapping I",
@@ -893,60 +924,6 @@
    ],
    "published_at": null,
    "abstract": "Quantum computing is entering a regime of fault-tolerant quantum computing (FTQC), characterized by performing reliable computation on inherently noisy quantum hardware by utilizing error-correction schemes such as the surface code. The leading protocol for computation on surface codes is lattice surgery, which involves \"merges\" and \"splits\" of surface code blocks resulting in stochastic corrections that later operations must account for. Most existing lattice surgery compilers do not account for merge corrections and schedule operations before the merges whose corrections they depend on, resulting in invalid surface code schedules. We present Shelob, the first routing-level surface code compiler that schedules by Pauli flow, taking full advantage of lattice surgery while remaining valid under merge corrections. To achieve this, Shelob lowers an input circuit to a semantically equivalent graph, identifies a dependency-respecting layered schedule, then routes lattice surgery operations using 3D routing techniques. Shelob's schedules are validated for equivalence and correctability and compared against four state-of-the-art compilers. Shelob performs $1.48\\times$ to $2.72\\times$ better than all other tools and validates each schedule against the input circuit and its Pauli flow, which together show it is correct on every measurement outcome.",
-   "genre_ids": [
-    "ft",
-    "qec"
-   ]
-  },
-  {
-   "arxiv_id": "2612.31034",
-   "title": "Quantum Networks beyond Graph States",
-   "authors": [
-    "Alexander Pirker"
-   ],
-   "published_at": null,
-   "abstract": "We present a protocol to distribute any quantum state in a quantum network. First, we identify requests to distribute a quantum state with a quantum circuit acting on a known, fixed, input state. Next, we divide the circuit into Clifford and Non-Clifford parts. We associate each sub-circuit with entangled states by using results from measurement-based quantum computing. As a consequence, preparing a quantum state in a network corresponds to executing a distributed circuit via MBQC by consuming entanglement in the network. Using our results we find that graph states suffice to distribute any quantum state, motivating entanglement-based quantum networks based on graph states. For such networks the maximum storage of each node scales linear in the number of nodes of the network. As an application we study distributed quantum computing (DQC), and find that the overall storage in the network scales quadratically in the number of nodes and linear in the nesting-depth of Clifford operations.",
-   "genre_ids": [
-    "network",
-    "qec"
-   ]
-  },
-  {
-   "arxiv_id": "2612.30075",
-   "title": "Upper Quantum Tur\\'an Numbers",
-   "authors": [
-    "Abdulrahman Sahmoud"
-   ],
-   "published_at": null,
-   "abstract": "Operator systems are exactly the noncommutative confusability graphs of quantum channels, and a quantum clique is a code space on which zero-error correction is impossible. A quantum $k$-clique of an operator system $V\\subseteq M_n(\\mathbb{C})$ is a rank-$k$ projection $P$ with $PVP=PM_n(\\mathbb{C})P$. Weaver defined the upper quantum Tur\\'an number $T^{\\uparrow}(n,k)$, the largest dimension of an operator system in $M_n(\\mathbb{C})$ with no quantum $(k+1)$-clique, and showed $2(k-1)n-(k-1)^2+3 \\le T^{\\uparrow}(n,k) < 16(k+1)^8 n$. Our main result computes $T^{\\uparrow}(n,k)$ exactly in every nontrivial case: $T^{\\uparrow}(n,k)=2(k-1)n-(k-1)^2+3$ for all $n\\ge 3$ and $1\\le k\\le n-2$. Together with the case $k=n-1$, this shows that Weaver's lower bound is attained for every $1\\le k\\le n-1$. Passing to the Hermitian part $W$ of $V^{\\perp}$, the absence of a quantum $(n-q)$-clique becomes the condition that every $q$-dimensional subspace of $\\mathbb{C}^n$ is annihilated by a nonzero element of $W$. We bound $\\dim W$ from below using a semialgebraic stratification of the incidence set $\\{(H,K): HK=0\\}$, Sard's theorem, and a second-order analysis along curves through a regular point.",
-   "genre_ids": [
-    "qec"
-   ]
-  },
-  {
-   "arxiv_id": "2612.31101",
-   "title": "Measurement order and the minimum number of syndrome extraction rounds",
-   "authors": [
-    "Qiwei Zhang",
-    "Weijian Liu"
-   ],
-   "published_at": null,
-   "abstract": "How many noisy syndrome extraction rounds does an encoded block need before reuse? On the three-dimensional intertwined toric code, measuring the original checks by Pauli type suffices in one round. Moving one boundary measurement can hide a single-qubit error indefinitely. Adding local pair checks restores the missing signs. With the check list and detector rank fixed, clustering $\\ell$ early measurements along the boundary gives an optimal duration of $\\Theta(\\min\\{1+\\ell,\\tau\\})$ rounds for exception probability $e^{-\\Omega(\\tau)}$, where $\\tau$ ranges from a constant times $\\log n$ to the dressed distance of the $n$-qubit code. We compare histories with indistinguishable records and require the physical residual to vanish in strength with fresh noise at fixed incoming error rate. When the history constraints admit sparse equations, recovery is equivalent to a linear lower bound on the fresh cost of hiding a syndrome in terms of its minimum data weight up to a constant fraction of $\\tau$. The converse holds for independent faults and the decoder tolerates local coherent faults. Local stabilizer measurements require $\\Theta(\\tau)$ rounds in two dimensions and $\\Theta(\\sqrt{\\tau})$ on the four-dimensional toric code. For independent ideal passes with bounded signal rank per block, we characterize local stochastic recovery by counting signs that correlated flips cannot imitate. On a positive-rate, linear-distance family with tree readout, independent faults allow one round, whereas correlated flips can defeat every duration. The marginal order needed to guarantee $O(q)$ error in estimating a tree's root sign at flip rate $q$ is $\\Theta(1+q\\log n)$.",
-   "genre_ids": [
-    "qec",
-    "ft"
-   ]
-  },
-  {
-   "arxiv_id": "2612.29525",
-   "title": "Preparing Gottesman-Kitaev-Preskill code states enforcing only half of the stabilizers",
-   "authors": [
-    "Ha Cong Nguyen",
-    "Maxime M\\'edevielle",
-    "Francesco Arzani"
-   ],
-   "published_at": null,
-   "abstract": "Preparing Gottesman-Kitaev-Preskill (GKP) codewords requires non-Gaussian resources. We construct a Gaussian input that approximately satisfies $n$ of the $2n$ stabilizer conditions of an $n$-mode GKP code. These conditions become exact in the limit of infinite squeezing, so only the remaining $n$ conditions require modular quadrature measurements. At finite squeezing, we compare this construction with a reference that measures all $2n$ generators using GKP ancillae. Exact expressions separate the contribution of the Gaussian input from measurement back-action and determine the input squeezing needed to match or exceed the stabilizer expectations of the reference protocol. We evaluate this trade-off for square and hexagonal single-mode codes, an encoded Bell pair, and a three-mode encoded GHZ state. In the multimode examples, the choice of Gaussian input also determines whether the remaining measurements act on individual modes or couple several modes. We further apply the construction to measurement-free Bell-state preparation using qubit-oscillator interactions.",
    "genre_ids": [
     "ft",
     "qec"

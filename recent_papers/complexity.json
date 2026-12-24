@@ -1,6 +1,49 @@
 {
- "generated_at": "2026-12-24T11:16:11Z",
+ "generated_at": "2026-12-24T14:45:27Z",
  "papers": [
+  {
+   "arxiv_id": "2612.39574",
+   "title": "Euclidean tensor geometry bounds fidelity of post-selected circuits",
+   "authors": [
+    "Xiang Rao"
+   ],
+   "published_at": "2026-12-23T17:31:59Z",
+   "abstract": "Planar and 3D quantum processors combine mid-circuit measurement, classical feedforward, heralded post-selection, and coherent superpositions of shallow circuits, including linear combinations of unitaries (LCU) and branch-controlled operations, to overcome static light-cone limits. Existing invariants fail in this regime: bipartite von Neumann entropy loses monotonicity under post-selection, spatial Schmidt-rank cuts blow up on multi-orientation superpositions, non-planar cuts saturate at depth $D=1$, and tensor ranks or quantum functionals miss Euclidean distance beyond $n=3$ and are discontinuous in norm. Building on Euclidean and arithmetic tensor geometry (OpenAI, 2026), we derive a Euclidean spectral fidelity law: any $K$-branch post-selected LCU approximating a shared-label target $Y$ obeys $F \\le \\sum_{\\mu=1}^{K} 2^{-(w(Y)-\\mathcal{P}_d(T_\\mu))/\\Delta(P)}$, governed by the convex-hull mean width $\\Delta(P)$ ($O(\\sqrt{n})$ in 2D, $O(n^{1/3})$ in 3D) and invariant under joint-fidelity Bell/GHZ catalysis. This forces exponential process-fidelity decay in 2D cross-quadrant routing ($F_{\\mathrm{ent}} \\le 0.432$ on $4\\times 4$ qubits; $8.5\\times 10^{-27}$ on $30\\times 30$) and exponential state-fidelity decay in 3D 4-GHZ webs ($3.3\\times 10^{-11}$ on $12^3$ qubits). For CSS codes, parity-check spectral weights yield adaptive-LCU preparation bounds separating logical-zero $X$-stabilizer states of Bivariate Bicycle qLDPC codes (up to $2.91\\times$ matched folded toric codes, persisting under 2D simulated-annealing layouts) and four finite hypergraph-product instances from $O(1)$ local surface and toric codes. In the coordinate-free setting, variational $\\mathbb{R}^d$ embeddings certify single-copy fidelity ceilings for qudit plaquette-RVB states ($N \\ge 6$) and a 12-site 3D icosahedral construction beating both $2/\\pi$ and all 2047 bipartitions.",
+   "genre_ids": [
+    "complexity",
+    "qec",
+    "ft"
+   ]
+  },
+  {
+   "arxiv_id": "2612.39543",
+   "title": "High-order unitary designs with optimal gate count and depth",
+   "authors": [
+    "Zimu Li",
+    "Zhengyi Han",
+    "Hexuan Li",
+    "Yiming Li",
+    "Zi-Wen Liu"
+   ],
+   "published_at": null,
+   "abstract": "We prove that ancilla-free circuits of continuous one- and two-qudit gates on n qudits form multiplicative-error approximate unitary t-designs with simultaneously optimal gate count and circuit depth for all $t=n^{\\Omega(1)}$. In particular, our construction achieves $\\Theta(nt/\\log n)$ gates and $\\Theta(t/\\log n)$ depth at polynomial orders, and $\\Theta(t)$ gates and $\\Theta(t/n)$ depth at exponential orders before complexity saturation. Under independent Haar-random local gates, high moments can be dominated by rare weakly entangling unitaries; our circuits instead couple multi-qudit blocks through correlated distributions that exclude them. Rather than relying on a single uniform spectral gap, we use quadratic Casimir operators on subsystems to obtain faster decay on irreducible representations with larger Casimir eigenvalues, overcoming the exponential dimension of the t-th moment space. Our results have strong implications for quantum circuit complexity and the fundamental cost of quantum circuit compilation.",
+   "genre_ids": [
+    "complexity",
+    "qit"
+   ]
+  },
+  {
+   "arxiv_id": "2612.37884",
+   "title": "$\\mathsf{MA}^{\\mathrm{cc}}$ Round Hierarchy Theorems",
+   "authors": [
+    "Zikuan Huang"
+   ],
+   "published_at": null,
+   "abstract": "We establish a strict round hierarchy for Merlin--Arthur communication complexity, resolving a question of Klauck and Podder for promise problems. For every fixed $r\\geq 1$, we construct an explicit two-party promise problem of total input length $N$ that admits a public-coin randomized protocol with $r+1$ messages, $O_r(\\log N)$ bits of communication, and perfect completeness. With only $r$ messages, even when Merlin sees both inputs and supplies both players with the same classical proof, the total cost of the proof and communication is $N^{\\Omega_r(1)}$. Both bounds hold for either prescribed first sender. The lower bound continues to hold when the final message is quantum and the players may use prior entanglement at that stage. Our proof introduces a recursive table-mixing construction and a round reduction that fixes a single proof and uses a collision probability bound to control the fraction of YES inputs that remain certified after each removal. We also show that every problem in $\\mathsf{QMA}^{\\mathrm{cc}}$ without prior entanglement admits a protocol of polylogarithmic cost in which Merlin sends a quantum proof to Alice and Alice sends a single classical message to Bob. Our simulation combines Boolean-oracle unitary synthesis with a quantum history-state verification procedure. In particular, the same family of problems witnessing our round hierarchy admits efficient one-way classical verification when Merlin's proof is quantum.",
+   "genre_ids": [
+    "complexity"
+   ]
+  },
   {
    "arxiv_id": "2612.39055",
    "title": "A Single Packing Swap Can Enable Universal Quantum Computation in Compressed QAOA",
@@ -195,26 +238,6 @@
    "genre_ids": [
     "qec",
     "complexity"
-   ]
-  },
-  {
-   "arxiv_id": "2612.31330",
-   "title": "Computational complexity of sample-based quantum diagonalization",
-   "authors": [
-    "Joel Rajakumar",
-    "Su-un Lee",
-    "Riccardo Molteni",
-    "Leo Zhou",
-    "Javier Robledo-Moreno",
-    "Kunal Sharma",
-    "Will Kirby",
-    "Abhinav Deshpande"
-   ],
-   "published_at": null,
-   "abstract": "Sample-based quantum diagonalization (SQD) methods estimate ground-state energies by classically diagonalizing a Hamiltonian in a subspace spanned by configurations sampled from a quantum computer. One such algorithm, sample-based Krylov quantum diagonalization (SKQD), admits a convergence guarantee under conditions similar to those for quantum phase estimation, with the additional requirement that the ground state be approximately sparse in a known product basis. This sparsity condition raises the question of whether such methods can outperform classical algorithms for approximating ground states. Here we construct a family of local Hamiltonians for which estimating the ground-state energy to a specified inverse-polynomial accuracy is at least as hard as integer factoring, and show that SKQD achieves that accuracy in polynomial time. More generally, we show that finding a polynomially sized set of configurations on which classical diagonalization certifies low energy is solvable by SKQD and complete for $\\mathsf{FNP} \\cap \\mathsf{FBQP}$, the class of search problems solvable on a quantum computer and verifiable on a classical one. Thus SKQD achieves the full computational power of sample-based methods and can realize any instance of classically verifiable quantum advantage. These hard instances illustrate problem features that can lead to SKQD outperforming classical solvers. We characterize corresponding parameter regimes in which our improved convergence bounds guarantee inverse-polynomial accuracy for SKQD but only constant accuracy for a classical analogue of SKQD, the truncated power method.",
-   "genre_ids": [
-    "complexity",
-    "sim"
    ]
   }
  ]

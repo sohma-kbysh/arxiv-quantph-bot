@@ -1,6 +1,19 @@
 {
- "generated_at": "2026-12-24T11:16:11Z",
+ "generated_at": "2026-12-24T14:45:27Z",
  "papers": [
+  {
+   "arxiv_id": "2612.39636",
+   "title": "Lossless Sequential Readout of Quantum Sensors",
+   "authors": [
+    "Francis J. Headley",
+    "Albert Cabot"
+   ],
+   "published_at": null,
+   "abstract": "Measuring ancillas sequentially after they interact with a quantum sensor can lose information about the parameter, even with an optimal final sensor measurement. For a pure joint sensor-ancilla state, this loss equals four times the variance of the conditional Berry connection across measurement records. Extracting all the information about the parameter at time $T$ requires measurement bases that keep this connection constant. For feedback-free interactions, backward propagation from $T$ pre-computes sensor operators, the compensators, which allow us to determine each lossless measurement basis without constructing unmeasured ancillas. For time-homogeneous mixing channels, a single stationary compensator uniformly bounds the loss and attains the asymptotic information rate without fixing $T$. Together, our results give two computationally efficient adaptive protocols that, at a reference parameter value, saturate the ultimate sensitivity bound, the global quantum Fisher information, either at a fixed time or in its asymptotic growth rate. We demonstrate both protocols on a detuned driven qubit and evaluate an optical displacement approximation.",
+   "genre_ids": [
+    "sensing"
+   ]
+  },
   {
    "arxiv_id": "2612.39338",
    "title": "Photon-correlation nanoscopy with multicore fibre bundles",
@@ -534,66 +547,6 @@
    ],
    "published_at": null,
    "abstract": "The periodically driven Lipkin-Meshkov-Glick (LMG) model supports a range of discrete time crystal (DTC) and discrete time quasicrystal (DTQC) phases. We investigate their potential as resources for quantum phase estimation. Starting from a fully $+x$-polarized spin state, we numerically evolve the system under the kicked dynamics and subsequently encode an unknown phase through a collective rotation about the $x$ axis. At long times, the quantum Fisher information (QFI) exhibits quadratic scaling with system size at DTC phase boundaries as well as within the DTQC and chaotic regimes. Remarkably, probes prepared in the DTQC regime exhibit higher sensitivity than those prepared in the extended chaotic regime over a broad range of driving parameters. Using Husimi distributions and phase-space participation ratios, we relate this enhancement to the confinement of the evolved states to narrow equatorial bands in the DTQC phase. Our results demonstrate that robust nonergodic dynamics can support Heisenberg scaling in quantum phase estimation and yield greater sensitivity than chaotic dynamics.",
-   "genre_ids": [
-    "sensing"
-   ]
-  },
-  {
-   "arxiv_id": "2612.31149",
-   "title": "Heisenberg-scaling precision of parameter estimation with uncorrelated non-unitary encoding",
-   "authors": [
-    "Enrico Trombetti",
-    "Beatrice Donelli",
-    "Stefano Gherardini"
-   ],
-   "published_at": null,
-   "abstract": "In this paper, we demonstrate the existence of a class of open quantum channels whose parallel and uncorrelated application to an ensemble of $N$ qubits achieves Heisenberg Scaling (HS) of the Quantum Fisher Information (QFI), quantifying the precision of estimating a parameter encoded non-unitarily. The determined class of channels comprises rank-2 random unitary channels that guarantees the HS of the extended channel QFI. Using maximally-correlated input state, the extended channel QFI is saturated by any random unitary channels belonging to such a class. The HS is reached not only asymptotically but even for finite $N$ in some parameter regions, whereby the final state after the non-unitary encoding is proven to be genuine multipartite entangled. We also discuss how the existing results of HS for non-unitary encoding can be assessed from our formalism, as well as the quantum simulability of the rank-2 random unitary channel exhibiting HS.",
-   "genre_ids": [
-    "sensing"
-   ]
-  },
-  {
-   "arxiv_id": "2612.30898",
-   "title": "Non-Markovianity as a Resource for Continuous Sensing",
-   "authors": [
-    "Jan Carlo Schumann",
-    "Robert Mattes",
-    "Albert Cabot",
-    "Igor Lesanovsky",
-    "Parvinder Solanki"
-   ],
-   "published_at": null,
-   "abstract": "Quantum systems are typically not perfectly isolated from their surroundings. As a consequence, information continuously leaks to the environment, where it can be gathered and processed. In particular, it can be used to estimate unknown system parameters. Existing frameworks describing such continuous sensing protocols typically rely on memoryless, Markovian reservoirs. In this work, we explore this concept in a non-Markovian setting. Building on the hierarchical equations of motion, we develop an efficient framework for computing the attainable information content and ultimate precision limits. We demonstrate that environmental memory significantly improves the achievable parameter estimation precision. Surprisingly, this enhancement can be exploited to mitigate the detrimental effect of imperfect detectors, a key limitation in realistic experiments. Moreover, in the many-body setting, environmental memory and collective effects combine as complementary, independently tunable resources for enhancing the estimation precision. Our results establish a general framework for continuous sensing with non-Markovian environments and highlight how structured reservoirs can be harnessed for quantum sensing.",
-   "genre_ids": [
-    "sensing"
-   ]
-  },
-  {
-   "arxiv_id": "2612.30143",
-   "title": "Systematic Elimination of Sloppiness in Quantum Metrology",
-   "authors": [
-    "Simone Cavazzoni",
-    "Paolo Bordone",
-    "Matteo G. A. Paris",
-    "Changhun Oh"
-   ],
-   "published_at": null,
-   "abstract": "Multiparameter quantum metrology aims to simultaneously estimate multiple physical parameters encoded in a quantum state. However, the interplay among these parameters can render their individual effects indistinguishable, giving rise to a phenomenon known as sloppiness. This lack of distinguishability manifests as a singular quantum Fisher information matrix. In this Letter, we propose a general method for removing sloppiness in quantum metrology using external controls and quantify the required resources. We show that suitably chosen controls can restore parameter identifiability either within a single setting or by combining multiple settings, each of which remains individually sloppy. We demonstrate the validity of our protocol with applications ranging from agnostic quantum thermometry and self-calibrating quantum gates to source localization and many-body quantum Hamiltonians. Our framework unifies and extends existing strategies for removing sloppiness and provides a systematic way to identify suitable controls across diverse quantum systems.",
-   "genre_ids": [
-    "sensing"
-   ]
-  },
-  {
-   "arxiv_id": "2612.29668",
-   "title": "Characterizing quantum metrological resources and dissipation-induced enhancement in quadratic Lindbladians",
-   "authors": [
-    "Koray Aydo\\u{g}an",
-    "Fiona J. Burnell",
-    "Kade Head-Marsden",
-    "Anthony W. Schlimgen"
-   ],
-   "published_at": null,
-   "abstract": "Recent advances in dissipative quantum sensing have demonstrated that environmentally-driven dynamics can enhance metrological performance. Most existing approaches rely on the short-time transient dynamics of Gaussian systems, described by effective non-Hermitian Hamiltonians, which approximate the underlying dynamics for short times. Although emerging theoretical sensing protocols can offer enhanced scaling of the total quantum Fisher information (QFI), fully leveraging this enhancement can face practical challenges. Here, we introduce decompositions of the QFI that can distinguish between physical mechanisms of sensitivity enhancement in steady states of Lindbladian superconducting Gaussian systems. The decomposition allows for the study of the QFI near critical points, when boundary modes are present, and when dissipation alters the symmetry of the system. We uncover enhanced sensing protocols leveraging dissipation, where environmental interactions can activate channels due to band crossings away from the Fermi level, which are inaccessible in the Hamiltonian ground state. Our findings provide practical guidance for designing quantum sensing protocols that are robust to environmental conditions in both steady-state and transient measurements.",
    "genre_ids": [
     "sensing"
    ]

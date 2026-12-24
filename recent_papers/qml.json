@@ -1,6 +1,55 @@
 {
- "generated_at": "2026-12-24T07:26:45Z",
+ "generated_at": "2026-12-24T11:16:11Z",
  "papers": [
+  {
+   "arxiv_id": "2612.39327",
+   "title": "Measurement-efficient hybrid quantum-classical reservoir computing on a Rydberg processor",
+   "authors": [
+    "Filip Wudarski",
+    "Lorenzo Moro",
+    "Evan Philip",
+    "Shaheen Acheche",
+    "Antonio Sannia",
+    "Roberta Zambrini",
+    "Antonio A. Gentile",
+    "Davide Venturelli"
+   ],
+   "published_at": null,
+   "abstract": "Quantum reservoir computers are often defined by quantum dynamics producing exact expectation values of observables, although estimating these on hardware requires many repeated measurements. This sampling cost is critical in autonomous forecasting, where measurement errors propagate through the feedback loop. We study how the feature map sets the sampling requirement in a hybrid reservoir that couples a globally driven neutral-atom register to classical recurrent memory. On a standard benchmark for forecasting chaotic dynamics, the conventional expectation-value feature map (EV-QRC) is highly sensitive to finite-sampling noise. We propose a discrete-Fourier-transform feature map (DFT-QRC), which builds nonlinear features directly from the measurement record and is approximately a function of single-atom outcome probabilities. In emulation, we uncover a trade-off between forecast horizon and measurement cost: exact EV-QRC gives the longest forecasts, but matching it by sampling is prohibitively expensive even for the shallowest circuit; DFT-QRC forecasts less far but needs only tens to a thousand shots per time step. We demonstrate its feasibility on Pasqal's Fresnel processor, running both training and autonomous prediction with eight-atom registers multiplexed on a 48-atom array. The map from measurement record to features is therefore a design parameter of quantum reservoir computing, to be chosen jointly with the input encoding to suit the available measurement budget.",
+   "genre_ids": [
+    "nisq",
+    "qml"
+   ]
+  },
+  {
+   "arxiv_id": "2612.38891",
+   "title": "Mitigating Dimensional Bottlenecks in Hybrid Quantum Vision Transformers for Medical Image Classification",
+   "authors": [
+    "Carlos Ribes-Garc\\'ia",
+    "Yolanda Vives-Gilabert",
+    "Jos\\'e-David Mart\\'in-Guerrero"
+   ],
+   "published_at": null,
+   "abstract": "Integrating Variational Quantum Circuits (VQCs) into classical neural networks offers theoretical expressivity advantages but is severely constrained by the dimensional bottlenecks of noisy intermediate-scale quantum (NISQ) devices. Scaling qubits to match standard Transformer embedding dimensions creates intractable computational overhead. In this paper, we systematically evaluate VQC substitutions for standard linear layers within a Vision Transformer (ViT) backbone on three MedMNIST benchmarks (Derma, Breast and Tissue), comparing every hybrid configuration with a classical counterpart of the same architecture over 30 independent runs. We further evaluate two structural modifications for managing the dimensional bottleneck: (1) attention-based filtering of non-salient patches, and (2) a Q-Stride architecture that processes the slices of a widened bottleneck with a shared shallow VQC. Under these matched conditions, shallow VQCs match the classical layer in almost every configuration and never significantly exceed it; however, circuits without trainable parameters perform almost as well, and entangling layers bring no measurable benefit, indicating that the classical projections around the circuit carry most of the learning. Attention filtering halves the number of tokens, and of circuit evaluations, at no measurable cost on two of the three datasets and costs about 0.3 AUC points on the third (Tissue). Q-Stride improves the AUC on TissueMNIST, but the classical counterpart improves comparably, so the gain stems from the widened classical projection rather than from the quantum layer. These results support shallow VQCs as drop-in replacements for classical layers under NISQ constraints, while showing that, at the scales studied, the benefits of both modifications are classical.",
+   "genre_ids": [
+    "nisq",
+    "qml"
+   ]
+  },
+  {
+   "arxiv_id": "2612.37910",
+   "title": "Quantum Echo State Networks for Multi-Step Forecasting of Chaotic Dynamics",
+   "authors": [
+    "Giorgio Panichi",
+    "Francesco Monzani",
+    "Enrico Prati"
+   ],
+   "published_at": null,
+   "abstract": "Predicting chaotic dynamical systems is a central challenge in climate science and Earth observation. We show that a quantum echo state network (QESN) implemented on superconducting hardware with fewer than 10 qubits achieves multi-step forecasts of the three-dimensional Lorenz-63 state vector with accuracy comparable to classical echo state networks under a feature-parity benchmarking protocol, as assessed through horizon-resolved NRMSE on a five-step forecast from one test origin. Direct multi-step forecasting avoids recursively feeding predictions back as inputs, which a measured quantum reservoir cannot support efficiently. A scalability analysis compares larger simulated QESNs and larger classical ESNs on longer time series, achieving median valid prediction times beyond one Lyapunov time. The results assess current device feasibility and scaling opportunities for chaotic time-series forecasting relevant to Earth observation.",
+   "genre_ids": [
+    "qml"
+   ]
+  },
   {
    "arxiv_id": "2612.39224",
    "title": "Quantum Machine Learning for Strong Gravitational Lens Finding: A Study of Image Encodings",

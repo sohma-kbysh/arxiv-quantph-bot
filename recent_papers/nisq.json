@@ -1,6 +1,91 @@
 {
- "generated_at": "2026-12-24T07:26:45Z",
+ "generated_at": "2026-12-24T11:16:11Z",
  "papers": [
+  {
+   "arxiv_id": "2612.39378",
+   "title": "Variational quantum optimization with qudit correlation encoding",
+   "authors": [
+    "XinZhu Liu",
+    "JunLi Jiang",
+    "YanHan Yang",
+    "Xue Yang",
+    "MingXing Luo"
+   ],
+   "published_at": null,
+   "abstract": "Efficient use of limited quantum resources is essential for extending variational quantum computation to large combinatorial optimization problems. In this work, we develop high-dimensional correlation encoding (HDCE), which uses the enlarged local operator basis of qudits to represent binary variables through the signs of multiqudit correlations. At fixed carrier count and correlation order, the uniform-generator encoding capacity grows quadratically with local dimension. Grouped readout in common local eigenbases uses only a linearly growing number of measurement settings. To examine how this increased encoding capacity translates into optimization performance, we construct a variational qutrit solver for MaxCut and study the balance between solution quality and quantum resource requirements. The implementation represents hundreds of binary variables with small qutrit registers and achieves comparable cut quality to its qubit counterpart using fewer physical carriers and logical entangling gates. The circuit-depth and finite-shot studies further characterize how circuit and measurement resources support the quality of the decoded solutions. These results show high-dimensional correlations is a resource for expanding the scale of variational optimization with compact quantum registers.",
+   "genre_ids": [
+    "nisq"
+   ]
+  },
+  {
+   "arxiv_id": "2612.39102",
+   "title": "Experimental Demonstration of Quantum Optimization by Decoded Quantum Interferometry",
+   "authors": [
+    "Wei-Ming Zhu",
+    "Jan Ljubas",
+    "Tian-Ci Tian",
+    "De-Tao Jiang",
+    "Tim Byrnes",
+    "He-Liang Huang"
+   ],
+   "published_at": null,
+   "abstract": "Optimization problems constitute one of the most important potential use cases of quantum computers, due to their wide applicability in industry and science. Recently, a new approach to quantum optimization called Decoded Quantum Interferometry (DQI) [Jordan et al., Nature 646, 831 (2025)] was developed, showing a superpolynomial speedup over best known classical methods for the optimal polynomial intersection problem. In this paper, we perform a proof-of-principle experimental demonstration of the DQI algorithm for the two variable, three clause max-XORSAT problem. We show that the DQI algorithm correctly identifies the optimal configuration for all problem instances, giving the highest probability output for the solution state with high statistical confidence.",
+   "genre_ids": [
+    "algo",
+    "nisq"
+   ]
+  },
+  {
+   "arxiv_id": "2612.39327",
+   "title": "Measurement-efficient hybrid quantum-classical reservoir computing on a Rydberg processor",
+   "authors": [
+    "Filip Wudarski",
+    "Lorenzo Moro",
+    "Evan Philip",
+    "Shaheen Acheche",
+    "Antonio Sannia",
+    "Roberta Zambrini",
+    "Antonio A. Gentile",
+    "Davide Venturelli"
+   ],
+   "published_at": null,
+   "abstract": "Quantum reservoir computers are often defined by quantum dynamics producing exact expectation values of observables, although estimating these on hardware requires many repeated measurements. This sampling cost is critical in autonomous forecasting, where measurement errors propagate through the feedback loop. We study how the feature map sets the sampling requirement in a hybrid reservoir that couples a globally driven neutral-atom register to classical recurrent memory. On a standard benchmark for forecasting chaotic dynamics, the conventional expectation-value feature map (EV-QRC) is highly sensitive to finite-sampling noise. We propose a discrete-Fourier-transform feature map (DFT-QRC), which builds nonlinear features directly from the measurement record and is approximately a function of single-atom outcome probabilities. In emulation, we uncover a trade-off between forecast horizon and measurement cost: exact EV-QRC gives the longest forecasts, but matching it by sampling is prohibitively expensive even for the shallowest circuit; DFT-QRC forecasts less far but needs only tens to a thousand shots per time step. We demonstrate its feasibility on Pasqal's Fresnel processor, running both training and autonomous prediction with eight-atom registers multiplexed on a 48-atom array. The map from measurement record to features is therefore a design parameter of quantum reservoir computing, to be chosen jointly with the input encoding to suit the available measurement budget.",
+   "genre_ids": [
+    "nisq",
+    "qml"
+   ]
+  },
+  {
+   "arxiv_id": "2612.38891",
+   "title": "Mitigating Dimensional Bottlenecks in Hybrid Quantum Vision Transformers for Medical Image Classification",
+   "authors": [
+    "Carlos Ribes-Garc\\'ia",
+    "Yolanda Vives-Gilabert",
+    "Jos\\'e-David Mart\\'in-Guerrero"
+   ],
+   "published_at": null,
+   "abstract": "Integrating Variational Quantum Circuits (VQCs) into classical neural networks offers theoretical expressivity advantages but is severely constrained by the dimensional bottlenecks of noisy intermediate-scale quantum (NISQ) devices. Scaling qubits to match standard Transformer embedding dimensions creates intractable computational overhead. In this paper, we systematically evaluate VQC substitutions for standard linear layers within a Vision Transformer (ViT) backbone on three MedMNIST benchmarks (Derma, Breast and Tissue), comparing every hybrid configuration with a classical counterpart of the same architecture over 30 independent runs. We further evaluate two structural modifications for managing the dimensional bottleneck: (1) attention-based filtering of non-salient patches, and (2) a Q-Stride architecture that processes the slices of a widened bottleneck with a shared shallow VQC. Under these matched conditions, shallow VQCs match the classical layer in almost every configuration and never significantly exceed it; however, circuits without trainable parameters perform almost as well, and entangling layers bring no measurable benefit, indicating that the classical projections around the circuit carry most of the learning. Attention filtering halves the number of tokens, and of circuit evaluations, at no measurable cost on two of the three datasets and costs about 0.3 AUC points on the third (Tissue). Q-Stride improves the AUC on TissueMNIST, but the classical counterpart improves comparably, so the gain stems from the widened classical projection rather than from the quantum layer. These results support shallow VQCs as drop-in replacements for classical layers under NISQ constraints, while showing that, at the scales studied, the benefits of both modifications are classical.",
+   "genre_ids": [
+    "nisq",
+    "qml"
+   ]
+  },
+  {
+   "arxiv_id": "2612.39560",
+   "title": "Shallow Cliffords and stabilizer states on the line",
+   "authors": [
+    "Timoth\\'ee Goubault de Brugi\\`ere",
+    "Ali Javadi-Abhari",
+    "Tristan Cam",
+    "Simon Martiel"
+   ],
+   "published_at": null,
+   "abstract": "We propose new constructions for Clifford circuit synthesis and stabilizer state preparation when the qubits are connected in a line. Our constructions aim at reducing the two-qubit gate depth of circuits which is one of the main sources of error in near-term quantum advantage experiments. For $n$-qubit Clifford operators our construction achieves a depth of $6n$ ($5n$ up to qubit permutation), improving on the previous state-of-the-art result of $7n-4$ by Maslov and Yang. For stabilizer state preparation, our construction achieves a depth of $n+\\lceil n/2 \\rceil+3$ ($n+3$ up to qubit permutation), improving on the previous best result of $2n-2$ by Maslov and Roetteler. We show numerically that, on random instances, the depth approaches $5n$ and $n+3$, respectively. Our constructions rely on novel circuit rewritings of CNOT+CZ circuits.",
+   "genre_ids": [
+    "nisq",
+    "ft"
+   ]
+  },
   {
    "arxiv_id": "2612.38417",
    "title": "Conservation Laws in Parameterized Quantum Circuits: Complete Characterizations and Rank Separation",

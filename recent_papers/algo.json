@@ -1,6 +1,77 @@
 {
- "generated_at": "2026-12-24T07:26:45Z",
+ "generated_at": "2026-12-24T11:16:11Z",
  "papers": [
+  {
+   "arxiv_id": "2612.39553",
+   "title": "Quantum signal processing by nondemolition measurements",
+   "authors": [
+    "Boaz Tamir"
+   ],
+   "published_at": null,
+   "abstract": "Can we identify the frequency of a quantum signal and still have the signal available after the measurement? We describe a quantum nondemolition measurement of discrete momentum using controlled translations and a single reusable ancilla. On a ring of $2^n$ sites, $n$ successive binary measurements identify an exact Fourier mode and leave it unchanged up to a global phase. The procedure requires neither a reference state nor access to the signal's preparation unitary. For a superposition, one run selects one mode with its Born probability. Applied to the exponent register in quantum order finding, this readout reproduces Shor's Fourier sampling distribution. The order must then be inferred from the samples. We derive the measurement from a von Neumann coupling and relate it to iterative phase estimation. For continuous signals we show how boundary conditions determine whether a displacement measures mode parity or produces a periodic spectral filter. We also examine how changing the readout of the same coupling yields autocorrelations and circular convolutions. Measuring the lag register gives complementary low-pass and high-pass filters and implements a moving average directly on the signal amplitudes. For a signal with two Fourier modes on a ring, Prony's method recovers both frequencies from the complex autocorrelations at shifts of one and two sites.",
+   "genre_ids": [
+    "algo"
+   ]
+  },
+  {
+   "arxiv_id": "2612.39102",
+   "title": "Experimental Demonstration of Quantum Optimization by Decoded Quantum Interferometry",
+   "authors": [
+    "Wei-Ming Zhu",
+    "Jan Ljubas",
+    "Tian-Ci Tian",
+    "De-Tao Jiang",
+    "Tim Byrnes",
+    "He-Liang Huang"
+   ],
+   "published_at": null,
+   "abstract": "Optimization problems constitute one of the most important potential use cases of quantum computers, due to their wide applicability in industry and science. Recently, a new approach to quantum optimization called Decoded Quantum Interferometry (DQI) [Jordan et al., Nature 646, 831 (2025)] was developed, showing a superpolynomial speedup over best known classical methods for the optimal polynomial intersection problem. In this paper, we perform a proof-of-principle experimental demonstration of the DQI algorithm for the two variable, three clause max-XORSAT problem. We show that the DQI algorithm correctly identifies the optimal configuration for all problem instances, giving the highest probability output for the solution state with high statistical confidence.",
+   "genre_ids": [
+    "algo",
+    "nisq"
+   ]
+  },
+  {
+   "arxiv_id": "2612.38606",
+   "title": "Empirical evidence of a scaling advantage for quantum backtracking on positive 1-in-3 SAT",
+   "authors": [
+    "Jiapei Zhuang",
+    "Yaocheng Chen"
+   ],
+   "published_at": null,
+   "abstract": "We find empirical evidence of a scaling advantage under an idealized quantum backtracking cost model for positive 1-in-3 SAT. Across 2600 SAT-conditioned formulas (1600 to 3200 variables), we compare $\\sqrt{F}$ ($F$ nodes through the first solution) with five CDCL conflict baselines. At the 90th percentile, the fitted base is 1.002324 for $\\sqrt{F}$ versus at least 1.003016 for CDCL, and simultaneous bounds favor $\\sqrt{F}$ across the 75th to 95th percentiles against four fully observed baselines. Including a depth factor of $d^{3/2}$ makes the 90th-percentile comparison inconclusive, and these fits establish neither an asymptotic separation nor a runtime speedup. To clarify what tree statistics certify about the quantum walk, we analyze phase precision in Montanaro's detector. On finite rooted trees with unmarked root and marks confined to leaves, the root law of $X=1/\\sin^2(\\theta/2)$ given eigenphase $\\theta\\ne0$ coincides with that of an unmarked weighted tree, yielding subtree sums for its mean $\\mu$ and variance $V$. For $\\mu\\ge4$, the mean approximation to the zero-outcome probability has error at most $\\rho V/\\mu^2$ (nonzero-phase mass $\\rho$), uniformly in averaging length, with optimal constant one. Yet no fixed number of moments of $X$ determines the minimum precision across unmarked full binary trees: under a 24-of-64 rule, for any false-positive target in $(0,1)$, equal-size, equal-depth pairs match arbitrarily many moments yet differ by one phase bit on an unbounded dyadic grid at a common root weight depending on order and target. Size and root weight predict the minimum tested precision on all 149 held-out nonterminal unsatisfiable components (145 certified directly, four via retrospective refinements); without lookahead, direct propagation yields three one-bit underestimates among 678 additional unsatisfiable components.",
+   "genre_ids": [
+    "algo"
+   ]
+  },
+  {
+   "arxiv_id": "2612.38061",
+   "title": "How continuum analysis guides circuit design for quantum chemistry",
+   "authors": [
+    "Di Fang",
+    "Yu Tong"
+   ],
+   "published_at": null,
+   "abstract": "Estimating the electronic ground-state energy is a central problem in quantum chemistry. The efficiency of quantum algorithms for this task is typically measured by how their gate complexity scales with the target precision $\\epsilon$, the number of electrons $\\eta$, and the number of one-particle basis functions $M$. We develop a quantum algorithm that achieves the Heisenberg scaling of $1/\\epsilon$ up to logarithmic factors, with only polylogarithmic dependence on $M$. It also achieves the best known scaling in the number of electrons. In particular, for neutral systems with uniformly separated nuclei of bounded charge, we achieve a subquadratic end-to-end gate complexity of $\\widetilde{\\operatorname O}(\\eta^{5/3}/\\epsilon)$, even after accounting for both finite-domain and basis-set errors. Our algorithm is inspired by the continuum analysis of many-body Coulomb systems. A key observation is that, despite the Coulomb singularity, low total energy imposes a quantitative constraint on the kinetic energy. This motivates us to suppress high-energy contributions to the trial state by filtering according to the kinetic energy alone, an operation that can be implemented efficiently in the momentum basis. We show that the continuum estimates underlying this approach remain valid upon discretization, with constants independent of the basis size. More broadly, our work illustrates how mathematical insights into the physics of continuum systems can be translated into computational advantages in quantum circuit design.",
+   "genre_ids": [
+    "algo",
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.39055",
+   "title": "A Single Packing Swap Can Enable Universal Quantum Computation in Compressed QAOA",
+   "authors": [
+    "Emilio Semre",
+    "Steven Frankel"
+   ],
+   "published_at": null,
+   "abstract": "Can exchanging two labels on the same Pauli axis enable universal computation from a stationary input? For each integer $k\\ge 1$ and each zero-input circuit over Hadamard, $\\mathsf{T}$ and controlled NOT, a uniform compiler produces a connected bounded-degree graph with positive integer weights and two packings of three labels per qubit. In one packing the input is a common eigenvector of cost and mixer. Exchanging two $X$ labels preserves the input and mixer. One simultaneous cost pulse then prepares the circuit output to trace distance at most $1/k$. The graph carries the program. For $L$ linear in the number of wires plus gates, the pulse takes time $\\Theta(Lk)$ at unit maximum interaction strength. For linearly bounded integer weights in binary, deciding whether the fixed pulse at $k=32$ improves the cut decoded from Pauli means is PromiseBQP-complete under the promise of a stationary reference and all post-exchange margins at least $1/8$. On the reduction instances a classical three-label flip already improves the cut. An application removes this loophole: on a family compiled from an integer, exchanging two $X$ labels in a packing produced by a coloring rule decodes an optimal cut over an interval of angles, and every cut above the Goemans-Williamson baseline yields the factorization.",
+   "genre_ids": [
+    "algo",
+    "complexity"
+   ]
+  },
   {
    "arxiv_id": "2612.39406",
    "title": "Trees and Frames: Cutting the CNOT Cost of Loading Large Data Sets with QROMs",

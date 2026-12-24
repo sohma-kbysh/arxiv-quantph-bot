@@ -1,6 +1,91 @@
 {
- "generated_at": "2026-12-24T07:26:45Z",
+ "generated_at": "2026-12-24T11:16:11Z",
  "papers": [
+  {
+   "arxiv_id": "2612.39759",
+   "title": "Explicit logarithmic-depth block encodings of the Fermi-Hubbard model",
+   "authors": [
+    "Filippo Della Chiara",
+    "Yizhi Shen",
+    "Martina Nibbi",
+    "Roel Van Beeumen"
+   ],
+   "published_at": null,
+   "abstract": "Block encodings are fundamental building blocks of quantum algorithms and often dominate their implementation cost. We construct explicit block encodings of the Fermi-Hubbard model on open chains and rectangular lattices within the Fast One-Qubit Controlled Select LCU (FOQCS-LCU) framework. By encoding Pauli operators directly rather than their term indices, we reduce the SELECT oracle to two Clifford layers and exploit the structure of the fermionic Hamiltonian for efficient ancilla state preparation. Assuming all-to-all connectivity and parallel execution of disjoint gates, our block encodings for an $N$-site model achieve $O(\\log N)$ depth on $O(N)$ qubits, reducing the space-time volume per query from $\\Theta(N^2)$ for conventional unary-iteration LCU constructions to $O(N\\log N)$ while retaining comparable normalization factors. The circuits require $O(N)$ CNOT gates and $O(N)$ T gates, excluding the synthesis cost of only 8 arbitrary single-qubit rotations, independent of the system size. We give explicit, non-asymptotic resource counts and demonstrate how the modular construction extends to inhomogeneous couplings, long-range hopping, and nearest-neighbor density interactions. Our results demonstrate a systematic approach to exploiting the structure of fermionic Hamiltonians to construct efficient block encodings.",
+   "genre_ids": [
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.38802",
+   "title": "Digital Adiabatic Doping of the Fermi-Hubbard Model",
+   "authors": [
+    "Dong Chen",
+    "Xin-Xin Yang",
+    "Yangsen Ye",
+    "Xiaopeng Li"
+   ],
+   "published_at": null,
+   "abstract": "Preparing low-entropy states of the doped Fermi-Hubbard model remains a longstanding challenge, hindering access to the competing orders relevant to high-$T_c$ cuprates. Digital quantum simulation offers a programmable and potentially fault-tolerant path into this low-energy regime. Here, using the Derby-Klassen compact encoding, we develop a digital adiabatic protocol for doping a half-filled Mott insulator through local-potential modulation. Matrix-product-state simulations demonstrate that moderate evolution times yield pronounced Luttinger-liquid signatures in a 196-site ring and antiphase stripe correlations on four-leg ladders up to $24\\times4$ sites, reaching excitation energy densities $\\lesssim 10^{-2}t$ (with hopping amplitude $t$). For a $24\\times24$ lattice at the classical simulation frontier, implementing this protocol requires $1693$ logical qubits and $7.4\\times10^6$ non-Clifford T gates, a gate count two to three orders of magnitude below fault-tolerant benchmarks for RSA-2048 factoring and FeMoco quantum chemistry. These results thus highlight the promise of fault-tolerant digital adiabatic evolution for probing strongly correlated quantum orders.",
+   "genre_ids": [
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.38221",
+   "title": "PS-SCI: Product-Space Selected Configuration Interaction as the Classical Reference for Sample-based Quantum Diagonalization",
+   "authors": [
+    "Ankit Khandelwal",
+    "Nirmal M R",
+    "M Girish Chandra"
+   ],
+   "published_at": null,
+   "abstract": "Sample-based quantum diagonalization (SQD) and its randomized Krylov variant SqDRIFT use a quantum processor to select $M$ spin-resolved half-strings and diagonalize the Hamiltonian classically in their product space of dimension $d = M^2$. The accuracy of these methods is therefore set by which half-strings are chosen, yet it has not been possible to ask how good a product-space subspace of given dimension can be, because existing selected configuration interaction methods do not build product-structured subspaces. Here, we introduce product-space selected configuration interaction (PS-SCI), a deterministic classical method that selects the $M$ half-strings directly for the product space. PS-SCI starts from an integral-based selection and refines it with perturbative pair weights computed from the current subspace eigenvector, accepting only steps that lower the variational energy. An optional spin-closure step keeps the dimension at most $M^2$ while making the subspace closed under $S^2$, which gives $\\langle S^2 \\rangle \\le 2\\times 10^{-13}$ in all calculations, and Epstein-Nesbet perturbation theory is applied on top. We compare PS-SCI with SQD and SqDRIFT for N$_2$, coronene, [2Fe-2S] and [4Fe-4S]. For [4Fe-4S], PS-SCI lies 0.22 $E_h$ below SQD at $d = 1.6\\times 10^7$, and already at $d \\le 10^6$ it lies 0.14 $E_h$ below SQD at $d = 10^8$; for [2Fe-2S] it reaches 4.4 m$E_h$ of the DMRG energy at $d \\le 2.5\\times 10^7$; for coronene it lies 7.3 m$E_h$ below SqDRIFT at $d \\le 9\\times 10^6$ versus $d = 10^7$; and for N$_2$ it lies 3.7-8.6 m$E_h$ below SqDRIFT at the same $M$ and reaches 0.32 m$E_h$ of DMRG. These results show that product-space subspaces are far more capable than the sample-based subspaces suggest, and PS-SCI turns the question of whether quantum samples add value into a reproducible, quantitative test at fixed subspace dimension.",
+   "genre_ids": [
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.38024",
+   "title": "Dissipative Bose-Hubbard with atom pair losses and Quantum Trajectories",
+   "authors": [
+    "Santiago F. Caballero-Ben\\'itez",
+    "Alejandro Kunold"
+   ],
+   "published_at": null,
+   "abstract": "Local two-body losses connect particle depletion to many-body correlations in ultracold lattice gases. We investigate initially unit-filled one-dimensional Bose--Hubbard lattices of $N_s$ sites with periodic boundaries using direct Lindblad integration, quantum trajectories, and a self-consistent single-site Gutzwiller mean-field description. Direct and trajectory calculations show very good quantitative agreement for occupations, number fluctuations, and condensate occupation per site in small lattices. At a fixed observation time, increasing tunneling produces greater depletion and number fluctuations. For each loss rate, the occupation and fluctuation curves nearly coincide across seven to thirteen sites. Subtracting the finite-size baseline $1/N_s$ from the condensate occupation $f_c$ and dividing by $1-1/N_s$ produces a close collapse of its curves across these sizes at each fixed loss rate. Matrix-free propagation and particle-number sector reduction support efficient calculations, with GPU benchmarks showing runtime reductions of approximately $4$--$33$ and smaller active propagation working sets for trajectories at the reported settings. Our findings point to regimes with suppressed loss and occupation fluctuations, suggesting that control of tunneling, interactions, and dissipation could help stabilize atomic platforms for quantum computing and mitigate relevant noise. The numerical strategies also offer prospects for more efficient simulations of other correlated atomic systems.",
+   "genre_ids": [
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.37806",
+   "title": "Tensor-Network Balanced Truncation for Open Quantum Dynamics",
+   "authors": [
+    "Huanhai Zhou",
+    "Bo-Rui Jin",
+    "Jin-Guo Liu"
+   ],
+   "published_at": null,
+   "abstract": "Long-time simulation of open quantum systems is key to understanding photosynthetic energy transfer, ultrafast spectroscopy, and collective quantum emission. In realistic environments, strong system-bath coupling challenges perturbation theory, while tracking non-Markovian memory across thousands of active bath modes makes direct simulation prohibitively expensive. Tensor networks are state-of-the-art non-perturbative tools at these scales, yet rapid bond-dimension growth limits simulation times and system sizes. In this work, we identify the standard truncation rule as a key bottleneck in tensor-network simulations. Truncating by instantaneous weight alone can discard small memory components that feed back later and strongly alter future observables. We therefore develop tensor-network balanced truncation (TNBT), which retains states by their future impact on system observables. Our TNBT solvers cut computational cost by up to $10^4\\times$ relative to a standard path-integral solver and extend converged simulations of phonon-coupled superradiance to 40 quantum dots. TNBT also achieves the first non-perturbative simulation of room-temperature two-dimensional electronic spectroscopy for the full 27-site light-harvesting complex 2 with explicit quantum baths. Without fitting model parameters to the measured spectra, TNBT reproduces experiment with correlations of 0.93-0.97. The same truncation rule enables both time-local and path-integral solvers to reach experimental scales.",
+   "genre_ids": [
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.38061",
+   "title": "How continuum analysis guides circuit design for quantum chemistry",
+   "authors": [
+    "Di Fang",
+    "Yu Tong"
+   ],
+   "published_at": null,
+   "abstract": "Estimating the electronic ground-state energy is a central problem in quantum chemistry. The efficiency of quantum algorithms for this task is typically measured by how their gate complexity scales with the target precision $\\epsilon$, the number of electrons $\\eta$, and the number of one-particle basis functions $M$. We develop a quantum algorithm that achieves the Heisenberg scaling of $1/\\epsilon$ up to logarithmic factors, with only polylogarithmic dependence on $M$. It also achieves the best known scaling in the number of electrons. In particular, for neutral systems with uniformly separated nuclei of bounded charge, we achieve a subquadratic end-to-end gate complexity of $\\widetilde{\\operatorname O}(\\eta^{5/3}/\\epsilon)$, even after accounting for both finite-domain and basis-set errors. Our algorithm is inspired by the continuum analysis of many-body Coulomb systems. A key observation is that, despite the Coulomb singularity, low total energy imposes a quantitative constraint on the kinetic energy. This motivates us to suppress high-energy contributions to the trial state by filtering according to the kinetic energy alone, an operation that can be implemented efficiently in the momentum basis. We show that the continuum estimates underlying this approach remain valid upon discretization, with constants independent of the basis size. More broadly, our work illustrates how mathematical insights into the physics of continuum systems can be translated into computational advantages in quantum circuit design.",
+   "genre_ids": [
+    "algo",
+    "sim"
+   ]
+  },
   {
    "arxiv_id": "2612.39709",
    "title": "Classical Simulation of Quantum Annealing via Coherent Cores",

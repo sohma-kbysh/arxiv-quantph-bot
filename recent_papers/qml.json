@@ -1,6 +1,21 @@
 {
- "generated_at": "2026-12-25T07:40:55Z",
+ "generated_at": "2026-12-25T11:24:56Z",
  "papers": [
+  {
+   "arxiv_id": "2612.40655",
+   "title": "Neural Network Prediction of Quantum Entanglement from Randomized Measurement Statistics",
+   "authors": [
+    "Shruti Aggarwal",
+    "R. K. Agrawal",
+    "S. Indu"
+   ],
+   "published_at": null,
+   "abstract": "Entanglement sits at the heart of quantum information science, unlocking applications across modern physics. However, robust methods for its detection and quantification remain elusive. Measuring entanglement in a generic mixed state experimentally requires reconstructive quantum tomography, which demands an exponentially large number of measurements. We propose a machine learning assisted protocol that circumvents this bottleneck, quantifying entanglement between arbitrary subsystems using only a number of shots linear in subsystem size, and with no prior knowledge of the state or its spectrum. Randomized measurements characterize large quantum systems by analyzing the statistics of random operations, enabling access to quantities such as partial transpose (PT) moments, which we use to estimate entanglement. In this work, we employ a neural network that learns the nonlinear mapping between experimentally accessible PT moments and the concurrence based entanglement measure, bypassing the need for full state reconstruction. Our experiments demonstrate that PT moments carry sufficient information to predict bipartite as well as genuine multipartite concurrence measure of quantum entanglement. Interestingly, our results show that PT moments can be used to quantify entanglement in the regime where it goes undetected by the well known moment based detection criteria. Hence, the resulting framework makes entanglement quantification practical for a broad class of quantum systems, including those on near-term quantum devices.",
+   "genre_ids": [
+    "qml",
+    "nisq"
+   ]
+  },
   {
    "arxiv_id": "2612.40474",
    "title": "Gaussian optics as a native platform for Gaussian-process sampling",
@@ -334,51 +349,6 @@
    "published_at": "2026-11-02T03:29:14Z",
    "abstract": "The integration of quantum computing with large language models has been gaining significant research interest. Recent studies have shown that replacing linear projection layers in LLM components with parameterized quantum circuits results in similar accuracy to classical LLMs while reducing the number of parameters. Yet existing work focuses on accuracy, and there is insufficient work on training cost, such as running circuits per token, which limits scaling as models and token counts grow. This work introduces a method that builds each quantum layer's matrix once per training step and reuses it for every token. Against TorchQuantum running the circuit once per token, our method speeds up the forward pass of a quantum layer by 25x at 4,096 tokens per step and 77x at 65,536 tokens. Building the matrix once contributes 1.2x and 13.3x of these speedups, and our engine the rest. With the baselines building the matrix once as well, our method still makes the training step 6.2x faster than TorchQuantum and 12.9x faster than PennyLane, and each added layer 38.9x and 84.7x cheaper, while maintaining output within a 1.5x10^-7 difference from baseline methods. At twelve qubits, our method also needs over 4x less GPU memory than both baselines.",
    "genre_ids": [
-    "qml"
-   ]
-  },
-  {
-   "arxiv_id": "2612.35363",
-   "title": "Local Connectivity in Quantum Generative Models: When Less Is Enough",
-   "authors": [
-    "Harkirat Verma",
-    "Sourin Das"
-   ],
-   "published_at": null,
-   "abstract": "In classical restricted Boltzmann machines (RBMs) with $n$ visible and $m$ hidden units, coupling each hidden unit to $k$ visible units merely cuts per-step evaluation cost from $O(nm)$ to $O(km)$ operations, so all-to-all connectivity is the default. Reducing $k$ in quantum Boltzmann machines (QBMs) also cuts operations; however, extra couplings here require noisy physical gates rather than the reliable arithmetic operations of classical RBMs, adding overhead and error. Finding the fewest couplings therefore pays off more in QBMs, which we formalise as the minimum sufficient connectivity $k^*(q,\\epsilon)$: the smallest $k$ at which a given model learns a target distribution $q$ within tolerance $\\epsilon$. Using semi-quantum RBMs (sqRBMs) as a testbed, we find $k^*<n$ on standard benchmarks for every target except parity, which provably requires full connectivity. To probe target dependence, we introduce a physically grounded continuously tunable family of targets for generative models built from monitored quantum circuits that exhibit measurement-induced phase transitions. A single parameter, the measurement rate $p$, controls entanglement and continuously tunes the learning difficulty of the output bitstring distributions. As the rate increases, $k^*$ falls steadily from near $n$ to $1$ for all visible system sizes studied ($n\\le 12$). At matched numbers of visible and hidden units, sqRBMs require no more connectivity on average than classical RBMs and reach target accuracy on the hardest targets, where classical models mostly fail. For Gibbs-state preparation circuits compiled to an IBM heavy-hex device, lowering $k$ sharply cuts the routing-dominated two-qubit gate count. Connectivity in QBMs is thus not a fixed default but a target-dependent design choice. We release the generator and training code so others can test their own models on this benchmark.",
-   "genre_ids": [
-    "qml"
-   ]
-  },
-  {
-   "arxiv_id": "2612.34688",
-   "title": "Quantum Machine-Learning Heads on DeepVariant Representations: Accuracy, Attribution and the Path to Quantum Hardware",
-   "authors": [
-    "Javier Lazaro",
-    "Nicol\\'as Fern\\'andez-Otero",
-    "Jorge V\\'azquez-P\\'erez",
-    "Jos\\'e Daniel Viqueira"
-   ],
-   "published_at": "2026-12-21T12:47:06Z",
-   "abstract": "Before quantum machine learning (QML) can be useful in genomics, it has to work inside the pipelines that produce genomic results. Yet it is often evaluated on isolated benchmarks. We measure what a quantum component adds when it is attached to DeepVariant, a mature deep-learning variant caller, and what changes when it is moved from simulation to a quantum computer. Internal DeepVariant representations from Illumina and Oxford Nanopore Technologies (ONT) data are classified by hybrid variational quantum classifiers (VQCs) and by quantum-kernel models, and compared with classical heads trained on the same inputs. On a held-out individual, a 5-qubit VQC falls within the range of a classical head across five training seeds, whereas a 3-qubit VQC makes clearly more errors. Multimodal quantum kernels reduce errors relative to DeepVariant by a similar amount as a classical kernel and a classical fusion head trained on the same data; the gain therefore arises from the representation and from multimodal fusion, not from the quantum component. Finally, we follow the VQC heads through finite-shot training, a calibrated noise model and execution on the QMIO quantum computer. In emulation, finite shots cause no appreciable loss, and neither does simulated noise when the model is trained with it. On the quantum computer the outcome differs. Under three increasingly strict versions of the protocol, the same 3-qubit model misclassifies between 518 and 868 of 999 candidates, whereas with the noise model built from the calibration in force it misclassifies 2 or 3, and a model trained without noise makes fewer errors on the device than the model trained with the noise model. These results provide a realistic assessment of where QML currently stands in a genomic workflow. They do not show a quantum advantage, but they provide a reusable protocol for evaluating future quantum models in genomic pipelines.",
-   "genre_ids": [
-    "qml"
-   ]
-  },
-  {
-   "arxiv_id": "2612.32049",
-   "title": "Quantum-Reservoir Rydberg Atomic Receivers With Agentic Intelligence",
-   "authors": [
-    "Abrar Ul Haque",
-    "Uman Khalid",
-    "Trung Q. Duong",
-    "Kaibin Huang",
-    "and Hyundong Shin"
-   ],
-   "published_at": "2026-12-19T08:09:07Z",
-   "abstract": "Rydberg atomic receivers (RARs) offer a quantum-optical approach to radio frequency (RF) sensing and reception by mapping incident electromagnetic fields onto the optical response of highly excited atomic states. Recent demonstrations show promise for calibrated field measurement, spectrum awareness, and communication-oriented reception. However, practical RAR operation remains challenging, as receiver performance depends on tightly coupled RF, optical, atomic, and environmental conditions. Signal degradation can arise from wireless-channel variation, optical drift, atomic-state mismatch, calibration aging, or receiver-side instability, making manual or fixed control insufficient. This article proposes an agentic artificial intelligence (AI) framework for autonomous RAR operation that treats the receiver as an adaptive quantum-enabled cyber-physical system with perception, memory, reasoning, action, and feedback capabilities. A central contribution is the integration of a Rydberg-reservoir agent (RRA), which uses neutral-atom Hamiltonian dynamics as a nonlinear reservoir computing substrate to map receiver-state telemetry into bounded decisions for calibration, diagnosis, operating-point selection, and control across multiple time scales. A simulated receiver-state-aware calibration case study illustrates how RRA control adapts calibration actions to channel- and receiver-side impairments while balancing accuracy, calibration overhead, and receiver availability. These results motivate agentic AI with Rydberg reservoir computing as a promising control paradigm for autonomous, receiver-state-aware RARs capable of maintaining reliable RF sensing and reception under dynamic environmental, hardware, and wireless conditions.",
-   "genre_ids": [
-    "sensing",
     "qml"
    ]
   }

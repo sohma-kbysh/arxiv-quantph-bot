@@ -1,6 +1,50 @@
 {
- "generated_at": "2026-12-25T07:40:55Z",
+ "generated_at": "2026-12-25T11:24:56Z",
  "papers": [
+  {
+   "arxiv_id": "2612.40258",
+   "title": "DQI-Inspired Polynomial Filters for Molecular Trial States",
+   "authors": [
+    "Yusheng Yang",
+    "Xuhong Song"
+   ],
+   "published_at": null,
+   "abstract": "We construct molecular trial states by weighting basis states with a polynomial of their diagonal energies. At fixed label probabilities, we bound the energy gain obtainable by changing relative signs with Pauli $Z$ gates. For a degree-four diagonal fit in a Clifford basis, the bound certifies an energy below the lowest allowed diagonal entry at 35 of 39 geometries of $\\mathrm{H}_4$, $\\mathrm{H}_6$ and $\\mathrm{H}_2\\mathrm{O}$. A conditional expectation algorithm finds such signs at all 39. When we optimize the full energy, selecting determinants lowers the mean error, while rotating the selected basis gives no further mean improvement. We simulate two ways to prepare the resulting degree-four $\\mathrm{H}_4$ states. Decoded quantum interferometry (DQI) with postselection costs 65.7 CNOTs per copy on average. Grouping coefficients classically before loading costs 13.",
+   "genre_ids": [
+    "nisq",
+    "algo"
+   ]
+  },
+  {
+   "arxiv_id": "2612.40968",
+   "title": "Approximate Sampling Hardness of Ising Spin Dynamics at Polynomially Short Times",
+   "authors": [
+    "Minhyeok Kang",
+    "Joonsuk Huh"
+   ],
+   "published_at": null,
+   "abstract": "We show the conditional approximate sampling hardness of Ising spin dynamics at polynomially short times in the average case over i.i.d. real Gaussian coupling strengths. For $2n$ spins starting from the all-up state, the suitably rescaled output probability of a state with $m$ down-spins in each group for the balanced bipartite case, or of a state with $2m$ down-spins for the general case, at time $t = O((mn)^{-1/2})$ estimates the squared permanent or the squared hafnian, respectively, within additive error of a constant fraction of its mean. Based on this, under a variant of the permanent-of-Gaussians conjecture with the matrix size drawn uniformly from a window, the permanent anticoncentration conjecture and their hafnian analogues, an efficient approximate classical sampler of Ising spin dynamics at a polynomially short time within an inverse-polynomial total variation distance would collapse the polynomial hierarchy to the third level. The hard instance is hidden among these states for $m$ in a window. We further show that the probability of obtaining a state in this window is bounded below by a constant independent of the system size for a large fraction of Gaussian coupling strengths, by computing the average and variance of the sum of the squared matrix functions over all submatrices of the same size.",
+   "genre_ids": [
+    "algo",
+    "complexity"
+   ]
+  },
+  {
+   "arxiv_id": "2612.40272",
+   "title": "Gap-Agnostic Ground-State Preparation via Quantum Bandits",
+   "authors": [
+    "Mohsen Heidari",
+    "Mehrdad Moharrami",
+    "Alireza Tavakoli",
+    "Qin Zhang"
+   ],
+   "published_at": null,
+   "abstract": "Preparing the ground state of a Hamiltonian is a central task in quantum computation. Existing near-optimal algorithms assume both a known lower bound on the spectral gap and access to an initial state with guaranteed ground-state overlap. We give ground-state preparation algorithms that require neither. For an $n$-dimensional Hamiltonian $H$ with $\\|H\\|\\le\\alpha$, accessed through Hamiltonian evolution, our algorithm prepares a unique ground state using $\\tilde{O}(\\alpha\\sqrt{d_{\\rm eff}}/\\Delta)$ queries, where $\\Delta$ is the unknown spectral gap and $d_{\\rm eff}\\le n-1$ is an effective excitation dimension that weights each excited level by its inverse squared distance from the ground energy. For a class of Hamiltonians, we prove lower bound $\\Omega(\\alpha\\sqrt{d_{\\rm eff}}/\\Delta)$ matching this dependence up to polylogarithmic factors. This upper bound is never worse than the cold-start baseline $\\tilde{O}(\\alpha\\sqrt{n}/\\Delta)$ and can be quadratically better. Without any uniqueness promise, we prepare a state whose energy is at most $\\varepsilon$ above the ground energy using $\\tilde{O}(\\alpha\\sqrt{n}/\\varepsilon)$ queries, which is optimal up to polylogarithmic factors. When a guiding state with $\\gamma>0$ overlap with the ground state is available, our methods exploit it while still requiring no gap bound, achieving an instance-dependent upper bound $\\tilde{O}((\\alpha/\\gamma)\\sqrt{\\mathcal{L}_H})$, where $\\mathcal{L}_H$ depends on all excitation levels of $H$. The leading term in this bound never exceeds that of prior gap-free algorithms. Our starting point is a reduction from ground-state preparation to best-arm identification in a new model of hidden-basis quantum multi-armed bandits, in which the arms are unknown orthonormal states rather than named basis states. The same approach also gives improved bounds for preparing the stationary state of reversible Markov chains.",
+   "genre_ids": [
+    "algo",
+    "complexity"
+   ]
+  },
   {
    "arxiv_id": "2612.40595",
    "title": "Phase-Calibrated Ancilla Interference for Quantum State Projection",
@@ -464,85 +508,6 @@
    "genre_ids": [
     "qec",
     "algo"
-   ]
-  },
-  {
-   "arxiv_id": "2612.35380",
-   "title": "The Cost of Local Readout in Amplitude-Encoded Quantum Simulations",
-   "authors": [
-    "Tom\\'a\\v{s} Bezd\\v{e}k",
-    "Tobias K\\\"oppl",
-    "Barbara Wohlmuth"
-   ],
-   "published_at": null,
-   "abstract": "Amplitude encoding enables compact representations of high-dimensional discrete solutions and is therefore widely used in quantum algorithms for partial differential equations (PDEs). However, extracting quantities of interest without reconstructing the complete solution remains a central challenge, as readout costs may diminish the potential quantum advantage. In this work, we formulate the local readout problem as the estimation of aggregated probability mass over a prescribed region of an amplitude-encoded quantum solution. We provide a theoretical and quantitative cost comparison of classical sampling, oracle-based probability aggregation, quantum amplitude estimation, and iterative quantum amplitude estimation with respect to prescribed accuracy $\\varepsilon$ and confidence $1-\\delta$. The theoretical analysis establishes an improvement in the accuracy dependence from $\\mathcal{O}(\\varepsilon^{-2}\\ln(2/\\delta))$ for sampling-based methods to $\\mathcal{O}(\\varepsilon^{-1}\\ln(2/\\delta))$ for amplitude-estimation methods. To further investigate these costs, we implement a quantum transport solver in Qrisp and verify its behavior through state-vector simulations. Numerical experiments confirm the predicted scaling of the readout costs, while circuit-resource estimates account for the complete solver--readout workflow. The resulting execution-time estimates are compared with representative coherence times of superconducting quantum hardware. Our results highlight that improved asymptotic query complexity comes at the cost of increasingly deep coherent circuits and therefore does not necessarily imply a practical execution advantage.",
-   "genre_ids": [
-    "algo"
-   ]
-  },
-  {
-   "arxiv_id": "2612.34366",
-   "title": "Quantum query advantage for nonlinearly generated Navier--Stokes modes via dissipation-weighted Carleman linearization",
-   "authors": [
-    "Chuang-Chao Ye",
-    "Teng-Yang Ma",
-    "Meng-Han Dou",
-    "Zhao-Yun Chen",
-    "Guo-Ping Guo"
-   ],
-   "published_at": "2026-12-21T09:23:31Z",
-   "abstract": "We study the cost of predicting a fluid mode that first appears after multiple nonlinear interactions. The target is a signed low-frequency vorticity coefficient at a fixed time for small-data Fourier--Galerkin Navier--Stokes dynamics in two and three dimensions. On specified sequences of $n$-site grids, at shrinking absolute tolerance $\\epsilon\\ge n^{-1/2}$, the optimal coherent and randomized point-query counts are $\\Theta(1/\\epsilon)$ and $\\Theta(1/\\epsilon^2)$. A dissipation-weighted Carleman construction uses $\\widetilde O(1/\\epsilon)$ additional gates with normalization bounded jointly in grid size and truncation degree. For a known reference mode, independent amplitude-state copies require $\\Theta(1/\\epsilon^2)$. On a separate family with unknown phase, the exact uniform approximation degree in the initial sample values diverges. Yet two initial Fourier coefficients suffice for prediction on that family. This distinction separates nonlinear approximation degree from the cost of acquiring data. The query advantage assumes coherent sample access and does not establish faster propagation given spectral data.",
-   "genre_ids": [
-    "algo",
-    "other"
-   ]
-  },
-  {
-   "arxiv_id": "2612.33181",
-   "title": "Compiling High-Dimensional Grover's Algorithm with Programmable Multi-Plane Light Conversion",
-   "authors": [
-    "Zhaoxian Zhang",
-    "Peiming Li",
-    "Han Xu",
-    "Xiaojin Chen",
-    "Chaohui Zhou",
-    "Yafei Sun",
-    "Xiaofeng Song",
-    "Mengyu Xie",
-    "C. L. Liu",
-    "Baoqing Sun"
-   ],
-   "published_at": "2026-12-20T12:11:55Z",
-   "abstract": "Programmable unitary transformations are essential to photonic quantum information processing and the development of quantum processors. By exploiting the transverse spatial modes of photons, multi-plane light conversion (MPLC) provides a versatile platform for manipulating high-dimensional quantum states. While previous studies have extensively explored its capabilities in quantum state manipulation and measurement, here we investigate MPLC as a programmable platform for computational operations. We represent the prescribed coherent evolution of a computational task as a single target unitary and jointly optimize the phase profiles of a multi-plane light converter to approximate it. We demonstrate this approach using Grover's algorithm by programming the same 5-plane system for different search-space dimensions, marked-state configurations, and iteration counts. In the 4-dimensional search space, process tomography of all four single-target Grover operators yields a mean process fidelity of 88.63\\(\\%\\). In 8- and 16-dimensional search spaces, we measure the output distributions for both single- and multiple-target configurations and observe the rise and fall of the single-target probability as the compiled iteration count increases. These results demonstrate the task-level reconfigurability of MPLC and highlight its potential for programmable high-dimensional photonic quantum information processing.",
-   "genre_ids": [
-    "algo"
-   ]
-  },
-  {
-   "arxiv_id": "2612.31491",
-   "title": "Quantum algorithm for computing radiative opacities of hot dense plasmas",
-   "authors": [
-    "Mason L. Rhodes",
-    "Torin F. Stetina"
-   ],
-   "published_at": "2026-12-18T19:00:04Z",
-   "abstract": "Radiative opacity characterizes energy transport in high-energy-density matter, from the radiation drive of inertial confinement fusion and X-ray free-electron laser experiments to the solar interior near the base of the convection zone. However, discrepancies between measurements and models persist, most prominently for the iron and oxygen opacities measured at the Z facility of Sandia National Laboratories. Classical first-principles methods must average over the large number of contributing electronic configurations, which introduces errors that are difficult to control. We present an end-to-end fault-tolerant quantum algorithm to compute the frequency-resolved dipole strength, and subsequently the opacity, of hot dense plasmas in the linear-response limit. The quantum algorithm relies on the following innovations introduced in this work: a hybrid state-preparation algorithm efficiently loading a thermal reference configuration and a stencil block encoding of the dipole perturbation. Moreover, the dipole spectrum is estimated from the transition-frequency histogram rather than a time-series measurement of the Green's function, improving shot counts at finite temperature. Combining these innovations, we use PennyLane to estimate Toffoli and logical-qubit counts for calculating the opacity of iron and oxygen at the Z facility conditions.",
-   "genre_ids": [
-    "algo",
-    "sim"
-   ]
-  },
-  {
-   "arxiv_id": "2612.33602",
-   "title": "Uniform mixing of continuous-time quantum walks on cycles and Schanuel's conjecture",
-   "authors": [
-    "Rohan Balani"
-   ],
-   "published_at": "2026-12-20T19:53:52Z",
-   "abstract": "A continuous-time quantum walk on a graph admits uniform mixing if, at some time, the walk started at a vertex is equally likely to be found at every vertex. Ahmadi, Belk, Tamon and Wendler conjectured that $C_3$ and $C_4$ are the only cycles with this property. We prove two results. First, for every even $n\\ge 6$ and every time $t$, some vertex of $C_n$ has probability differing from $1/n$ by at least $1/n^2$. Hence no even cycle other than $C_4$ admits uniform or $\\varepsilon$-uniform mixing; this settles the cycles $C_{4a^2}$ with $a\\ge 2$, the only even cycles other than $C_4$ for which $\\varepsilon$-uniform mixing had not been ruled out. The same bound holds for every bipartite circulant Hamiltonian with real weights. Second, assuming Schanuel's conjecture, no cycle $C_n$ with $n\\ge 5$ admits uniform mixing, so the conjecture of Ahmadi et al. follows from Schanuel's conjecture. For $n\\ge 26$ the proof combines Schanuel's conjecture with a norm estimate in cyclotomic fields; the odd cycles with $5\\le n\\le 25$ are handled by explicit certificates that track extreme monomials of the polynomials involved. Both theorems are formalized in Lean 4 with Mathlib, with Schanuel's conjecture as an explicit hypothesis.",
-   "genre_ids": [
-    "algo",
-    "complexity"
    ]
   }
  ]

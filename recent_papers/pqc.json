@@ -1,6 +1,39 @@
 {
- "generated_at": "2026-12-25T07:40:55Z",
+ "generated_at": "2026-12-25T11:24:56Z",
  "papers": [
+  {
+   "arxiv_id": "2612.41225",
+   "title": "Post-quantum migration of a deployed quantum-computing web platform: key-storage repair, ML-DSA attestation and remote readiness measurement",
+   "authors": [
+    "Hussain Billah",
+    "Murad Hossain Sarker",
+    "Nasrullah Masud",
+    "Mahmudul Hasan"
+   ],
+   "published_at": "2026-12-24T16:36:22Z",
+   "abstract": "Data encrypted today can be recorded and decrypted once a large quantum computer exists, and the standards that answer this threat, ML-KEM (FIPS 203) and ML-DSA (FIPS 204), were published in 2024. We give a reproducible account of a partial, measured migration of a small platform that runs on managed cloud services and uses IBM Quantum hardware. An audit first found two serious flaws: stored API keys were encrypted under a key derivable from a public JSON Web Token header, and result certificates could be forged by anyone. We replaced the first with AES-256-GCM under a vault-held master key and per-user HKDF subkeys, and the second with ML-DSA-65 attestations over facts the server reads itself, checkable by any FIPS 204 implementation. That path was exercised with synthetic records through the production code; no signed proof has yet been observed from a live hardware job, and a valid signature attests what the server recorded, not the correctness of the computation. We also measure readiness remotely, separating what a server supports from what a connection uses: one-message probes found all six endpoints the platform depends on selecting X25519MLKEM768, and 11 of 12 completed TLS 1.3 handshakes used it, one token service excepted. The platform's own outbound connections are the gap: the open-source build of its edge runtime negotiated only X25519. Against servers we configured, the probe's positive verdicts held, while its negative one conflated a server offering no hybrid with one that declined TLS 1.3. Public-key authentication remains classical throughout. Verifying an attestation in pure JavaScript took a median of 2.5-5.4 ms in three runs on one laptop, 1.1-1.6 times Ed25519; signing took 8-13 times as long, once per result. Code and data are released with the paper.",
+   "genre_ids": [
+    "pqc"
+   ]
+  },
+  {
+   "arxiv_id": "2612.40065",
+   "title": "Post-Quantum OpenID Connect: Measuring the Performance Overhead of ML-DSA Token Signatures and Hybrid TLS in Authorization Code Flows",
+   "authors": [
+    "Naohiro Fujie (1",
+    "2)",
+    "Shigeya Suzuki (3) ((1) MIRAI Design Laboratory",
+    "ITOCHU Techno-Solutions Corporation",
+    "(2) OpenID Foundation Japan",
+    "(3) Global Research Institute",
+    "Keio University)"
+   ],
+   "published_at": "2026-12-23T23:10:24Z",
+   "abstract": "The OpenID Foundation (OIDF) and its Connect Working Group began active work on post-quantum (PQ) migration in 2026, following the publication of ML-DSA for JOSE (RFC 9964) and hybrid ML-KEM key agreement for TLS 1.3 (RFC 10024). Most of the debate concerns interoperability and crypto agility; quantitative data on the cost of migration remains scarce. We measure that cost at three layers: JWS token signatures, TLS 1.3 handshakes, and a complete OpenID Connect Authorization Code flow with private_key_jwt client authentication. We compare seven configurations, from classical (RS256/ES256, ECDSA certificates, X25519) to full PQ (ML-DSA-65 tokens and certificates, X25519MLKEM768), on five machines with an identical pinned toolchain. Hybrid key agreement adds about 2.3 KB and 43-267 microseconds of CPU (17-31%) per handshake. ML-DSA-44 ID Tokens are 5.9 times larger than ES256 tokens; signing is 15-23 times slower, but verification only 1.25-1.74 times slower. Full PQ at ML-DSA-44 adds 1.5-9.3 ms to an end-to-end login over ES256 (+40-91%) and 0.4-5.0 ms over RS256. The dominant risk is size rather than computation. ML-DSA-65 and ML-DSA-87 certificate chains exceed the typical TCP initial congestion window and add one round trip per connection (about +150 ms per login on a 60 ms mobile link in our model); ML-DSA-44 chains fit only without SCTs. ML-DSA-65 ID Tokens also exceed the 4,096-byte cookie size that browsers must support. We also show that platform-specific builds of the bundled OpenSSL can distort PQ benchmarks by up to an order of magnitude. We relate these findings to open questions in the OIDF discussion: algorithm negotiation (OSKAN), JWK Set robustness, hybrid versus composite signatures, and cache-bounded algorithm withdrawal. We release our benchmark harness.",
+   "genre_ids": [
+    "pqc"
+   ]
+  },
   {
    "arxiv_id": "2612.41018",
    "title": "LPMGen: Generating Vectorized NTT-Based Polynomial Multipliers for Lattice Cryptography",
@@ -121,33 +154,6 @@
    "abstract": "Under the correlated-hypergeometric Model 2 of HQC v5.1, we certify a separation between fixed-message and average decryption failure for the HQC-1 reference decoder. For a public fixed message the failure probability is at least $1.0463\\times 10^{-38}$. The mean over uniform messages is between $1.7448\\times 10^{-40}$ and $2.2897\\times 10^{-39}$. With the same code and reference Reed-Solomon decoder, a translation-equivariant nearest-neighbor rule in each inner block gives a full failure probability (failure to recover the transmitted message after concatenated decoding) between $2.26456\\times 10^{-40}$ and $2.26410\\times 10^{-39}$ for every message. This upper bound is below the HQC-1 cutoff in Table 8 and the Model 2 value in Table 16 of the HQC v5.1 specification. The original worst-message failure probability exceeds the modified one by a factor greater than $4.62$ under Model 2. We also prove a pointwise message-translation identity, which makes the modified PKE failure probability independent of the message at each key. The quantitative bounds use Model 2. The actual HQC noise law and KEM correctness require separate analysis.",
    "genre_ids": [
     "qec",
-    "pqc"
-   ]
-  },
-  {
-   "arxiv_id": "2612.33376",
-   "title": "On the Impact of Quantum-Safe Authentication for Safety-Critical V2X Communications",
-   "authors": [
-    "Muzamil Raheman Shaik",
-    "Muhammad Baqer Mollah",
-    "Yunpeng Zhang",
-    "Kyu In Lee"
-   ],
-   "published_at": "2026-12-20T15:15:43Z",
-   "abstract": "As connected and autonomous vehicles increasingly rely on 5G New Radio Vehicle-to-Everything (5G NR-V2X) direct sidelink communications for safety applications, transitioning to Post-Quantum Cryptography (PQC) is important to protect vehicular networks against potential future threats posed by quantum computers. However, PQC-based quantum-safe digital signatures introduce additional message payload overhead that may adversely affect communication reliability and timeliness, particularly in high-density vehicular scenarios. To this end, in this paper, we evaluate the impact of quantum-safe digital signature overhead on Basic Safety Messages (BSMs) dissemination in a highway scenario with varying vehicle densities. Specifically, we evaluate classical ECDSA P-256 with two lattice-based schemes, namely FN-DSA-512 (Falcon-512), selected by NIST for standardization, and ML-DSA-44 (CRYSTALS-Dilithium2), standardized under NIST FIPS 204. And, for this evaluation, we focus on three key performance metrics, including Packet Reception Ratio (PRR), Packet Inter-Reception (PIR) time, and Radio Link Control (RLC) latency, to present how different signature payload sizes affect message delivery reliability and timeliness under varying traffic densities. Finally, the results provide a comparative assessment of classical and post-quantum signature schemes that highlights the trade-offs between quantum-safe authentication and communication performance to offer practical insights into the integration and selection of PQC digital signatures for future connected and autonomous vehicles.",
-   "genre_ids": [
-    "pqc"
-   ]
-  },
-  {
-   "arxiv_id": "2612.32281",
-   "title": "Compact Assumption-Robust Post-Quantum Signatures",
-   "authors": [
-    "Anis Bkakria"
-   ],
-   "published_at": "2026-12-19T15:24:57Z",
-   "abstract": "Combining signatures based on different hardness assumptions reduces dependence on any one of them, but independent composition adds their signature lengths. We introduce quantized-target recovery (QTR), which embeds auxiliary signature material into a lattice signing target. The verifier recovers the embedded bytes and the first response polynomial without either being transmitted. With matching framing, salt/tag length and response encoding, full recovery adds no bytes to the lattice signature format. We develop a Gaussian preimage sampler with a common public normalization. In the refreshed-target experiment, both the accepted-response distribution and the trial success probability are publicly reproducible, enabling signing simulation without the trapdoor. Under explicit parameter and realization conditions, independent reductions establish existential unforgeability under chosen-message attacks if either the qualified ring inhomogeneous short integer solution problem is hard or the auxiliary scheme is unforgeable in the same model, even if the other component's secret key is disclosed. The lattice reduction in the quantum random oracle model uses one quadratic extraction factor and a separate disturbance term. With SQIsign, QTR recovers the entire 200-byte auxiliary signature in lattice-isogeny signatures of 535 and 557 bytes, with 979-byte public-key pairs. This instantiation inherits the either-assumption guarantee in the classical random oracle model and the lattice guarantee in the quantum model. Both profiles achieve sub-millisecond median lattice signing. The 557-byte profile is 34.9 percent smaller than the measured median for compressed Falcon composed with SQIsign, with median end-to-end signing and verification overheads of 7.8% and 3.9%, respectively. It is also smaller than our shared-parameter controls, with lower observed median signing and verification costs.",
-   "genre_ids": [
     "pqc"
    ]
   }

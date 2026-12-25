@@ -1,6 +1,19 @@
 {
- "generated_at": "2026-12-25T07:40:55Z",
+ "generated_at": "2026-12-25T11:24:56Z",
  "papers": [
+  {
+   "arxiv_id": "2612.41419",
+   "title": "Classical Obfuscation of Quantum Channels",
+   "authors": [
+    "Atul Mantri"
+   ],
+   "published_at": null,
+   "abstract": "We construct a reusable, non-interactive classical obfuscator for all polynomial-size quantum circuits in the classical oracle model, assuming post-quantum one-way functions. An obfuscated program consists of a public string and hidden classical functions queried in superposition. Evaluation applies the circuit's channel with exponentially small error, even on entangled inputs, and needs no quantum memory between uses. Prior obfuscators for general quantum circuits output a quantum state holding authenticated magic states. Our evaluator instead prepares a circuit-independent state by querying the classical functions and teleports every gate, including non-Clifford gates, through Bell pairs, with the measurements performed by further queries. We prove simulation-based security relative to an ideal functionality that answers forward, inverse, and complex-conjugate queries to a random Stinespring dilation of the channel. This implies indistinguishability obfuscation (iO) for circuits with negligibly close channels. Such queries are inherent to classical programs, whose evaluation can be repeated, inverted, and complex-conjugated. Indeed, we prove unconditionally that the programs of any correct classical obfuscator, with or without classical oracles, can be used to implement this functionality efficiently. Under our assumption, our obfuscator thus satisfies an oracle-model analogue of best-possible obfuscation among classical programs. In the classical oracle model, a reusable quantum state of superlogarithmic size is necessary and sufficient to achieve security without conjugate queries, assuming post-quantum one-way functions. In the plain model, even with conjugate queries, no correct classical obfuscator achieves simulation-based security for an explicit family of one-qubit phase gates. For this family, correct plain-model iO implies post-quantum one-way functions.",
+   "genre_ids": [
+    "qit",
+    "crypto"
+   ]
+  },
   {
    "arxiv_id": "2612.40449",
    "title": "A Simulated Single-Qubit Quantum Random Number Generator with Closed-Loop Calibration and Toeplitz Extraction under Gate Over-Rotation, Drift and Readout Memory",
@@ -268,55 +281,6 @@
    "genre_ids": [
     "crypto",
     "network"
-   ]
-  },
-  {
-   "arxiv_id": "2612.35235",
-   "title": "Event-Anchored Arrival-Time Quantum Random Number Generation Using Correlated Photon Pairs",
-   "authors": [
-    "Kaan Orhan",
-    "K\\\"ubra Erturan",
-    "Emre \\c{C}a\\u{g}lar",
-    "Can Onur \\\"Onc\\\"u",
-    "Ozan Ar{\\i}"
-   ],
-   "published_at": null,
-   "abstract": "Quantum random number generators (QRNGs) based on photon arrival times can reach high generation rates, but most existing schemes measure each arrival against an external periodic time base. Here, an event-anchored arrival-time QRNG is proposed in which the temporal reference is a random photon-pair detection from a spontaneous parametric down-conversion (SPDC) source; the arrival time of a later pair, taken modulo a fixed period from this anchor, forms the random output. A statistical model of dead-time-limited pair detection and temporal conditioning intervals derived from it suppress the distortion of the relative arrival times, so that raw 10-bit words are produced without a randomness extractor. With a continuous-wave-pumped periodically poled potassium titanyl phosphate crystal, the generator delivers 3.809 Mbps over 1 h of accumulated data, and its raw output passes the NIST SP 800-22 and Dieharder test suites except for one borderline result each. Under a trusted-device model, the min-entropy is at least 9.99 bits per word at 99% confidence. At a pump power of 3.2 mW the rate is 8.281 Mbps, and a loss-corrected Monte Carlo projection gives about 15 Mbps. The coincidence-to-accidental ratio, obtained from the same time tags, allows in-line monitoring of the photon-pair source without additional hardware.",
-   "genre_ids": [
-    "crypto"
-   ]
-  },
-  {
-   "arxiv_id": "2612.34449",
-   "title": "A self-monitoring CV-QKD transceiver architecture with integrated quantum random number generation",
-   "authors": [
-    "Thomas Liege",
-    "Tommaso Bertapelle",
-    "Alexis Rosio",
-    "Giuseppe Vallone",
-    "Eleni Diamanti",
-    "Paolo Villoresi",
-    "Marco Avesani",
-    "and Yoann Pi\\'etri"
-   ],
-   "published_at": "2026-12-21T10:08:01Z",
-   "abstract": "With the rapid development of continuous-variable quantum key distribution (CV-QKD) systems, it is necessary to improve scalability and performance on high-attenuation channels without increasing hardware complexity. To this end, we propose a CV-QKD transceiver architecture, based on a coherent detection at Alice's side, allowing to precisely estimate in real-time Alice's signal modulation variance. The proposed architecture additionally enables the integration of a quantum random number generator (QRNG) in the setup, as well as the real-time estimation of the preparation excess noise, which we characterize with the error vector magnitude (EVM) that we propose as a new performance parameter for CV-QKD. We report on an experimental CV-QKD system achieving an average secret key rate of 1.98 Mbit/s with trusted transmitter noise over 20 km of fiber, operating with a source-device-independent QRNG achieving a generation rate of 32.74 Gbit/s. In our implementation, the noise due to transmitter hardware imperfections represented on average 15.2% of the total measured excess noise, and accounting for it boosts the average secret key rate by 28% in a trusted noise model.",
-   "genre_ids": [
-    "crypto"
-   ]
-  },
-  {
-   "arxiv_id": "2612.32305",
-   "title": "Device independent quantum key activation with nonlocality dilution",
-   "authors": [
-    "Subhendu B. Ghosh",
-    "Ranendu Adhikary",
-    "Ram Krishna Patra"
-   ],
-   "published_at": "2026-12-19T15:39:18Z",
-   "abstract": "Nonlocal correlations are the fundamental resource for device-independent quantum key distribution (DIQKD). Stronger nonlocality, in terms of larger violations of facet Bell inequalities, is generally associated with better nonlocal resources. However, the precise relationship between nonlocality and key generation is still not well understood. In this work, we demonstrate that DIQKD key activation can occur even with a strict decrease in the degree of nonlocality. Specifically, we construct a two-parameter family of quantum correlations for which the Brown-Fawzi-Fawzi (BFF) lower bound on the key rate vanishes. We show that a suitable wiring of two copies of these correlations yields a strictly positive BFF key rate over an open region of the parameter space. This activation occurs despite a strict reduction in the Bell inequality violation. We refer to this decrease of the Bell value of the correlation as nonlocality dilution. The mechanism behind this activation is the unequal reduction in Eve's and Bob's uncertainties about Alice's outcome under wiring. This demonstrates that an increase in the degree of nonlocality is not a necessary condition for key activation. Finally, we discuss a possible resource-theoretic interpretation of this key activation phenomenon.",
-   "genre_ids": [
-    "crypto"
    ]
   }
  ]

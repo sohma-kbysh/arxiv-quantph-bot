@@ -1,6 +1,50 @@
 {
- "generated_at": "2026-12-25T07:40:55Z",
+ "generated_at": "2026-12-25T11:24:56Z",
  "papers": [
+  {
+   "arxiv_id": "2612.40968",
+   "title": "Approximate Sampling Hardness of Ising Spin Dynamics at Polynomially Short Times",
+   "authors": [
+    "Minhyeok Kang",
+    "Joonsuk Huh"
+   ],
+   "published_at": null,
+   "abstract": "We show the conditional approximate sampling hardness of Ising spin dynamics at polynomially short times in the average case over i.i.d. real Gaussian coupling strengths. For $2n$ spins starting from the all-up state, the suitably rescaled output probability of a state with $m$ down-spins in each group for the balanced bipartite case, or of a state with $2m$ down-spins for the general case, at time $t = O((mn)^{-1/2})$ estimates the squared permanent or the squared hafnian, respectively, within additive error of a constant fraction of its mean. Based on this, under a variant of the permanent-of-Gaussians conjecture with the matrix size drawn uniformly from a window, the permanent anticoncentration conjecture and their hafnian analogues, an efficient approximate classical sampler of Ising spin dynamics at a polynomially short time within an inverse-polynomial total variation distance would collapse the polynomial hierarchy to the third level. The hard instance is hidden among these states for $m$ in a window. We further show that the probability of obtaining a state in this window is bounded below by a constant independent of the system size for a large fraction of Gaussian coupling strengths, by computing the average and variance of the sum of the squared matrix functions over all submatrices of the same size.",
+   "genre_ids": [
+    "algo",
+    "complexity"
+   ]
+  },
+  {
+   "arxiv_id": "2612.40272",
+   "title": "Gap-Agnostic Ground-State Preparation via Quantum Bandits",
+   "authors": [
+    "Mohsen Heidari",
+    "Mehrdad Moharrami",
+    "Alireza Tavakoli",
+    "Qin Zhang"
+   ],
+   "published_at": null,
+   "abstract": "Preparing the ground state of a Hamiltonian is a central task in quantum computation. Existing near-optimal algorithms assume both a known lower bound on the spectral gap and access to an initial state with guaranteed ground-state overlap. We give ground-state preparation algorithms that require neither. For an $n$-dimensional Hamiltonian $H$ with $\\|H\\|\\le\\alpha$, accessed through Hamiltonian evolution, our algorithm prepares a unique ground state using $\\tilde{O}(\\alpha\\sqrt{d_{\\rm eff}}/\\Delta)$ queries, where $\\Delta$ is the unknown spectral gap and $d_{\\rm eff}\\le n-1$ is an effective excitation dimension that weights each excited level by its inverse squared distance from the ground energy. For a class of Hamiltonians, we prove lower bound $\\Omega(\\alpha\\sqrt{d_{\\rm eff}}/\\Delta)$ matching this dependence up to polylogarithmic factors. This upper bound is never worse than the cold-start baseline $\\tilde{O}(\\alpha\\sqrt{n}/\\Delta)$ and can be quadratically better. Without any uniqueness promise, we prepare a state whose energy is at most $\\varepsilon$ above the ground energy using $\\tilde{O}(\\alpha\\sqrt{n}/\\varepsilon)$ queries, which is optimal up to polylogarithmic factors. When a guiding state with $\\gamma>0$ overlap with the ground state is available, our methods exploit it while still requiring no gap bound, achieving an instance-dependent upper bound $\\tilde{O}((\\alpha/\\gamma)\\sqrt{\\mathcal{L}_H})$, where $\\mathcal{L}_H$ depends on all excitation levels of $H$. The leading term in this bound never exceeds that of prior gap-free algorithms. Our starting point is a reduction from ground-state preparation to best-arm identification in a new model of hidden-basis quantum multi-armed bandits, in which the arms are unknown orthonormal states rather than named basis states. The same approach also gives improved bounds for preparing the stationary state of reversible Markov chains.",
+   "genre_ids": [
+    "algo",
+    "complexity"
+   ]
+  },
+  {
+   "arxiv_id": "2612.39952",
+   "title": "What It Costs Quantum Observers to Disagree",
+   "authors": [
+    "Marcel Mordarski",
+    "Ismail Akhalwaya"
+   ],
+   "published_at": null,
+   "abstract": "Quantum theory allows an observer to describe another observer and their laboratory as a quantum system. Frauchiger and Renner showed that agents who borrow certainty from one another under natural assumptions reach a conclusion that disagrees with Born probabilities. This article derives a criterion that decides when one agent may adopt a proposition that another has established with certainty. Its object is the quantum channel between the recording of an outcome and the inference that uses it. The leakage of the record across this channel, an expectation value measurable without tomography, sets the price of the borrowed certainty: a transfer avoids a sure loss against the recipient's Born probabilities if and only if the leakage vanishes. Deciding the leakage across an inverse-polynomial gap is $\\mathsf{BQP}$-complete, deciding whether it vanishes is $\\mathsf{coNQP}$-complete, and certifying a channel, unitary or general, across all states that make the record certain is $\\mathsf{QMA}$-complete. In the paradox, the criterion refuses the transfer of a single prediction, whose leakage, weighted by the probability of the triggering outcome, equals the Born probability of the contradiction. Licensed propositions are consistent in each recipient's state, and a leakage--information tradeoff explains why the refused transfer loses half of its certainty.",
+   "genre_ids": [
+    "foundations",
+    "complexity"
+   ]
+  },
   {
    "arxiv_id": "2612.40947",
    "title": "From One-Bit Selection to Total Search with Few Solutions",
@@ -177,46 +221,6 @@
    "abstract": "We generalize recent subexponential-time algorithms for #$k$-SAT to Ring CSPs. We start with a short proof that refutes #ETH, then recover the running times of the original algorithms, and analyse the consequences for simplicity and generality. A Ring CSP gives every constraint a function into a commutative ring, and its partition function sums their product over all assignments. Our fastest algorithm computes the partition function of an instance whose constraint widths (logarithms of their numbers of assignments) are at most $B$ and sum to $L$ using $2^{O(L/\\sqrt{\\log(2+L/B)})}$ operations in polynomial space, with a division-free decomposition of the crossing test. This decomposition also writes the product of two sums of $N$ squares as a sum of $N^{\\sqrt2+o(1)}$ products of two bilinear forms with integer coefficients, an identity that holds over every commutative ring. A toolkit of reductions to Ring CSPs, often simpler than to CNF formulas, computes the chromatic number in time subexponential in the number of edges. For integer weights, we give deterministic algorithms whose running times are polynomial in the largest weight: for Weighted $k$-Set Cover, in the running time previously known without weights; for TSP on digraphs of any density, in time subexponential in the number of vertices; and for Maximum-Weight $d$-Set Packing, in time subexponential in the solution size and in polynomial space, partially answering an open question of Kundu, Panolan, Saurabh and Zehavi. Finally, we compute the amplitudes of quantum circuits with $m$ gates, each acting on a bounded number of qubits, exactly for gate entries in a fixed number field, and within any additive error $\\varepsilon$ for gates of operator norm at most 1 with efficiently approximable entries, in time $2^{O(m/\\sqrt{\\log m})}$ times a polynomial in the input size and $\\log(1/\\varepsilon)$.",
    "genre_ids": [
     "algo",
-    "complexity"
-   ]
-  },
-  {
-   "arxiv_id": "2612.35356",
-   "title": "An Exponential Lower Bound for Parity in $\\mathsf{QAC}^0$",
-   "authors": [
-    "Fernando Granha Jeronimo"
-   ],
-   "published_at": null,
-   "abstract": "We prove an exponential lower bound for parity against constant-depth quantum circuits. For every fixed depth $d$, computing the parity of $n$ bits with constant advantage on uniformly random inputs requires $\\exp(\\Omega(n^{\\alpha_d}))$ unbounded-arity Toffoli gates, for some $\\alpha_d > 0$. The circuit may use an arbitrarily large (input-independent) quantum advice state, possibly mixed and entangled. More generally, we establish a quantum analogue of the Linial--Mansour--Nisan theorem, showing that the Fourier and Pauli spectra of single-output circuits concentrate at degree polylogarithmic in the number of gates.",
-   "genre_ids": [
-    "complexity"
-   ]
-  },
-  {
-   "arxiv_id": "2612.33602",
-   "title": "Uniform mixing of continuous-time quantum walks on cycles and Schanuel's conjecture",
-   "authors": [
-    "Rohan Balani"
-   ],
-   "published_at": "2026-12-20T19:53:52Z",
-   "abstract": "A continuous-time quantum walk on a graph admits uniform mixing if, at some time, the walk started at a vertex is equally likely to be found at every vertex. Ahmadi, Belk, Tamon and Wendler conjectured that $C_3$ and $C_4$ are the only cycles with this property. We prove two results. First, for every even $n\\ge 6$ and every time $t$, some vertex of $C_n$ has probability differing from $1/n$ by at least $1/n^2$. Hence no even cycle other than $C_4$ admits uniform or $\\varepsilon$-uniform mixing; this settles the cycles $C_{4a^2}$ with $a\\ge 2$, the only even cycles other than $C_4$ for which $\\varepsilon$-uniform mixing had not been ruled out. The same bound holds for every bipartite circulant Hamiltonian with real weights. Second, assuming Schanuel's conjecture, no cycle $C_n$ with $n\\ge 5$ admits uniform mixing, so the conjecture of Ahmadi et al. follows from Schanuel's conjecture. For $n\\ge 26$ the proof combines Schanuel's conjecture with a norm estimate in cyclotomic fields; the odd cycles with $5\\le n\\le 25$ are handled by explicit certificates that track extreme monomials of the polynomials involved. Both theorems are formalized in Lean 4 with Mathlib, with Schanuel's conjecture as an explicit hypothesis.",
-   "genre_ids": [
-    "algo",
-    "complexity"
-   ]
-  },
-  {
-   "arxiv_id": "2612.35413",
-   "title": "Computational Complexity of Optimally Encoding a Qubit",
-   "authors": [
-    "Idris Delsol",
-    "Omar Fawzi",
-    "Akshay Ramachandran"
-   ],
-   "published_at": null,
-   "abstract": "We consider the problem of optimally encoding a qubit for a given noise channel. We show that deciding if a quantum channel can perfectly preserve a qubit is NP-hard. Equivalently, determining if the quantum independence number of a quantum graph is at least 2 is NP-hard. In addition, we provide two hierarchies of semidefinite programs converging from above to the optimal entanglement fidelity, applicable to both isometric and general encoders.",
-   "genre_ids": [
-    "qec",
     "complexity"
    ]
   }

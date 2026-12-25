@@ -1,6 +1,61 @@
 {
- "generated_at": "2026-12-25T07:40:55Z",
+ "generated_at": "2026-12-25T11:24:56Z",
  "papers": [
+  {
+   "arxiv_id": "2612.40957",
+   "title": "When Is a Fixed Measurement Strategy Enough? Direct and Cut Execution for Pauli Groups under a Shared Time Budget",
+   "authors": [
+    "Markiian Tsymbalista",
+    "Ihor Katernyak"
+   ],
+   "published_at": null,
+   "abstract": "Should a quantum runtime vary the execution method across measurement groups, across circuits, or both? We estimate the normalised intrablock energy of a transverse-field Ising model from ZZ correlations and X magnetisation. On 256 simulated 12-qubit circuits at one nominal second each, a forecast-based choice between two recipe pairs reduced the average root mean squared error (RMSE) across circuits by 8.46% relative to a selector over 32 homogeneous pairs and by 4.05% relative to the best fixed pair among 64. Both comparisons used the original cut estimator without bias subtraction. In a retrospective analysis at zero subtraction, refining that estimator made one mixed pair sufficient for every source circuit. At its archived counts it beat each alternative even with continuous time allocation available to its rivals. Its mean RMSE was 7.58% below the circuit-wise homogeneous bound. At archived counts the same pair attained every minimum in only one of four transfer settings. Full forecast bias subtraction favoured a direct pair on average on the source panel. Measurements in two selected Kingston families give directional evidence with intervals spanning zero.",
+   "genre_ids": [
+    "nisq"
+   ]
+  },
+  {
+   "arxiv_id": "2612.38289",
+   "title": "Study of $N \\Omega$ dibaryons using a quantum-computing method",
+   "authors": [
+    "S. Kumano"
+   ],
+   "published_at": null,
+   "abstract": "As an application of quantum computing to exotic hadrons, $N \\Omega$ dibaryons are investigated by using phenomenological potentials describing the $N$ and $\\Omega$ interaction. This work is not intended to show a supremacy of quantum computers over the classical ones, and it should be considered as the first step toward a possible application to the exotic-hadron field. We test the applicability of the variational quantum eigensolver (VQE) method, which has been used as an established tool for studying quantum many-body systems by quantum computers, with a unitary coupled-cluster (UCC) method for molecular exotic hadrons by taking the $N\\Omega$ dibaryons $n\\Omega^-$ and $p\\Omega^-$ as an example. The binding energies are calculated by using the VQE method with the UCC. As for the basis wave functions, harmonic-oscillator wave functions are used in the variational method. The binding energies of the $N \\Omega$ dibaryon systems, $n\\Omega^-$ and $p\\Omega^-$, are calculated as a function of the oscillator frequency $\\omega$ using two- and three-qubit quantum circuits with variational parameters. The numerical calculations are done by using two simulators, blueqat and Qiskit. For appropriate $\\omega$ values, it is possible that realistic binding energies could be obtained for the $N \\Omega$ dibaryons $n\\Omega^-$ and $p\\Omega^-$. However, the calculated binding energies depend much on $\\omega$ and the number of the qubits, so that improvements of the analysis method are needed to use the quantum computers for exotic hadron systems.",
+   "genre_ids": [
+    "other",
+    "nisq"
+   ]
+  },
+  {
+   "arxiv_id": "2612.40258",
+   "title": "DQI-Inspired Polynomial Filters for Molecular Trial States",
+   "authors": [
+    "Yusheng Yang",
+    "Xuhong Song"
+   ],
+   "published_at": null,
+   "abstract": "We construct molecular trial states by weighting basis states with a polynomial of their diagonal energies. At fixed label probabilities, we bound the energy gain obtainable by changing relative signs with Pauli $Z$ gates. For a degree-four diagonal fit in a Clifford basis, the bound certifies an energy below the lowest allowed diagonal entry at 35 of 39 geometries of $\\mathrm{H}_4$, $\\mathrm{H}_6$ and $\\mathrm{H}_2\\mathrm{O}$. A conditional expectation algorithm finds such signs at all 39. When we optimize the full energy, selecting determinants lowers the mean error, while rotating the selected basis gives no further mean improvement. We simulate two ways to prepare the resulting degree-four $\\mathrm{H}_4$ states. Decoded quantum interferometry (DQI) with postselection costs 65.7 CNOTs per copy on average. Grouping coefficients classically before loading costs 13.",
+   "genre_ids": [
+    "nisq",
+    "algo"
+   ]
+  },
+  {
+   "arxiv_id": "2612.40655",
+   "title": "Neural Network Prediction of Quantum Entanglement from Randomized Measurement Statistics",
+   "authors": [
+    "Shruti Aggarwal",
+    "R. K. Agrawal",
+    "S. Indu"
+   ],
+   "published_at": null,
+   "abstract": "Entanglement sits at the heart of quantum information science, unlocking applications across modern physics. However, robust methods for its detection and quantification remain elusive. Measuring entanglement in a generic mixed state experimentally requires reconstructive quantum tomography, which demands an exponentially large number of measurements. We propose a machine learning assisted protocol that circumvents this bottleneck, quantifying entanglement between arbitrary subsystems using only a number of shots linear in subsystem size, and with no prior knowledge of the state or its spectrum. Randomized measurements characterize large quantum systems by analyzing the statistics of random operations, enabling access to quantities such as partial transpose (PT) moments, which we use to estimate entanglement. In this work, we employ a neural network that learns the nonlinear mapping between experimentally accessible PT moments and the concurrence based entanglement measure, bypassing the need for full state reconstruction. Our experiments demonstrate that PT moments carry sufficient information to predict bipartite as well as genuine multipartite concurrence measure of quantum entanglement. Interestingly, our results show that PT moments can be used to quantify entanglement in the regime where it goes undetected by the well known moment based detection criteria. Hence, the resulting framework makes entanglement quantification practical for a broad class of quantum systems, including those on near-term quantum devices.",
+   "genre_ids": [
+    "qml",
+    "nisq"
+   ]
+  },
   {
    "arxiv_id": "2612.40139",
    "title": "Classically trained IQP ensembles for Gibbs state preparation on a quantum computer",
@@ -412,49 +467,6 @@
    "genre_ids": [
     "nisq",
     "qml"
-   ]
-  },
-  {
-   "arxiv_id": "2612.34260",
-   "title": "Adding and removing a third QAOA layer for MaxCut on cubic graphs",
-   "authors": [
-    "Zhaoyang Song",
-    "Wei Zhang",
-    "Ji Cao",
-    "Xuexi Yi",
-    "Hong-Fu Wang"
-   ],
-   "published_at": "2026-12-21T08:13:09Z",
-   "abstract": "We compare two and three layers of the quantum approximate optimization algorithm for MaxCut on connected simple cubic graphs with unit edge weights and at least six vertices. A unique 14-vertex graph attains the smallest increase in the optimal expected cut fraction, about 2.44 percentage points. The two-layer expectation alone suffices to choose six angles that attain this worst-case guarantee. At girth at least eight, appending a layer to an optimal two-layer circuit cannot raise the expected cut fraction to 78%. Yet on the same graph, four circuits reach exactly 78% from an intermediate score of 71.5%. After deletion, the four circuits require one, two, three, and four angle changes, respectively, to reach 75%. We also prove the fixed-angle conjecture for cubic graphs at depth three. No rule based only on the initial score can guarantee both the tree approximation ratio and the sharp gain.",
-   "genre_ids": [
-    "nisq"
-   ]
-  },
-  {
-   "arxiv_id": "2612.32160",
-   "title": "Exponential Separations in the Cost of Parameterized Quantum Circuits",
-   "authors": [
-    "V. Armaos"
-   ],
-   "published_at": "2026-12-19T13:44:46Z",
-   "abstract": "How a quantum circuit implements the identity can change the cost of an entire evolution exponentially. We minimize the number of controlled-NOT (CNOT) gates in a single circuit with a fixed CNOT sequence for all real angles. For any nonscalar Hamiltonian, we derive a lower bound from its eigenvalues alone. The bound holds in every basis and limits the fraction of a requested evolution that a variational circuit can follow at a Clifford point. For a single product observable we also exhibit a tight trade-off between CNOTs and the number of coefficients needed to evaluate a local gradient by explicit expansion. For a phase rotation on $m$ qubits conditioned on $m-1$ zero bits, the exact minimum is $2^{m-1}$ if the single-qubit gates are Clifford at zero and vary at most linearly near zero. Under the same conditions an $n$th-order qubit excitation requires exactly $2^{2n-1}+4n-4$ CNOTs, giving 12 for a double excitation. Both minima hold with arbitrarily many clean ancillas returned exactly to zero. For the conditional rotation, allowing square-root changes reduces the minimum to $\\Theta(2^{m/2})$. Allowing a linear number of non-Clifford gates at zero gives $\\Theta(m)$ CNOTs with linear control. We determine the optimal exponential rate for sublinear non-Clifford budgets and show when greater control sensitivity helps at finite accuracy.",
-   "genre_ids": [
-    "nisq"
-   ]
-  },
-  {
-   "arxiv_id": "2612.31576",
-   "title": "Localizing SLD Geometry for Measurement-Efficient Quantum Natural Gradient under Circuit Noise",
-   "authors": [
-    "Md Mobasshir Arshed Naved",
-    "Wenbo Xie",
-    "Wojciech Szpankowski",
-    "Ananth Grama"
-   ],
-   "published_at": "2026-12-18T19:59:36Z",
-   "abstract": "Variational quantum circuits generally produce mixed states in the presence of circuit noise. Quantum natural gradient (QNG) accounts for this mixed-state geometry using the symmetric-logarithmic-derivative (SLD) quantum Fisher information matrix, whose direct estimation can exceed practical circuit-shot budgets. Tractable QNG approximations developed for pure states do not directly provide this geometry, while mixed-state approaches often use more accessible surrogates, such as the Hilbert-Schmidt metric. We propose an approach to approximate the SLD geometry using local reductions of the noisy state. We define graph-local physical windows of radius $r$ and restrict the local SLD score space within each window to centered Pauli strings of weight at most $k_S$. We assemble the local SLD metrics across fixed parameter blocks to obtain a block-local approximation. Increasing $r$ or $k_S$ yields nested approximation hierarchies, and the complete centered Pauli score space recovers the exact reduced-state SLD metric when no score-space regularization is used. For finite-shot implementation, we estimate the score-Gram and response matrices using local Pauli and parameter-shift measurements without reconstructing the reduced states. We derive finite-shot metric-estimation error bounds and show that, under fixed-locality assumptions, a sufficient metric-estimation cost scales as $O(n\\log n)$ for fixed accuracy and confidence. We also establish convergence of the regularized finite-shot update to a stationary neighborhood of the noisy objective under standard stochastic-optimization assumptions. Experiments on noisy variational quantum eigensolver (VQE) instances for the Heisenberg model show improved convergence per cumulative shot compared with SGD, Adam, and approximate mixed-state QNG baselines under matched finite-shot budgets.",
-   "genre_ids": [
-    "nisq"
    ]
   }
  ]

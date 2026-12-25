@@ -1,6 +1,565 @@
 {
- "generated_at": "2026-12-25T11:24:56Z",
+ "generated_at": "2026-12-25T14:38:27Z",
  "papers": [
+  {
+   "arxiv_id": "2612.40263",
+   "title": "Don't Trust, Certify: Neuro-Symbolic Triage of Quantum-Vulnerable Cryptography",
+   "authors": [
+    "Lei Zhang"
+   ],
+   "published_at": "2026-12-24T03:52:53Z",
+   "abstract": "Fault-tolerant quantum computers running Shor's algorithm threaten widely deployed RSA and elliptic-curve cryptography. Migrating affected software to post-quantum cryptography requires identifying which source occurrences need modification and which can be dismissed. We propose SOVA-Q, a neuro-symbolic triage method that separates semantic review from dismissal authority: heuristics and large language model (LLM) roles propose interpretations, while source-based verification authorizes removal. On 602 historical occurrences in Python, Java, and JavaScript, SOVA-Q retains 297 of 298 reference positives. Relative to the single-LLM baseline, recall rises from 88.59% to 99.66% and F1 from 66.17% to 70.55%. Across four LLMs, replaying identical role judgments with source-obligation dismissal improves F1 by 3.96--4.66 percentage points. A separate C++ feasibility pilot comprises 36 component and 16 configuration questions. The symbolic layer requires no additional LLM requests over the multi-agent baseline. These emerging results support source-verified triage and motivate broader checking contracts and reviewed migration changes.",
+   "genre_ids": [
+    "pqc"
+   ]
+  },
+  {
+   "arxiv_id": "2612.41335",
+   "title": "Emergent Poisson Operator Growth and Stochastic CFT in the Disorder-Free Sachdev-Ye-Kitaev Model",
+   "authors": [
+    "Zhi-Xing Lin",
+    "Hironobu Yoshida",
+    "Tian-Hua Yang",
+    "Weijun Wu",
+    "Shinsei Ryu"
+   ],
+   "published_at": null,
+   "abstract": "The disorder-free Sachdev-Ye-Kitaev (SYK) model has recently been proposed as an exactly solvable many-body model that possesses a range of exotic properties. In this work, we systematically investigate its spectral properties and operator dynamics. By exactly solving the operator dynamics, we uncover universal relaxation in the operator size statistics, governed by the single-particle dispersion, together with an emergent Poisson-like structure in the asymptotic operator growth. Furthermore, the infinite-temperature autocorrelation functions resemble a one-dimensional system with ballistic transport, despite the system being all-to-all coupled. In the presence of onsite dissipation, this behavior crosses over to diffusive-like relaxation. We attribute these phenomena to the emergence of an effective stochastic conformal field theory in the system. Specifically, the correlation functions are similar to those of a chiral Dirac fermion with random velocity.",
+   "genre_ids": [
+    "other"
+   ]
+  },
+  {
+   "arxiv_id": "2612.40116",
+   "title": "Quantum-Enhanced Machine-Learned Force Fields: A Hybrid End-to-End Workflow for Precursor Design in Semiconductor Atomic Layer Deposition",
+   "authors": [
+    "Justin Provazza",
+    "Peder Lyngby",
+    "Alireza Marefat Khah",
+    "Christoffer Egeberg",
+    "Alexis Hocken",
+    "Joshua Goings",
+    "Luning Zhao",
+    "Martin Roetteler",
+    "S{\\o}ren Smidstrup",
+    "Chi Chen"
+   ],
+   "published_at": null,
+   "abstract": "Machine-learned force fields enable atomistic simulation at scale but inherit accuracy limitations from their training data. Quantum simulation can contribute high accuracy labels for challenging electronic structure cases. However, QPU throughput may limit its ability to cover the configuration space required for reactive molecular simulation. Here, we triage configurations for targeted reference calculations and use a multifidelity machine learning framework to combine sparse high fidelity energies, including QC-AFQMC energies obtained with trial states prepared on a QPU, with dense DFT energies and forces. We integrate the multifidelity model with QuantumATK to allow high-throughput exploration of reaction networks based on molecular dynamics simulations. As a case in point, we explore methyl and hydrogen transfer steps in a trimethylaluminum (TMA)-ozone reaction network that is relevant to alumina atomic layer deposition. Relative to a model trained on DFT data, the hybrid multifidelity model lowers the methyl transfer barrier by 1.49 kcal/mol and raises the hydrogen transfer barrier by 7.23 kcal/mol at a finite temperature of 500 K. By integrating QPU reference generation with GPU computing for model training and atomistic simulation, the workflow connects sparse quantum simulation data to predictions that require tens of billions of energy and force evaluations for the explored reaction steps.",
+   "genre_ids": [
+    "other"
+   ]
+  },
+  {
+   "arxiv_id": "2612.39563",
+   "title": "Geometrical particle models on null curves in $(2+1)$ dimensions: Hamiltonian formulation and integrability",
+   "authors": [
+    "Bahareh Azad",
+    "Farhang Loran",
+    "Armen Nersessian"
+   ],
+   "published_at": null,
+   "abstract": "We develop a Hamiltonian description of relativistic particles whose trajectories are null curves in three-dimensional Minkowski space and {whose action is the integral of an arbitrary function $F(K)$ of the null torsion with respect to pseudo-arc length}. Using a moving frame, we formulate the higher-derivative dynamics as a first-order constrained system and distinguish the constant, linear, square-root and regular generic forms of $F$. Although the square-root and generic models have different constraint realizations, their reduced Hamiltonians admit a common description in terms of the local Legendre transform $F^*$. At fixed Poincar\\'e invariants, the nonlinear models reduce to a two-variable Hamiltonian system subject to a zero-energy constraint. We derive necessary and locally sufficient conditions for quadratic first integrals of this system. For a quadratic torsion Lagrangian with positive quadratic coefficient, we establish separability and obtain hyperelliptic quadratures. The square-root model admits an additional quadratic integral for a particular massless choice of parameters. We also revisit the linear torsion model, obtain its elliptic solution and examine the energy sign and completeness of its trajectories in a specified parameter range.",
+   "genre_ids": [
+    "other"
+   ]
+  },
+  {
+   "arxiv_id": "2612.41279",
+   "title": "Quantum theory from correlations",
+   "authors": [
+    "Alexander Streltsov"
+   ],
+   "published_at": null,
+   "abstract": "Quantum mechanics describes nature through an abstract mathematical formalism, yet experiments record only the statistics of their outcomes. Do these statistics force the formalism, or could a different theory reproduce them? Here we show that the correlations of a single experiment can certify that a theory contains quantum mechanics. We work in a finite-dimensional framework in which a theory allows any deterministic operation it can approximate to arbitrary accuracy. We also assume information causality, under which the information a receiver can gain about independent random bits, summed over all possible requests, cannot exceed the number of bits sent. If such a theory reproduces the quantum predictions for one network experiment exactly, with seven laboratories and eight independent sources, then it contains systems that behave like quantum bits: alone and in any number, their states, measurements and transformations are precisely those of quantum mechanics. The certification is device-independent: these systems are built from the tested devices, about whose inner workings nothing is assumed. The theory then reproduces every correlation that quantum mechanics predicts for finite-dimensional systems.",
+   "genre_ids": [
+    "foundations"
+   ]
+  },
+  {
+   "arxiv_id": "2612.41083",
+   "title": "Is Retinal Cryptochrome 4a Absorption Sufficient for Moonless-Night Magnetoreception in Migratory Songbirds?",
+   "authors": [
+    "Owaiss Talbi",
+    "Rishabh",
+    "Hadi Zadeh-Haghighi",
+    "Christoph Simon"
+   ],
+   "published_at": null,
+   "abstract": "Night-migratory songbirds can detect Earth's magnetic field within minutes of takeoff, even on moonless nights. The leading explanation is a light-driven radical-pair reaction in the retinal protein cryptochrome 4a (CRY4a). Earlier theory bounded the precision of such a compass by assuming that the receptor absorbs every photon reaching the retina, but only photons absorbed by CRY4a can form a radical pair. Here we ask whether CRY4a absorbs enough light for the field to be detected within minutes. Scaling the absorbance of purified CRY4a measured in vitro to the cryptochrome density calculated from measurements in a magnetosensitive bird, we find that about one in sixty thousand of the short-wavelength photons reaching the retina under a moonless sky forms a radical pair. Spin-dynamics simulations constrained by measurements on the purified protein show that the signalling yield of these pairs changes with field direction by less than a quarter of a percent. Even if all signalling events in the eye are combined, with no noise beyond Poisson fluctuations, detecting the field within minutes would need several times more CRY4a than measured so far, and precisely resolving its direction would need more still. A compass based on the canonical flavin-tryptophan radical pair is therefore hard to reconcile with how quickly songbirds orient on moonless nights, unless the pair is more sensitive to field direction in vivo than in vitro data suggest.",
+   "genre_ids": [
+    "foundations",
+    "other"
+   ]
+  },
+  {
+   "arxiv_id": "2612.40157",
+   "title": "Quantum limits on the charging waveform of batteries",
+   "authors": [
+    "Shoukang Chang",
+    "Hui Cao",
+    "Wei Ye",
+    "Huan Zhang",
+    "Ying Xia",
+    "Yingying Zhang",
+    "Lu Qin",
+    "Wuming Liu",
+    "Shao-Ming Fei",
+    "Zunlue Zhu",
+    "Xingdong Zhao"
+   ],
+   "published_at": null,
+   "abstract": "How rapidly can the charging power of a quantum battery change? We establish a hierarchy of matrix and scalar bounds on the charging waveform by jointly constraining successive time derivatives of the stored energy. We derive their saturation conditions and show how invariant observables can tighten these bounds. In a three-level battery with a dark state, the power and its rate of change jointly saturate the second-order scalar bound even when the power is far below the corresponding first-order bound. For this protocol, the minimum order required for saturation varies from two to four during charging process.",
+   "genre_ids": [
+    "foundations"
+   ]
+  },
+  {
+   "arxiv_id": "2612.39771",
+   "title": "Annihilation and Creation Operators on the Two-Sphere via Coherent-State Quantization",
+   "authors": [
+    "A. Rabeie"
+   ],
+   "published_at": null,
+   "abstract": "We construct annihilation and creation operator components for a particle moving on the two-dimensional sphere $S^2$ using coherent-state quantization. The classical phase space is the cotangent bundle $T^*(S^2)$, which admits an adapted complexification identified with the complex sphere $S_{\\mathcal C}^2$. Starting from the heat kernel on $S^2$ and analytically continuing it to $S_{\\mathcal C}^2$, we construct coherent states and use their resolution of the identity to define a Berezin--Klauder--Toeplitz quantization map. We derive explicit spherical-harmonic matrix elements for the operators associated with the three components of the complex coordinate vector $\\vec a=(a_1,a_2,a_3)$ and with their complex conjugates. We show that the operators $O_{a_k}$ have the coherent states as right eigenvectors, with eigenvalues $a_k$. The explicit expressions also exhibit a formal relation between the two operator families. This construction provides ladder-operator components adapted to the geometry of the two-sphere.",
+   "genre_ids": [
+    "foundations"
+   ]
+  },
+  {
+   "arxiv_id": "2612.41308",
+   "title": "Conditional Entanglement of Mutual Information is Dimension-Independent Faithful",
+   "authors": [
+    "Dong Yang"
+   ],
+   "published_at": null,
+   "abstract": "Let $T$ denote half the trace-norm distance from a bipartite state $\\rho$ to the separable set. We prove that the conditional entanglement of mutual information in bits satisfies $E_I(\\rho)\\ge T^2/\\ln 2$. The constant is optimal uniformly in dimension. In fact, $2E_I$ dominates the measured relative entropy of entanglement with unrestricted measurements. The main step is a weighted Hilbert--Schmidt inequality which retains the two auxiliary marginals in the definition of $E_I$. Its proof combines a cyclic trace identity for completely positive maps with a tensor-power theorem of Nilsson. We compute $E_I$ on the normalized antisymmetric projector and on an interval of Werner states. The ratio to squashed entanglement on the antisymmetric state is asymptotic to $(\\ln 2)d/4$. For repeated binary tests we bound both the mean score and the probability of exceeding a threshold in terms of the total $E_I$ of the input. At product value $1/2$ the resulting asymptotic tradeoff is sharp. We also explain how the bound completes the entanglement-measure argument of Aaronson et al. for reducing multiple unentangled witnesses to two.",
+   "genre_ids": [
+    "qit"
+   ]
+  },
+  {
+   "arxiv_id": "2612.40867",
+   "title": "Spacetime Density Matrices and Timelike Entanglement in Bosonic Gaussian Systems",
+   "authors": [
+    "Hao-yu Wang",
+    "Wu-zhong Guo"
+   ],
+   "published_at": null,
+   "abstract": "We systematically investigate timelike entanglement in free bosonic systems using two methods: a Gaussian-kernel construction and a covariance-matrix approach. Together, they yield the spectrum of the reduced spacetime density matrix for centered Gaussian states and closed-form expressions for the R\\'enyi and von Neumann entropies. For the vacuum state, lattice and continuum replica results agree for both the real and imaginary parts of the R\\'enyi entropies in a wide range of configurations on the infinite line and on finite strips. In the short-time limit, the von Neumann entropy reproduces the universal continuum result, while the complex entanglement spectrum lies approximately on a logarithmic spiral, consistent with the analytic continuation of the spacelike spectrum. The covariance-matrix method also applies to thermal states. In the high-temperature limit, we derive analytic expressions for the R\\'enyi entropies on a Dirichlet strip and on a circle, revealing a simple relation between their piecewise linear real parts and piecewise constant imaginary parts, in good agreement with lattice calculations. Finally, we propose two possible timelike extensions of logarithmic negativity, based on the eigenvalues and singular values of the partially transposed spacetime density matrix. Both reduce to the standard logarithmic negativity for spacelike separation, but in the timelike regime only the eigenvalue-based definition appears to remain finite in the continuum limit.",
+   "genre_ids": [
+    "foundations",
+    "qit"
+   ]
+  },
+  {
+   "arxiv_id": "2612.40590",
+   "title": "Improved Entropic Uncertainty Relations with Quantum Memory for Angular-Momentum Measurements",
+   "authors": [
+    "Qing-Hua Zhang",
+    "Cong Xu",
+    "Jing-Feng Wu",
+    "Shao-Ming Fei"
+   ],
+   "published_at": null,
+   "abstract": "Entropic uncertainty relations characterize the fundamental limitation on the simultaneous prediction of incompatible quantum measurements. In this work, we investigate quantum-memory-assisted entropic uncertainty relations satisfied by the three angular momentum measurements in a spin-\\(1/2\\) system. We derive an improved lower bound for the total conditional uncertainty in the presence of a single quantum memory. We further extend the result to a distributed-memory scenario in which the three measurement outcomes are conditioned on three distinct quantum memories. We compare the proposed bounds with several existing multipartite quantum-memory-assisted entropic uncertainty relations and show that, in the three-Pauli-measurement setting, our bounds are not weaker than the corresponding ones. The tightness and validity of the bounds are illustrated by a generalized Bell state, a generalized GHZ state, and numerical tests with randomly generated two-qubit and four-qubit states.",
+   "genre_ids": [
+    "qit"
+   ]
+  },
+  {
+   "arxiv_id": "2612.39981",
+   "title": "Exact Diamond-Norm Limits for Symmetry-Restricted Unitary and Mixed-Unitary Channels",
+   "authors": [
+    "Ivan Kurganskiy"
+   ],
+   "published_at": null,
+   "abstract": "Continuous and discrete conservation laws restrict which multipartite unitaries can be synthesized by few-body gates without ancillas, yet compactness of the reachable symmetric subgroup leaves the minimum operational channel error undetermined. For any $n$-qubit unitary $V=\\bigoplus_{q=0}^{n}V_q$ conserving total $U(1)$ Hamming-weight charge, let $\\chi(V):=\\prod_{q=0}^{n}(\\det V_q)^{(-1)^q}\\in U(1)$ with principal phase $\\Phi(V)=\\mathrm{Arg}\\,\\chi(V)\\in(-\\pi,\\pi]$. We prove that for every $n\\geq 3$ and every (diagonal or non-diagonal) $U(1)$-conserving $V$, the minimum diamond-norm distance from the unitary channel associated with $V$ to multi-pulse $(n-1)$-local $U(1)$-conserving unitaries equals $2\\sin(|\\Phi(V)|/2^n)$, whereas equality fails at $n=2$ on $V=\\mathrm{iSWAP}$ ($\\chi=+1$, distance 2) and single-pulse evolutions have positive real codimension $T_n-1\\geq 6$ inside $\\ker\\chi$. For classical mixtures of $(n-1)$-local parity- or $U(1)$-conserving unitaries, a phase-tilted sector-Bell dual witness proves our central optimal error formula: for $n\\geq 3$ (and diagonal $V$ at $n=2$), two-unitary chord mixing achieves the exact global mixed-unitary convex-hull minimum $2\\sin(|\\Phi(V)|/2^n)\\sin((2\\pi-|\\Phi(V)|)/2^n)$ across all $\\Phi(V)\\in(-\\pi,\\pi]$, reducing to $2\\sin^2(\\pi/2^n)$ whenever $\\chi(V)=-1$.",
+   "genre_ids": [
+    "qit"
+   ]
+  },
+  {
+   "arxiv_id": "2612.39805",
+   "title": "Pinning Topological Entanglement Entropy on the Torus by Lattice Symmetries",
+   "authors": [
+    "Nai Chao Hu"
+   ],
+   "published_at": null,
+   "abstract": "Entanglement diagnostics, and in particular the topological entanglement entropy across cylindrical bipartitions on a torus, provide a universal fingerprint of topological order, yet they are rarely extracted outside tensor-network methods because numerical ground states mix degenerate topological sectors in an unknown way. Here we show that point-group symmetries can remove this ambiguity exactly: projecting a single wave function onto a suitable symmetry sector fixes the mixing correction, so the effective topological entanglement entropy takes a universal value set by anyon statistics for some or all R\\'enyi indices; for $C_3$-symmetric Abelian phases, the existence of such a sector depends only on the ground state degeneracy. Comparing symmetry-equivalent cuts on one torus yields the mixing correction accurately at a single system size, and provides additional information to distinguish phases with identical total quantum dimension. Exact diagonalization benchmarks on perturbed $\\mathbb{Z}_2$ toric-code and doubled-semion models confirm our methods' robustness to finite-size effects, turning symmetry projection into an efficient probe of topological order.",
+   "genre_ids": [
+    "qit"
+   ]
+  },
+  {
+   "arxiv_id": "2612.40908",
+   "title": "Investigation of Quantum Fluid Transition and its potential in Quantum Sensing",
+   "authors": [
+    "Shivam Singh",
+    "Poulomi Sadhukhan",
+    "Ayan Khan"
+   ],
+   "published_at": null,
+   "abstract": "In this article, we study the droplet solution in Q1D and analyze its transition to the localized state. The fundamental motivation is to comment on the nature of transitions and evaluate their potential role in quantum sensing. In this context, we calculate physically relevant quantities and observe their variation against a fixed Hamiltonian parameter (scaled chemical potential jn this case). Further we calculate the quantities which are relevant from the quantum information perspective, such as Shannon entropy, Fisher information, Fidelity susceptibility, and Wigner function. We observe distinct minima in fidelity susceptibility in the vicinity of the critical chemical potential as the boundary between the droplet and the soliton state. Later, we calculate the Wigner function to extract information about the non classicality of these quantum states.",
+   "genre_ids": [
+    "sensing"
+   ]
+  },
+  {
+   "arxiv_id": "2612.40099",
+   "title": "Momentum-Dependent Quantum Fisher Information as a Fidelity Bound",
+   "authors": [
+    "David Ba{\\l}ut",
+    "Barry Bradlyn"
+   ],
+   "published_at": null,
+   "abstract": "Quantum entanglement and complexity are thought to underpin many exotic fermionic many-body systems. Recent efforts to study entanglement in condensed matter systems have focused on the quantum Fisher information (QFI) as a witness of multipartite entanglement due to its ease of experimental measurement. However, the QFI gives only a discrete witness of $k$-site entanglement rather than a continuous metric of entanglement. Additionally for fermionic systems, even simple ground states (such as band insulators) are formally highly entangled due to competition between kinetic and potential energy, making the QFI a weak witness of entanglement. In this work, we show that the momentum dependence of the QFI of local observables can be used to overcome these limitations. We show that averaging the QFI over $\\mathbf{q}$ places a precise fidelity bound on how well a given state can be best approximated by a $k$-site entangled state. We apply our bound to the Su-Schrieffer-Heeger chain and the 1D Hubbard model. We find in both cases that the QFI certifies entanglement only at nonzero $\\mathbf{q}$, and that our bound on the fidelity gives nontrivial constraints on state approximation. Our results provide a theoretical foundation for future experimental studies of entanglement in fermionic systems, as well as motivating theoretical pursuits in the connection between quantum state geometry and entanglement.",
+   "genre_ids": [
+    "sensing",
+    "qit"
+   ]
+  },
+  {
+   "arxiv_id": "2612.41267",
+   "title": "Tunable Coupling Scheme with Control-Free Coupler for Two-Qubit Gates",
+   "authors": [
+    "Luojia Xu",
+    "Haifeng Yu",
+    "Xuegang Li"
+   ],
+   "published_at": null,
+   "abstract": "The superconducting platform is a leading candidate for fault-tolerant quantum computing (FTQC), where tunable couplers are key to fast, high-fidelity two-qubit gates. Conventional tunable couplers require a dedicated control line, adding crosstalk, wiring and packaging complexity, and calibration overhead. Here we propose a mutual-inductance coupling model whose effective coupling is tuned by the qubit frequency rather than the coupler frequency, eliminating the coupler's control line. A simple stepwise optimization suffices to identify the controlled-Z operating point, and the simulated gate reaches a fidelity exceeding 99.99\\% within 47.5 ns in the absence of decoherence. Moreover, at the decoupling point the XY coupling and the residual ZZ interaction vanish simultaneously, as required for high-fidelity single-qubit operations. The same principle further yields an XYZ line scheme whose drive coupling is also tuned by the qubit frequency. Because FTQC requires scaling to large qubit arrays under tight wiring and crosstalk budgets, this scheme provides a direct scalability advantage for large-scale superconducting processors.",
+   "genre_ids": [
+    "hardware"
+   ]
+  },
+  {
+   "arxiv_id": "2612.41097",
+   "title": "Optical detection of atomic cavity QED in a two-waveguide system",
+   "authors": [
+    "Jiashu Teng",
+    "Kun-Peng Li",
+    "Wei Nie"
+   ],
+   "published_at": null,
+   "abstract": "A Fabry-P\\'erot cavity can be formed by two atomic mirrors in a waveguide. However, highly reflecting mirrors make it challenging to observe cavity-atom interaction through the same waveguide. In this work, we study cavity QED in a two-waveguide system, in which an auxiliary waveguide directly drives a probe atom coupled to an atom-dimer cavity. In this setup, Rabi splitting, though obscured in the cavity waveguide, can be resolved via the scattering spectrum of the auxiliary waveguide when the probe atom is weakly coupled to it. Interestingly, a non-Hermitian phase transition takes place as this coupling increases. Beyond this phase transition, coherent cavity-atom energy exchange is suppressed, leading to collectively induced transparency. The cavity-atom interaction exhibits distinct quantum phenomena when the probe atom moves along the waveguide. Our work sheds new light on atomic cavity QED.",
+   "genre_ids": [
+    "hardware"
+   ]
+  },
+  {
+   "arxiv_id": "2612.40270",
+   "title": "CASCO: Communication-Aware Circuit Co-Design Compiler for Zoned Neutral-Atom Architectures",
+   "authors": [
+    "Zefan Du",
+    "Panayiotis Christou",
+    "Zhiding Liang",
+    "Ying Mao"
+   ],
+   "published_at": null,
+   "abstract": "Neutral-atom quantum computers (NAQCs) partition the atom array into long-lived storage zones and Rydberg-active entanglement zones. On such zoned hardware, atom transfer between zones takes ~42x longer than a Rydberg pulse, making movement the dominant compilation cost. Existing zoned compilers optimize placement and movement within the two-qubit dependency layering of the input circuit, but never move a two-qubit gate past a single-qubit operation or rewrite the circuit to expose new parallelism. This leaves cross-layer parallelism unrecoverable downstream. We present CASCO (Communication-Aware Circuit CO-design Compiler), the first NAQC compiler that treats two-qubit gates as logical communication events movable across layers of the gate dependency graph. CASCO couples a closed library of fourteen ZX-calculus rewrites over an extended native basis with a single global objective lex-prioritized on two-qubit depth $D_{2q}$, the Rydberg-stage count. The optimized circuit is then lowered through a zoned backend with multistep atom reuse and interaction-aware placement, together with a QEC frontend for surface-code syndrome rounds. Across all 71 QASMBench circuits, CASCO improves 15 with no regressions, an 11.0% geometric-mean $D_{2q}$ reduction over the in-layer floor that prior zoned compilers match. The gains concentrate on the circuit classes zoned NAQCs are built to run: CASCO eliminates every Rydberg stage on some arithmetic circuits, halves repetition-code syndrome depth, and holds surface-code atom transfers constant at 34 across rounds while input-order cost grows from 76 to 304. Head-to-head, it removes 4x more Rydberg stages than qiskit.transpile L3 (539 versus 132), and against a ZAC-style single-step-reuse baseline it cuts atom movement by up to 95.7% under a shared cost model. Cross-layer gate movement is a new optimization axis that composes with existing zoned compilers.",
+   "genre_ids": [
+    "hardware"
+   ]
+  },
+  {
+   "arxiv_id": "2612.40051",
+   "title": "Enhanced photon indistinguishability in nanopost single-photon sources through shape optimization for reduced phonon coupling",
+   "authors": [
+    "Christine Pepke Gunnarsson",
+    "Jos\\'e Ferreira Neto",
+    "Elizaveta Semenova",
+    "Niels Gregersen",
+    "Rasmus E. Christiansen"
+   ],
+   "published_at": null,
+   "abstract": "Indistinguishable single-photon sources are critical for quantum communication networks. Yet, achieving near-unity indistinguishability in nanopost single-photon sources remains challenging due to thermomechanical decoherence, which persists even at cryogenic temperatures. Indistinguishability is jointly dictated by optical and mechanical properties, with device performance set by the interplay between optical confinement and exciton-phonon coupling. Here, we examine to what extent shape optimization of the nanocavity cross section, targeting the coupling between the quantum dot and the structure's first longitudinal vibrational mode, can suppress this decoherence channel without compromising the optical response. We demonstrate that appropriately chosen geometric modifications can simultaneously enhance spontaneous emission control and reduce the detrimental effect of phonons. More generally, our results show that suppression of the dominant longitudinal mode alone does not necessarily improve photon indistinguishability, highlighting the intrinsically multimode nature of thermomechanical decoherence in nanopost single-photon sources.",
+   "genre_ids": [
+    "hardware"
+   ]
+  },
+  {
+   "arxiv_id": "2612.39892",
+   "title": "The Andreev Singlet-Triplet Qubit",
+   "authors": [
+    "Markus Plautz",
+    "William Samuelson",
+    "Martin Leijnse",
+    "Jeroen Danon"
+   ],
+   "published_at": null,
+   "abstract": "We propose the Andreev singlet-triplet (AST) qubit, in which two quantum dots are connected in series between superconducting leads to form a Josephson junction. As in Andreev spin qubits, the supercurrent through the junction depends on the qubit state. We show that, in the presence of spin-orbit coupling, crossed Andreev reflection via excited dot orbitals gives rise to a phase-dependent effective field that couples the singlet and triplet states. At a fixed phase difference, the AST qubit can be operated as a conventional singlet-triplet qubit, with initialization and readout by Pauli spin blockade and electrically controlled single-qubit gates. First-order protection against slow detuning and phase noise is maintained both at the idle point and during all gate operations. For two-qubit gates, we exploit the electrical tunability of the effective field to selectively couple any pair of qubits sharing a common Josephson junction, regardless of their separation and without changing the superconducting phase biases. The AST qubit thus combines the established operation of singlet-triplet qubits with the long-range connectivity of superconducting circuits.",
+   "genre_ids": [
+    "hardware"
+   ]
+  },
+  {
+   "arxiv_id": "2612.41114",
+   "title": "Spatial Locality and Observable-Dependent Error Cancellation in Zero-Noise Extrapolation",
+   "authors": [
+    "Longhui Shen",
+    "Pan Zhao"
+   ],
+   "published_at": null,
+   "abstract": "Total energy is widely used to benchmark error mitigation in digital quantum simulations, yet lower energy bias does not ensure improved accuracy for other observables on the same compiled circuit. In twelve-qubit kicked Ising and spinless $t$--$V$ circuits under post-gate biased Pauli noise at fault probability $p=10^{-3}$, global folding reduces the absolute energy bias nearly tenfold and twofold relative to local folding while degrading staggered order parameters over twentyfold, even though both Ising energy components worsen individually. For complete odd-fold Richardson extrapolation under stationary, independent Pauli noise, both protocols share a post-gate first-order residual and differ at second order through a gate-pair folding susceptibility independent of order $k\\ge 2$; their relative sign sets the weak-noise preference, which higher-order terms can reverse at finite noise. Recompiling controlled-NOT into equivalent controlled-$Z$ gates preserves this residual identically while flipping the energy susceptibility and reversing both finite-noise preferences; symmetric gate noise instead removes the first-order residual and shrinks the continuous cancellation window as $O(p^{k-1})$. Although the three-fold backward causal cone bounds the susceptibility independently of system size for fixed-depth local circuits, shorter parity strings on finite fermionic ladders damp the folding displacement, weakening energy cancellation under global folding while improving density-imbalance accuracy.",
+   "genre_ids": [
+    "nisq"
+   ]
+  },
+  {
+   "arxiv_id": "2612.40045",
+   "title": "Decoembedder: Simultaneous QUBO Decomposition and Minor-Embedding for Quantum Annealers",
+   "authors": [
+    "Aitor G\\'omez-Tejedor",
+    "Jose P. Pinilla",
+    "Eneko Osaba",
+    "Esther Villar-Rodriguez",
+    "Carlos Gorria-Corres"
+   ],
+   "published_at": null,
+   "abstract": "The limited connectivity of quantum annealers restricts the size of QUBO problems that can be directly embedded into current hardware. We propose Decoembedder, a methodology that jointly performs QUBO decomposition and minor-embedding to generate high-quality warm starts for larger instances. Decoembedder combines a variable-selection strategy that promotes the retention of coefficient mass within blocks with an incremental embedding procedure that adapts block sizes to hardware connectivity. We derive upper bounds on the expected optimality gap of the resulting warm starts, distinguishing subproblem solution errors from decomposition errors. We further introduce a centered formulation that halves the contribution of cut interactions to the error bound without additional embedding requirements. Experiments on 150 QUBO instances using a D-Wave Advantage2 quantum annealer show that Decoembedder embeds larger subproblems, preserves a greater fraction of the original objective's coefficient mass within them, and produces lower-energy warm starts than a baseline decomposition method. The centered formulation generally improves warm-start quality across both benchmark families and decomposition methods.",
+   "genre_ids": [
+    "nisq"
+   ]
+  },
+  {
+   "arxiv_id": "2612.41324",
+   "title": "Trading qubit count for runtime in fermionic quantum computation and simulation",
+   "authors": [
+    "Marc Langer",
+    "Shachar Fraenkel",
+    "Frank Pollmann",
+    "Barbara Kraus"
+   ],
+   "published_at": null,
+   "abstract": "Quantum computation and many-body simulation are limited by the number of qubits available in current quantum devices, making it highly desirable to reduce the number of qubits that quantum algorithms require. In this work, we consider circuits of matchgates (equivalent to non-interacting fermionic evolutions) supplemented with non-Gaussian gates acting on the first two qubits, which constitute a universal model of quantum computation. We propose two methods that remove qubits from such circuits (i.e., reduce their width) with the help of efficient classical processing. The first method identifies and removes all qubits that the non-Gaussianity does not reach under operator spreading. The second method, which is utilized to determine expectation values, eliminates $k$ further qubits at a sampling overhead controlled by the robustness of non-Gaussianity. This overhead is at most exponential in $k$. For local observables, this method extends to circuits with non-Gaussian gates acting anywhere, at an overhead at most exponential in $k^2$. Both methods can be adapted, with a rigorously bounded approximation error, to digital and analog quantum simulation of quench dynamics under fermionic Hamiltonians with an interacting impurity. Our scheme trades fermionic non-Gaussianity for runtime, in analogy to the trading of magic in Pauli-based computation, to extend the effective simulation scale reachable by near-term quantum devices.",
+   "genre_ids": [
+    "sim",
+    "nisq"
+   ]
+  },
+  {
+   "arxiv_id": "2612.40495",
+   "title": "Symmetry spectroscopy from dynamical entanglement-spectrum crossings",
+   "authors": [
+    "Yu-Qin Chen",
+    "Xiaoting Wang"
+   ],
+   "published_at": null,
+   "abstract": "Detecting that a conservation law is broken does not by itself identify the processes responsible. We show that the gap opened at an entanglement-spectrum crossing constrains how many charge transfers, each changing the total charge, these processes require. Under charge-conserving evolution, branches from different subsystem charge sectors can cross. At an isolated transverse crossing, we prove that a weak perturbation can open a gap only at order n or higher in its strength, where n is the minimum number of charge transfers linking the two sectors. An asymptotic gap exponent r therefore rules out any mechanism requiring more than r transfers as the sole source of the gap. On a U(1) quantum link ladder, three routes to the same charge difference require 2, 4, and 6 transfers and give gap exponents near these values. The two longer routes combine perturbations that individually leave the crossing intact but together open a gap. If no sequence of transfers links the sectors, a residual symmetry protects the crossing. In a model of water vibrations, unit changes in the polyad number open gaps, whereas changes in multiples of three leave the same crossings protected. Gap exponents at entanglement-spectrum crossings can thus rule out symmetry-breaking mechanisms even when they produce the same charge change.",
+   "genre_ids": [
+    "foundations",
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.39931",
+   "title": "How much pure dephasing can a quantum photonic neural network tolerate?",
+   "authors": [
+    "Matthew Kozma",
+    "Stephen Hughes"
+   ],
+   "published_at": null,
+   "abstract": "Pure dephasing is the decoherence that every solid-state quantum emitter experiences, from quantum dots to color centers. Quantum photonic neural networks (QPNNs) use such emitters as nonlinear nodes between trainable linear meshes, a promising route to deterministic photonic quantum gates, yet no network-level model includes emitter pure dephasing, and whether training can compensate for it has been unknown. We show that it cannot. For two-level emitters chirally coupled to a waveguide, we develop a network-level treatment that includes pure dephasing exactly in the coherent sector and to first order in the incoherent sector, validate it against all-orders matrix-product-state calculations, and apply it to a controlled-Z (CZ) gate and Bell-state analyzers with up to three nonlinear layers. Emitter-based gates lose their advantage over linear optics at a pure-dephasing rate of only $\\gamma_\\phi \\approx 0.017\\gamma$, five to ten times below that of the best present waveguide-coupled quantum dots, even for perfect waveguide coupling. Neither training, time gating nor network depth recovers the loss, and the strongest engineered alternative, repeated scattering off one emitter with a temporal trap, loses its advantage by $\\gamma_\\phi \\approx 0.005\\gamma$. The reason is general. Pure dephasing leaves the nonlinear phase intact but creates incoherent scattering events that stay in the circuit, arrive with the signal and carry no nonlinear interference. All results follow a single budget law, in which the fidelity falls toward a task-dependent fallback in proportion to the probability of such an event, set by the ratio $\\gamma_\\phi/\\gamma$. The law yields hardware targets: a CZ gate needs a five- to thirtyfold larger radiative rate than present devices. The cost of pure dephasing cannot be trained away; it must be engineered away, through Purcell enhancement and fewer emitter passages.",
+   "genre_ids": [
+    "hardware",
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.40265",
+   "title": "Generalized Relativistic Bregman-Nesterov Dynamics for Optimization and Quantum Implementation",
+   "authors": [
+    "Jason Lee Dever",
+    "Fran\\c{c}ois Fillion-Gourdeau",
+    "Emmanuel Lorin",
+    "Steve Maclean",
+    "Xu Yang"
+   ],
+   "published_at": null,
+   "abstract": "We propose a relativistic quantum generalization of Euclidean Bregman dynamics for high-dimensional optimization. Starting from the Bregman Lagrangian, we replace the quadratic kinetic term with its relativistic counterpart, while keeping the same temporal scalings. We then propose an extension based on the $n$-dimensional time-dependent Dirac equation whose positive-energy semiclassical branch reproduces the relativistic Bregman flow, with Nesterov dynamics as a particular case. By analyzing the semiclassical and nonrelativistic limits of the negative-energy branch, we argue that relativistic quantum effects introduce Klein tunneling, an additional mechanism for exploring nonconvex objective landscapes, and enable the identification of both minima and maxima. The resulting quantum evolution is unitary, allowing for efficient quantum implementations based on the quantum lattice Boltzmann or Fourier spectral methods. We analyze the computational complexity of these approaches and present preliminary numerical experiments illustrating the proposed framework.",
+   "genre_ids": [
+    "algo"
+   ]
+  },
+  {
+   "arxiv_id": "2612.41082",
+   "title": "A broadband optical memory interconnect for reconfigurable neutral-atom processors",
+   "authors": [
+    "Emanuele Distante",
+    "Mustafa G\\\"undo\\u{g}an"
+   ],
+   "published_at": null,
+   "abstract": "We propose a free-space optical interconnect for neutral-atom quantum processors in which a Bose--Einstein condensate (BEC) acts as a broadband photonic memory and a mobile communication atom carries entanglement to a local register. Using Autler--Townes splitting, an incident photon is stored as a ground-state spin wave in the BEC. When the communication atom reaches the interaction region, a Rydberg-blockade gate conditionally couples its qubit to the spin-wave occupation. This gate enables heralded entanglement between the communication atoms of distant nodes. At fixed geometry, increasing the BEC density improves the write--read efficiency but can reduce post-gate photon collection. We attribute this reduction to a spatially varying phase imprinted on the spin wave by the Rydberg electron, which persists upon return to the storage manifold. For a 100~MHz input bandwidth, our model predicts that shaped ac Stark pulses compensate this phase and raise the fraction of incident photons collected after the gate from $23.7\\%$ to $67.5\\%$, close to the $73.3\\%$ write--read efficiency of the memory alone. With one stationary atom beside each BEC, we predict an intrinsic Bell-pair generation rate of $1.3\\MHz$ and a conditional fidelity of $99.79\\%$ on an elementary quantum repeater link.",
+   "genre_ids": [
+    "network",
+    "hardware"
+   ]
+  },
+  {
+   "arxiv_id": "2612.40562",
+   "title": "Synthesizing Low-Depth Quantum Circuits of Linear Layers",
+   "authors": [
+    "Namil Kim",
+    "Seungjun Baek",
+    "Wonwoo Song",
+    "Jongsung Kim"
+   ],
+   "published_at": null,
+   "abstract": "We present LOWER (Layer-wise Optimization With Exploration and Refinement), a matrix-decomposition framework for synthesizing low-depth, ancillafree controlled-NOT (CNOT) circuits for cryptographic linear layers. LOWER jointly selects compatible row or column operations from the same matrix state and updates the matrix once per layer. It combines probabilistic exploration during layer construction with depth-oriented local refinement and global rescheduling to reduce circuit depth and CNOT gate count. Across 73 targets, LOWER improves the best reported CNOT depth for 45, matches it for 14, and provides the first reported ancilla-free CNOT circuits for the remaining 14. For the MixColumn transformation of the Advanced Encryption Standard (AES), LOWER reduces depth from 10 to 9 and CNOT gate count from 105 to 98 relative to the previous depth-oriented circuit. Our circuit for the full 320 * 320 Ascon linear layer uses 1,326 CNOT gates at depth 15. For all four SHA-256 linear functions, LOWER improves on prior ancilla-free CNOT circuits in both depth and CNOT gate count. To our knowledge, it also provides the first reported ancilla-free CNOT circuits for all four SHA-512 linear functions. We further evaluate the impact of our optimized MixColumn circuits on the overall gate count and depth of existing quantum implementations of AES-128.",
+   "genre_ids": [
+    "algo",
+    "pqc"
+   ]
+  },
+  {
+   "arxiv_id": "2612.41253",
+   "title": "Bandwidth Overshoot in Quantum Feature Maps Under Distribution Shift",
+   "authors": [
+    "Akshay Bhagwan Sonawane",
+    "Sophie Choe",
+    "Lakshman Tamil"
+   ],
+   "published_at": null,
+   "abstract": "Quantum feature-map bandwidth controls the geometry and sensitivity of quantum representations, yet it is typically selected using validation data from the source distribution. Whether this bandwidth remains suitable under distribution shift is less understood. We investigate this question using periodic ($R_Y$) and Gaussian radial basis function (RBF) fidelity kernels across three medical imaging distribution shifts and four same-source controls. All experiments used noiseless simulations, with preprocessing fitted exclusively on source data and hyperparameters selected through source validation. Across all three shifts, both kernel families exhibited bandwidth overshoot. The source-selected bandwidth exceeded the best-performing target bandwidth within the tested grid. The resulting loss in area under the receiver operating characteristic curve (AUC) ranged from 0.004 to 0.010 for the Organ view shifts and from 0.080 to 0.111 for the external oral-lesion cohort. At source-selected bandwidths, Gram matrices exhibited substantially higher effective ranks than at target-optimal bandwidths, consistent with a preference for smoother representations under shift. Trained four-qubit $R_Y$ and instantaneous quantum polynomial-time (IQP) circuits exhibited the same overshoot direction across five random seeds on the oral task. A retrospective $R_Y$-kernel probe closely tracked the trained circuit's target AUC across bandwidths (Spearman correlation = 0.964), although it required target labels. Logistic regression on the same frozen features outperformed both source-selected quantum kernels across all three shifts. These findings reveal a limitation of source validation for quantum encoding-scale selection. Bandwidths that perform well in distribution can produce overly sharp representations under distribution shift.",
+   "genre_ids": [
+    "qml"
+   ]
+  },
+  {
+   "arxiv_id": "2612.41299",
+   "title": "A Superquadratic Quantum Speedup in the Random Oracle Model",
+   "authors": [
+    "Andrew M. Childs",
+    "Amin Shiraz Gilani"
+   ],
+   "published_at": null,
+   "abstract": "We study classical simulation of quantum query algorithms in the random oracle model, where the input is a uniformly random bit string. Aaronson and Ambainis conjectured that such a simulation is possible on most inputs with only polynomial query overhead. Their conjecture has since been proved, leaving open the question of how large a polynomial speedup is possible. The TRIBES function gives a quadratic separation between quantum and classical query complexity in this setting. Do $O(T^2)$ classical queries always suffice to simulate a $T$-query quantum algorithm? We show that classical simulation can require $\\Omega(T^{2+\\delta})$ queries in expectation for an absolute constant $\\delta>0$. This holds for any fixed additive error below $1/2$ and any fixed success probability above $1/2$. The same lower bound holds for evaluating a Boolean function with any fixed advantage over random guessing, even when the quantum algorithm succeeds with probability arbitrarily close to $1$. We also show that, for suitable fixed error parameters, the optimal separation exponent is the same for classical simulation, evaluation of Boolean functions on most inputs, and evaluation of partial Boolean functions defined on a constant fraction of inputs.",
+   "genre_ids": [
+    "algo",
+    "complexity"
+   ]
+  },
+  {
+   "arxiv_id": "2612.40447",
+   "title": "Non-Interactive Classical Verification of Quantum Computation in the Plain Model",
+   "authors": [
+    "Zhili Chen",
+    "Bin Cheng",
+    "Zhan Yu"
+   ],
+   "published_at": null,
+   "abstract": "Quantum computers can predict the behavior of nature in regimes where classical simulation appears intractable. The challenge is to verify the underlying computation using a classical proof supplied by the quantum computer itself. Mahadev (SIAM J. Comput. 2022) established that a classical verifier can verify any BQP computation by exchanging four classical messages with a single quantum prover. Whether such verification can be made non-interactive in the plain model under standard cryptographic assumptions has remained open. We answer this question affirmatively. We assume only that the learning with errors (LWE) problem for a polynomial modulus is subexponentially hard for quantum computers. The verifier publishes a key before the circuit and input are chosen. The prover sends its answer and proof in one classical message, which the verifier checks with its secret key. Both the completeness error and the adaptive soundness error are negligible. Our construction uses hidden Pauli measurements to estimate the energy of a history state. We show that the expected decoded outcomes of any efficient prover in a single trial are consistent up to negligible error with a common pseudo-state, which need only be nonnegative on stabilizer states. We design a circuit-history test whose energy gap persists under this relaxation. A quantum computer can thus supply a prediction together with a proof that a classical observer can check offline, without a trusted third party or a random oracle.",
+   "genre_ids": [
+    "complexity",
+    "crypto"
+   ]
+  },
+  {
+   "arxiv_id": "2612.40049",
+   "title": "The Local Hamiltonian problem on a line of qubits is QMA-complete",
+   "authors": [
+    "Sevag Gharibian",
+    "Georgios Karaiskos",
+    "Dorian Rudolph"
+   ],
+   "published_at": null,
+   "abstract": "Estimating the ground energy of a local Hamiltonian is the canonical QMA-complete problem, as established by [Kitaev 2002]. Aharonov, Gottesman, Irani and Kempe [Commun. Math. Phys. 2009] showed that the problem remains QMA-complete for nearest-neighbor interactions on a one-dimensional chain of constant-dimensional particles. Hallgren, Nagaj and Narayanaswami [Quantum Inf. Comput. 2013] subsequently reduced the local dimension to eight. Whether the problem remains QMA-complete for qubits has been open for nearly two decades. In this work, we resolve this question affirmatively, even when restricted to XYZ interactions and local fields. Our proof is a polynomial-time reduction from eight-level chains that replaces each qudit by a constant number of qubits. The key idea is to \"reshape\" arbitrary Hamiltonian interactions into diagonal ones, formally achieved via an appropriate logical encoding. We then show how to realize such diagonal Hamiltonians using only nearest-neighbor interactions and local fields, while preserving the ground energy to inverse-polynomial precision. All 2-body interactions in our output Hamiltonian are fixed; the input Hamiltonian we reduce from is encoded only via the length of the qubit chain, and the weight of single site Z fields.",
+   "genre_ids": [
+    "complexity"
+   ]
+  },
+  {
+   "arxiv_id": "2612.40885",
+   "title": "Gate range controls code distance in diagonal AME stitching",
+   "authors": [
+    "Yinzi Xiao",
+    "Johannes Bl\\\"omer",
+    "Zahra Raissi",
+    "Stanis{\\l}aw So{\\l}tan"
+   ],
+   "published_at": null,
+   "abstract": "Absolutely maximally entangled (AME) states can yield quantum codes that saturate the quantum Singleton bound. We study whether small codes derived from these states can be stitched into larger codes whose distance grows with the number of qudits $n$. We couple these small code blocks through a one-dimensional circuit of diagonal controlled-phase gates with periodic boundary conditions, using the codeword-stabilized (CWS) framework. We show that the resulting stitched codes satisfy $d\\le2R+1$ independently of circuit depth, where $R$, the gate range, is the largest cyclic separation of interacting qudits. A four-layer qutrit example based on AME$(4,3)$ has distance exactly four as the number of blocks grows. More generally, for the fixed periodic couplings we study, we prove that the eventual distance is the logical free distance, the minimum weight of a finite line operator with nonzero logical action.",
+   "genre_ids": [
+    "qec"
+   ]
+  },
+  {
+   "arxiv_id": "2612.40163",
+   "title": "Trapped charge from ionizing radiation in silicon spin-qubit devices",
+   "authors": [
+    "Zackary White",
+    "Evan Wilson",
+    "Alexander V. Balatsky"
+   ],
+   "published_at": null,
+   "abstract": "Ionizing radiation creates electron-hole pairs in the substrate of semiconductor quantum processors, and the charge that is trapped near the qubits shifts their operating points. We present a model of this charge channel for gate-defined silicon spin qubits. Geant4/G4CMP simulations follow every carrier from environmental gamma rays to the device face, and a response model converts each trapped charge into Stark, exchange, and charge-state errors of Si MOS and Si/SiGe qubits. A single trapped charge shifts the qubit frequency appreciably from as far as 0.1-1 $\\mu$m away. As a benchmark we introduce the threshold dose $D_x(\\mathcal{I}_*)$ at which a fraction $x$ of the qubits exceeds an infidelity budget $\\mathcal{I}_*$. It depends on a device only through the area within which one charge exceeds the budget, and has a closed form that can be evaluated for any device, operation, and radiation environment. The infidelity of the worst qubits grows as the third or fourth power of the time since calibration, while the mean grows linearly. One charge causes a correlated error event in a code patch once its damage area covers more data qubits than the code corrects.",
+   "genre_ids": [
+    "hardware",
+    "qec"
+   ]
+  },
+  {
+   "arxiv_id": "2612.41411",
+   "title": "Classifying transversal non-Clifford gates on quantum LDPC codes via cohomology operation and topology: generating the full diagonal Clifford hierarchies",
+   "authors": [
+    "Po-Shen Hsin",
+    "Ryohei Kobayashi",
+    "Guanyu Zhu"
+   ],
+   "published_at": null,
+   "abstract": "We develop a classification of the constant-depth logical gates of quantum low-density parity-check (qLDPC) codes that arise from cohomology operations and topology. Its guiding principle is that a gate is determined by two pieces of data: the cohomology operation, which fixes the operator and the type of intersection of logical membranes that it counts, and the underlying topology. The topology enters through a topological primitive, a simple manifold on which the gate is read off, and a \\emph{morphism}, an intersection-preserving map that carries the primitive into a code complex including a sheaf complex originated from category theory. We carry out the program for the higher Pontryagin powers discovered in arXiv:2411.15848, which count the self-intersection of a single logical membrane and whose primitive is the projective space $CP^n=Sym^n(S^2)$, equivalent to the symmetric product of $n$ spheres. Replacing the sphere by a product of two classical expander codes gives symmetric product codes: qLDPC codes of length $N$ in which constant-depth circuits on a single code block implement every diagonal gate of level $k+1$ of the Clifford hierarchy on the set of encoded logical qubits and hence generate the full diagonal Clifford hierarchy. For $k=2$, this gives rise to individually addressable $T$, $CS$, and $CCZ$ gates on all $\\Theta(N^{1/4})$ logical qubits, arbitrary pairs, and arbitrary triples with $X$-distance $d_X=\\Theta(N^{3/4})$ and $Z$-distance $d_Z=\\Theta(N^{1/4})$ which generates the full 3rd level of diagonal Clifford hierarchy. When generalizing to a balanced symmetric product construction, for every $\\epsilon>0$, almost-good qLDPC codes with $N^{1-\\epsilon}$ individually addressable logical $T$ and $CS$ gates and distances $d=\\Omega(N/\\log^3N)$. A similar generalization to asymptotically good codes is presented in a companion paper.",
+   "genre_ids": [
+    "qec",
+    "ft"
+   ]
+  },
+  {
+   "arxiv_id": "2612.40740",
+   "title": "Real-Time Dynamic Decoding for Fast Transversal Architectures",
+   "authors": [
+    "Marco Venere",
+    "M. Subhi Abo Rdan",
+    "Adrian Liu",
+    "Andi Gu",
+    "Juan Pablo Bonilla Ataides",
+    "Ipek Eryilmaz",
+    "Marco D. Santambrogio",
+    "Soonwon Choi",
+    "Mikhail Lukin",
+    "Susanne F. Yelin",
+    "Jason Cong",
+    "Hengyun Zhou"
+   ],
+   "published_at": null,
+   "abstract": "Large-scale fault-tolerant quantum computing relies on quantum error correction, which requires fast and accurate decoders to infer errors from syndrome measurements. Universal quantum circuits impose an additional requirement: decoded mid-circuit measurement outcomes determine subsequent logical operations, so the decoding problem itself must adapt in real time as the circuit executes. While literature mostly focused on memory experiments and fixed circuits, whose sequence of instructions is static and known in advance, decoding dynamic circuits in real time introduces novel challenges. Here, we develop methods for this dynamic decoding problem, focusing on fast transversal architectures. These architectures require only a constant number of syndrome extraction rounds per logical gate, significantly improving the logical clock speed, but introduce correlations across logical qubits that make dynamic decoding more challenging. To address these challenges, we first exploit the locality of the decoding problem to develop a detector error model (DEM) compiler that assembles precomputed components and updates them on the fly as measurement outcomes determine which gates are executed. This reuse of operation-specific components also guides the design of TRAQ (Transversal, Real-time, Adaptive Quantum decoder), a mixture-of-experts neural decoder in which gate-specific experts are selected dynamically to follow the executed circuit. We implement TRAQ on an FPGA, demonstrating real-time dynamic decoding of transversal surface code circuits, including feed-forward of decoded outcomes on chip, with a microsecond-level latency. Our work paves the way for integrating real-time dynamic decoding into large-scale fault-tolerant quantum computation.",
+   "genre_ids": [
+    "ft",
+    "qec"
+   ]
+  },
+  {
+   "arxiv_id": "2612.40529",
+   "title": "Building fault-tolerant quantum computers: a systems roadmap",
+   "authors": [
+    "Zhou You",
+    "Ruipeng Xing",
+    "Bujiao Wu",
+    "Zichen He",
+    "Haipeng Xie",
+    "Pei Zeng",
+    "Xiaoxia Cai",
+    "Ying Li",
+    "Xiao Yuan",
+    "Yuan Yao"
+   ],
+   "published_at": null,
+   "abstract": "Progress toward fault-tolerant quantum computing has largely been driven by improvements in physical qubit operations and demonstrations of quantum error suppression for a single logical encoding. As quantum processors advance from isolated logical operations toward large-scale fault-tolerant computation, the challenge increasingly extends beyond quantum hardware to the architecture of integrated quantum--classical execution. Yet it remains unclear which architectural functions are intrinsic to fault-tolerant computation, which arise from limitations of existing hardware, and how the architecture should evolve as these limitations are overcome. Here we propose a hardware-agnostic, three-stage architectural framework, centered on explicit commit points, that separates the intrinsic requirements of fault-tolerant computation from hardware-dependent mechanisms. We establish three workload-level criteria---logical reliability, closed-loop timing, and resource overhead---to assess architectural requirements and determine when architectural transitions become feasible. Within this framework, the core execution loop is intrinsic to fault-tolerant computation, whereas the necessity of additional architectural mechanisms depends on hardware capabilities. Cross-platform analyses illustrate how advances in hardware capabilities shift system bottlenecks and reshape architectural requirements. This roadmap establishes a foundation for the co-design and evolution of quantum hardware and classical architectures toward scalable fault-tolerant quantum computing.",
+   "genre_ids": [
+    "ft",
+    "hardware"
+   ]
+  },
   {
    "arxiv_id": "2612.41225",
    "title": "Post-quantum migration of a deployed quantum-computing web platform: key-storage repair, ML-DSA attestation and remote readiness measurement",

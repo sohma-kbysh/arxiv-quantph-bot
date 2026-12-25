@@ -1,6 +1,51 @@
 {
- "generated_at": "2026-12-25T11:24:56Z",
+ "generated_at": "2026-12-25T14:38:27Z",
  "papers": [
+  {
+   "arxiv_id": "2612.41114",
+   "title": "Spatial Locality and Observable-Dependent Error Cancellation in Zero-Noise Extrapolation",
+   "authors": [
+    "Longhui Shen",
+    "Pan Zhao"
+   ],
+   "published_at": null,
+   "abstract": "Total energy is widely used to benchmark error mitigation in digital quantum simulations, yet lower energy bias does not ensure improved accuracy for other observables on the same compiled circuit. In twelve-qubit kicked Ising and spinless $t$--$V$ circuits under post-gate biased Pauli noise at fault probability $p=10^{-3}$, global folding reduces the absolute energy bias nearly tenfold and twofold relative to local folding while degrading staggered order parameters over twentyfold, even though both Ising energy components worsen individually. For complete odd-fold Richardson extrapolation under stationary, independent Pauli noise, both protocols share a post-gate first-order residual and differ at second order through a gate-pair folding susceptibility independent of order $k\\ge 2$; their relative sign sets the weak-noise preference, which higher-order terms can reverse at finite noise. Recompiling controlled-NOT into equivalent controlled-$Z$ gates preserves this residual identically while flipping the energy susceptibility and reversing both finite-noise preferences; symmetric gate noise instead removes the first-order residual and shrinks the continuous cancellation window as $O(p^{k-1})$. Although the three-fold backward causal cone bounds the susceptibility independently of system size for fixed-depth local circuits, shorter parity strings on finite fermionic ladders damp the folding displacement, weakening energy cancellation under global folding while improving density-imbalance accuracy.",
+   "genre_ids": [
+    "nisq"
+   ]
+  },
+  {
+   "arxiv_id": "2612.40045",
+   "title": "Decoembedder: Simultaneous QUBO Decomposition and Minor-Embedding for Quantum Annealers",
+   "authors": [
+    "Aitor G\\'omez-Tejedor",
+    "Jose P. Pinilla",
+    "Eneko Osaba",
+    "Esther Villar-Rodriguez",
+    "Carlos Gorria-Corres"
+   ],
+   "published_at": null,
+   "abstract": "The limited connectivity of quantum annealers restricts the size of QUBO problems that can be directly embedded into current hardware. We propose Decoembedder, a methodology that jointly performs QUBO decomposition and minor-embedding to generate high-quality warm starts for larger instances. Decoembedder combines a variable-selection strategy that promotes the retention of coefficient mass within blocks with an incremental embedding procedure that adapts block sizes to hardware connectivity. We derive upper bounds on the expected optimality gap of the resulting warm starts, distinguishing subproblem solution errors from decomposition errors. We further introduce a centered formulation that halves the contribution of cut interactions to the error bound without additional embedding requirements. Experiments on 150 QUBO instances using a D-Wave Advantage2 quantum annealer show that Decoembedder embeds larger subproblems, preserves a greater fraction of the original objective's coefficient mass within them, and produces lower-energy warm starts than a baseline decomposition method. The centered formulation generally improves warm-start quality across both benchmark families and decomposition methods.",
+   "genre_ids": [
+    "nisq"
+   ]
+  },
+  {
+   "arxiv_id": "2612.41324",
+   "title": "Trading qubit count for runtime in fermionic quantum computation and simulation",
+   "authors": [
+    "Marc Langer",
+    "Shachar Fraenkel",
+    "Frank Pollmann",
+    "Barbara Kraus"
+   ],
+   "published_at": null,
+   "abstract": "Quantum computation and many-body simulation are limited by the number of qubits available in current quantum devices, making it highly desirable to reduce the number of qubits that quantum algorithms require. In this work, we consider circuits of matchgates (equivalent to non-interacting fermionic evolutions) supplemented with non-Gaussian gates acting on the first two qubits, which constitute a universal model of quantum computation. We propose two methods that remove qubits from such circuits (i.e., reduce their width) with the help of efficient classical processing. The first method identifies and removes all qubits that the non-Gaussianity does not reach under operator spreading. The second method, which is utilized to determine expectation values, eliminates $k$ further qubits at a sampling overhead controlled by the robustness of non-Gaussianity. This overhead is at most exponential in $k$. For local observables, this method extends to circuits with non-Gaussian gates acting anywhere, at an overhead at most exponential in $k^2$. Both methods can be adapted, with a rigorously bounded approximation error, to digital and analog quantum simulation of quench dynamics under fermionic Hamiltonians with an interacting impurity. Our scheme trades fermionic non-Gaussianity for runtime, in analogy to the trading of magic in Pauli-based computation, to extend the effective simulation scale reachable by near-term quantum devices.",
+   "genre_ids": [
+    "sim",
+    "nisq"
+   ]
+  },
   {
    "arxiv_id": "2612.40957",
    "title": "When Is a Fixed Measurement Strategy Enough? Direct and Cut Execution for Pauli Groups under a Shared Time Budget",

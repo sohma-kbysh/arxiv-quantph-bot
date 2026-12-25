@@ -1,6 +1,75 @@
 {
- "generated_at": "2026-12-25T11:24:56Z",
+ "generated_at": "2026-12-25T14:38:27Z",
  "papers": [
+  {
+   "arxiv_id": "2612.40885",
+   "title": "Gate range controls code distance in diagonal AME stitching",
+   "authors": [
+    "Yinzi Xiao",
+    "Johannes Bl\\\"omer",
+    "Zahra Raissi",
+    "Stanis{\\l}aw So{\\l}tan"
+   ],
+   "published_at": null,
+   "abstract": "Absolutely maximally entangled (AME) states can yield quantum codes that saturate the quantum Singleton bound. We study whether small codes derived from these states can be stitched into larger codes whose distance grows with the number of qudits $n$. We couple these small code blocks through a one-dimensional circuit of diagonal controlled-phase gates with periodic boundary conditions, using the codeword-stabilized (CWS) framework. We show that the resulting stitched codes satisfy $d\\le2R+1$ independently of circuit depth, where $R$, the gate range, is the largest cyclic separation of interacting qudits. A four-layer qutrit example based on AME$(4,3)$ has distance exactly four as the number of blocks grows. More generally, for the fixed periodic couplings we study, we prove that the eventual distance is the logical free distance, the minimum weight of a finite line operator with nonzero logical action.",
+   "genre_ids": [
+    "qec"
+   ]
+  },
+  {
+   "arxiv_id": "2612.40163",
+   "title": "Trapped charge from ionizing radiation in silicon spin-qubit devices",
+   "authors": [
+    "Zackary White",
+    "Evan Wilson",
+    "Alexander V. Balatsky"
+   ],
+   "published_at": null,
+   "abstract": "Ionizing radiation creates electron-hole pairs in the substrate of semiconductor quantum processors, and the charge that is trapped near the qubits shifts their operating points. We present a model of this charge channel for gate-defined silicon spin qubits. Geant4/G4CMP simulations follow every carrier from environmental gamma rays to the device face, and a response model converts each trapped charge into Stark, exchange, and charge-state errors of Si MOS and Si/SiGe qubits. A single trapped charge shifts the qubit frequency appreciably from as far as 0.1-1 $\\mu$m away. As a benchmark we introduce the threshold dose $D_x(\\mathcal{I}_*)$ at which a fraction $x$ of the qubits exceeds an infidelity budget $\\mathcal{I}_*$. It depends on a device only through the area within which one charge exceeds the budget, and has a closed form that can be evaluated for any device, operation, and radiation environment. The infidelity of the worst qubits grows as the third or fourth power of the time since calibration, while the mean grows linearly. One charge causes a correlated error event in a code patch once its damage area covers more data qubits than the code corrects.",
+   "genre_ids": [
+    "hardware",
+    "qec"
+   ]
+  },
+  {
+   "arxiv_id": "2612.41411",
+   "title": "Classifying transversal non-Clifford gates on quantum LDPC codes via cohomology operation and topology: generating the full diagonal Clifford hierarchies",
+   "authors": [
+    "Po-Shen Hsin",
+    "Ryohei Kobayashi",
+    "Guanyu Zhu"
+   ],
+   "published_at": null,
+   "abstract": "We develop a classification of the constant-depth logical gates of quantum low-density parity-check (qLDPC) codes that arise from cohomology operations and topology. Its guiding principle is that a gate is determined by two pieces of data: the cohomology operation, which fixes the operator and the type of intersection of logical membranes that it counts, and the underlying topology. The topology enters through a topological primitive, a simple manifold on which the gate is read off, and a \\emph{morphism}, an intersection-preserving map that carries the primitive into a code complex including a sheaf complex originated from category theory. We carry out the program for the higher Pontryagin powers discovered in arXiv:2411.15848, which count the self-intersection of a single logical membrane and whose primitive is the projective space $CP^n=Sym^n(S^2)$, equivalent to the symmetric product of $n$ spheres. Replacing the sphere by a product of two classical expander codes gives symmetric product codes: qLDPC codes of length $N$ in which constant-depth circuits on a single code block implement every diagonal gate of level $k+1$ of the Clifford hierarchy on the set of encoded logical qubits and hence generate the full diagonal Clifford hierarchy. For $k=2$, this gives rise to individually addressable $T$, $CS$, and $CCZ$ gates on all $\\Theta(N^{1/4})$ logical qubits, arbitrary pairs, and arbitrary triples with $X$-distance $d_X=\\Theta(N^{3/4})$ and $Z$-distance $d_Z=\\Theta(N^{1/4})$ which generates the full 3rd level of diagonal Clifford hierarchy. When generalizing to a balanced symmetric product construction, for every $\\epsilon>0$, almost-good qLDPC codes with $N^{1-\\epsilon}$ individually addressable logical $T$ and $CS$ gates and distances $d=\\Omega(N/\\log^3N)$. A similar generalization to asymptotically good codes is presented in a companion paper.",
+   "genre_ids": [
+    "qec",
+    "ft"
+   ]
+  },
+  {
+   "arxiv_id": "2612.40740",
+   "title": "Real-Time Dynamic Decoding for Fast Transversal Architectures",
+   "authors": [
+    "Marco Venere",
+    "M. Subhi Abo Rdan",
+    "Adrian Liu",
+    "Andi Gu",
+    "Juan Pablo Bonilla Ataides",
+    "Ipek Eryilmaz",
+    "Marco D. Santambrogio",
+    "Soonwon Choi",
+    "Mikhail Lukin",
+    "Susanne F. Yelin",
+    "Jason Cong",
+    "Hengyun Zhou"
+   ],
+   "published_at": null,
+   "abstract": "Large-scale fault-tolerant quantum computing relies on quantum error correction, which requires fast and accurate decoders to infer errors from syndrome measurements. Universal quantum circuits impose an additional requirement: decoded mid-circuit measurement outcomes determine subsequent logical operations, so the decoding problem itself must adapt in real time as the circuit executes. While literature mostly focused on memory experiments and fixed circuits, whose sequence of instructions is static and known in advance, decoding dynamic circuits in real time introduces novel challenges. Here, we develop methods for this dynamic decoding problem, focusing on fast transversal architectures. These architectures require only a constant number of syndrome extraction rounds per logical gate, significantly improving the logical clock speed, but introduce correlations across logical qubits that make dynamic decoding more challenging. To address these challenges, we first exploit the locality of the decoding problem to develop a detector error model (DEM) compiler that assembles precomputed components and updates them on the fly as measurement outcomes determine which gates are executed. This reuse of operation-specific components also guides the design of TRAQ (Transversal, Real-time, Adaptive Quantum decoder), a mixture-of-experts neural decoder in which gate-specific experts are selected dynamically to follow the executed circuit. We implement TRAQ on an FPGA, demonstrating real-time dynamic decoding of transversal surface code circuits, including feed-forward of decoded outcomes on chip, with a microsecond-level latency. Our work paves the way for integrating real-time dynamic decoding into large-scale fault-tolerant quantum computation.",
+   "genre_ids": [
+    "ft",
+    "qec"
+   ]
+  },
   {
    "arxiv_id": "2612.40386",
    "title": "Belief-Matching with Pauli Envelopes for Atom-Loss Decoding on Surface Codes",

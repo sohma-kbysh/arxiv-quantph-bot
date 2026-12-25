@@ -1,6 +1,52 @@
 {
- "generated_at": "2026-12-25T11:24:56Z",
+ "generated_at": "2026-12-25T14:38:27Z",
  "papers": [
+  {
+   "arxiv_id": "2612.40265",
+   "title": "Generalized Relativistic Bregman-Nesterov Dynamics for Optimization and Quantum Implementation",
+   "authors": [
+    "Jason Lee Dever",
+    "Fran\\c{c}ois Fillion-Gourdeau",
+    "Emmanuel Lorin",
+    "Steve Maclean",
+    "Xu Yang"
+   ],
+   "published_at": null,
+   "abstract": "We propose a relativistic quantum generalization of Euclidean Bregman dynamics for high-dimensional optimization. Starting from the Bregman Lagrangian, we replace the quadratic kinetic term with its relativistic counterpart, while keeping the same temporal scalings. We then propose an extension based on the $n$-dimensional time-dependent Dirac equation whose positive-energy semiclassical branch reproduces the relativistic Bregman flow, with Nesterov dynamics as a particular case. By analyzing the semiclassical and nonrelativistic limits of the negative-energy branch, we argue that relativistic quantum effects introduce Klein tunneling, an additional mechanism for exploring nonconvex objective landscapes, and enable the identification of both minima and maxima. The resulting quantum evolution is unitary, allowing for efficient quantum implementations based on the quantum lattice Boltzmann or Fourier spectral methods. We analyze the computational complexity of these approaches and present preliminary numerical experiments illustrating the proposed framework.",
+   "genre_ids": [
+    "algo"
+   ]
+  },
+  {
+   "arxiv_id": "2612.40562",
+   "title": "Synthesizing Low-Depth Quantum Circuits of Linear Layers",
+   "authors": [
+    "Namil Kim",
+    "Seungjun Baek",
+    "Wonwoo Song",
+    "Jongsung Kim"
+   ],
+   "published_at": null,
+   "abstract": "We present LOWER (Layer-wise Optimization With Exploration and Refinement), a matrix-decomposition framework for synthesizing low-depth, ancillafree controlled-NOT (CNOT) circuits for cryptographic linear layers. LOWER jointly selects compatible row or column operations from the same matrix state and updates the matrix once per layer. It combines probabilistic exploration during layer construction with depth-oriented local refinement and global rescheduling to reduce circuit depth and CNOT gate count. Across 73 targets, LOWER improves the best reported CNOT depth for 45, matches it for 14, and provides the first reported ancilla-free CNOT circuits for the remaining 14. For the MixColumn transformation of the Advanced Encryption Standard (AES), LOWER reduces depth from 10 to 9 and CNOT gate count from 105 to 98 relative to the previous depth-oriented circuit. Our circuit for the full 320 * 320 Ascon linear layer uses 1,326 CNOT gates at depth 15. For all four SHA-256 linear functions, LOWER improves on prior ancilla-free CNOT circuits in both depth and CNOT gate count. To our knowledge, it also provides the first reported ancilla-free CNOT circuits for all four SHA-512 linear functions. We further evaluate the impact of our optimized MixColumn circuits on the overall gate count and depth of existing quantum implementations of AES-128.",
+   "genre_ids": [
+    "algo",
+    "pqc"
+   ]
+  },
+  {
+   "arxiv_id": "2612.41299",
+   "title": "A Superquadratic Quantum Speedup in the Random Oracle Model",
+   "authors": [
+    "Andrew M. Childs",
+    "Amin Shiraz Gilani"
+   ],
+   "published_at": null,
+   "abstract": "We study classical simulation of quantum query algorithms in the random oracle model, where the input is a uniformly random bit string. Aaronson and Ambainis conjectured that such a simulation is possible on most inputs with only polynomial query overhead. Their conjecture has since been proved, leaving open the question of how large a polynomial speedup is possible. The TRIBES function gives a quadratic separation between quantum and classical query complexity in this setting. Do $O(T^2)$ classical queries always suffice to simulate a $T$-query quantum algorithm? We show that classical simulation can require $\\Omega(T^{2+\\delta})$ queries in expectation for an absolute constant $\\delta>0$. This holds for any fixed additive error below $1/2$ and any fixed success probability above $1/2$. The same lower bound holds for evaluating a Boolean function with any fixed advantage over random guessing, even when the quantum algorithm succeeds with probability arbitrarily close to $1$. We also show that, for suitable fixed error parameters, the optimal separation exponent is the same for classical simulation, evaluation of Boolean functions on most inputs, and evaluation of partial Boolean functions defined on a constant fraction of inputs.",
+   "genre_ids": [
+    "algo",
+    "complexity"
+   ]
+  },
   {
    "arxiv_id": "2612.40258",
    "title": "DQI-Inspired Polynomial Filters for Molecular Trial States",

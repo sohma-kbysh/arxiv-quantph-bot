@@ -1,6 +1,145 @@
 {
- "generated_at": "2026-12-25T11:24:56Z",
+ "generated_at": "2026-12-25T14:38:27Z",
  "papers": [
+  {
+   "arxiv_id": "2612.41267",
+   "title": "Tunable Coupling Scheme with Control-Free Coupler for Two-Qubit Gates",
+   "authors": [
+    "Luojia Xu",
+    "Haifeng Yu",
+    "Xuegang Li"
+   ],
+   "published_at": null,
+   "abstract": "The superconducting platform is a leading candidate for fault-tolerant quantum computing (FTQC), where tunable couplers are key to fast, high-fidelity two-qubit gates. Conventional tunable couplers require a dedicated control line, adding crosstalk, wiring and packaging complexity, and calibration overhead. Here we propose a mutual-inductance coupling model whose effective coupling is tuned by the qubit frequency rather than the coupler frequency, eliminating the coupler's control line. A simple stepwise optimization suffices to identify the controlled-Z operating point, and the simulated gate reaches a fidelity exceeding 99.99\\% within 47.5 ns in the absence of decoherence. Moreover, at the decoupling point the XY coupling and the residual ZZ interaction vanish simultaneously, as required for high-fidelity single-qubit operations. The same principle further yields an XYZ line scheme whose drive coupling is also tuned by the qubit frequency. Because FTQC requires scaling to large qubit arrays under tight wiring and crosstalk budgets, this scheme provides a direct scalability advantage for large-scale superconducting processors.",
+   "genre_ids": [
+    "hardware"
+   ]
+  },
+  {
+   "arxiv_id": "2612.41097",
+   "title": "Optical detection of atomic cavity QED in a two-waveguide system",
+   "authors": [
+    "Jiashu Teng",
+    "Kun-Peng Li",
+    "Wei Nie"
+   ],
+   "published_at": null,
+   "abstract": "A Fabry-P\\'erot cavity can be formed by two atomic mirrors in a waveguide. However, highly reflecting mirrors make it challenging to observe cavity-atom interaction through the same waveguide. In this work, we study cavity QED in a two-waveguide system, in which an auxiliary waveguide directly drives a probe atom coupled to an atom-dimer cavity. In this setup, Rabi splitting, though obscured in the cavity waveguide, can be resolved via the scattering spectrum of the auxiliary waveguide when the probe atom is weakly coupled to it. Interestingly, a non-Hermitian phase transition takes place as this coupling increases. Beyond this phase transition, coherent cavity-atom energy exchange is suppressed, leading to collectively induced transparency. The cavity-atom interaction exhibits distinct quantum phenomena when the probe atom moves along the waveguide. Our work sheds new light on atomic cavity QED.",
+   "genre_ids": [
+    "hardware"
+   ]
+  },
+  {
+   "arxiv_id": "2612.40270",
+   "title": "CASCO: Communication-Aware Circuit Co-Design Compiler for Zoned Neutral-Atom Architectures",
+   "authors": [
+    "Zefan Du",
+    "Panayiotis Christou",
+    "Zhiding Liang",
+    "Ying Mao"
+   ],
+   "published_at": null,
+   "abstract": "Neutral-atom quantum computers (NAQCs) partition the atom array into long-lived storage zones and Rydberg-active entanglement zones. On such zoned hardware, atom transfer between zones takes ~42x longer than a Rydberg pulse, making movement the dominant compilation cost. Existing zoned compilers optimize placement and movement within the two-qubit dependency layering of the input circuit, but never move a two-qubit gate past a single-qubit operation or rewrite the circuit to expose new parallelism. This leaves cross-layer parallelism unrecoverable downstream. We present CASCO (Communication-Aware Circuit CO-design Compiler), the first NAQC compiler that treats two-qubit gates as logical communication events movable across layers of the gate dependency graph. CASCO couples a closed library of fourteen ZX-calculus rewrites over an extended native basis with a single global objective lex-prioritized on two-qubit depth $D_{2q}$, the Rydberg-stage count. The optimized circuit is then lowered through a zoned backend with multistep atom reuse and interaction-aware placement, together with a QEC frontend for surface-code syndrome rounds. Across all 71 QASMBench circuits, CASCO improves 15 with no regressions, an 11.0% geometric-mean $D_{2q}$ reduction over the in-layer floor that prior zoned compilers match. The gains concentrate on the circuit classes zoned NAQCs are built to run: CASCO eliminates every Rydberg stage on some arithmetic circuits, halves repetition-code syndrome depth, and holds surface-code atom transfers constant at 34 across rounds while input-order cost grows from 76 to 304. Head-to-head, it removes 4x more Rydberg stages than qiskit.transpile L3 (539 versus 132), and against a ZAC-style single-step-reuse baseline it cuts atom movement by up to 95.7% under a shared cost model. Cross-layer gate movement is a new optimization axis that composes with existing zoned compilers.",
+   "genre_ids": [
+    "hardware"
+   ]
+  },
+  {
+   "arxiv_id": "2612.40051",
+   "title": "Enhanced photon indistinguishability in nanopost single-photon sources through shape optimization for reduced phonon coupling",
+   "authors": [
+    "Christine Pepke Gunnarsson",
+    "Jos\\'e Ferreira Neto",
+    "Elizaveta Semenova",
+    "Niels Gregersen",
+    "Rasmus E. Christiansen"
+   ],
+   "published_at": null,
+   "abstract": "Indistinguishable single-photon sources are critical for quantum communication networks. Yet, achieving near-unity indistinguishability in nanopost single-photon sources remains challenging due to thermomechanical decoherence, which persists even at cryogenic temperatures. Indistinguishability is jointly dictated by optical and mechanical properties, with device performance set by the interplay between optical confinement and exciton-phonon coupling. Here, we examine to what extent shape optimization of the nanocavity cross section, targeting the coupling between the quantum dot and the structure's first longitudinal vibrational mode, can suppress this decoherence channel without compromising the optical response. We demonstrate that appropriately chosen geometric modifications can simultaneously enhance spontaneous emission control and reduce the detrimental effect of phonons. More generally, our results show that suppression of the dominant longitudinal mode alone does not necessarily improve photon indistinguishability, highlighting the intrinsically multimode nature of thermomechanical decoherence in nanopost single-photon sources.",
+   "genre_ids": [
+    "hardware"
+   ]
+  },
+  {
+   "arxiv_id": "2612.39892",
+   "title": "The Andreev Singlet-Triplet Qubit",
+   "authors": [
+    "Markus Plautz",
+    "William Samuelson",
+    "Martin Leijnse",
+    "Jeroen Danon"
+   ],
+   "published_at": null,
+   "abstract": "We propose the Andreev singlet-triplet (AST) qubit, in which two quantum dots are connected in series between superconducting leads to form a Josephson junction. As in Andreev spin qubits, the supercurrent through the junction depends on the qubit state. We show that, in the presence of spin-orbit coupling, crossed Andreev reflection via excited dot orbitals gives rise to a phase-dependent effective field that couples the singlet and triplet states. At a fixed phase difference, the AST qubit can be operated as a conventional singlet-triplet qubit, with initialization and readout by Pauli spin blockade and electrically controlled single-qubit gates. First-order protection against slow detuning and phase noise is maintained both at the idle point and during all gate operations. For two-qubit gates, we exploit the electrical tunability of the effective field to selectively couple any pair of qubits sharing a common Josephson junction, regardless of their separation and without changing the superconducting phase biases. The AST qubit thus combines the established operation of singlet-triplet qubits with the long-range connectivity of superconducting circuits.",
+   "genre_ids": [
+    "hardware"
+   ]
+  },
+  {
+   "arxiv_id": "2612.39931",
+   "title": "How much pure dephasing can a quantum photonic neural network tolerate?",
+   "authors": [
+    "Matthew Kozma",
+    "Stephen Hughes"
+   ],
+   "published_at": null,
+   "abstract": "Pure dephasing is the decoherence that every solid-state quantum emitter experiences, from quantum dots to color centers. Quantum photonic neural networks (QPNNs) use such emitters as nonlinear nodes between trainable linear meshes, a promising route to deterministic photonic quantum gates, yet no network-level model includes emitter pure dephasing, and whether training can compensate for it has been unknown. We show that it cannot. For two-level emitters chirally coupled to a waveguide, we develop a network-level treatment that includes pure dephasing exactly in the coherent sector and to first order in the incoherent sector, validate it against all-orders matrix-product-state calculations, and apply it to a controlled-Z (CZ) gate and Bell-state analyzers with up to three nonlinear layers. Emitter-based gates lose their advantage over linear optics at a pure-dephasing rate of only $\\gamma_\\phi \\approx 0.017\\gamma$, five to ten times below that of the best present waveguide-coupled quantum dots, even for perfect waveguide coupling. Neither training, time gating nor network depth recovers the loss, and the strongest engineered alternative, repeated scattering off one emitter with a temporal trap, loses its advantage by $\\gamma_\\phi \\approx 0.005\\gamma$. The reason is general. Pure dephasing leaves the nonlinear phase intact but creates incoherent scattering events that stay in the circuit, arrive with the signal and carry no nonlinear interference. All results follow a single budget law, in which the fidelity falls toward a task-dependent fallback in proportion to the probability of such an event, set by the ratio $\\gamma_\\phi/\\gamma$. The law yields hardware targets: a CZ gate needs a five- to thirtyfold larger radiative rate than present devices. The cost of pure dephasing cannot be trained away; it must be engineered away, through Purcell enhancement and fewer emitter passages.",
+   "genre_ids": [
+    "hardware",
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.41082",
+   "title": "A broadband optical memory interconnect for reconfigurable neutral-atom processors",
+   "authors": [
+    "Emanuele Distante",
+    "Mustafa G\\\"undo\\u{g}an"
+   ],
+   "published_at": null,
+   "abstract": "We propose a free-space optical interconnect for neutral-atom quantum processors in which a Bose--Einstein condensate (BEC) acts as a broadband photonic memory and a mobile communication atom carries entanglement to a local register. Using Autler--Townes splitting, an incident photon is stored as a ground-state spin wave in the BEC. When the communication atom reaches the interaction region, a Rydberg-blockade gate conditionally couples its qubit to the spin-wave occupation. This gate enables heralded entanglement between the communication atoms of distant nodes. At fixed geometry, increasing the BEC density improves the write--read efficiency but can reduce post-gate photon collection. We attribute this reduction to a spatially varying phase imprinted on the spin wave by the Rydberg electron, which persists upon return to the storage manifold. For a 100~MHz input bandwidth, our model predicts that shaped ac Stark pulses compensate this phase and raise the fraction of incident photons collected after the gate from $23.7\\%$ to $67.5\\%$, close to the $73.3\\%$ write--read efficiency of the memory alone. With one stationary atom beside each BEC, we predict an intrinsic Bell-pair generation rate of $1.3\\MHz$ and a conditional fidelity of $99.79\\%$ on an elementary quantum repeater link.",
+   "genre_ids": [
+    "network",
+    "hardware"
+   ]
+  },
+  {
+   "arxiv_id": "2612.40163",
+   "title": "Trapped charge from ionizing radiation in silicon spin-qubit devices",
+   "authors": [
+    "Zackary White",
+    "Evan Wilson",
+    "Alexander V. Balatsky"
+   ],
+   "published_at": null,
+   "abstract": "Ionizing radiation creates electron-hole pairs in the substrate of semiconductor quantum processors, and the charge that is trapped near the qubits shifts their operating points. We present a model of this charge channel for gate-defined silicon spin qubits. Geant4/G4CMP simulations follow every carrier from environmental gamma rays to the device face, and a response model converts each trapped charge into Stark, exchange, and charge-state errors of Si MOS and Si/SiGe qubits. A single trapped charge shifts the qubit frequency appreciably from as far as 0.1-1 $\\mu$m away. As a benchmark we introduce the threshold dose $D_x(\\mathcal{I}_*)$ at which a fraction $x$ of the qubits exceeds an infidelity budget $\\mathcal{I}_*$. It depends on a device only through the area within which one charge exceeds the budget, and has a closed form that can be evaluated for any device, operation, and radiation environment. The infidelity of the worst qubits grows as the third or fourth power of the time since calibration, while the mean grows linearly. One charge causes a correlated error event in a code patch once its damage area covers more data qubits than the code corrects.",
+   "genre_ids": [
+    "hardware",
+    "qec"
+   ]
+  },
+  {
+   "arxiv_id": "2612.40529",
+   "title": "Building fault-tolerant quantum computers: a systems roadmap",
+   "authors": [
+    "Zhou You",
+    "Ruipeng Xing",
+    "Bujiao Wu",
+    "Zichen He",
+    "Haipeng Xie",
+    "Pei Zeng",
+    "Xiaoxia Cai",
+    "Ying Li",
+    "Xiao Yuan",
+    "Yuan Yao"
+   ],
+   "published_at": null,
+   "abstract": "Progress toward fault-tolerant quantum computing has largely been driven by improvements in physical qubit operations and demonstrations of quantum error suppression for a single logical encoding. As quantum processors advance from isolated logical operations toward large-scale fault-tolerant computation, the challenge increasingly extends beyond quantum hardware to the architecture of integrated quantum--classical execution. Yet it remains unclear which architectural functions are intrinsic to fault-tolerant computation, which arise from limitations of existing hardware, and how the architecture should evolve as these limitations are overcome. Here we propose a hardware-agnostic, three-stage architectural framework, centered on explicit commit points, that separates the intrinsic requirements of fault-tolerant computation from hardware-dependent mechanisms. We establish three workload-level criteria---logical reliability, closed-loop timing, and resource overhead---to assess architectural requirements and determine when architectural transitions become feasible. Within this framework, the core execution loop is intrinsic to fault-tolerant computation, whereas the necessity of additional architectural mechanisms depends on hardware capabilities. Cross-platform analyses illustrate how advances in hardware capabilities shift system bottlenecks and reshape architectural requirements. This roadmap establishes a foundation for the co-design and evolution of quantum hardware and classical architectures toward scalable fault-tolerant quantum computing.",
+   "genre_ids": [
+    "ft",
+    "hardware"
+   ]
+  },
   {
    "arxiv_id": "2612.41250",
    "title": "Deterministic nonlinear optics in the two-mode Rabi model using fast automated effective Hamiltonian generation",

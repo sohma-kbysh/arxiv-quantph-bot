@@ -1,6 +1,34 @@
 {
- "generated_at": "2026-12-25T11:24:56Z",
+ "generated_at": "2026-12-25T14:38:27Z",
  "papers": [
+  {
+   "arxiv_id": "2612.40263",
+   "title": "Don't Trust, Certify: Neuro-Symbolic Triage of Quantum-Vulnerable Cryptography",
+   "authors": [
+    "Lei Zhang"
+   ],
+   "published_at": "2026-12-24T03:52:53Z",
+   "abstract": "Fault-tolerant quantum computers running Shor's algorithm threaten widely deployed RSA and elliptic-curve cryptography. Migrating affected software to post-quantum cryptography requires identifying which source occurrences need modification and which can be dismissed. We propose SOVA-Q, a neuro-symbolic triage method that separates semantic review from dismissal authority: heuristics and large language model (LLM) roles propose interpretations, while source-based verification authorizes removal. On 602 historical occurrences in Python, Java, and JavaScript, SOVA-Q retains 297 of 298 reference positives. Relative to the single-LLM baseline, recall rises from 88.59% to 99.66% and F1 from 66.17% to 70.55%. Across four LLMs, replaying identical role judgments with source-obligation dismissal improves F1 by 3.96--4.66 percentage points. A separate C++ feasibility pilot comprises 36 component and 16 configuration questions. The symbolic layer requires no additional LLM requests over the multi-agent baseline. These emerging results support source-verified triage and motivate broader checking contracts and reviewed migration changes.",
+   "genre_ids": [
+    "pqc"
+   ]
+  },
+  {
+   "arxiv_id": "2612.40562",
+   "title": "Synthesizing Low-Depth Quantum Circuits of Linear Layers",
+   "authors": [
+    "Namil Kim",
+    "Seungjun Baek",
+    "Wonwoo Song",
+    "Jongsung Kim"
+   ],
+   "published_at": null,
+   "abstract": "We present LOWER (Layer-wise Optimization With Exploration and Refinement), a matrix-decomposition framework for synthesizing low-depth, ancillafree controlled-NOT (CNOT) circuits for cryptographic linear layers. LOWER jointly selects compatible row or column operations from the same matrix state and updates the matrix once per layer. It combines probabilistic exploration during layer construction with depth-oriented local refinement and global rescheduling to reduce circuit depth and CNOT gate count. Across 73 targets, LOWER improves the best reported CNOT depth for 45, matches it for 14, and provides the first reported ancilla-free CNOT circuits for the remaining 14. For the MixColumn transformation of the Advanced Encryption Standard (AES), LOWER reduces depth from 10 to 9 and CNOT gate count from 105 to 98 relative to the previous depth-oriented circuit. Our circuit for the full 320 * 320 Ascon linear layer uses 1,326 CNOT gates at depth 15. For all four SHA-256 linear functions, LOWER improves on prior ancilla-free CNOT circuits in both depth and CNOT gate count. To our knowledge, it also provides the first reported ancilla-free CNOT circuits for all four SHA-512 linear functions. We further evaluate the impact of our optimized MixColumn circuits on the overall gate count and depth of existing quantum implementations of AES-128.",
+   "genre_ids": [
+    "algo",
+    "pqc"
+   ]
+  },
   {
    "arxiv_id": "2612.41225",
    "title": "Post-quantum migration of a deployed quantum-computing web platform: key-storage repair, ML-DSA attestation and remote readiness measurement",

@@ -1,6 +1,49 @@
 {
- "generated_at": "2026-12-25T11:24:56Z",
+ "generated_at": "2026-12-25T14:38:27Z",
  "papers": [
+  {
+   "arxiv_id": "2612.41299",
+   "title": "A Superquadratic Quantum Speedup in the Random Oracle Model",
+   "authors": [
+    "Andrew M. Childs",
+    "Amin Shiraz Gilani"
+   ],
+   "published_at": null,
+   "abstract": "We study classical simulation of quantum query algorithms in the random oracle model, where the input is a uniformly random bit string. Aaronson and Ambainis conjectured that such a simulation is possible on most inputs with only polynomial query overhead. Their conjecture has since been proved, leaving open the question of how large a polynomial speedup is possible. The TRIBES function gives a quadratic separation between quantum and classical query complexity in this setting. Do $O(T^2)$ classical queries always suffice to simulate a $T$-query quantum algorithm? We show that classical simulation can require $\\Omega(T^{2+\\delta})$ queries in expectation for an absolute constant $\\delta>0$. This holds for any fixed additive error below $1/2$ and any fixed success probability above $1/2$. The same lower bound holds for evaluating a Boolean function with any fixed advantage over random guessing, even when the quantum algorithm succeeds with probability arbitrarily close to $1$. We also show that, for suitable fixed error parameters, the optimal separation exponent is the same for classical simulation, evaluation of Boolean functions on most inputs, and evaluation of partial Boolean functions defined on a constant fraction of inputs.",
+   "genre_ids": [
+    "algo",
+    "complexity"
+   ]
+  },
+  {
+   "arxiv_id": "2612.40447",
+   "title": "Non-Interactive Classical Verification of Quantum Computation in the Plain Model",
+   "authors": [
+    "Zhili Chen",
+    "Bin Cheng",
+    "Zhan Yu"
+   ],
+   "published_at": null,
+   "abstract": "Quantum computers can predict the behavior of nature in regimes where classical simulation appears intractable. The challenge is to verify the underlying computation using a classical proof supplied by the quantum computer itself. Mahadev (SIAM J. Comput. 2022) established that a classical verifier can verify any BQP computation by exchanging four classical messages with a single quantum prover. Whether such verification can be made non-interactive in the plain model under standard cryptographic assumptions has remained open. We answer this question affirmatively. We assume only that the learning with errors (LWE) problem for a polynomial modulus is subexponentially hard for quantum computers. The verifier publishes a key before the circuit and input are chosen. The prover sends its answer and proof in one classical message, which the verifier checks with its secret key. Both the completeness error and the adaptive soundness error are negligible. Our construction uses hidden Pauli measurements to estimate the energy of a history state. We show that the expected decoded outcomes of any efficient prover in a single trial are consistent up to negligible error with a common pseudo-state, which need only be nonnegative on stabilizer states. We design a circuit-history test whose energy gap persists under this relaxation. A quantum computer can thus supply a prediction together with a proof that a classical observer can check offline, without a trusted third party or a random oracle.",
+   "genre_ids": [
+    "complexity",
+    "crypto"
+   ]
+  },
+  {
+   "arxiv_id": "2612.40049",
+   "title": "The Local Hamiltonian problem on a line of qubits is QMA-complete",
+   "authors": [
+    "Sevag Gharibian",
+    "Georgios Karaiskos",
+    "Dorian Rudolph"
+   ],
+   "published_at": null,
+   "abstract": "Estimating the ground energy of a local Hamiltonian is the canonical QMA-complete problem, as established by [Kitaev 2002]. Aharonov, Gottesman, Irani and Kempe [Commun. Math. Phys. 2009] showed that the problem remains QMA-complete for nearest-neighbor interactions on a one-dimensional chain of constant-dimensional particles. Hallgren, Nagaj and Narayanaswami [Quantum Inf. Comput. 2013] subsequently reduced the local dimension to eight. Whether the problem remains QMA-complete for qubits has been open for nearly two decades. In this work, we resolve this question affirmatively, even when restricted to XYZ interactions and local fields. Our proof is a polynomial-time reduction from eight-level chains that replaces each qudit by a constant number of qubits. The key idea is to \"reshape\" arbitrary Hamiltonian interactions into diagonal ones, formally achieved via an appropriate logical encoding. We then show how to realize such diagonal Hamiltonians using only nearest-neighbor interactions and local fields, while preserving the ground energy to inverse-polynomial precision. All 2-body interactions in our output Hamiltonian are fixed; the input Hamiltonian we reduce from is encoded only via the length of the qubit chain, and the weight of single site Z fields.",
+   "genre_ids": [
+    "complexity"
+   ]
+  },
   {
    "arxiv_id": "2612.40968",
    "title": "Approximate Sampling Hardness of Ising Spin Dynamics at Polynomially Short Times",

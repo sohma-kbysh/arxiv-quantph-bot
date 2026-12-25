@@ -1,6 +1,50 @@
 {
- "generated_at": "2026-12-25T11:24:56Z",
+ "generated_at": "2026-12-25T14:38:27Z",
  "papers": [
+  {
+   "arxiv_id": "2612.41324",
+   "title": "Trading qubit count for runtime in fermionic quantum computation and simulation",
+   "authors": [
+    "Marc Langer",
+    "Shachar Fraenkel",
+    "Frank Pollmann",
+    "Barbara Kraus"
+   ],
+   "published_at": null,
+   "abstract": "Quantum computation and many-body simulation are limited by the number of qubits available in current quantum devices, making it highly desirable to reduce the number of qubits that quantum algorithms require. In this work, we consider circuits of matchgates (equivalent to non-interacting fermionic evolutions) supplemented with non-Gaussian gates acting on the first two qubits, which constitute a universal model of quantum computation. We propose two methods that remove qubits from such circuits (i.e., reduce their width) with the help of efficient classical processing. The first method identifies and removes all qubits that the non-Gaussianity does not reach under operator spreading. The second method, which is utilized to determine expectation values, eliminates $k$ further qubits at a sampling overhead controlled by the robustness of non-Gaussianity. This overhead is at most exponential in $k$. For local observables, this method extends to circuits with non-Gaussian gates acting anywhere, at an overhead at most exponential in $k^2$. Both methods can be adapted, with a rigorously bounded approximation error, to digital and analog quantum simulation of quench dynamics under fermionic Hamiltonians with an interacting impurity. Our scheme trades fermionic non-Gaussianity for runtime, in analogy to the trading of magic in Pauli-based computation, to extend the effective simulation scale reachable by near-term quantum devices.",
+   "genre_ids": [
+    "sim",
+    "nisq"
+   ]
+  },
+  {
+   "arxiv_id": "2612.40495",
+   "title": "Symmetry spectroscopy from dynamical entanglement-spectrum crossings",
+   "authors": [
+    "Yu-Qin Chen",
+    "Xiaoting Wang"
+   ],
+   "published_at": null,
+   "abstract": "Detecting that a conservation law is broken does not by itself identify the processes responsible. We show that the gap opened at an entanglement-spectrum crossing constrains how many charge transfers, each changing the total charge, these processes require. Under charge-conserving evolution, branches from different subsystem charge sectors can cross. At an isolated transverse crossing, we prove that a weak perturbation can open a gap only at order n or higher in its strength, where n is the minimum number of charge transfers linking the two sectors. An asymptotic gap exponent r therefore rules out any mechanism requiring more than r transfers as the sole source of the gap. On a U(1) quantum link ladder, three routes to the same charge difference require 2, 4, and 6 transfers and give gap exponents near these values. The two longer routes combine perturbations that individually leave the crossing intact but together open a gap. If no sequence of transfers links the sectors, a residual symmetry protects the crossing. In a model of water vibrations, unit changes in the polyad number open gaps, whereas changes in multiples of three leave the same crossings protected. Gap exponents at entanglement-spectrum crossings can thus rule out symmetry-breaking mechanisms even when they produce the same charge change.",
+   "genre_ids": [
+    "foundations",
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.39931",
+   "title": "How much pure dephasing can a quantum photonic neural network tolerate?",
+   "authors": [
+    "Matthew Kozma",
+    "Stephen Hughes"
+   ],
+   "published_at": null,
+   "abstract": "Pure dephasing is the decoherence that every solid-state quantum emitter experiences, from quantum dots to color centers. Quantum photonic neural networks (QPNNs) use such emitters as nonlinear nodes between trainable linear meshes, a promising route to deterministic photonic quantum gates, yet no network-level model includes emitter pure dephasing, and whether training can compensate for it has been unknown. We show that it cannot. For two-level emitters chirally coupled to a waveguide, we develop a network-level treatment that includes pure dephasing exactly in the coherent sector and to first order in the incoherent sector, validate it against all-orders matrix-product-state calculations, and apply it to a controlled-Z (CZ) gate and Bell-state analyzers with up to three nonlinear layers. Emitter-based gates lose their advantage over linear optics at a pure-dephasing rate of only $\\gamma_\\phi \\approx 0.017\\gamma$, five to ten times below that of the best present waveguide-coupled quantum dots, even for perfect waveguide coupling. Neither training, time gating nor network depth recovers the loss, and the strongest engineered alternative, repeated scattering off one emitter with a temporal trap, loses its advantage by $\\gamma_\\phi \\approx 0.005\\gamma$. The reason is general. Pure dephasing leaves the nonlinear phase intact but creates incoherent scattering events that stay in the circuit, arrive with the signal and carry no nonlinear interference. All results follow a single budget law, in which the fidelity falls toward a task-dependent fallback in proportion to the probability of such an event, set by the ratio $\\gamma_\\phi/\\gamma$. The law yields hardware targets: a CZ gate needs a five- to thirtyfold larger radiative rate than present devices. The cost of pure dephasing cannot be trained away; it must be engineered away, through Purcell enhancement and fewer emitter passages.",
+   "genre_ids": [
+    "hardware",
+    "sim"
+   ]
+  },
   {
    "arxiv_id": "2612.40866",
    "title": "One Quantum Circuit, Two Hamiltonians: When Discretization Creates Integrability",

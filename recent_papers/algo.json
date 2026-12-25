@@ -1,6 +1,55 @@
 {
- "generated_at": "2026-12-24T14:45:27Z",
+ "generated_at": "2026-12-25T07:40:55Z",
  "papers": [
+  {
+   "arxiv_id": "2612.40595",
+   "title": "Phase-Calibrated Ancilla Interference for Quantum State Projection",
+   "authors": [
+    "Sachin Vaidya"
+   ],
+   "published_at": null,
+   "abstract": "In tasks such as excited-state estimation and subspace construction, an input quantum state may contain an unwanted component along a known reference state. We propose an ancilla-assisted interference construction that removes this component while preserving coherence among the remaining components. Fixed preparation circuits place the input and reference states in coherent branches. Once their relative weight and phase are calibrated, destructive interference cancels the reference-state component, and ancilla postselection yields the desired orthogonal state. We analyze two ways to calibrate the phase. Both begin with an overlap-magnitude estimate obtained through inverse reference-state preparation and data-register measurement. The first measures the residual reference-state overlap after ancilla postselection, requiring further inverse preparation and data-register measurements. The second infers that residual from the projection-ancilla outcome probability alone during calibration. Each uses its measurement results to infer the magnitude of the relative phase and, when needed, tests candidate phases to find the setting that cancels the unwanted component. We then compare the interference construction with the established compute-mark-uncompute protocol, deriving ideal postselection probabilities and examining circuit-resource and statistical trade-offs.",
+   "genre_ids": [
+    "algo",
+    "nisq"
+   ]
+  },
+  {
+   "arxiv_id": "2612.39799",
+   "title": "Tailoring polynomial filters for ground-state energy estimation guided by Riemannian geometry",
+   "authors": [
+    "Yudai Suzuki",
+    "Ren\\'e Zander",
+    "Andrew Wright",
+    "Li Xiaoyue",
+    "Thais L. Silva",
+    "Trong Duong",
+    "Oriel Kiss",
+    "Matic Petri\\v{c}",
+    "Nelly H. Y. Ng",
+    "Marek Gluza"
+   ],
+   "published_at": null,
+   "abstract": "Constructing polynomial eigenvalue filters of Hamiltonians offers a versatile approach to quantum algorithm design with a wide range of applications to computational tasks. In this work, we propose a method for tailoring polynomial filters based on geodesic gradient descent, i.e., gradient descent on a Riemannian manifold, with a particular focus on ground-state energy estimation. The key idea of our approach builds on a connection between geodesic gradient descent on the special unitary group and polynomial filter synthesis: the choice of step sizes in geodesic gradient descent determines the coefficients of the corresponding polynomial. To exploit this connection, we derive analytical expressions for the one-step optimal line search (OLS) in geodesic gradient descent. We then develop two strategies for polynomial filter synthesis based on these expressions. The first is greedy OLS (GOLS), which applies the OLS at each step. The second is root-adapted greedy OLS (RAGOLS), a heuristic that adaptively updates the roots of the filter polynomial using the OLS in pursuit of global optimality. We numerically demonstrate that, in the presence of measurement shot noise, RAGOLS can outperform the Krylov subspace method at the same cost of quantum circuit executions. Moreover, through matrix product state simulations of the XXZ model on an $8\\times 8$ square lattice, we investigate the usefulness of OLS for larger system sizes. These results highlight the potential of geodesic gradient descent as a foundation for constructing polynomial energy filters.",
+   "genre_ids": [
+    "sim",
+    "algo"
+   ]
+  },
+  {
+   "arxiv_id": "2612.41007",
+   "title": "Reducing the Cost of Formally Verified Quantum Phase Estimation for FeMoco",
+   "authors": [
+    "Hao Wu",
+    "Honghui Shang"
+   ],
+   "published_at": null,
+   "abstract": "We verify three quantum phase estimation circuits for a 76-orbital, 113-electron fixed-point FeMoco Hamiltonian. Lean 4 certifies a 1 mHa capped root-mean-square error bound for every eigenstate in the 113-electron sector. On 333-qubit P450, independent search cuts verified T gates by 0.57%. On FeMoco, schedule shortening and walk recompilation cut T gates by 9.02% from our baseline to $2.50 \\times 10^9$ on 734 logical qubits. With four factories, we estimate 6.454 h of magic-state supply per shot, 25.9% below Low et al. and 17.4% below Fu and Shang in the same model.",
+   "genre_ids": [
+    "ft",
+    "algo"
+   ]
+  },
   {
    "arxiv_id": "2612.39580",
    "title": "Approximate Nash equilibria in zero-sum games via Heisenberg-scaling quantum estimation",
@@ -494,93 +543,6 @@
    "genre_ids": [
     "algo",
     "complexity"
-   ]
-  },
-  {
-   "arxiv_id": "2612.34632",
-   "title": "Two-Stage Quantum-Walk Algorithm for Constrained Combinatorial Optimization: Protein Folding on a Tetrahedral Lattice",
-   "authors": [
-    "Kang Xu",
-    "Mathieu Roget",
-    "Kaushika De Silva",
-    "Cedric Damour",
-    "Yusen Wu",
-    "Frederic Cadet",
-    "Jingbo B. Wang"
-   ],
-   "published_at": "2026-12-21T12:15:12Z",
-   "abstract": "The exponential growth of the conformational search space makes protein structure prediction a promising candidate for quantum advantage. However, quantum optimisation of lattice protein models faces two challenges: (1) the fraction of self-avoiding conformations shrinks rapidly with chain length, falling below 5\\% at 13 residues on the tetrahedral lattice, and (2) standard mixing operators ignore the self-avoidance constraint, therefore spreading probability across infeasible conformations. We propose a novel anchored quantum walk optimisation algorithm (AQWOA), a two-stage framework that separates feasible-state preparation from energy optimisation. In the first stage, the original quantum walk optimisation algorithm (QWOA) prepares a sequence-independent anchor state concentrated on self-avoiding conformations, reaching total feasible probabilities of at least 98.8\\% for chains of 5-13 residues. In the second stage, this anchor state serves both as a warm start and as the basis of a novel anchor mixer that keeps the search largely within the feasible subspace. Across 300 sequences of 6-11 residues, AQWOA keeps the mean feasible probability above 91\\% and, at 11 residues, raises the mean ground-state probability from 0.02\\% to 17.5\\% relative to standard QWOA, a gain that neither component achieves alone. AQWOA provides a general framework for quantum optimisation of constrained combinatorial problems.",
-   "genre_ids": [
-    "algo"
-   ]
-  },
-  {
-   "arxiv_id": "2612.33389",
-   "title": "The Power of Forward-Only Access to Unknown Quantum Dynamics",
-   "authors": [
-    "Zeyu Chen"
-   ],
-   "published_at": "2026-12-20T15:29:25Z",
-   "abstract": "What can we do with an unknown quantum evolution if we can only replay a fixed pulse and apply controls on the same \\(d\\)-level system? For a traceless generator of norm at most \\(r<\\pi/d\\), sweeping one control phase returns every state close to its starting point. Stopping one call short yields inversion with the optimal \\(\\Theta(b)\\) queries for uniform error \\(\\varepsilon\\) up to phase, where \\(b=1+\\log(1/\\varepsilon)\\). With exact controls, shifting a grid of known controls produces a fractional step in \\(O(b^2\\log(2b))\\) calls. Inserting rotations during the sweep implements any fixed analytic transformation of \\(k\\) inputs in \\(O(b^{k(d^2-1)})\\) calls, an order necessary for one computable target even with inverse access. Under sufficiently small stationary drift in a finite universal control library, a continuous target is uniformly approximable precisely when it respects every compatible change of basis. For such targets of the inputs alone, the uniform error infimum at each input query budget equals that with exact controls. This criterion distinguishes a change of duration from selection of a laboratory axis, for which we compute an exact error floor. We also obtain optimal inverse-amplitude scaling for coherent projection at fixed error and determine when isotropic loss makes idling preferable to any qubit inversion sequence on a small ball.",
-   "genre_ids": [
-    "algo"
-   ]
-  },
-  {
-   "arxiv_id": "2612.31808",
-   "title": "Producing Poisson Distribution with Quantum Walk on IDH",
-   "authors": [
-    "Ce Wang"
-   ],
-   "published_at": "2026-12-19T01:06:52Z",
-   "abstract": "In this paper, we introduce and investigate a model of discrete-time quantum walk (DTQW) on the infinite dimensional hypercube (IDH), which is a novel example of locally infinite graphs. Our main finding is that a DTQW on the IDH can exhibit oscillatory localization, and moreover it can produce any probability distribution on the nonnegative integer set, especially the Poisson distribution. To support our main finding, we introduce a concept of infinite coin operator system (ICOS) on the coin space, and establish a criterion for checking wether or not a sequence of operators is an ICOS; We prove that an ICOS generates a unitary operator on the space of square summable functions defined on the vertex set of the IDH and valued in the coin space, and with such a unitary operator as the evolution operator we construct a model of DTQW on the IDH; We introduce a concept of Bernoulli transform based on coin space-valued Bernoulli noise functionals, and with this transform as the key tool we build a formula for calculating probability distributions of the model; Finally using this formula we verify our main finding. Some other related results are also proven.",
-   "genre_ids": [
-    "algo"
-   ]
-  },
-  {
-   "arxiv_id": "2612.33226",
-   "title": "Segment Lengths in Query-Optimal Exact Quantum Algorithms",
-   "authors": [
-    "Guoliang Xu",
-    "Haoyu Ren",
-    "Zhengyuan Liu",
-    "Yafei Zhang",
-    "Jiasheng Zhang"
-   ],
-   "published_at": "2026-12-20T13:03:32Z",
-   "abstract": "The exact version of Deutsch's algorithm computes the parity of two bits in one query. Three calls on disjoint pairs give an optimal test for even parity on six bits. If we also reject the two constant strings, the three pairwise XORs no longer suffice, yet the exact quantum query complexity remains three. We prove that the modified test requires exactly four queries if only classical information passes between queries. The modified test is $F_3$, where $F_m$ accepts exactly the $2m$-bit strings of weight $m\\pm1$ for $m\\ge2$. A reset discards all quantum information and retains only a classical record. Requiring a reset between consecutive queries raises the known minimum of $m$ queries to $m+1$ for $m\\ge3$ and leaves it unchanged for $m=2$. Resets divide a run into segments. Let $L$ be the number of queries in the longest segment. Among exact algorithms using at most $m$ queries, the minimum worst-case value of $L$ is $m-1$ for $2\\le m\\le11$ and $m$ thereafter. This holds whether each length is fixed at segment entry or chosen adaptively. In every query-optimal algorithm for $F_m$, each accepting path uses all $m$ queries. We characterize the distributions of ordered segment lengths attainable by adaptive resets on uniformly random accepting inputs. For $m\\ge12$, adaptivity reduces the minimum mean of $L$ on these inputs from $m$ to $4\\ln m+O(1)$. On the uniform Boolean cube, with early termination allowed under both rules, the minimum falls from $4m/5+O(1)$ to $2m/15+O(1)$. The ratio of the adaptive to the fixed-length minimum on the cube thus tends to $1/6$.",
-   "genre_ids": [
-    "algo",
-    "complexity"
-   ]
-  },
-  {
-   "arxiv_id": "2612.30755",
-   "title": "Logarithm Laws for Discrete-Time Quantum Walks",
-   "authors": [
-    "Zengjing Chen",
-    "Hao Jiang"
-   ],
-   "published_at": null,
-   "abstract": "We establish logarithmic laws for one-dimensional discrete-time quantum walks. More precisely, for a sequence of independent terminal-position measurements $X_n$, we prove that $$\\underset{n\\to\\infty}{\\limsup }\\ \\frac{X_n-|a|n}{n^{\\frac12}(\\log n)^{\\frac23}} = \\left ( \\frac{|b|\\sqrt{|a|} } {2\\sqrt2} \\right ) ^\\frac23 ,\\qquad P-a.s.;$$ and $$\\underset{n\\to\\infty}{\\liminf }\\ \\frac{X_n+|a|n}{n^{\\frac12}(\\log n)^{\\frac23}} =-\\left ( \\frac{|b|\\sqrt{|a|} } {2\\sqrt2} \\right ) ^\\frac23 ,\\qquad P-a.s..$$",
-   "genre_ids": [
-    "algo"
-   ]
-  },
-  {
-   "arxiv_id": "2612.30462",
-   "title": "An End-to-End Cost Model and Evidence Framework for Quantum Advantage",
-   "authors": [
-    "Pablo Herrero G\\'omez",
-    "Antonio Jimeno Morenilla",
-    "Francisco Pujol-L\\'opez",
-    "Higinio Mora"
-   ],
-   "published_at": null,
-   "abstract": "A primitive quantum speedup becomes an end-to-end advantage only if it survives the costs of constructing, loading, running and reading out the computation, relative to a classical procedure for the same task. End-to-end analyses have exposed these costs for particular applications, but charging both procedures by the same rules and deciding what incomplete bounds support have not been combined in a general procedure. This work derives an end-to-end cost model from classical and quantum computational workflows. On a common reference machine, the model separates construction, per-run execution and classical postprocessing, charges each at its required frequency, accounts for reuse and runs of unequal cost, and applies one formula to both procedures. An assessment framework built on this model fixes a comparable task contract, infers speedup bounds from upper and lower cost bounds, assigns a scoped verdict with a speedup type or ceiling, diagnoses the limiting mechanism and names the evidence missing from undecided comparisons. Two analytical results give task-wide ceilings: an interface ceiling, and a transfer of randomized query lower bounds to hybrid procedures whose input reaches the quantum processor only through classical reads. A manual audit of 100 algorithm-contract records establishes 16 advantages, all query separations, bounds 28 records by ceilings, and finds that the available evidence leaves every end-to-end speedup type undetermined. Written as a frozen prompt and applied blind, the rules reproduce 82 of the 100 audited verdicts (Cohen's $\\kappa=0.77$) and yield contract-scoped assessments of the 96 entries of the Quantum Algorithm Zoo.",
-   "genre_ids": [
-    "algo"
    ]
   }
  ]

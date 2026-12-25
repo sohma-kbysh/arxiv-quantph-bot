@@ -1,6 +1,31 @@
 {
- "generated_at": "2026-12-24T14:45:27Z",
+ "generated_at": "2026-12-25T07:40:55Z",
  "papers": [
+  {
+   "arxiv_id": "2612.40287",
+   "title": "Dual-Interaction Wave Dynamics: Phase-Coherent Interference and Dissipative Integration in Computational Wave Systems",
+   "authors": [
+    "Byunggu Yu"
+   ],
+   "published_at": null,
+   "abstract": "Simulating driven-dissipative wave systems and modeling asynchronous continuous-time sequences share a core computational challenge. Both tasks must preserve phase-coherent relational interactions across distributed modes. At the same time, they must integrate external forcing across irregular temporal intervals ($\\Delta t_n$). Unfortunately, existing methods suffer from major conceptual limitations. Standard numerical integrators incur step-size stiffness or operator-splitting errors across coarse irregular intervals. Heuristic neural sequence layers conflate oscillatory phase mixing with dissipative amplitude decay. In this paper, we attack these limitations by introducing Dual-Interaction Wave Dynamics (DIWD). The guiding idea is to decouple wave evolution into two complementary operators: (1) an internal phase-coherent interference operator (PadongInterference), motivated by unitary superposition, that modulates modal squared-modulus intensities across coupled sub-waves without collapsing wave amplitudes; and (2) an external continuous-time integration operator (DAWINLinear) based on exact zero-order-hold (ZOH) propagation under a non-Hermitian effective generator. We establish exact norm-preservation conditions for the interference kernel. We also prove sampling-independent spectral boundedness and perturbation contraction for the exact ZOH recurrence, and formalize its correspondence to driven conditional non-Hermitian wave equations. Numerical experiments across a 32-mode stiff linear lattice and an independent spatially coupled nonlinear wave lattice with heterogeneous damping demonstrate stable exact propagation for the specified linear dynamics and lower prediction error than classical Strang operator splitting and complex-valued recurrent baselines.",
+   "genre_ids": [
+    "other"
+   ]
+  },
+  {
+   "arxiv_id": "2612.39786",
+   "title": "A Pfaffian Weight Formula for Simulations of Interacting Majorana Zero Modes",
+   "authors": [
+    "Mark Johnston",
+    "Emilie Huffman"
+   ],
+   "published_at": null,
+   "abstract": "Majorana zero modes (MZMs) can emerge as the collective behavior of fermions on a lattice. Any platform dense enough to engineer a useful number of qubits, such as a vortex lattice in an iron-based superconductor, an array of nanowires, or a patterned topological-insulator surface, must host many interacting Majorana modes. The collective behavior is difficult to simulate with conventional nonperturbative quantum many-body methods such as quantum Monte Carlo (QMC), because the Majorana models have no conserved particle number, and the standard QMC weight is a square root of a determinant with an unresolved sign. This work describes a way around that obstacle. Here the weight of an interaction-expansion configuration is shown to be a single Pfaffian of a matrix whose dimension is set by the expansion order alone, and which resolves the sign of the weight. This is in contrast to the known result in quantum information called the matchgate-shadow formula, which involves Pfaffians of matrices whose dimensions are the lattice size times the number of operators, which will grow to be very large as timestep $d\\tau\\rightarrow 0$. We demonstrate the use of this Pfaffian formula by applying it to QMC simulations of a new interacting Zigzag Majorana-Hubbard model on the honeycomb lattice that is time-reversal symmetric. After introducing the model, we give an effective description of it as a Kitaev honeycomb magnet, study it numerically for interaction coupling $g>0$, and show that its phase diagram consists of an extended semimetal phase for nonzero $g$ which favors the Haldane mass channel, but any potential phase transition will be at some finite $g$ outside of our simulation window. This is in contrast to the previously studied Majorana-Hubbard model on the honeycomb lattice which breaks time-reversal and has a massive Haldane phase already at arbitrarily small $g>0$.",
+   "genre_ids": [
+    "other"
+   ]
+  },
   {
    "arxiv_id": "2612.39226",
    "title": "Asymptotic-Recovery-Enriched Fourier Spectral Methods for the Schr\\\"odinger Equation with Point Singularities",
@@ -957,190 +982,6 @@
    "abstract": "We study the cost of predicting a fluid mode that first appears after multiple nonlinear interactions. The target is a signed low-frequency vorticity coefficient at a fixed time for small-data Fourier--Galerkin Navier--Stokes dynamics in two and three dimensions. On specified sequences of $n$-site grids, at shrinking absolute tolerance $\\epsilon\\ge n^{-1/2}$, the optimal coherent and randomized point-query counts are $\\Theta(1/\\epsilon)$ and $\\Theta(1/\\epsilon^2)$. A dissipation-weighted Carleman construction uses $\\widetilde O(1/\\epsilon)$ additional gates with normalization bounded jointly in grid size and truncation degree. For a known reference mode, independent amplitude-state copies require $\\Theta(1/\\epsilon^2)$. On a separate family with unknown phase, the exact uniform approximation degree in the initial sample values diverges. Yet two initial Fourier coefficients suffice for prediction on that family. This distinction separates nonlinear approximation degree from the cost of acquiring data. The query advantage assumes coherent sample access and does not establish faster propagation given spectral data.",
    "genre_ids": [
     "algo",
-    "other"
-   ]
-  },
-  {
-   "arxiv_id": "2612.35026",
-   "title": "Theory and simulation of polychromatic laser guide star return flux",
-   "authors": [
-    "Dominik Lentrodt",
-    "Martin Enderlein",
-    "Manuel Brekenfeld",
-    "Sebastian Hepp",
-    "Armin Zach",
-    "Frank Lison"
-   ],
-   "published_at": "2026-12-21T15:32:40Z",
-   "abstract": "Polychromatic laser guide stars (pLGSs) promise a self-contained, on-axis measurement of the atmospheric tip/tilt, which conventional sodium laser guide stars cannot provide. Their feasibility hinges on the achievable return flux, in particular in the ultraviolet. Here, we develop a general and modular theoretical framework for the return flux of atomic ensembles driven by an arbitrary number of laser fields. The master equation is translated into matrix form analytically enabling efficient scans over large parameter spaces. Since monochromatic and polychromatic LGSs emerge as limiting cases of the same formalism, we benchmark our approach against the established models in the monochromatic case, finding excellent agreement. Applying the framework to continuous-wave two-color excitation of sodium at 589 nm and 569 nm, we investigate the dependence of the polychromatic return flux, in particular at 330 nm, on laser intensity, spot size, laser power, the power ratio between the two lasers, and the repumper fraction. A sufficiently small spot size in the mesosphere emerges as a key requirement, such that uplink precompensation may play a central role for the practical feasibility of polychromatic tip/tilt sensing.",
-   "genre_ids": [
-    "other"
-   ]
-  },
-  {
-   "arxiv_id": "2612.34936",
-   "title": "Field-free molecular alignment and orientation by a single two-color triangular laser pulse",
-   "authors": [
-    "Eugene A. Koval"
-   ],
-   "published_at": "2026-12-21T14:47:54Z",
-   "abstract": "We calculate the field-free alignment and orientation of a polar linear molecule (HBr) driven by a single nonresonant two-color (\\(\\omega,2\\omega\\)) laser pulse with a triangular envelope at rotational temperatures from 1 to 30~K. We compare the maximum response during the pulse with the field-free dynamics after its turn-off. While the maximum during-pulse alignment saturates rapidly with increasing pulse duration, both the post-pulse alignment and orientation exhibit pronounced nonmonotonic structure across durations ranging from the impulsive to the near-adiabatic regime. At 1~K, the post-pulse alignment approaches \\(0.9\\) for short pulses, whereas the post-pulse orientation peaks near \\(0.6\\) at intermediate durations. Analysis of the time-dependent rotational-state populations shows that varying the pulse duration strongly changes the rotational wave population distribution with changing the residual field-free rotational wave-packet. For short pulses the maximum alignment monotonically grows with total intensity.",
-   "genre_ids": [
-    "other"
-   ]
-  },
-  {
-   "arxiv_id": "2612.34751",
-   "title": "Predictive Non-Abelian Braiding of Majorana-$\\pi$ Time Vortices",
-   "authors": [
-    "Sabuhi Badalov"
-   ],
-   "published_at": "2026-12-21T13:19:14Z",
-   "abstract": "Time vortices in a periodically driven honeycomb lattice bind Majorana $\\pi$ modes, the exchange of which gives rise to non-Abelian statistics. At finite times, the quasienergy splitting of these modes leads to the accumulation of relative dynamical phases. Consequently, a slower exchange can result in a larger deviation from the ideal braid despite a reduction in leakage. The coherent part of the braid matrix is obtained in terms of the Kato parallel transport and an ordered product of single-period rotations, without recourse to fitting parameters. The non-Abelian character of two successive exchanges manifests itself in the dependence of the pair-parity expectation value on the order in which the vortices are exchanged.",
-   "genre_ids": [
-    "other"
-   ]
-  },
-  {
-   "arxiv_id": "2612.34073",
-   "title": "Singular Localization in One-Dimensional Quasiperiodic Lattices",
-   "authors": [
-    "Wenzhi Wang",
-    "Wei Yi"
-   ],
-   "published_at": "2026-12-21T05:40:05Z",
-   "abstract": "We report an unconventional type of localized states in a general class of one-dimensional quasiperiodic models with imaginary gauge potentials. Therein, the eigen wave functions have finite support only on isolated lattice sites in the thermodynamic limit, without a decaying spatial profile near these localization centers. Such a scenario, dubbed singular localization, exhibits features akin to subexponential localization or delocalization, despite their fundamental differences in origin and appearance. Specifically, while the eigenstate localization is determined by the interference between the imaginary gauge potentials on different lattice sites, the singular localization features derive from the scaling behavior of the gauge potential close to their poles. We analytically characterize the singularly localized states with general examples, and construct an experimentally relevant model with rich mobility edges. Our study enriches the family of weakly localized states, and facilitates the engineering of singularly polarized states based on general principles.",
-   "genre_ids": [
-    "other"
-   ]
-  },
-  {
-   "arxiv_id": "2612.33131",
-   "title": "Symplectic Hatano-Nelson quasicrystal: $PT$ symmetry-breaking, localization, and entanglement phase transitions",
-   "authors": [
-    "Shenlin Wu",
-    "Longwen Zhou"
-   ],
-   "published_at": "2026-12-20T11:01:25Z",
-   "abstract": "The Hatano-Nelson (HN) model and its symplectic extension serve as paradigms for exploring point-gap topology, non-Hermitian skin effects, and entanglement phase transitions. In this work, we introduce a quasiperiodic symplectic HN model and reveal its rich phases and transitions that originate from the interplay among nonreciprocity, disorder, and spin-orbit coupling. We identify all phase boundaries analytically and elucidate the physical properties of the system by examining its spectrum, state profiles, and entanglement entropy from a unified perspective. Under periodic boundary conditions, the system exhibits parity and time-reversal ($PT$) symmetry-breaking under weak disorder and undergoes Anderson localization at different disorder strengths in the $PT$-invariant and $PT$-broken regions. These transitions are accompanied by entanglement phase transitions from volume-law and log-law to area-law scalings. Meanwhile, complex spectra emerge when the nonreciprocity exceeds a threshold, regardless of whether the underlying phase is extended or localized. Under open boundary conditions, we identify an area-law-to-area-law entanglement transition due to the interplay between skin- and Anderson-dominated localization. Further studies of the entanglement entropy along phase boundaries reveal sub-volume scaling laws jointly determined by critical-state profiles and boundary conditions. Our work thus establishes the symplectic HN quasicrystal as a unique platform for exploring $PT$, localization, and entanglement transitions with competing mechanisms, thus enriching the physics of non-Hermitian disordered systems.",
-   "genre_ids": [
-    "other"
-   ]
-  },
-  {
-   "arxiv_id": "2612.32851",
-   "title": "Many-Body Physics of Two-Dimensional Electrons in Vacuum: Comparison with Semiconductor Counterparts, Recent Progress, and Future Prospects",
-   "authors": [
-    "Erika Kawakami",
-    "Asher Jennings"
-   ],
-   "published_at": "2026-12-20T04:54:55Z",
-   "abstract": "This review introduces two-dimensional electron systems (2DESs) formed in vacuum above cryogenic substrates, such as electrons on liquid helium and solid neon, from the perspective of many-electron physics. Because the electrons reside in a nearly defect-free vacuum environment, largely free from material disorder, these systems provide clean platforms for exploring many-body physics governed by long-range, unscreened Coulomb interactions. Throughout this review, we compare these 2DESs in vacuum with semiconductor 2DESs, highlighting how differences in confinement, effective mass, dielectric environment, and accessible density ranges determine their many-electron phases, from the classical Wigner crystal of floating electrons to the degenerate Fermi liquid of semiconductor 2DESs. We then discuss collective excitations, focusing on plasmons of electrons on liquid helium coupled to a resonator, and conclude with future prospects, including the quantum melting of the Wigner crystal, the coupling between plasmons and resonator photons in the quantum regime, and electrons in engineered periodic potentials.",
-   "genre_ids": [
-    "other"
-   ]
-  },
-  {
-   "arxiv_id": "2612.32554",
-   "title": "Deterministic model of radiation reaction with photon statistics",
-   "authors": [
-    "I.Yu. Kostyukov",
-    "I.I. Artemenko"
-   ],
-   "published_at": "2026-12-19T20:11:16Z",
-   "abstract": "The deterministic model of radiation reaction for relativistic electrons in a strong electromagnetic field is extended to include photon statistics. Starting from the kinetic equation, we derive a closed system of ordinary differential equations for the moments of the joint distribution of the electron energy and of the number of emitted photons. The system gives the mean photon number, its variance and the leading correction to Poisson statistics, the latter expressed through the second factorial cumulant. Comparison with first-principles Monte Carlo simulations shows that the mean photon number is reproduced to better than $1\\%$ over the whole range $\\chi_0 \\le 2$ studied, whereas the accuracy of the closure for the energy variance and for the second factorial cumulant degrades as $\\chi_0$ grows. Photon statistics matter when an electron emits only a few photons, which is the case for an electron beam interacting with a short laser pulse. The model is applied to both nonlinear and linear Compton scattering, the latter being the regime of Compton radiation sources.",
-   "genre_ids": [
-    "other"
-   ]
-  },
-  {
-   "arxiv_id": "2612.32130",
-   "title": "Shared Spin-String Factors for Matrix-Free Hamiltonian-Vector Products in Configuration Interaction",
-   "authors": [
-    "Xiaopeng Li",
-    "Yi Fan",
-    "Jie Liu",
-    "Zhenyu Li",
-    "Jinlong Yang"
-   ],
-   "published_at": "2026-12-19T13:17:06Z",
-   "abstract": "We develop a two-layer singular value decomposition of the electronic Hamiltonian to identify spin-string factors shared by different excitations in matrix-free full configuration interaction. For real spatial orbitals, we show that all mixed-spin double excitations involving the same $\\alpha$ orbital pair share a single $\\alpha$ factor, regardless of the accompanying $\\beta$ transition. Across six molecules, BinSim achieved single-thread speedups of $4.54$--$11.17\\times$ over the standard symmetry-adapted PySCF contraction for Hamiltonian--vector products. In a parallel complete active space self-consistent field calculation on the chromium dimer, replacing the PySCF contraction with BinSim reduced the overall optimization time by a factor of 128.",
-   "genre_ids": [
-    "other"
-   ]
-  },
-  {
-   "arxiv_id": "2612.31518",
-   "title": "Inverse design of optical neural networks with gate-based quantum computers",
-   "authors": [
-    "Nikita Azevedo",
-    "Adwait Gaikwad",
-    "Mwezi Koni",
-    "Emmanuel Azubuike",
-    "Josh Snyman",
-    "Pedro Ornelas",
-    "Ilya Sinayskiy",
-    "Isaac Nape"
-   ],
-   "published_at": "2026-12-18T19:12:45Z",
-   "abstract": "Designing optical neural networks requires computationally intensive optimisation, while exploring alternative architectures can demand costly experimental modifications. Here, we introduce a modular, programmable quantum circuit platform for the inverse design of optical neural networks, enabling both the emulation of existing architectures and the discovery of new ones. By mapping optical Fourier transforms and phase modulation onto quantum Fourier transforms and trainable phase gates, we emulate a one-dimensional photonic integrated neural network and demonstrate structured-light classification across orthogonal and non-orthogonal mode sets, achieving accuracies of up to 100% in noiseless simulations. Exploiting the modularity of quantum circuits, we augment the architecture with ancillary qubits, entangling gates and SWAP operations, showing that entangling operations accelerate training convergence and improve accuracy within noisy simulations. Crucially, we translate the augmented architecture back into the optical domain and demonstrate that the resulting optical network retains the convergence benefits. Our work establishes quantum circuit simulation as a versatile platform for photonic inverse design, enabling quantum-inspired architectural innovations to be translated into optical systems for communication, computation and sensing.",
-   "genre_ids": [
-    "other"
-   ]
-  },
-  {
-   "arxiv_id": "2612.30571",
-   "title": "Jastrow States on Graphs: Entanglement, Parent Hamiltonians, and Criticality",
-   "authors": [
-    "Lucio De Simone",
-    "Lorenzo Capra",
-    "Roberto Franzosi"
-   ],
-   "published_at": null,
-   "abstract": "We investigate how the structure of an interaction graph determines the multipartite entanglement of graph-based Jastrow states, whose squared amplitudes reproduce the Boltzmann weights of a classical Ising model on the same graph. Using the Entanglement Distance, we express the entanglement of individual qubits and of arbitrary blocks exactly in terms of classical Ising partition functions on suitably modified graphs. For ferromagnetic correlations, the single-site entanglement is bounded from below by a degree-dependent expression, which is saturated if and only if the vertex does not belong to any cycle. Closed-form results for trees and cactus graphs reveal the roles of vertex degrees, cycle lengths, and graph distances. The block entanglement depends in general also on the interactions internal to the two subsystems, except for bipartitions connected by a single edge. We then construct a broad family of frustration-free Hamiltonians with generally noncommuting interactions for which these states are exact ground states, and we determine their ground-state degeneracy from the rank of the allowed spin-flip processes. On random regular graphs of degree $d\\geq3$, the classical ordering transition is reflected in the ground-state entanglement: both the single-site and the two-qubit block Entanglement Distance remain continuous at the critical coupling, while their first derivatives exhibit finite discontinuities, which we determine exactly as functions of the degree. The quantum Fisher information, given by the classical susceptibility, diverges at the critical coupling and certifies extensive multipartite entanglement in the ordered phase. At the same coupling, the gap of the parent Hamiltonian closes, becoming exponentially small in the system size in the ordered phase.",
-   "genre_ids": [
-    "other"
-   ]
-  },
-  {
-   "arxiv_id": "2612.30412",
-   "title": "First-order dissolution of quartet condensation by Pauli blocking at finite temperature",
-   "authors": [
-    "Yixin Guo"
-   ],
-   "published_at": null,
-   "abstract": "We theoretically investigate whether a uniform quartet condensate disappears continuously as the chemical potential $\\mu$ increases at fixed temperature $T$. For a separable four-body attraction, we expand the grand potential to fourth order in the quartet order parameter within the static Hubbard--Stratonovich mean-field approximation. On the four-body Thouless line, the quadratic coefficient vanishes and a negative quartic coefficient $b$ rules out a continuous transition. We derive $b$ from one-fermion and pair exchange between two quartets and verify the exchange factors by exact diagonalization of few-level Hamiltonians. In a one-dimensional four-component Fermi gas and in three-dimensional symmetric nuclear matter, pair exchange can make $b$ negative even when the one-fermion terms sum to a positive value. In symmetric nuclear matter, we use a four-body interaction whose strength and range are fitted to the binding energy and point-matter radius $r_\\alpha$ of the $\\alpha$ particle in vacuum. For $r_\\alpha=1.45$ fm, the one-fermion contribution changes sign on the Thouless line at $(\\mu,T)\\simeq(0.20,3.64)$ MeV. Including pair exchange shifts the zero of $b$ to $(\\mu,T)\\simeq(-4.66,3.47)$ MeV. On the dilute side of this zero, $b>0$ allows a continuous onset of quartet condensation. For all three radii studied ($1.30$, $1.45$, and $1.676$ fm), $b$ becomes negative before the temperature reaches its maximum along the Thouless line and remains negative on the descending branch down to $T=0.25$ MeV. The segment with $b<0$ is the normal spinodal. In this regime, mean-field theory predicts first-order dissolution by Pauli blocking.",
-   "genre_ids": [
-    "other"
-   ]
-  },
-  {
-   "arxiv_id": "2612.29530",
-   "title": "Ergodic in Fock Space, Frozen in Real Space: NEE phase in a Disorder-Free Model",
-   "authors": [
-    "Manish Kumar",
-    "Vatsana Tiwari",
-    "Ivan M. Khaymovich",
-    "Auditya Sharma"
-   ],
-   "published_at": null,
-   "abstract": "Nonergodic extended (NEE) phases of matter are usually associated with disorder or quasiperiodicity. We show that a smooth sublinear onsite potential $W_j=\\lambda j^s$ ($0<s<1$) provides a disorder-free route to such behavior. Competition between classical and Bragg turning points confines single-particle eigenstates to a propagating window $\\Delta_{\\rm CB}\\propto L^{D}$, scaling with a non-trivial fractal dimension $D=1-s$. Many-body filled eigenstates in the same noninteracting system become ergodic in Fock space, yet their entanglement obeys a sub-volume law $S\\propto L^{1-s}$. Nearest-neighbor interactions, in their turn, produce volume-law entanglement, but are still unable to make the dynamics ergodic at large enough $s$. Indeed, quench dynamics from a domain-wall state reveals a crossover near $s\\simeq 1/2$: at small $s$, the imbalance tends to thermalize, while closer to the linear Stark-like potential, $s\\gtrsim 1/2$, it stays finite far above its thermal value. Thus, this system demonstrates the possibility of the coexistence of Fock-space ergodicity and volume-law entanglement with nonergodic local dynamics, a behavior directly accessible in cold-atom experiments.",
-   "genre_ids": [
-    "other"
-   ]
-  },
-  {
-   "arxiv_id": "2612.31227",
-   "title": "Virtually transparent: a quantum computing framework for tunnelling of the third kind",
-   "authors": [
-    "Steven Abel",
-    "Michael Spannowsky",
-    "Simon Williams"
-   ],
-   "published_at": null,
-   "abstract": "Tunnelling of the third kind, that is barrier penetration by conversion to a virtual freely-propagating species, is a relativistic field-theoretic effect with no equivalent in single-particle quantum mechanics. We present a quantum-computing framework for simulating this phenomenon non-perturbatively for a scalar Yukawa theory, which we implement using tensor-networks. As it is a process that is controlled by one interaction vertex on each side of the wall, it suggests a new kind of factorised Pad\\'e approximant, with one factor per side. The measured non-perturbative transmission is captured by this factorised Pade approximant with striking accuracy. As it is a higher-order effect, it establishes the possibility of precision physics on such platforms.",
-   "genre_ids": [
-    "sim",
     "other"
    ]
   }

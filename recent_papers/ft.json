@@ -1,6 +1,49 @@
 {
- "generated_at": "2026-12-24T14:45:27Z",
+ "generated_at": "2026-12-25T07:40:55Z",
  "papers": [
+  {
+   "arxiv_id": "2612.41007",
+   "title": "Reducing the Cost of Formally Verified Quantum Phase Estimation for FeMoco",
+   "authors": [
+    "Hao Wu",
+    "Honghui Shang"
+   ],
+   "published_at": null,
+   "abstract": "We verify three quantum phase estimation circuits for a 76-orbital, 113-electron fixed-point FeMoco Hamiltonian. Lean 4 certifies a 1 mHa capped root-mean-square error bound for every eigenstate in the 113-electron sector. On 333-qubit P450, independent search cuts verified T gates by 0.57%. On FeMoco, schedule shortening and walk recompilation cut T gates by 9.02% from our baseline to $2.50 \\times 10^9$ on 734 logical qubits. With four factories, we estimate 6.454 h of magic-state supply per shot, 25.9% below Low et al. and 17.4% below Fu and Shang in the same model.",
+   "genre_ids": [
+    "ft",
+    "algo"
+   ]
+  },
+  {
+   "arxiv_id": "2612.40645",
+   "title": "A logical Hadamard gate for semi-self-dual tile codes",
+   "authors": [
+    "Vincent Steffan",
+    "Shin Ho Choe",
+    "Jens Niklas Eberhardt"
+   ],
+   "published_at": null,
+   "abstract": "Tile codes are quantum low-density parity-check (qLDPC) codes that are local on a 2D lattice with open boundary conditions. Several families of tile codes, like barbell codes, directional tile codes, and vine codes, can be implemented on realistic near-term hardware; directional tile codes and vine codes can even be realized on a 2D nearest-neighbor architecture. These families of tile codes have been shown to work well as memories in circuit-level noise simulations, and protocols exist for measuring products of purely $X$- or purely $Z$-type Pauli operators and for performing logical CNOT gates. Other logical gates for tile codes, however, remain unclear to date. In this letter, we introduce semi-self-dual tile codes, in which the $X$- and $Z$-tiles are identical up to a shift, and present a general protocol for implementing a low-overhead, fault-tolerant Hadamard gate on any semi-self-dual tile code. Since all directional tile codes and an instance of the barbell codes are semi-self-dual, this solves the problem of introducing a logical Hadamard gate for tile codes for realistic hardware. We confirm in circuit-level simulations that, below a break-even physical error rate, our protocol outperforms a physical Hadamard gate even at low code distances.",
+   "genre_ids": [
+    "qec",
+    "ft"
+   ]
+  },
+  {
+   "arxiv_id": "2612.39792",
+   "title": "The Interaction Geometry of Many-Body Quantum Magic",
+   "authors": [
+    "Karun Gadge",
+    "Rishabh Jha"
+   ],
+   "published_at": null,
+   "abstract": "Entanglement tracks how quantum correlations spread. Stabilizer states are uniquely fixed by the eigenvalues of a complete set of commuting Pauli products and admit efficient classical descriptions even when highly entangled. Magic measures departure from this family and is a resource for universal quantum computation. For any pure stabilizer state evolving under commuting many-body Ising-type interactions, the magic at all times is fixed by the identities among the interactions on basis configurations with nonzero initial amplitude and by the accumulated phases. This holds in any dimension, for disordered, long-range or time-dependent couplings and multispin terms. On the configurations occupied by the initial state, distinct interactions can act identically, and some can contribute only a global phase. At the same evolution time, one ladder Hamiltonian can generate extensive magic from transversely polarized spins and zero magic from Bell pairs on its rungs. Magic per spin can differ between chains and ladders with equal bulk densities of bonds and independent loops. In a chain of vertex-sharing squares with antiferromagnetic bonds, reversing one bond per square makes it impossible to minimize all four bond energies at once. This frustration changes the magic while the entanglement across a chosen cut stays the same. A weak transverse field detects triangle frustration that zero-field magic misses, and another initial state can turn the quadratic field response into a quartic one. Interaction geometry, filtered by the initial state, shapes how many-body systems leave the stabilizer world.",
+   "genre_ids": [
+    "qit",
+    "ft"
+   ]
+  },
   {
    "arxiv_id": "2612.39574",
    "title": "Euclidean tensor geometry bounds fidelity of post-selected circuits",
@@ -416,232 +459,6 @@
    "genre_ids": [
     "qec",
     "ft"
-   ]
-  },
-  {
-   "arxiv_id": "2612.34038",
-   "title": "Multi-GPU Acceleration of Large-Scale T-Count Optimization",
-   "authors": [
-    "Kento Ueda",
-    "Jun Doi"
-   ],
-   "published_at": "2026-12-21T05:09:51Z",
-   "abstract": "Algebraic T-count optimization can itself become a substantial classical workload for large fault-tolerant quantum circuits. Third-order homogeneous polynomial elimination (TOHPE), for example, repeatedly constructs and reduces a binary constraint matrix and aggregates transformations generated from a quadratic number of parity-table column pairs. We present a distributed multi-GPU implementation of TOHPE that handles these two workloads separately. The constraint matrix is constructed directly in a block-cyclic GPU layout, and the GF(2) nullspace solver combines chunk-wise forward elimination with batched, bit-packed collectives for reduced-row-echelon-form generation. Candidate selection avoids materializing candidate vectors: it regenerates them from column indices, assigns equivalent vectors to the same hash-owned subset, and bounds memory use by processing subsets independently. We evaluate the implementation on an NVIDIA GB200 NVL72 system using a GF}(2^{256}) multiplier whose initial parity table contains 458752 columns. Because changing the GPU count changes the sequence of TOHPE updates, we compare per-iteration timings over the 117 iterations shared by all configurations. Scaling from 4 to 16 GPUs reduces the mean iteration time from 84.45~s to 35.80~s, a 2.36 speedup; the nullspace solver and candidate-selection kernel achieve 2.56 and 1.78 speedups, respectively. The measurements also expose two limits. In forward elimination each GPU still receives roughly the entire constraint matrix, and candidate selection replicates the quadratic pair scan on every GPU. Thus, distribution makes this large instance tractable while identifying the communication and redundant computation that must be removed for further scaling.",
-   "genre_ids": [
-    "ft"
-   ]
-  },
-  {
-   "arxiv_id": "2612.33759",
-   "title": "Running the Quantum Bus: Color Code to Surface Code State Teleportation on a Superconducting Quantum Processor",
-   "authors": [
-    "Hans Hohenfeld",
-    "Moritz Schmidt",
-    "Elie Mounzer",
-    "Linnea Grans-Samuelsson"
-   ],
-   "published_at": "2026-12-21T00:01:05Z",
-   "abstract": "Mixed-code setups, such as using separate codes for storage and compute, provide a larger design space than single-code setups. We demonstrate logical state teleportation at distance 3 between a color code and a surface code on IQM's 54-qubit square-lattice superconducting QPU Emerald. To account for resets performed via readout and classically controlled correction, as well as higher readout noise rates and slower speeds than other circuit components, we augment the merge measurements with distance d=2 repetition codes. We implement a neural network decoder that outputs soft information and show that post-selecting on decoder uncertainty improves logical error rates from 0.3459(33) (no post-selection) to 0.0494(48) with a 10% survival rate. We compare to Tesseract and a sliding-window lookup table decoder. Furthermore, we show how to adapt color-to-surface code lattice surgery to larger distances and to yoking of the surface code, accounting for the different boundary orientations between rotated surface code with canonical syndrome extraction and triangular color code with superdense syndrome extraction on a square lattice. We benchmark the full circuits in simulation, and also perform stability simulations of the merge steps. Finally, we explore using a simple effective logical error model to estimate the logical error rates of larger circuits. Effective models enable fast cost estimation for optimization and compilation, including for decisions on when to switch between codes.",
-   "genre_ids": [
-    "ft",
-    "qec"
-   ]
-  },
-  {
-   "arxiv_id": "2612.31381",
-   "title": "Benchmarking Measurement-Based and Measurement-Free Quantum Error Correction: Logical Correctness, Hardware Performance, and Fault Sensitivity",
-   "authors": [
-    "Pradip Bhattarai",
-    "Sangchul Oh"
-   ],
-   "published_at": "2026-12-18T00:30:09Z",
-   "abstract": "Measurement-based (MB) quantum error correction employs syndrome measurements and classical feed-forward, whereas measurement-free (MF) recovery uses syndrome-conditioned coherent operations. We experimentally benchmark both approaches using three-qubit repetition and nine-qubit Shor codes on IBM superconducting processors. For the three-qubit codes, MB achieves higher aggregate population fidelity, while the angular bit-flip fidelity difference is not statistically resolved. For the nine-qubit Shor code, conventional Exact MF achieves mean population and full-state fidelities of 0.8435 and 0.6125, compared with 0.7881 and 0.5459 for MB, respectively, in separate hardware campaigns. In an independent six-state, single-error-location benchmark, decode-first MF increases mean full-state fidelity from 0.6359 to 0.8529 relative to conventional Exact MF, while reducing CZ count by 76.03\\% and transpiled circuit depth by 69.22\\%. Within this benchmark, fidelity gains associated with recovery ordering exceed the corresponding MB-MF differences. Ideal recovery controls and circuit-level fault analysis distinguish logical correctness, population agreement, full-state preservation, and fault tolerance. Although hardware and compilation differences preclude an architecture-only causal interpretation, these results highlight recovery ordering as a key design consideration for hardware-efficient terminal logical recovery.",
-   "genre_ids": [
-    "qec",
-    "ft"
-   ]
-  },
-  {
-   "arxiv_id": "2612.31343",
-   "title": "Flexible quantum error correction in silicon",
-   "authors": [
-    "IBM Silicon Spin Qubit Team",
-    "Michael Abraham",
-    "Edwin Acuna",
-    "Moonmoon Akmal",
-    "Carter Andrews",
-    "Hussein P. Anton",
-    "Katherine M. Beech",
-    "Aaron J. Bluestone",
-    "Jacob Z. Blumoff",
-    "Matthew G. Borselli",
-    "Brydon Boyd",
-    "Jacob T. Boyer",
-    "Peter D. Brewer",
-    "Steven L. Brown",
-    "Joseph D. Broz",
-    "Steven S. Bui",
-    "Tyler A. Cain",
-    "John B. Carpenter",
-    "Stephen Carr",
-    "Brittany E. Carter",
-    "Faustin W. Carter",
-    "Matthew D. Chambers",
-    "James M. Chappell",
-    "Kevin C. Chen",
-    "Maxwell D. Choi",
-    "Matthew N. H. Chow",
-    "Justin E. Christensen",
-    "Aaron M. Chronister",
-    "Andrew M. Clapper",
-    "Abigail A. Coker",
-    "Michael D. Cornelius",
-    "Gregory M. Crosswhite",
-    "Garrison M. Crouch",
-    "Stanislav Culaclii",
-    "Erik S. Daniel",
-    "Dominic Daprano",
-    "John K. David",
-    "Genalyn S. Devera",
-    "J. P. Dodson",
-    "Charles R. Elliott",
-    "Kevin Eng",
-    "Colin P. Feeney",
-    "David J. Fialkow",
-    "Dylan H. Finestone",
-    "Micha N. Fireman",
-    "Bryan H. Fong",
-    "Trevor M. Fowler",
-    "Richie Y. Fu",
-    "Zachary A. Geiger",
-    "Bradley W. Greene",
-    "Rafael Guerra Fuentes",
-    "Hrayr K. Gurgenian",
-    "Alex Hamill",
-    "Brooke M. Hardesty",
-    "Jim W. Harrington",
-    "Ben M. Harrison",
-    "Alex Hirman",
-    "Donald A. Hitko",
-    "Dominic M. Holloman",
-    "Daniel R. Hulbert",
-    "Jake M. Hundley",
-    "Eric B. Isaacs",
-    "Clayton A. C. Jackson",
-    "Paul C. Jerger",
-    "Barry Johnson",
-    "Aaron M. Jones",
-    "Michael P. Jura",
-    "Adour V. Kabakian",
-    "Tyler Keating",
-    "Joseph Kerckhoff",
-    "Andrey A. Kiselev",
-    "Patrick W. Krantz",
-    "Thaddeus D. Ladd",
-    "Sanaaya Lakdawala",
-    "Elias Lawson-Fox",
-    "Alwina R. Liu",
-    "Manny R. Macias",
-    "Theodore K. Macioce",
-    "Ryan M. Martin",
-    "Daniel S. Matic",
-    "Gavin C. Mazur",
-    "Ryan McGeehan",
-    "Olivia F. Means",
-    "Austin E. Meyer",
-    "Ivan Milosavljevic",
-    "Samuel Mumford",
-    "Tina Niknejad",
-    "Rebecca N. Nishide",
-    "Travis J. Norton",
-    "Andrew Pan",
-    "Winston Pouse",
-    "Eric M. Prophet",
-    "Megan Quach",
-    "Matthew D. Reed",
-    "Marcus D. Rentie",
-    "Alec T. Roberson",
-    "Zechariah Rogers",
-    "Golam Sabbir",
-    "Spencer A. Sager",
-    "Christopher D. Sanborn",
-    "Jonathan S. Sanchez",
-    "Rachel H. Sarmiento",
-    "Christian J. Schnaible",
-    "Cole Scott",
-    "Shay M. Seguin",
-    "Aaron Smith",
-    "Daniel E. Smith",
-    "James D. Soash",
-    "Kevin C. Staley",
-    "Andrea F. Su",
-    "June Suh",
-    "Bo Sun",
-    "Christopher M. Swank",
-    "Noah Swimmer",
-    "Mariano J. Taboada",
-    "Bryan J. Thomas",
-    "Yessica Torres",
-    "Alan Tran",
-    "Ivan Tran",
-    "Tommy P. Tran",
-    "James R. van Meter",
-    "Franklin Vartanian",
-    "Daniel Volya",
-    "Annette L. Wagner",
-    "Daniel R. Ward",
-    "Aaron J. Weinstein",
-    "Abigail L. Wessels",
-    "Thomas V. Westrick",
-    "Evan T. White",
-    "Randall M. White",
-    "Parker Williams",
-    "Catrina E. Wilson",
-    "Courtney P. Wilt",
-    "Matthew C. Wingert",
-    "Jacob H. Yeh",
-    "Clifford S. YoungSciortino",
-    "Andrew Ziegler"
-   ],
-   "published_at": null,
-   "abstract": "Quantum computers are expected to solve problems intractable for conventional machines, but their information is fragile. Quantum error-correcting codes address this fragility by encoding information redundantly across many physical qubits and repeatedly checking for errors with multi-qubit measurements that leave the encoded information intact. This requires both many qubits and the ability to realize the specific interactions each code demands. Cryogenically controlled silicon spin qubits can be manufactured and integrated at scale, but their dense wiring requirements steer system designs toward quasi-one-dimensional arrays, raising concerns about whether the requisite interactions are achievable. Here we demonstrate multi-round quantum error correction with three distinct codes (surface, color, and concatenated) on an exchange-only silicon processor whose native swap operation dynamically reconfigures connectivity. We additionally show that leakage can be effectively mitigated and, once detected, converted into more easily corrected erasure errors. We use repetition codes to suppress logical errors to fewer than one per million rounds of syndrome extraction, consistent with an error model parameterized with local characterization data. Finally, complementary stability experiments reveal rare, spatially localized but time-correlated errors that the model does not capture. These results demonstrate that manufacturable silicon arrays can support flexible, repeated error correction, and represent continued progress toward understanding their system-level performance.",
-   "genre_ids": [
-    "qec",
-    "ft"
-   ]
-  },
-  {
-   "arxiv_id": "2612.30444",
-   "title": "Scaling and Performance Limits of Distributed Surface Codes with Sparse Interconnects and Explicit Leakage",
-   "authors": [
-    "Xianglun Ma",
-    "Junyan Zhu",
-    "Tianhao Ren",
-    "Peihao Huang",
-    "Huixin Zhou",
-    "Qiuhao Chen",
-    "Feng Xiong"
-   ],
-   "published_at": null,
-   "abstract": "In a synchronous two-chip memory, even qubits far from the interface accumulate idle errors while remote gates run. In simulations with active leakage removal and 204-ns remote gates, increasing code distance $D$ from 7 to 11 reduces both the remote gate fraction and logical failure probability $P$. Yet for 60 microseconds of storage, the distributed-to-monolithic failure ratio at equal distance rises from 1.66 to 2.94. The lifetime gain $G_\\tau$ over one module falls from 1.18 to 0.67. At fixed timing and decoder priors, the slope of $\\ln[-\\ln(1-2P)]$ versus the remote Pauli noise multiplier scales approximately as $m/(DL)$, where $m$ counts remote gates per round and $L$ scales local noise. One baseline per implementation and basis captures layout and waiting costs. Across eight distance-11 implementations, the mean absolute prediction error is 0.29 percentage points. For a given decoder and link concurrency, we identify when only the merged memory meets the error budget in both bases. To our knowledge, this is the first circuit-level evaluation of sparse interchip links in superconducting surface-code memories to explicitly track leakage and its effects on remote gate partners.",
-   "genre_ids": [
-    "qec",
-    "ft"
-   ]
-  },
-  {
-   "arxiv_id": "2612.29725",
-   "title": "Shelob: Optimized Semantically Correct Lattice Surgery Compilation with ZX",
-   "authors": [
-    "Paige Raun",
-    "Mattias Ehatamm",
-    "Runzhou Tao"
-   ],
-   "published_at": null,
-   "abstract": "Quantum computing is entering a regime of fault-tolerant quantum computing (FTQC), characterized by performing reliable computation on inherently noisy quantum hardware by utilizing error-correction schemes such as the surface code. The leading protocol for computation on surface codes is lattice surgery, which involves \"merges\" and \"splits\" of surface code blocks resulting in stochastic corrections that later operations must account for. Most existing lattice surgery compilers do not account for merge corrections and schedule operations before the merges whose corrections they depend on, resulting in invalid surface code schedules. We present Shelob, the first routing-level surface code compiler that schedules by Pauli flow, taking full advantage of lattice surgery while remaining valid under merge corrections. To achieve this, Shelob lowers an input circuit to a semantically equivalent graph, identifies a dependency-respecting layered schedule, then routes lattice surgery operations using 3D routing techniques. Shelob's schedules are validated for equivalence and correctability and compared against four state-of-the-art compilers. Shelob performs $1.48\\times$ to $2.72\\times$ better than all other tools and validates each schedule against the input circuit and its Pauli flow, which together show it is correct on every measurement outcome.",
-   "genre_ids": [
-    "ft",
-    "qec"
    ]
   }
  ]

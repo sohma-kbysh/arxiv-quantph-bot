@@ -1,6 +1,21 @@
 {
- "generated_at": "2026-12-24T14:45:27Z",
+ "generated_at": "2026-12-25T07:40:55Z",
  "papers": [
+  {
+   "arxiv_id": "2612.40474",
+   "title": "Gaussian optics as a native platform for Gaussian-process sampling",
+   "authors": [
+    "Aoi Hayashi",
+    "Joonsuk Huh",
+    "William J. Munro",
+    "Kae Nemoto"
+   ],
+   "published_at": null,
+   "abstract": "The Gaussian process (GP) is a versatile machine learning model, for which extensive algorithmic development reduces its computational demand. Further efficiency calls for architectural implementations beyond silicon devices; however, it remains open which platform can natively and efficiently implement GPs. In this paper we propose a Gaussian optical implementation of GP sampling. We present three constructions, two of which draw samples with no per-shot arithmetic on the silicon side, and we characterize them against the digital implementation of the same linear-time sampler in latency, per-sample electronics, and indicative resource budgets. We also discuss generalizations to other kernels, including quantum kernels in continuous-variable and discrete-variable (CV-DV) hybrid systems, suggesting that Gaussian optics is a flexible physical platform for implementing GPs.",
+   "genre_ids": [
+    "qml"
+   ]
+  },
   {
    "arxiv_id": "2612.39519",
    "title": "Quantum-kernel diagnostics for multivariate time-series forecasting",
@@ -364,62 +379,6 @@
    "abstract": "Rydberg atomic receivers (RARs) offer a quantum-optical approach to radio frequency (RF) sensing and reception by mapping incident electromagnetic fields onto the optical response of highly excited atomic states. Recent demonstrations show promise for calibrated field measurement, spectrum awareness, and communication-oriented reception. However, practical RAR operation remains challenging, as receiver performance depends on tightly coupled RF, optical, atomic, and environmental conditions. Signal degradation can arise from wireless-channel variation, optical drift, atomic-state mismatch, calibration aging, or receiver-side instability, making manual or fixed control insufficient. This article proposes an agentic artificial intelligence (AI) framework for autonomous RAR operation that treats the receiver as an adaptive quantum-enabled cyber-physical system with perception, memory, reasoning, action, and feedback capabilities. A central contribution is the integration of a Rydberg-reservoir agent (RRA), which uses neutral-atom Hamiltonian dynamics as a nonlinear reservoir computing substrate to map receiver-state telemetry into bounded decisions for calibration, diagnosis, operating-point selection, and control across multiple time scales. A simulated receiver-state-aware calibration case study illustrates how RRA control adapts calibration actions to channel- and receiver-side impairments while balancing accuracy, calibration overhead, and receiver availability. These results motivate agentic AI with Rydberg reservoir computing as a promising control paradigm for autonomous, receiver-state-aware RARs capable of maintaining reliable RF sensing and reception under dynamic environmental, hardware, and wireless conditions.",
    "genre_ids": [
     "sensing",
-    "qml"
-   ]
-  },
-  {
-   "arxiv_id": "2612.32750",
-   "title": "Learning to Prepare Many-Body States from Randomized Measurements",
-   "authors": [
-    "Tailong Xiao",
-    "Hang Xu",
-    "Ya-Dong Wu",
-    "Qi Zhao",
-    "Jianping Fan",
-    "and Guihua Zeng"
-   ],
-   "published_at": "2026-12-20T02:24:08Z",
-   "abstract": "We show how a single equilibrium measurement record can supply the initial state for a family of quantum quenches. Our hybrid quantum--classical learning algorithm maps randomized measurements to reusable preparation circuits. Once trained on related ground states, it sets all gate angles from a new record in one pass without knowing the source couplings. We derive sharp bounds on the optimal mean infidelity in terms of which states the encoder distinguishes and which the circuit can prepare. With 8192 simulated shots per state, models selected by validation loss reach mean test fidelities of 0.963 and 0.992 on 16-spin cluster-Ising and XXZ chains, respectively. The encoders group cluster-Ising states by phase and XXZ states by half-chain entanglement without labels for either property. After a quench, local measurements on the evolved state probe many-spin correlations in the initial state. In both ten-spin chains, this reduces the root-mean-square error in the response by over 70\\% relative to classical shadows for the same number of copies per time point. Circuits inferred from three spatial averages per run of a 16-qubit Fermi-Hubbard experiment predict the pattern of antiferromagnetic correlations in held-out data. We reuse each circuit to simulate spin and charge transport at different interaction strengths. These results open the way to exploring nonequilibrium dynamics on one quantum platform using equilibrium data from another.",
-   "genre_ids": [
-    "qml",
-    "sim"
-   ]
-  },
-  {
-   "arxiv_id": "2612.30188",
-   "title": "FockQKAN: Quantum Photonic Kolmogorov-Arnold Networks",
-   "authors": [
-    "Yu-Chao Hsu",
-    "Kai-Ming Wu",
-    "Jiun-Cheng Jiang",
-    "Chun-Hua Lin",
-    "Yun-Yuan Wang",
-    "Tzung-Chi Huang",
-    "Tai-Yue Li",
-    "Simon See",
-    "Kuan-Cheng Chen",
-    "Samuel Yen-Chi Chen",
-    "En-Jui Kuo",
-    "Hsi-Sheng Goan"
-   ],
-   "published_at": null,
-   "abstract": "Quantum-inspired Kolmogorov-Arnold networks (QKANs) use efficiently simulable single-qubit data re-uploading circuits to construct learnable edge functions. Building on this approach, we introduce FockQKAN, a photonic extension that implements these functions through data re-uploading in fixed-photon-number Fock space. The architecture alternates trainable linear-optical interferometers with mode-dependent phase encoding while preserving the edge-based structure of QKAN. In the single-photon regime, a photon distributed across $M$ optical modes encodes a $d=M$ qudit, providing a setting for investigating how Hilbert-space dimension shapes the spectral inductive bias of the activation functions. For the fixed phase-encoding scheme considered here, Fourier analysis gives a maximum candidate frequency of $rN(M-1)$ for $N$ photons, $M$ modes, and $r$ encoding stages. Photon number and mode count therefore provide complementary resources for broadening the candidate spectrum at fixed encoding depth, while attainable Fourier coefficients remain constrained by the input state, optical transformations, and observable. Exact classical simulations on three Feynman regression benchmarks and experimental datasets for quantum key distribution and quantum sensing show task-dependent predictive improvements for selected configurations. On the sensing benchmark, single-photon FockQKAN achieves 7.82% and 6.34% lower mean interpolation RMSE than approximately parameter-matched qubit QKAN and B-spline KAN baselines, respectively. These results extend the QKAN approach to higher-dimensional photonic activation models, providing a numerical foundation for future experimental investigations on optical quantum hardware.",
-   "genre_ids": [
-    "qml",
-    "crypto"
-   ]
-  },
-  {
-   "arxiv_id": "2612.29617",
-   "title": "Jet tagging with a single qubit",
-   "authors": [
-    "Yvonne Peters",
-    "Ethan Simpson",
-    "Zihan Zhang"
-   ],
-   "published_at": null,
-   "abstract": "In high-energy collider experiments, jet tagging identifies the type of particle that initiated a jet. Recent advances in quantum hardware have motivated the exploration of quantum machine learning for jet tagging, in which a jet is typically encoded into a register of multiple qubits. We present a quantum circuit that performs jet tagging using a single qubit. The kinematics of each jet constituent are encoded as rotations of the qubit, allowing the circuit to use all constituents without being limited by the register width of present quantum devices. We demonstrate that our approach outperforms existing quantum machine learning jet taggers in both top quark tagging and quark--gluon tagging. In top quark tagging, our approach also exceeds the published performance of two classical deep-learning jet taggers while using $10^4$ times fewer trainable parameters, making it, to our knowledge, the first quantum jet tagger to exceed the published benchmark performance of classical deep-learning taggers.",
-   "genre_ids": [
     "qml"
    ]
   }

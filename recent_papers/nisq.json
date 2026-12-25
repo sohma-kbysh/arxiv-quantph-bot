@@ -1,6 +1,51 @@
 {
- "generated_at": "2026-12-24T14:45:27Z",
+ "generated_at": "2026-12-25T07:40:55Z",
  "papers": [
+  {
+   "arxiv_id": "2612.40139",
+   "title": "Classically trained IQP ensembles for Gibbs state preparation on a quantum computer",
+   "authors": [
+    "Marlene Funck",
+    "Carla Sophie Rieger",
+    "Ricard Puig",
+    "Rebecca Chang",
+    "Quoc Chuong Nguyen",
+    "Sergi Ramos-Calderer",
+    "Supanut Thanasilp",
+    "Roland C. Farrell"
+   ],
+   "published_at": null,
+   "abstract": "Preparing Gibbs states on quantum computers offers a route to exploring equilibrium phases and finite-temperature dynamics. Here, we introduce a classically trainable variational ansatz for preparing approximate Gibbs states and use it to study a quantum spin glass on Quantinuum's trapped-ion quantum computer. The ansatz requires no ancillas and consists of an ensemble of generalized IQP circuits controlled by an autoregressive belief network. Its structure permits efficient classical evaluation of the free energy, enabling training via free-energy minimization. Despite this, we present arguments that sampling measurement outcomes from subfamilies of the ansatz can be classically hard. We apply our ansatz to the transverse-field Ising model with random couplings and deploy the trained circuit ensembles on up to 96 qubits of the quantum processor. As the target temperature is lowered, we observe a transition from a paramagnet to a quantum spin glass that is consistent with quantum Monte Carlo calculations. The onset of glassy order is detected through both long-range spin-spin correlations and statistics of the measured bitstrings. Our ansatz can be applied to a broad range of systems and provides a NISQ-friendly starting point for quantum simulations at finite temperature.",
+   "genre_ids": [
+    "nisq"
+   ]
+  },
+  {
+   "arxiv_id": "2612.40595",
+   "title": "Phase-Calibrated Ancilla Interference for Quantum State Projection",
+   "authors": [
+    "Sachin Vaidya"
+   ],
+   "published_at": null,
+   "abstract": "In tasks such as excited-state estimation and subspace construction, an input quantum state may contain an unwanted component along a known reference state. We propose an ancilla-assisted interference construction that removes this component while preserving coherence among the remaining components. Fixed preparation circuits place the input and reference states in coherent branches. Once their relative weight and phase are calibrated, destructive interference cancels the reference-state component, and ancilla postselection yields the desired orthogonal state. We analyze two ways to calibrate the phase. Both begin with an overlap-magnitude estimate obtained through inverse reference-state preparation and data-register measurement. The first measures the residual reference-state overlap after ancilla postselection, requiring further inverse preparation and data-register measurements. The second infers that residual from the projection-ancilla outcome probability alone during calibration. Each uses its measurement results to infer the magnitude of the relative phase and, when needed, tests candidate phases to find the setting that cancels the unwanted component. We then compare the interference construction with the established compute-mark-uncompute protocol, deriving ideal postselection probabilities and examining circuit-resource and statistical trade-offs.",
+   "genre_ids": [
+    "algo",
+    "nisq"
+   ]
+  },
+  {
+   "arxiv_id": "2612.39954",
+   "title": "A Proposed Surface-Code Search for Spin-Sector Collapse Noise on an Ion-Trap Quantum Computer",
+   "authors": [
+    "Alexander Buts"
+   ],
+   "published_at": null,
+   "abstract": "We propose a trapped-ion quantum error correction (QEC) experiment to constrain additional spin-qubit noise that may arise in objective-collapse models with a nonzero projection onto the encoded degrees of freedom. Whether such noise survives QEC depends on its operator and correlations; local correctable collapse channels do not necessarily produce a logical error floor. The proposed experiment would run d=3 and d=5 rotated surface-code memories simultaneously on 66 physical qubits. We describe a conditional phenomenological model for distance-dependent logical errors. An upturn across these two distances would motivate tests at a third distance and independent noise characterisation, but would not identify objective collapse by itself. We establish that collapse and environmental channels with the same generator are not separately identifiable, even with adaptive syndrome measurements, and give a reproducible local-dephasing bound. We derive an idealised per-shot sensitivity formula and identify the background measurements needed for a numerical bound. Power-spectrum monitoring is retained only as an outlook requiring a calibrated measurement model. The d=3,5,7 comparison (163 physical qubits) is a target for future hardware and controlled scaling studies.",
+   "genre_ids": [
+    "qec",
+    "nisq"
+   ]
+  },
   {
    "arxiv_id": "2612.39638",
    "title": "When convergence tests mislead: Truncated simulations of the 127-qubit kicked-Ising circuit graded against exact values through ten steps",
@@ -410,114 +455,6 @@
    "abstract": "Variational quantum circuits generally produce mixed states in the presence of circuit noise. Quantum natural gradient (QNG) accounts for this mixed-state geometry using the symmetric-logarithmic-derivative (SLD) quantum Fisher information matrix, whose direct estimation can exceed practical circuit-shot budgets. Tractable QNG approximations developed for pure states do not directly provide this geometry, while mixed-state approaches often use more accessible surrogates, such as the Hilbert-Schmidt metric. We propose an approach to approximate the SLD geometry using local reductions of the noisy state. We define graph-local physical windows of radius $r$ and restrict the local SLD score space within each window to centered Pauli strings of weight at most $k_S$. We assemble the local SLD metrics across fixed parameter blocks to obtain a block-local approximation. Increasing $r$ or $k_S$ yields nested approximation hierarchies, and the complete centered Pauli score space recovers the exact reduced-state SLD metric when no score-space regularization is used. For finite-shot implementation, we estimate the score-Gram and response matrices using local Pauli and parameter-shift measurements without reconstructing the reduced states. We derive finite-shot metric-estimation error bounds and show that, under fixed-locality assumptions, a sufficient metric-estimation cost scales as $O(n\\log n)$ for fixed accuracy and confidence. We also establish convergence of the regularized finite-shot update to a stationary neighborhood of the noisy objective under standard stochastic-optimization assumptions. Experiments on noisy variational quantum eigensolver (VQE) instances for the Heisenberg model show improved convergence per cumulative shot compared with SGD, Adam, and approximate mixed-state QNG baselines under matched finite-shot budgets.",
    "genre_ids": [
     "nisq"
-   ]
-  },
-  {
-   "arxiv_id": "2612.35036",
-   "title": "Eigenstate-Aligned Constraint-Typed Quantum Mixers for Hardware-Aware Constrained Optimization",
-   "authors": [
-    "Chia-Ho Ou"
-   ],
-   "published_at": "2026-12-21T15:36:20Z",
-   "abstract": "A two-qubit mixer can preserve the span of three allowed labels yet disturb the prepared state when the cost phase is zero. Eigenstate-aligned constraint-typed (EACT) compilation selects transitions from local feasibility tables and adjusts the relative phases of active and idle labels. For fixed rotation axes, an exact expression relates control-phase errors to echo return. When the phase of the fourth label is free, the pattern of nonzero entries in the three-label unitary determines whether zero, one or two controlled-Z gates are necessary. The classification also identifies all phases that attain the minimum. The ordered EACT mixer requires exactly two such gates whenever both transitions transfer amplitude. For uniform preparation, one gate per transition suffices because the two sign changes on the unused label cancel. On three superconducting processors, mean echo return over six nonzero angles was 0.933 for EACT and 0.264 for a control with different axes and phases. Across 36 configurations of 156-variable problems, joint synthesis used 2,060 controlled-Z gates compared with 2,504 for conventional separate rotations. In 27 configurations, the best feasible sample from the jointly synthesized circuit violated a restriction imposed by compilation. At matched entangling gate count and depth, the mean best normalized gap in 4,096 shots was 0.383 for this circuit and 0.444 for its zero-cost-angle control. Enforcing the compiled restrictions changed the mean gap difference from -0.061 to -0.039. The 95% paired interval for the change was [-0.024,0.068].",
-   "genre_ids": [
-    "nisq",
-    "hardware"
-   ]
-  },
-  {
-   "arxiv_id": "2612.33086",
-   "title": "Gate-free SU(2) twirling: rotating the classical input turns hardware noise in equivariant quantum circuits into depolarizing noise",
-   "authors": [
-    "Zeyu Yang",
-    "Yu Xiao"
-   ],
-   "published_at": "2026-12-20T10:08:23Z",
-   "abstract": "Equivariant quantum circuits for three-dimensional data are built to respect rotations, but hardware noise singles out laboratory axes and breaks this symmetry, so a model trained in one orientation fails in another. The standard Pauli twirl does not help, because it leaves dephasing untouched and its random gates cannot be moved through the non-Clifford data rotations of an encoding. We show that for SU(2)-equivariant circuits a twirl over the full rotation group needs no additional gate. It suffices to rotate the classical input by a fresh random rotation in every shot, and equivariance carries this one rotation to every noise location in the circuit. Arbitrary local noise between the gates, including coherent, non-unital and anisotropic errors, then acts on average like depolarizing noise with the same average gate fidelity, up to a second-order error that we bound and show to be nonzero in general. The resulting noise model has one parameter per location, which randomized benchmarking provides, and estimating the twirled output needs no extra shots. For noise at the end of the circuit the twirled output follows from the ideal one to all orders. Two- and three-body rotation invariants are then only rescaled and shifted by constants, and for identical unital noise the distortion of a degree-$k$ invariant is a scalar for every channel exactly when $k\\in\\{2,3,5\\}$. On an IQM superconducting processor, the input twirl suppresses the first-order response to an injected coherent error by at least a factor of 4.9 at 95% confidence, and the twirled outputs agree with a depolarizing prediction built from the device calibration alone. In simulations of rotation-invariant activity recognition from wearable inertial sensors with noise calibrated to IBM and IQM devices, the twirl restores the noiseless accuracy, also on dephasing-limited hardware where Pauli twirling recovers almost nothing.",
-   "genre_ids": [
-    "nisq"
-   ]
-  },
-  {
-   "arxiv_id": "2612.31955",
-   "title": "Calibrated finite-shot energy estimation in molecular subspaces",
-   "authors": [
-    "Ginanjar Utama",
-    "Hermawan Kresno Dipojono"
-   ],
-   "published_at": "2026-12-19T05:19:29Z",
-   "abstract": "Reducing variance can make molecular energy intervals less reliable when bias persists. We study four operator banks whose Hartree-Fock reference makes every target classically computable. Enforcing equality within the spin sector reduced counting variance relative to preserving each Pauli coefficient. In simulations of $\\mathrm{BeH}_2$ with IBM Boston readout rates, penalizing calibration sensitivity narrowed intervals around biased estimates. Combining the penalty with single-electron loss constraints reduced predicted root mean square error from 0.204 to 0.119 mHa relative to an unpenalized pilot refit. Nominal 95% intervals covered the bank root in only 182 of 200 families. The constraints tolerated changes in the loss rate and left substantial bias under two-electron loss. Two exploratory IBM Kingston runs tested sensitivity to gate correction. Neither tested the loss constraints.",
-   "genre_ids": [
-    "nisq"
-   ]
-  },
-  {
-   "arxiv_id": "2612.34347",
-   "title": "Toward quantum simulation of holographic ground states: costs and limits of sample-based Krylov quantum diagonalization for the Maldacena-Qi model",
-   "authors": [
-    "Ashutosh Tripathi",
-    "Mart\\'i Berenguer",
-    "Hyun-Sik Jeong"
-   ],
-   "published_at": "2026-12-21T09:08:11Z",
-   "abstract": "Sample-based Krylov quantum diagonalization (SKQD) is a hybrid method: a quantum computer samples bitstrings from time-evolved copies of a simple state, and a classical computer diagonalizes the Hamiltonian exactly in their span. It is efficient only if the ground state is concentrated on few bitstrings. We ask how many bitstrings are needed for the Maldacena-Qi model, two coupled Sachdev-Ye-Kitaev clusters of $N$ Majorana fermions with random all-to-all interactions, whose ground state at large $N$ and weak coupling is dual to an eternal traversable wormhole. Encoding each left-right pair of fermions in one qubit makes every bitstring a product of Majorana operators on one cluster, whose size is its number of ones. We prove that the minimal number of bitstrings capturing the ground state to fixed accuracy, a lower bound for SKQD, grows as $e^{Nh(f)}$ to leading exponential order, where $f$ is the mean size divided by $N$ and $h$ the binary entropy. The mean size is fixed by the correlation between partner fermions of the two clusters, which in the semiclassical regime measures the renormalized length of the wormhole. Thus, $\\textit{the wormhole geometry directly controls the exponential sampling cost}$. The regime where the gravitational description is cleanest is the hardest for SKQD, and the couplings where it is most practical lie outside it. Up to $N=20$, classical selected configuration interaction comes closer to the oracle subspace than emulated SKQD, so we claim no quantum advantage; nevertheless, the question remains open at $N\\gtrsim 40$, beyond exact calculations. On the IBM superconducting processor (ibm$\\_$marrakesh), Krylov circuits barely beat random selection at $N=8$, while shallow, classically trained state-preparation circuits recover the dominant bitstrings at $N=8$ and 12.",
-   "genre_ids": [
-    "sim",
-    "nisq"
-   ]
-  },
-  {
-   "arxiv_id": "2612.34989",
-   "title": "On the complexity of random circuit sampling under general single-qubit noise",
-   "authors": [
-    "Byeongseon Go",
-    "Hyunseok Jeong",
-    "Changhun Oh",
-    "Youngrong Lim"
-   ],
-   "published_at": "2026-12-21T15:14:10Z",
-   "abstract": "How much noise is sufficient to make random circuit sampling classically tractable? It has long been known that under depolarizing noise, the output of a sufficiently deep circuit approaches the maximally mixed state, making classical sampling trivial. This intuition breaks down for nonunital noise, which can decrease entropy and drive the output distribution far from uniform. We study circuits of $n$ qubits and polynomial depth $d$ with Haar-random gates and general single-qubit noise characterized by its dissipation $\\nu$ and bias $b$. We identify two complementary regimes for efficient classical sampling. For $nb^2=O(\\log n)$ and $nd\\nu\\ge C\\log[1/(\\epsilon\\delta)]$, our samplers achieve total variation error at most $\\epsilon$ with probability at least $1-\\delta$ over the circuit. They run in polynomial time at every depth on a 1D chain and at depth $d\\ge c\\log[n/(\\epsilon\\delta)]$ on a 2D grid and on independent uniform random perfect matchings. For fixed or inverse-polynomial $\\epsilon$ and $\\delta$, once the depth reaches this threshold, the last $O(\\log n)$ layers alone suffice for this accuracy on all three architectures, even when the output distribution's distance from uniform approaches one. Under complexity-theoretic assumptions, we establish a complexity transition at $\\nu=\\Theta(1/(nd))$ when the error and failure probability are fixed and $\\nu=\\Theta(\\log n/(nd))$ when both are inverse polynomial, matching the corresponding scales for depolarizing noise. At fixed noise strength, we obtain efficient sampling at every depth on a 1D chain for any nonunitary single-qubit channel. On a 2D grid and on arbitrary sequences of matchings, we give sufficient conditions for general single-qubit noise in terms of dissipation and the dependence of the final measurement on its input. For pure amplitude damping, decay probabilities of at least $0.929$ and $0.969$, respectively, suffice.",
-   "genre_ids": [
-    "complexity",
-    "nisq"
-   ]
-  },
-  {
-   "arxiv_id": "2612.30554",
-   "title": "Randomized Benchmarking as Environmental Memory Spectroscopy",
-   "authors": [
-    "John F. Kam",
-    "Abhinash Kumar Roy",
-    "Varun Srivastava",
-    "Alexei Gilchrist",
-    "Kavan Modi"
-   ],
-   "published_at": null,
-   "abstract": "By looking beyond oscillations in randomized benchmarking decays, we reveal an unbounded separation between classical and quantum memory resources. Although we prove that Clifford averaging classicalizes any gate-independent noise process (establishing a no-go for unconditionally certifying quantum memory), reproducing the decays generated by a single environmental qubit with a time-independent classical model can require arbitrarily many states. By characterizing the decay modes accessible to finite classical memory, we turn an oscillation's frequency and damping into a sharp memory lower bound without assuming a microscopic noise model. In realistic spectator-spin simulations, blind fitting of a 1.4% oscillation recovers bounds approaching 30 classical states despite finite sampling, SPAM, and gate-dependent errors. Comparisons with memoryless control errors and multi-level leakage illustrate how these bounds can diagnose coherent memory beyond the computational subspace, recasting randomized benchmarking as environmental memory spectroscopy.",
-   "genre_ids": [
-    "nisq"
-   ]
-  },
-  {
-   "arxiv_id": "2612.29517",
-   "title": "A comprehensive quantum information module for Qibo",
-   "authors": [
-    "Renato M. S. Farias",
-    "Andrea Papaluca",
-    "Alejandro Sopena",
-    "Andr\\'e J. Ferreira-Martins",
-    "Yelyzaveta Kolesnyk",
-    "Raghavendra D. Peddinti",
-    "Ingo Roth",
-    "Thais L. Silva",
-    "Leandro Aolita",
-    "Stefano Carrazza"
-   ],
-   "published_at": null,
-   "abstract": "We present quantum_info, the quantum information module of Qibo, an open-source, full-stack framework for quantum simulation, hardware control, and calibration. It provides random ensembles of states, unitaries, and channels; figures of merit for states, channels, and parametrised circuits; entropies and entanglement measures; conversions among six channel representations; quantum networks; and backend-agnostic linear algebra. We also describe two simulators built around it: the CliffordBackend, which evolves stabiliser tableaux, and the HammingWeightBackend, which efficiently simulates Hamming-weight-preserving circuits. Almost every function is written once against the Qibo backend interface and runs unchanged on multi-threaded CPUs, GPUs, and differentiable backends. We describe the design, illustrate each component with short examples, and benchmark against other open-source libraries. Finally, we demonstrate these components in three applications: a 150-qubit portfolio optimisation, the prediction of barren plateaus from dynamical Lie algebras, and the certification of noisy Greenberger--Horne--Zeilinger states on thousands of qubits.",
-   "genre_ids": [
-    "nisq",
-    "sim"
    ]
   }
  ]

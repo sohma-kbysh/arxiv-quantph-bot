@@ -1,6 +1,73 @@
 {
- "generated_at": "2026-12-24T14:45:27Z",
+ "generated_at": "2026-12-25T07:40:55Z",
  "papers": [
+  {
+   "arxiv_id": "2612.40077",
+   "title": "Modular Design of Sparse Quantum CSS Codes with Improved Minimum Distance",
+   "authors": [
+    "Roxana Smarandache",
+    "Vahid Nourozi",
+    "David G. M. Mitchell"
+   ],
+   "published_at": "2026-12-23T23:25:36Z",
+   "abstract": "We develop a modular approach to the design of sparse quantum Calderbank--Shor--Steane (CSS) codes from affine permutations that increases the minimum distance while preserving the length, dimension, check weights, and girth. Using the Chinese remainder theorem (CRT), we change selected translations in the affine permutation blocks while preserving CSS orthogonality. We determine which logical operators of a smaller quotient code remain nontrivial upon repetition and derive congruences that exclude prescribed low weight configurations. Applying this approach to Kasai's code C10 of length 9216 and dimension 4612, with column weight~3, row weight~12 and girth~8, we obtain two codes, B and D, with minimum distances 28 and 24, respectively. The distance of B exceeds those of Kasai's codes C9 and C10 by four and six, respectively. In both B and D the lightest nontrivial proper repetition has weight 32, so the repetition test alone does not determine the distance. We also construct a $[[10800,5404,24]]$ code using left and right group actions and establish $28\\leq d_Q\\leq48$ for Kasai's affine code of length 18432 and dimension 9220. Joint belief propagation (BP) simulations show comparable waterfall performance for the four codes of length 9216.",
+   "genre_ids": [
+    "qec"
+   ]
+  },
+  {
+   "arxiv_id": "2612.41005",
+   "title": "A Lower Bound on the Length of Binary Triorthogonal Codes via Classical Redundancy",
+   "authors": [
+    "Peifeng Lin"
+   ],
+   "published_at": null,
+   "abstract": "Let $r=r_2(k,d)$ denote the minimum redundancy of a binary linear code of dimension $k$ and minimum distance at least $d$. We prove that a binary triorthogonal code with $k\\ge 1$ logical qubits and $Z$-distance $d_Z\\ge 2$ has length at least $3k+3r+d_Z+((r+d_Z)\\bmod 2)$, where $d=d_Z$. Let $U$ be the row space of the triorthogonal matrix and $E$ the space spanned by its $h$ independent $X$ checks. Li's bound $n\\ge 3k+2h+2\\rho$ involves the rank $\\rho$ of a rational pairing on $E\\times(E*U)$, where $*$ denotes the Schur product. We extend the second argument to the full dual $U^\\perp$. Since $E*U\\subseteq U^\\perp$, the extended pairing has rank $\\sigma\\ge\\rho$. A dimension count using both kernels of the extended pairing yields $n\\ge 3k+2h+2\\sigma$. By constructing two classical binary linear codes, we obtain $h\\ge r+1$ and $\\sigma\\ge\\lceil(r+d_Z-2)/2\\rceil$ in terms of the minimum redundancy $r$. Substitution gives the stated length bound in terms of $k$ and $d_Z$ alone.",
+   "genre_ids": [
+    "qec"
+   ]
+  },
+  {
+   "arxiv_id": "2612.40289",
+   "title": "Tile Codes on Semi-Hyperbolic Tiles: High-Rate Quantum Codes on Fine-Grained Hyperbolic Lattices",
+   "authors": [
+    "Keming He",
+    "Xin Wang"
+   ],
+   "published_at": null,
+   "abstract": "A central challenge in quantum error correction is to achieve both high encoding rates and large code distances under the connectivity constraints of quantum hardware. We introduce semi-hyperbolic tile codes by placing repeated stabilizer patterns on fine-grained hyperbolic tessellations while retaining the data qubits and stabilizer positions of the corresponding surface codes. We develop a polynomial representation for stabilizer supports on semi-hyperbolic lattices. This representation uses local rotations to distinguish the edges incident on higher-degree vertices and the symmetries of the tessellation to locate data qubits in different quadrilaterals. Using stabilizer generators of weight at most eight, we obtain both a higher encoding rate and a greater distance than the corresponding surface code on each of the 14 finite lattices studied. With higher-weight stabilizer generators, we obtain a $[[900,654,4]]$ code and a $[[300,56,18]]$ code, achieving improvements by factors of $81.75$ in encoding rate and $45.36$ in $kd^2/n$, respectively, over the corresponding semi-hyperbolic surface codes. By treating lattice geometry and stabilizer patterns as separate design choices, our construction provides a common framework for studying encoding rate and connectivity requirements. This framework could also guide the co-design of high-rate quantum codes and modular hardware.",
+   "genre_ids": [
+    "qec"
+   ]
+  },
+  {
+   "arxiv_id": "2612.39954",
+   "title": "A Proposed Surface-Code Search for Spin-Sector Collapse Noise on an Ion-Trap Quantum Computer",
+   "authors": [
+    "Alexander Buts"
+   ],
+   "published_at": null,
+   "abstract": "We propose a trapped-ion quantum error correction (QEC) experiment to constrain additional spin-qubit noise that may arise in objective-collapse models with a nonzero projection onto the encoded degrees of freedom. Whether such noise survives QEC depends on its operator and correlations; local correctable collapse channels do not necessarily produce a logical error floor. The proposed experiment would run d=3 and d=5 rotated surface-code memories simultaneously on 66 physical qubits. We describe a conditional phenomenological model for distance-dependent logical errors. An upturn across these two distances would motivate tests at a third distance and independent noise characterisation, but would not identify objective collapse by itself. We establish that collapse and environmental channels with the same generator are not separately identifiable, even with adaptive syndrome measurements, and give a reproducible local-dephasing bound. We derive an idealised per-shot sensitivity formula and identify the background measurements needed for a numerical bound. Power-spectrum monitoring is retained only as an outlook requiring a calibrated measurement model. The d=3,5,7 comparison (163 physical qubits) is a target for future hardware and controlled scaling studies.",
+   "genre_ids": [
+    "qec",
+    "nisq"
+   ]
+  },
+  {
+   "arxiv_id": "2612.40645",
+   "title": "A logical Hadamard gate for semi-self-dual tile codes",
+   "authors": [
+    "Vincent Steffan",
+    "Shin Ho Choe",
+    "Jens Niklas Eberhardt"
+   ],
+   "published_at": null,
+   "abstract": "Tile codes are quantum low-density parity-check (qLDPC) codes that are local on a 2D lattice with open boundary conditions. Several families of tile codes, like barbell codes, directional tile codes, and vine codes, can be implemented on realistic near-term hardware; directional tile codes and vine codes can even be realized on a 2D nearest-neighbor architecture. These families of tile codes have been shown to work well as memories in circuit-level noise simulations, and protocols exist for measuring products of purely $X$- or purely $Z$-type Pauli operators and for performing logical CNOT gates. Other logical gates for tile codes, however, remain unclear to date. In this letter, we introduce semi-self-dual tile codes, in which the $X$- and $Z$-tiles are identical up to a shift, and present a general protocol for implementing a low-overhead, fault-tolerant Hadamard gate on any semi-self-dual tile code. Since all directional tile codes and an instance of the barbell codes are semi-self-dual, this solves the problem of introducing a logical Hadamard gate for tile codes for realistic hardware. We confirm in circuit-level simulations that, below a break-even physical error rate, our protocol outperforms a physical Hadamard gate even at low code distances.",
+   "genre_ids": [
+    "qec",
+    "ft"
+   ]
+  },
   {
    "arxiv_id": "2612.39574",
    "title": "Euclidean tensor geometry bounds fidelity of post-selected circuits",
@@ -647,286 +714,6 @@
    "genre_ids": [
     "qec",
     "ft"
-   ]
-  },
-  {
-   "arxiv_id": "2612.34378",
-   "title": "No-go theorems for optimal quantum error correction with unknown noise",
-   "authors": [
-    "Caisheng Cheng",
-    "Chenxu Li"
-   ],
-   "published_at": "2026-12-21T09:31:04Z",
-   "abstract": "Quantum error correction can protect quantum information without identifying the error that occurred. For a fixed code, we show that no deterministic quantum protocol using a bounded number of queries can attain the optimal entanglement fidelity for every unknown noise channel. Allowing a small additive loss $\\delta>0$ in fidelity makes the task possible with finitely many queries, at a cost exponential in the number of physical qubits. For any known encoding of $k\\geq1$ logical qubits into $n>k$ physical qubits, the optimal number of additional queries is $\\Theta(4^n/\\delta^2)$. The same scaling holds for the worst-case entanglement fidelity. We believe our no-go results indicate that high-performance quantum error correction requires the receiver to acquire information about the noise or to rely on prior constraints on its structure.",
-   "genre_ids": [
-    "qec"
-   ]
-  },
-  {
-   "arxiv_id": "2612.32534",
-   "title": "Tight Bounds on Information Transport in Three-Dimensional Quantum Memories",
-   "authors": [
-    "Aryaman Katoch"
-   ],
-   "published_at": "2026-12-19T19:46:34Z",
-   "abstract": "In a quantum memory of distance $d$, a single layer crossing a plane can reveal as much information as $\\Theta(\\sqrt{d})$ rounds of sustained transport at unit speed. For three-dimensional local commuting-projector codes, we bound the receiving half-space's gain in mutual information with a reference by $O(A/\\sqrt{d}+AcT/d)$ bits in $T$ rounds. Here $c$ bounds signal speed and $A$ bounds the cross section within causal reach. The code assumptions apply only to the initial encoding. Layer codes attain both scalings. One face reveals $\\Theta(A/\\sqrt{d})$ logical bits, while counterpropagating blocks deliver $\\Theta(A/d)$ qubits per round in each direction.",
-   "genre_ids": [
-    "qec",
-    "complexity"
-   ]
-  },
-  {
-   "arxiv_id": "2612.33759",
-   "title": "Running the Quantum Bus: Color Code to Surface Code State Teleportation on a Superconducting Quantum Processor",
-   "authors": [
-    "Hans Hohenfeld",
-    "Moritz Schmidt",
-    "Elie Mounzer",
-    "Linnea Grans-Samuelsson"
-   ],
-   "published_at": "2026-12-21T00:01:05Z",
-   "abstract": "Mixed-code setups, such as using separate codes for storage and compute, provide a larger design space than single-code setups. We demonstrate logical state teleportation at distance 3 between a color code and a surface code on IQM's 54-qubit square-lattice superconducting QPU Emerald. To account for resets performed via readout and classically controlled correction, as well as higher readout noise rates and slower speeds than other circuit components, we augment the merge measurements with distance d=2 repetition codes. We implement a neural network decoder that outputs soft information and show that post-selecting on decoder uncertainty improves logical error rates from 0.3459(33) (no post-selection) to 0.0494(48) with a 10% survival rate. We compare to Tesseract and a sliding-window lookup table decoder. Furthermore, we show how to adapt color-to-surface code lattice surgery to larger distances and to yoking of the surface code, accounting for the different boundary orientations between rotated surface code with canonical syndrome extraction and triangular color code with superdense syndrome extraction on a square lattice. We benchmark the full circuits in simulation, and also perform stability simulations of the merge steps. Finally, we explore using a simple effective logical error model to estimate the logical error rates of larger circuits. Effective models enable fast cost estimation for optimization and compilation, including for decisions on when to switch between codes.",
-   "genre_ids": [
-    "ft",
-    "qec"
-   ]
-  },
-  {
-   "arxiv_id": "2612.31381",
-   "title": "Benchmarking Measurement-Based and Measurement-Free Quantum Error Correction: Logical Correctness, Hardware Performance, and Fault Sensitivity",
-   "authors": [
-    "Pradip Bhattarai",
-    "Sangchul Oh"
-   ],
-   "published_at": "2026-12-18T00:30:09Z",
-   "abstract": "Measurement-based (MB) quantum error correction employs syndrome measurements and classical feed-forward, whereas measurement-free (MF) recovery uses syndrome-conditioned coherent operations. We experimentally benchmark both approaches using three-qubit repetition and nine-qubit Shor codes on IBM superconducting processors. For the three-qubit codes, MB achieves higher aggregate population fidelity, while the angular bit-flip fidelity difference is not statistically resolved. For the nine-qubit Shor code, conventional Exact MF achieves mean population and full-state fidelities of 0.8435 and 0.6125, compared with 0.7881 and 0.5459 for MB, respectively, in separate hardware campaigns. In an independent six-state, single-error-location benchmark, decode-first MF increases mean full-state fidelity from 0.6359 to 0.8529 relative to conventional Exact MF, while reducing CZ count by 76.03\\% and transpiled circuit depth by 69.22\\%. Within this benchmark, fidelity gains associated with recovery ordering exceed the corresponding MB-MF differences. Ideal recovery controls and circuit-level fault analysis distinguish logical correctness, population agreement, full-state preservation, and fault tolerance. Although hardware and compilation differences preclude an architecture-only causal interpretation, these results highlight recovery ordering as a key design consideration for hardware-efficient terminal logical recovery.",
-   "genre_ids": [
-    "qec",
-    "ft"
-   ]
-  },
-  {
-   "arxiv_id": "2612.29855",
-   "title": "New classes of n-to-1 mappings over finite fields and their applications in linear codes",
-   "authors": [
-    "Ziling Heng",
-    "Qin Du"
-   ],
-   "published_at": "2026-12-18T01:26:17Z",
-   "abstract": "Constructing $n$-to-$1$ mappings over finite fields, as a generalization of permutation polynomials, has recently attracted considerable research interest. Given their important applications in coding theory, cryptography, finite geometry, and combinatorial design, the construction of new $n$-to-$1$ mappings is of both theoretical and practical value. Motivated by this, we construct several classes of $n$-to-$1$ mappings of the form $f(x)=\\mathrm{Tr}_{q^l/q}(H(x))+cx$. By analyzing the solution structures of the associated equations, we prove that these functions are $n$-to-$1$ under suitable parameter conditions and that some of them are permutation polynomials. Our constructions are very generic in the sense that they contain many known constructions as special cases. Furthermore, using the Walsh transform and trace properties of these $n$-to-$1$ mappings, we construct several classes of linear codes and determine their parameters and weight distributions. The results demonstrate that some of these codes are simultaneously minimal and self-orthogonal, which makes them applicable to secret sharing schemes and quantum codes. In particular, we derive several new families of projective three-weight binary linear codes that can be used to construct association schemes.",
-   "genre_ids": [
-    "qec"
-   ]
-  },
-  {
-   "arxiv_id": "2612.31036",
-   "title": "Benchmarking and improving decoder confidence for quantum LDPC codes",
-   "authors": [
-    "Takumi Akiyama",
-    "Keisuke Fujii"
-   ],
-   "published_at": null,
-   "abstract": "Decoder confidence is useful for reducing logical error rates through post-selection. For quantum low-density parity-check (QLDPC) codes, however, the performance gap between post-selection using heuristic decoders and post-selection based on the logical gap remains unclear due to the high computational cost of obtaining the logical gap. We compute the logical gap exactly using integer linear programming and compare the post-selection performance of existing methods. In circuit-level memory simulations of the [[72, 12, 6]] bivariate bicycle code, conventional forced gap with BP-LSD and Relay-BP yields accepted-shot logical error rates approximately 18 and 11 times those obtained using the logical gap, respectively, at abort rates near 5%. Under the same decoder parameter settings, argument reweighting (AR) outperforms conventional forced gap for both decoders. By examining candidate selection in conventional forced gap, we find that reselecting a lower-weight competing correction discards information about the baseline decoder's failure to find a minimum-weight correction. Motivated by this observation, we introduce the anchored forced gap, which retains the baseline correction and computes the signed weight difference between the lowest-weight competing candidate and the baseline. At similar abort rates, anchoring reduces accepted-shot logical error rates by factors of approximately 4.2 and 5.5 for BP-LSD and Relay-BP, respectively, achieving performance comparable to AR without additional decoding runs relative to conventional forced gap. These results demonstrate that reconsidering how heuristic decoding candidates are used for correction selection and confidence calculation can improve post-selection performance.",
-   "genre_ids": [
-    "qec"
-   ]
-  },
-  {
-   "arxiv_id": "2612.30517",
-   "title": "Learning an adaptive strategy for stabilizer measurements in quantum error-correcting codes",
-   "authors": [
-    "Xiaotian Nie",
-    "Yuqing Wang",
-    "Tao Zhang",
-    "Linghui Chen"
-   ],
-   "published_at": null,
-   "abstract": "Quantum error correction relies on repeated stabilizer measurements to detect errors, yet those measurement circuits are themselves noisy. Measuring too frequently adds gate and readout errors, while waiting too long allows idle errors to accumulate unobserved and leaves too little syndrome information for reliable decoding. Here we train a reinforcement-learning policy that adaptively chooses when and where to measure stabilizers based on the observed measurement history. Since adaptive schedules produce sparse, irregular records, we design STGNN-D, a spatiotemporal graph neural network with dual temporal attention that separates the background timeline from actual measurements, jointly serving both the policy and the decoder. In circuit-level simulations of rotated surface-code memories, the learned policy measures only 17% of stabilizers while reducing the storage-averaged logical error probability by about 30% relative to optimized periodic extraction and the best heuristic baseline. Two distinct measurement patterns emerge from reinforcement learning: sparse inspection of quiet stabilizers and dense follow-up after recent local events. These results establish adaptive measurement selection as a trainable component of quantum error correction that improves logical protection at low measurement overhead.",
-   "genre_ids": [
-    "qec"
-   ]
-  },
-  {
-   "arxiv_id": "2612.31343",
-   "title": "Flexible quantum error correction in silicon",
-   "authors": [
-    "IBM Silicon Spin Qubit Team",
-    "Michael Abraham",
-    "Edwin Acuna",
-    "Moonmoon Akmal",
-    "Carter Andrews",
-    "Hussein P. Anton",
-    "Katherine M. Beech",
-    "Aaron J. Bluestone",
-    "Jacob Z. Blumoff",
-    "Matthew G. Borselli",
-    "Brydon Boyd",
-    "Jacob T. Boyer",
-    "Peter D. Brewer",
-    "Steven L. Brown",
-    "Joseph D. Broz",
-    "Steven S. Bui",
-    "Tyler A. Cain",
-    "John B. Carpenter",
-    "Stephen Carr",
-    "Brittany E. Carter",
-    "Faustin W. Carter",
-    "Matthew D. Chambers",
-    "James M. Chappell",
-    "Kevin C. Chen",
-    "Maxwell D. Choi",
-    "Matthew N. H. Chow",
-    "Justin E. Christensen",
-    "Aaron M. Chronister",
-    "Andrew M. Clapper",
-    "Abigail A. Coker",
-    "Michael D. Cornelius",
-    "Gregory M. Crosswhite",
-    "Garrison M. Crouch",
-    "Stanislav Culaclii",
-    "Erik S. Daniel",
-    "Dominic Daprano",
-    "John K. David",
-    "Genalyn S. Devera",
-    "J. P. Dodson",
-    "Charles R. Elliott",
-    "Kevin Eng",
-    "Colin P. Feeney",
-    "David J. Fialkow",
-    "Dylan H. Finestone",
-    "Micha N. Fireman",
-    "Bryan H. Fong",
-    "Trevor M. Fowler",
-    "Richie Y. Fu",
-    "Zachary A. Geiger",
-    "Bradley W. Greene",
-    "Rafael Guerra Fuentes",
-    "Hrayr K. Gurgenian",
-    "Alex Hamill",
-    "Brooke M. Hardesty",
-    "Jim W. Harrington",
-    "Ben M. Harrison",
-    "Alex Hirman",
-    "Donald A. Hitko",
-    "Dominic M. Holloman",
-    "Daniel R. Hulbert",
-    "Jake M. Hundley",
-    "Eric B. Isaacs",
-    "Clayton A. C. Jackson",
-    "Paul C. Jerger",
-    "Barry Johnson",
-    "Aaron M. Jones",
-    "Michael P. Jura",
-    "Adour V. Kabakian",
-    "Tyler Keating",
-    "Joseph Kerckhoff",
-    "Andrey A. Kiselev",
-    "Patrick W. Krantz",
-    "Thaddeus D. Ladd",
-    "Sanaaya Lakdawala",
-    "Elias Lawson-Fox",
-    "Alwina R. Liu",
-    "Manny R. Macias",
-    "Theodore K. Macioce",
-    "Ryan M. Martin",
-    "Daniel S. Matic",
-    "Gavin C. Mazur",
-    "Ryan McGeehan",
-    "Olivia F. Means",
-    "Austin E. Meyer",
-    "Ivan Milosavljevic",
-    "Samuel Mumford",
-    "Tina Niknejad",
-    "Rebecca N. Nishide",
-    "Travis J. Norton",
-    "Andrew Pan",
-    "Winston Pouse",
-    "Eric M. Prophet",
-    "Megan Quach",
-    "Matthew D. Reed",
-    "Marcus D. Rentie",
-    "Alec T. Roberson",
-    "Zechariah Rogers",
-    "Golam Sabbir",
-    "Spencer A. Sager",
-    "Christopher D. Sanborn",
-    "Jonathan S. Sanchez",
-    "Rachel H. Sarmiento",
-    "Christian J. Schnaible",
-    "Cole Scott",
-    "Shay M. Seguin",
-    "Aaron Smith",
-    "Daniel E. Smith",
-    "James D. Soash",
-    "Kevin C. Staley",
-    "Andrea F. Su",
-    "June Suh",
-    "Bo Sun",
-    "Christopher M. Swank",
-    "Noah Swimmer",
-    "Mariano J. Taboada",
-    "Bryan J. Thomas",
-    "Yessica Torres",
-    "Alan Tran",
-    "Ivan Tran",
-    "Tommy P. Tran",
-    "James R. van Meter",
-    "Franklin Vartanian",
-    "Daniel Volya",
-    "Annette L. Wagner",
-    "Daniel R. Ward",
-    "Aaron J. Weinstein",
-    "Abigail L. Wessels",
-    "Thomas V. Westrick",
-    "Evan T. White",
-    "Randall M. White",
-    "Parker Williams",
-    "Catrina E. Wilson",
-    "Courtney P. Wilt",
-    "Matthew C. Wingert",
-    "Jacob H. Yeh",
-    "Clifford S. YoungSciortino",
-    "Andrew Ziegler"
-   ],
-   "published_at": null,
-   "abstract": "Quantum computers are expected to solve problems intractable for conventional machines, but their information is fragile. Quantum error-correcting codes address this fragility by encoding information redundantly across many physical qubits and repeatedly checking for errors with multi-qubit measurements that leave the encoded information intact. This requires both many qubits and the ability to realize the specific interactions each code demands. Cryogenically controlled silicon spin qubits can be manufactured and integrated at scale, but their dense wiring requirements steer system designs toward quasi-one-dimensional arrays, raising concerns about whether the requisite interactions are achievable. Here we demonstrate multi-round quantum error correction with three distinct codes (surface, color, and concatenated) on an exchange-only silicon processor whose native swap operation dynamically reconfigures connectivity. We additionally show that leakage can be effectively mitigated and, once detected, converted into more easily corrected erasure errors. We use repetition codes to suppress logical errors to fewer than one per million rounds of syndrome extraction, consistent with an error model parameterized with local characterization data. Finally, complementary stability experiments reveal rare, spatially localized but time-correlated errors that the model does not capture. These results demonstrate that manufacturable silicon arrays can support flexible, repeated error correction, and represent continued progress toward understanding their system-level performance.",
-   "genre_ids": [
-    "qec",
-    "ft"
-   ]
-  },
-  {
-   "arxiv_id": "2612.30444",
-   "title": "Scaling and Performance Limits of Distributed Surface Codes with Sparse Interconnects and Explicit Leakage",
-   "authors": [
-    "Xianglun Ma",
-    "Junyan Zhu",
-    "Tianhao Ren",
-    "Peihao Huang",
-    "Huixin Zhou",
-    "Qiuhao Chen",
-    "Feng Xiong"
-   ],
-   "published_at": null,
-   "abstract": "In a synchronous two-chip memory, even qubits far from the interface accumulate idle errors while remote gates run. In simulations with active leakage removal and 204-ns remote gates, increasing code distance $D$ from 7 to 11 reduces both the remote gate fraction and logical failure probability $P$. Yet for 60 microseconds of storage, the distributed-to-monolithic failure ratio at equal distance rises from 1.66 to 2.94. The lifetime gain $G_\\tau$ over one module falls from 1.18 to 0.67. At fixed timing and decoder priors, the slope of $\\ln[-\\ln(1-2P)]$ versus the remote Pauli noise multiplier scales approximately as $m/(DL)$, where $m$ counts remote gates per round and $L$ scales local noise. One baseline per implementation and basis captures layout and waiting costs. Across eight distance-11 implementations, the mean absolute prediction error is 0.29 percentage points. For a given decoder and link concurrency, we identify when only the merged memory meets the error budget in both bases. To our knowledge, this is the first circuit-level evaluation of sparse interchip links in superconducting surface-code memories to explicitly track leakage and its effects on remote gate partners.",
-   "genre_ids": [
-    "qec",
-    "ft"
-   ]
-  },
-  {
-   "arxiv_id": "2612.29725",
-   "title": "Shelob: Optimized Semantically Correct Lattice Surgery Compilation with ZX",
-   "authors": [
-    "Paige Raun",
-    "Mattias Ehatamm",
-    "Runzhou Tao"
-   ],
-   "published_at": null,
-   "abstract": "Quantum computing is entering a regime of fault-tolerant quantum computing (FTQC), characterized by performing reliable computation on inherently noisy quantum hardware by utilizing error-correction schemes such as the surface code. The leading protocol for computation on surface codes is lattice surgery, which involves \"merges\" and \"splits\" of surface code blocks resulting in stochastic corrections that later operations must account for. Most existing lattice surgery compilers do not account for merge corrections and schedule operations before the merges whose corrections they depend on, resulting in invalid surface code schedules. We present Shelob, the first routing-level surface code compiler that schedules by Pauli flow, taking full advantage of lattice surgery while remaining valid under merge corrections. To achieve this, Shelob lowers an input circuit to a semantically equivalent graph, identifies a dependency-respecting layered schedule, then routes lattice surgery operations using 3D routing techniques. Shelob's schedules are validated for equivalence and correctability and compared against four state-of-the-art compilers. Shelob performs $1.48\\times$ to $2.72\\times$ better than all other tools and validates each schedule against the input circuit and its Pauli flow, which together show it is correct on every measurement outcome.",
-   "genre_ids": [
-    "ft",
-    "qec"
    ]
   }
  ]

@@ -1,6 +1,32 @@
 {
- "generated_at": "2026-12-24T14:45:27Z",
+ "generated_at": "2026-12-25T07:40:55Z",
  "papers": [
+  {
+   "arxiv_id": "2612.40947",
+   "title": "From One-Bit Selection to Total Search with Few Solutions",
+   "authors": [
+    "Valery (Binyamin)",
+    "Grishin (Yohananov)",
+    "Aryeh Lev Zabokritskiy (Yohananov)"
+   ],
+   "published_at": null,
+   "abstract": "Suppose that for every $\\mathrm{TFNP}$ problem we can compute the first bit of some solution in polynomial time. We show that this one-bit selection hypothesis gives a polynomial-time algorithm for finding a whole solution when each input of length $n$ has $O(\\log n)$ solutions. For total nondeterministic polynomial-time transducers, whose outputs need not be efficiently verifiable, Fenner et al. showed that the same hypothesis suffices to select among constantly many distinct outputs. For polynomial-time computable bounds on the two counts, we prove that both thresholds are sharp even against polynomial-time quantum algorithms relative to a single computable oracle satisfying one-bit selection and $\\mathrm{P}=\\mathrm{BQP}=\\mathrm{NP}\\cap\\mathrm{coNP}=\\mathrm{QMA}\\cap\\mathrm{coQMA}$. If the solution bound $s(n)$ grows at most polynomially and $s(n)/\\log n$ is unbounded, we construct a problem on which each such algorithm succeeds with probability at most $2^{-\\Omega(s(n))}$ at infinitely many lengths.",
+   "genre_ids": [
+    "complexity"
+   ]
+  },
+  {
+   "arxiv_id": "2612.40068",
+   "title": "Exact Counting and Quantum Simulation on Grids and Graphs of Polynomial Growth",
+   "authors": [
+    "Kirill Osipov"
+   ],
+   "published_at": null,
+   "abstract": "For fixed $d\\ge1$ we compute any bit of the number of accepting $T$-step paths of a machine with one work head on $\\mathbb Z^d$ and a fixed number of read-only input heads in deterministic space $O((T\\log T)^{d/(d+1)})$, given binary $T\\ge\\max(2,|x|)$. This matches Loui's decision bound on the common model. Each history chooses a unique sparse cut by binary subdivision, certified by logarithmically many additive totals per cut. The bound extends to algebraic integer weights and exact scaled probabilities for terminally measured quantum machines with algebraic amplitudes. A witness of $q\\ge2$ qubits adds $O(q\\log q)$ space. The same bounds hold for effective graph tapes of ball growth $O(r^d)$ with a doubling metric. Growth alone costs one extra logarithm inside the power. On grids we remove the logarithm under separate restrictions on motion, persistent accesses or prediction errors. Unrestricted removal would give ordinary multitape count bits in $O(t/(\\log t)^{d/(d+1)})$ space.",
+   "genre_ids": [
+    "complexity"
+   ]
+  },
   {
    "arxiv_id": "2612.39574",
    "title": "Euclidean tensor geometry bounds fidelity of post-selected circuits",
@@ -189,52 +215,6 @@
    ],
    "published_at": null,
    "abstract": "We consider the problem of optimally encoding a qubit for a given noise channel. We show that deciding if a quantum channel can perfectly preserve a qubit is NP-hard. Equivalently, determining if the quantum independence number of a quantum graph is at least 2 is NP-hard. In addition, we provide two hierarchies of semidefinite programs converging from above to the optimal entanglement fidelity, applicable to both isometric and general encoders.",
-   "genre_ids": [
-    "qec",
-    "complexity"
-   ]
-  },
-  {
-   "arxiv_id": "2612.34989",
-   "title": "On the complexity of random circuit sampling under general single-qubit noise",
-   "authors": [
-    "Byeongseon Go",
-    "Hyunseok Jeong",
-    "Changhun Oh",
-    "Youngrong Lim"
-   ],
-   "published_at": "2026-12-21T15:14:10Z",
-   "abstract": "How much noise is sufficient to make random circuit sampling classically tractable? It has long been known that under depolarizing noise, the output of a sufficiently deep circuit approaches the maximally mixed state, making classical sampling trivial. This intuition breaks down for nonunital noise, which can decrease entropy and drive the output distribution far from uniform. We study circuits of $n$ qubits and polynomial depth $d$ with Haar-random gates and general single-qubit noise characterized by its dissipation $\\nu$ and bias $b$. We identify two complementary regimes for efficient classical sampling. For $nb^2=O(\\log n)$ and $nd\\nu\\ge C\\log[1/(\\epsilon\\delta)]$, our samplers achieve total variation error at most $\\epsilon$ with probability at least $1-\\delta$ over the circuit. They run in polynomial time at every depth on a 1D chain and at depth $d\\ge c\\log[n/(\\epsilon\\delta)]$ on a 2D grid and on independent uniform random perfect matchings. For fixed or inverse-polynomial $\\epsilon$ and $\\delta$, once the depth reaches this threshold, the last $O(\\log n)$ layers alone suffice for this accuracy on all three architectures, even when the output distribution's distance from uniform approaches one. Under complexity-theoretic assumptions, we establish a complexity transition at $\\nu=\\Theta(1/(nd))$ when the error and failure probability are fixed and $\\nu=\\Theta(\\log n/(nd))$ when both are inverse polynomial, matching the corresponding scales for depolarizing noise. At fixed noise strength, we obtain efficient sampling at every depth on a 1D chain for any nonunitary single-qubit channel. On a 2D grid and on arbitrary sequences of matchings, we give sufficient conditions for general single-qubit noise in terms of dissipation and the dependence of the final measurement on its input. For pure amplitude damping, decay probabilities of at least $0.929$ and $0.969$, respectively, suffice.",
-   "genre_ids": [
-    "complexity",
-    "nisq"
-   ]
-  },
-  {
-   "arxiv_id": "2612.33226",
-   "title": "Segment Lengths in Query-Optimal Exact Quantum Algorithms",
-   "authors": [
-    "Guoliang Xu",
-    "Haoyu Ren",
-    "Zhengyuan Liu",
-    "Yafei Zhang",
-    "Jiasheng Zhang"
-   ],
-   "published_at": "2026-12-20T13:03:32Z",
-   "abstract": "The exact version of Deutsch's algorithm computes the parity of two bits in one query. Three calls on disjoint pairs give an optimal test for even parity on six bits. If we also reject the two constant strings, the three pairwise XORs no longer suffice, yet the exact quantum query complexity remains three. We prove that the modified test requires exactly four queries if only classical information passes between queries. The modified test is $F_3$, where $F_m$ accepts exactly the $2m$-bit strings of weight $m\\pm1$ for $m\\ge2$. A reset discards all quantum information and retains only a classical record. Requiring a reset between consecutive queries raises the known minimum of $m$ queries to $m+1$ for $m\\ge3$ and leaves it unchanged for $m=2$. Resets divide a run into segments. Let $L$ be the number of queries in the longest segment. Among exact algorithms using at most $m$ queries, the minimum worst-case value of $L$ is $m-1$ for $2\\le m\\le11$ and $m$ thereafter. This holds whether each length is fixed at segment entry or chosen adaptively. In every query-optimal algorithm for $F_m$, each accepting path uses all $m$ queries. We characterize the distributions of ordered segment lengths attainable by adaptive resets on uniformly random accepting inputs. For $m\\ge12$, adaptivity reduces the minimum mean of $L$ on these inputs from $m$ to $4\\ln m+O(1)$. On the uniform Boolean cube, with early termination allowed under both rules, the minimum falls from $4m/5+O(1)$ to $2m/15+O(1)$. The ratio of the adaptive to the fixed-length minimum on the cube thus tends to $1/6$.",
-   "genre_ids": [
-    "algo",
-    "complexity"
-   ]
-  },
-  {
-   "arxiv_id": "2612.32534",
-   "title": "Tight Bounds on Information Transport in Three-Dimensional Quantum Memories",
-   "authors": [
-    "Aryaman Katoch"
-   ],
-   "published_at": "2026-12-19T19:46:34Z",
-   "abstract": "In a quantum memory of distance $d$, a single layer crossing a plane can reveal as much information as $\\Theta(\\sqrt{d})$ rounds of sustained transport at unit speed. For three-dimensional local commuting-projector codes, we bound the receiving half-space's gain in mutual information with a reference by $O(A/\\sqrt{d}+AcT/d)$ bits in $T$ rounds. Here $c$ bounds signal speed and $A$ bounds the cross section within causal reach. The code assumptions apply only to the initial encoding. Layer codes attain both scalings. One face reveals $\\Theta(A/\\sqrt{d})$ logical bits, while counterpropagating blocks deliver $\\Theta(A/d)$ qubits per round in each direction.",
    "genre_ids": [
     "qec",
     "complexity"

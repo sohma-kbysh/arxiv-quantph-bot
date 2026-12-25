@@ -1,6 +1,22 @@
 {
- "generated_at": "2026-12-24T14:45:27Z",
+ "generated_at": "2026-12-25T07:40:55Z",
  "papers": [
+  {
+   "arxiv_id": "2612.40449",
+   "title": "A Simulated Single-Qubit Quantum Random Number Generator with Closed-Loop Calibration and Toeplitz Extraction under Gate Over-Rotation, Drift and Readout Memory",
+   "authors": [
+    "Ragul M",
+    "Midhun V",
+    "Rishikesh M",
+    "Aswani Kumar Cherukuri"
+   ],
+   "published_at": null,
+   "abstract": "Quantum random number generators (QRNGs) that prepare a single qubit in an equal superposition and measure it are simple, but gate over-rotation, calibration drift and readout memory bias the raw stream and correlate successive bits. This work studies a single-qubit Ry(pi/2) generator simulated in Qiskit Aer, where measurement outcomes are drawn by the simulator's classical pseudo-random number generator, so the bits carry the correct quantum distribution but are not drawn from a physical quantum source. A hidden fault model combines a 12 degree over-rotation, a 10 degree sinusoidal drift and a readout memory q = 0.25, giving a raw lag-1 correlation of 0.11 and a Markov min-entropy of 0.50 bits per bit. A two-stage correction is evaluated: closed-loop calibration estimating the rotation error every 500 bits by inverting the Born rule, theta-hat = 2 arcsin sqrt(p-hat), then Toeplitz extraction sized by a NIST SP 800-90B min-entropy estimate. Across 20 trials of 20,000 bits in four fault scenarios, the method is the only one of six accepted in all four, retaining 0.71 bits per raw bit against 0.43 for extraction alone. Von Neumann and Peres debiasing fail once readout memory correlates successive bits. No security bound is proved for the closed-loop output.",
+   "genre_ids": [
+    "crypto",
+    "hardware"
+   ]
+  },
   {
    "arxiv_id": "2612.38534",
    "title": "Bell's Inequalities: From Curiosity to Security",
@@ -300,125 +316,6 @@
    "published_at": "2026-12-19T15:39:18Z",
    "abstract": "Nonlocal correlations are the fundamental resource for device-independent quantum key distribution (DIQKD). Stronger nonlocality, in terms of larger violations of facet Bell inequalities, is generally associated with better nonlocal resources. However, the precise relationship between nonlocality and key generation is still not well understood. In this work, we demonstrate that DIQKD key activation can occur even with a strict decrease in the degree of nonlocality. Specifically, we construct a two-parameter family of quantum correlations for which the Brown-Fawzi-Fawzi (BFF) lower bound on the key rate vanishes. We show that a suitable wiring of two copies of these correlations yields a strictly positive BFF key rate over an open region of the parameter space. This activation occurs despite a strict reduction in the Bell inequality violation. We refer to this decrease of the Bell value of the correlation as nonlocality dilution. The mechanism behind this activation is the unequal reduction in Eve's and Bob's uncertainties about Alice's outcome under wiring. This demonstrates that an increase in the degree of nonlocality is not a necessary condition for key activation. Finally, we discuss a possible resource-theoretic interpretation of this key activation phenomenon.",
    "genre_ids": [
-    "crypto"
-   ]
-  },
-  {
-   "arxiv_id": "2612.31377",
-   "title": "Foundations of Quantum Card-Based Protocols",
-   "authors": [
-    "Yuji Hashimoto"
-   ],
-   "published_at": "2026-12-17T23:52:40Z",
-   "abstract": "In card-based cryptography, parties jointly compute a function using physical cards while keeping their inputs secret. We construct card-based protocols for a class of single-qubit circuits with classical inputs. The qubit starts in $|0\\rangle$. The gate set is $\\{X,Z,H\\}$. Each gate is either unconditional or controlled by a classical input bit. We encode each of the four possible states with two pairs of cards. We implement the gates by permuting the cards. We also simulate a measurement in the computational basis. The protocol outputs two face-down cards that form a commitment to a bit. This bit has the same distribution as the measurement outcome.",
-   "genre_ids": [
-    "crypto"
-   ]
-  },
-  {
-   "arxiv_id": "2612.34951",
-   "title": "Provably Fair Disappointment: You Still Didn't Win, but Now You Can Verify It",
-   "authors": [
-    "Iy\\'an M\\'endez Veiga"
-   ],
-   "published_at": "2026-12-21T14:58:17Z",
-   "abstract": "Every year on the 22nd of December, the Spanish Christmas Lottery gives away thousands of million of euros in prizes among the holders of 1807 winning numbers. Although the ceremony is public, broadcast live and supervised by officials, no one watching it can verify a posteriori that the winning numbers were drawn uniformly at random. Worse still, no one can rule out that somebody knew some of them in advance. We analyze the complete lists of winning numbers from 2011 to 2025 and find them compatible with an ideal uniform draw. However, we argue that statistical compatibility is not evidence of fairness. A perfectly predictable draw would pass the same statistical tests. We then formalize what it means for a lottery draw to be uniform, unpredictable and publicly verifiable, and propose a protocol that meets these requirements by combining two independent sources of randomness: the public randomness beacon produced by the drand quicknet network of the League of Entropy, and fresh randomness produced on site by a quantum random number generator, committed to before the beacon round is released. Anyone who knows which commitment was shown during the live broadcast can verify the outcome of the draw from a short public transcript. The draw remains uniform and unpredictable as long as at least one of the two sources is honest, and more than two thirds of a small group of independent custodians, who prevent the operator from aborting the draw, are honest too. In particular, an adversary who fully compromises the drand network learns nothing about the winning numbers, which greatly reduces the incentive to attack, bribe or take down the randomness beacon. We conclude with a discussion of the limitations of the protocol and open problems, most notably the migration to a post-quantum randomness beacon.",
-   "genre_ids": [
-    "crypto"
-   ]
-  },
-  {
-   "arxiv_id": "2612.32491",
-   "title": "Sending-or-not-sending quantum key distribution: An effective-measurement approach",
-   "authors": [
-    "Georgi Bebrov"
-   ],
-   "published_at": "2026-12-19T18:39:57Z",
-   "abstract": "We investigate sending-or-not-sending (SNS) quantum key distribution using an effective-measurement approach. The signal alphabet comprises the vacuum state and two coherent states of opposite phases, with an adjustable phase-selection probability. Using the source-replacement scheme, we express the conditional entropy of Alice's raw bit given Eve's quantum information in terms of the conditional density operator of Alice and Bob. The analysis is conducted in the asymptotic regime under collective attacks and requires neither explicit tagging of the optical states nor single-photon phase-error estimation. We primarily consider key generation from exclusive clicks at the destructive output port, for which the raw bits are equiprobable and error free in the ideal fixed-phase scenario. Numerical results characterize the rate--distance behavior under attenuation, detector inefficiency, dark counts, and residual phase mismatch. Comparisons with the two-port realization, conventional SNS, and phase-matching quantum key distribution illustrate the phase-mismatch tolerance under the specified optical and resource assumptions. Complete characterization of the effective measurement is assumed; a finite-test-state security analysis remains open.",
-   "genre_ids": [
-    "crypto"
-   ]
-  },
-  {
-   "arxiv_id": "2612.31758",
-   "title": "EMS: an entropy microservice management system for attested multi-source randomness",
-   "authors": [
-    "Ziqing Guo",
-    "Anthony Lawrence"
-   ],
-   "published_at": "2026-12-18T23:44:16Z",
-   "abstract": "It is well known that random bits close to uniform can be extracted from an imperfect source, provided that the source contains somewhat more unpredictability, measured by its min-entropy, than the number of bits taken out. In this paper we describe the Entropy Microservice Management System (EMS), a service that applies this principle to several quantum and classical sources of randomness at once. EMS collects samples from the sources, checks them with continuous health tests, and releases m random bits once the min-entropy credited to the collected samples reaches m + 160 bits. Each response comes with a digitally signed receipt that names the sources used and the credited min-entropy, so that the origin of the bits can be checked later. We show that, when the samples of several sources are combined in a way that keeps each of them recoverable, the combined input is at least as unpredictable as the best single source. As an application, we obtain a simple rule for how many bytes to take from each source so that one uncompromised source is sufficient. We also report measurements of the running service: the time spent on each step of a 32-byte request (about 10 {\\mu}s to produce the bits and 28 {\\mu}s to sign the receipt with a conventional signature scheme, or 0.82 ms with a post-quantum scheme), the min-entropy credited for seven combinations of sources, a check of 1000 consecutive outputs of the public randomness beacon of the service, and samples taken with error-detecting codes on a 54-qubit superconducting quantum processor.",
-   "genre_ids": [
-    "crypto"
-   ]
-  },
-  {
-   "arxiv_id": "2612.31219",
-   "title": "Three-Time Predictability and Quantum Random Number Generators",
-   "authors": [
-    "Francesco Carli",
-    "Dario Melegari",
-    "Paolo Solinas"
-   ],
-   "published_at": null,
-   "abstract": "We propose a scheme for generating and certifying randomness in a quantum system by extending predictability---the ability to predict measurement outcomes with certainty---to three-time sequential measurements. Previous approaches based on two-time predictability link randomness certification to violations of Leggett--Garg inequalities, which provide sufficient but not necessary conditions for detecting quantum effects. We introduce three-time predictability and relate it to a criterion that is necessary and sufficient for detecting quantum effects within the framework considered. We derive a tight lower bound on the min-entropy of three binary outcomes as a function of the violation of a three-time no-signaling-in-time condition. We illustrate the framework using a single qubit undergoing unitary evolution and sequential projective measurements. For this model, the three-time scheme saturates the bound and attains the maximum possible min-entropy of $3$ bits per outcome sequence. It also certifies quantum effects throughout the evolution parameter ranges. By comparison, the two-time scheme reaches at most $\\log_2(8/3)\\simeq1.415$ bits, approximately $71\\%$ of its maximum possible value of $2$ bits, and certifies randomness only over a restricted range of evolution parameters.",
-   "genre_ids": [
-    "foundations",
-    "crypto"
-   ]
-  },
-  {
-   "arxiv_id": "2612.30233",
-   "title": "Towards evaluation-ready QKD key rates: Lessons and open questions from an AI-developed QKD security proof and numerical key rate engine",
-   "authors": [
-    "Elias X. Huber",
-    "Becca Verghese",
-    "Matthieu Croci",
-    "Michael Kasper",
-    "Marco Tomamichel",
-    "Ernest Y. -Z. Tan",
-    "Ian George"
-   ],
-   "published_at": null,
-   "abstract": "Certifying a quantum key distribution (QKD) system requires a key rate backed by a complete security proof accounting for device imperfections and finite-size effects, with assumptions mapped to and tested on the real implementation. European cybersecurity agencies have judged that these requirements are not yet met. This whitepaper explores ideas towards such key rates, and the lessons and open questions from one attempt to realise these ideas with AI agents. We propose and implement three main design choices. First, the security proof and the code implementing its key rate are closely linked. Second, we track and then report all assumptions in a key rate report. Third, protocol and device models are treated as user inputs to, but separated from, the key rate calculation itself. CERTIQS-KEY, an open-source key rate engine prototype drafted by AI agents, demonstrates these proposals. It computes fixed-length, finite-size key rates for discrete-variable protocols, with implemented examples for BB84, decoy-state BB84 and BBM92. Its modular architecture uses the methods and formalism of the OpenQKDSecurity framework and supports various device imperfections. The input format to the software aims to be accessible to QKD engineers with no background in security proofs. For the current prototype presented in this whitepaper, human review has been limited and no formal verification has (yet) been implemented. We discuss what trusting AI-developed security proofs would require, the role that remains for human expertise, and implications for certification and protocol standards. We thereby hope to stimulate discussion between QKD vendors and engineers, security evaluators and certification bodies, and security proof experts.",
-   "genre_ids": [
-    "crypto"
-   ]
-  },
-  {
-   "arxiv_id": "2612.29498",
-   "title": "Spectral and temporal optimization of quantum key distribution in optical fibers with bidirectional classical traffic",
-   "authors": [
-    "Maciej Wi\\'sniewski",
-    "Artur Czerwinski"
-   ],
-   "published_at": null,
-   "abstract": "Sharing optical fibers with classical traffic requires quantum key distribution (QKD) systems to balance signal acceptance against background noise. We develop an analytical framework for optimizing the spectral and temporal properties of single-photon QKD in the presence of spontaneous Raman scattering, channel crosstalk, and detector dark counts. We identify a scaling property that reduces the joint optimization of the photon spectral width, optical filter bandwidth, and detection window duration to a one-dimensional maximization. We further derive analytical bounds on the maximum QKD transmission distance in the presence of Gaussian timing jitter and establish a criterion for selecting the optical filter bandwidth. We numerically investigate quantum channels at 1548 nm and 1310 nm coexisting with bidirectional classical signals at 1550 nm. Under ideal timing conditions and 90 dB channel isolation, joint optimization extends the maximum QKD distance relative to fixed settings by an average of 33.8% and 57.7% at 1548 nm and 1310 nm, respectively, over five classical launch powers ranging from 0.1 to 10 mW. A suitably selected fixed filter reproduces the fully optimized transmission distances to within 1 km when the remaining two parameters are optimized. By combining the analytical condition for a positive secret-key yield with the classical receiver sensitivity, we determine the regions of feasible coexistence and identify the regime in which Raman scattering limits the benefits of improved channel isolation. These results provide quantitative design criteria for spectral filtering, temporal selection, and channel isolation in shared-fiber quantum and classical communication systems.",
-   "genre_ids": [
-    "crypto"
-   ]
-  },
-  {
-   "arxiv_id": "2612.30188",
-   "title": "FockQKAN: Quantum Photonic Kolmogorov-Arnold Networks",
-   "authors": [
-    "Yu-Chao Hsu",
-    "Kai-Ming Wu",
-    "Jiun-Cheng Jiang",
-    "Chun-Hua Lin",
-    "Yun-Yuan Wang",
-    "Tzung-Chi Huang",
-    "Tai-Yue Li",
-    "Simon See",
-    "Kuan-Cheng Chen",
-    "Samuel Yen-Chi Chen",
-    "En-Jui Kuo",
-    "Hsi-Sheng Goan"
-   ],
-   "published_at": null,
-   "abstract": "Quantum-inspired Kolmogorov-Arnold networks (QKANs) use efficiently simulable single-qubit data re-uploading circuits to construct learnable edge functions. Building on this approach, we introduce FockQKAN, a photonic extension that implements these functions through data re-uploading in fixed-photon-number Fock space. The architecture alternates trainable linear-optical interferometers with mode-dependent phase encoding while preserving the edge-based structure of QKAN. In the single-photon regime, a photon distributed across $M$ optical modes encodes a $d=M$ qudit, providing a setting for investigating how Hilbert-space dimension shapes the spectral inductive bias of the activation functions. For the fixed phase-encoding scheme considered here, Fourier analysis gives a maximum candidate frequency of $rN(M-1)$ for $N$ photons, $M$ modes, and $r$ encoding stages. Photon number and mode count therefore provide complementary resources for broadening the candidate spectrum at fixed encoding depth, while attainable Fourier coefficients remain constrained by the input state, optical transformations, and observable. Exact classical simulations on three Feynman regression benchmarks and experimental datasets for quantum key distribution and quantum sensing show task-dependent predictive improvements for selected configurations. On the sensing benchmark, single-photon FockQKAN achieves 7.82% and 6.34% lower mean interpolation RMSE than approximately parameter-matched qubit QKAN and B-spline KAN baselines, respectively. These results extend the QKAN approach to higher-dimensional photonic activation models, providing a numerical foundation for future experimental investigations on optical quantum hardware.",
-   "genre_ids": [
-    "qml",
     "crypto"
    ]
   }

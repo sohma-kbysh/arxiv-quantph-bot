@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T10:51:43Z",
+ "generated_at": "2026-12-26T14:00:43Z",
  "papers": [
   {
    "arxiv_id": "2612.41253",
@@ -211,53 +211,6 @@
    ],
    "published_at": null,
    "abstract": "A small quantum register can encode many labels, but register width alone reveals little about predictive accuracy or implementation cost. This study evaluates fixed Householder circuits for categorical, ordinal, and binary decisions. A classical procedure fits the reflection vectors, and a deterministic decoder pools all measurement outcomes. The analysis derives exact gate counts and identifies when zero-padding leaves every class probability unchanged. On 2,000 synthetic decisions, noiseless simulation yielded 72.85% accuracy at seven qubits and 72.75% at eight. The paired 95% interval for the difference ranged from $-1.35$ to $1.50$ percentage points. Seven qubits required 50.6% fewer routed controlled-$Z$ gates on the selected subgraphs. On 3,080 Banking77 examples, expanding the register from seven to eight qubits with 127 hash buckets preserved every ideal prediction, while the dense implementation more than doubled its controlled-X count. Increasing the number of buckets to 255 at eight qubits raised ideal accuracy from 65.29% to 70.81%. A ten-qubit refit preserved all predictions at 255 buckets. With 1,023 buckets, ideal accuracy reached 75.62%, compared with 89.09% for logistic regression on the same features. On AG News, increasing both width and projection rank raised ideal accuracy by 2.68 points. At 4,096 shots, the sampled difference was $-0.14$ points. Under modeled gate errors, however, all three eight-qubit probes approached the class distribution of a maximally mixed register. These results separate the effects of feature dimension, circuit cost, sampling, and gate noise.",
-   "genre_ids": [
-    "qml"
-   ]
-  },
-  {
-   "arxiv_id": "2612.37745",
-   "title": "Learning to Control Topological Correlations in Superconducting Neural Fields",
-   "authors": [
-    "A. Bar{\\i}\\c{s} \\\"Ozg\\\"uler"
-   ],
-   "published_at": null,
-   "abstract": "We control vortex pairing in simulated multiterminal Josephson junction arrays while keeping the distribution of global coherence close to a prescribed target. A neural controller inspects each phase configuration before choosing a perturbation. Its task is to set how often every possible pairing of vortices and antivortices requires at least one long link. Near the ordering crossover, the controller can make this event more frequent in fields of lower coherence or reverse the ordering. For both requests at two gate settings, simultaneous error bounds establish an advantage over every field-independent mixture of the same perturbations. An affine softmax controller with the same inputs performs comparably. The policies transfer between gates at the tested array size and crossover scale. Changing the size or temperature reduces their accuracy. We also prove an exact limit on inference from a binary phase measurement. Local readings predict vortex activity, yet reflection symmetry hides the direction of circulation even from a complete ideal binary snapshot. The array thus provides a model for topological neural network field theory in which the measurement limits and the attainable control can both be quantified.",
-   "genre_ids": [
-    "qml",
-    "hardware"
-   ]
-  },
-  {
-   "arxiv_id": "2612.36780",
-   "title": "MCNN-QMTE: Multi-Scale Convolutional Neural Network via Quantum Multi-Depth",
-   "authors": [
-    "Dongmei Wei",
-    "Hanxiu Xu",
-    "Xuezheng Xu",
-    "Junxiang Wang",
-    "Cancan Chen",
-    "Jia Luo",
-    "Jiaying Wu"
-   ],
-   "published_at": null,
-   "abstract": "With the rapid development of deep learning in computer vision, image classification puts forward higher demands on feature extraction from models. Convolutional Neural Networks (CNNs) struggle to effectively capture the hierarchical structural information in image data due to their fixed kernel sizes and limited receptive fields. Moreover, existing quantum CNNs still face challenges with noise accumulation and training difficulties when deployed on Noisy Intermediate-Scale Quantum (NISQ) devices. Therefore, we propose a Multi-Scale Convolutional Neural Network via Quantum Multi-Depth Tree-Structured Encoding (MCNN-QMTE). The QMTE is designed by constructing binary trees of various depths in parallel, which significantly improves the ability for this model to capture nonlinear features and cross-scale relational information in images. Meanwhile, the MCNN is introduced to remarkably develop the ability of this model to represent spatial features in images. Furthermore, the quantum circuit requires only four qubits, making it highly suitable for NISQ devices. Experimental results show that MCNN-QMTE achieves the validation accuracies of 99.51%, 94.36%, and 87.73%, significantly outperforming prevalent models. This paper presents a practical framework for implementing a hybrid quantum-classical model in NISQ environment for visual tasks.",
-   "genre_ids": [
-    "qml",
-    "nisq"
-   ]
-  },
-  {
-   "arxiv_id": "2612.35740",
-   "title": "Does Quantum Advantage Survive Classical Baseline Tuning? ECG and Collider Anomaly Detection",
-   "authors": [
-    "Georgios Kritopoulos",
-    "Georgios Neofotistos",
-    "Georgios D. Barmparis",
-    "Giorgos P. Tsironis"
-   ],
-   "published_at": null,
-   "abstract": "Quantum kernels are sometimes reported to outperform classical methods, but some comparisons rely on untuned classical baselines or random data splits. We test this claim on ECG and Collider anomaly detection. A convolutional autoencoder compresses each heartbeat into a latent vector, an eight-qubit feature map embeds it, and the resulting fidelity kernel is used in a one-class support vector machine trained on normal beats only. We use the MIT-BIH and PTB-XL databases with patient-disjoint training, validation and test sets. The hyperparameters of every detector are chosen on the validation patients, using their labelled anomalies. Following the default setting of the released code of Belis et al., the test patients are then scored once, after an earlier exploratory run, on a balanced sample of 720 events in five folds, for five repeats with different random-number-generator (RNG) seeds. On MIT-BIH the best quantum kernel reaches an AUC of 0.821 (95% CI 0.728 to 0.898). This is not distinguishable from the best-tuned classical kernel (difference-0.003, CI-0.038 to 0.034). We detect no effect of entangling gates on either dataset, although the intervals allow effects of up to about 0.05. On PTB-XL the quantum kernel beats an untuned RBF kernel by 0.083, but not a tuned one, and it stays below an RBF trained on all data (-0.050). On PTB-XL the apparent advantage therefore depends on how carefully the classical baseline is tuned. The reconstruction error of the autoencoder alone has the highest AUC on MIT-BIH (0.872). A reassessment of the original LHC benchmark reproduces its reported quantum-default-RBF gap, but finds that it does not persist in AUC against a validation-tuned classical RBF and Laplacian kernels in the examined settings.",
    "genre_ids": [
     "qml"
    ]

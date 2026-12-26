@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T10:51:43Z",
+ "generated_at": "2026-12-26T14:00:43Z",
  "papers": [
   {
    "arxiv_id": "2612.40263",
@@ -110,21 +110,6 @@
    "published_at": "2026-12-23T04:02:02Z",
    "abstract": "Bitcoin's transition to post-quantum (PQ) signatures can expose coins during coexistence and strand owners when older spending paths retire. We define six consensus states with separate authorisation and continued-access conditions. In Tamarin models, a hybrid spend can disclose a curve key that still unlocks a live curve-only leaf, including in outputs built on the Waystone proposal if a wallet shares one P-521 key across both paths. In the enumerated leaf language, no fixed policy both resists a joint break of the curves and leaves a usable signing set after loss of its sole PQ credential. We replay 3,393 days of historical fees on 169.86 million outputs at height 900,000. With assumed 18 per cent dormancy, 109 virtual bytes (vB) per migrated input and a 10 per cent fee budget, 45.20 per cent of original outputs move. Outputs of exactly 546 satoshis make up 29 per cent of that population. A 25 per cent budget reaches an illustrative target of 80 per cent of value and 60 per cent of outputs on day 3,244. It misses that target when the fee record is reversed and within the 550 days of fees after the snapshot. At that crossing, only 38.252 per cent of originals can individually fund a later 2,136-vB PQ spend at 0.5 sat/vB. We also test our own experimental rules in patched Bitcoin Core on regtest. A cutoff that checked only the witness version accepted a migration into an output that could no longer be spent. A holder of the compromised legacy key registered a rival recovery claim and recovered the coins. A transaction admitted under our relaxed relay policy broke block-template construction at activation. Later test rules fixed the destination and template faults, but the ownership conflict remained. The findings apply to the stated symbolic models, adoption and fee assumptions and isolated regtest chains.",
    "genre_ids": [
-    "pqc"
-   ]
-  },
-  {
-   "arxiv_id": "2612.35946",
-   "title": "When Delsarte meets Regev: a quantum algorithm for sampling dual points from Homogeneous spaces",
-   "authors": [
-    "Thomas Debris-Alazard",
-    "Maxence Jauberty"
-   ],
-   "published_at": "2026-12-21T22:24:32Z",
-   "abstract": "Regev's quantum reduction has proved to be a fundamental quantum algorithm in cryptography, but also in quantum computing. This reduction demonstrated that Learning With Errors (LWE) is a problem particularly well-suited to cryptography by identifying its source of hardness and thereby providing strong guarantees regarding its difficulty. Regev's framework has also proved to be useful in demonstrating quantum advantages. We extend Regev's reduction to a much more general context using objects from Delsarte's association scheme theory, in particular Gelfand pairs and Fourier theory derived from homogeneous spaces via representation theory. We obtain a quantum reduction which identifies the Learning With Orbits (LWO) problem and its source of hardness. LWO is a problem parametrized by the choice of a group and a set on which it acts. We show how to make this choice in order to recover LWE, but also problems that appear unrelated, such as deciding whether two Euclidean lattices or two linear codes are isometric, as well as problems whose hardness is used as a security assumption in multivariate- and isogeny-based cryptography. Therefore our quantum reduction makes it possible to identify the source of hardness for the vast majority (if not all) of the problems used in quantum-safe cryptography. Another of our contributions is to show how to use Sendrier's support-splitting algorithm as well as the quantum Fourier transform over $\\mathbf{GL}_{n}(\\mathbb{F}_2)$, to obtain in sub-exponential time a quantum sampler that would, in principle, require exponential time in the classical setting. This thus demonstrates how our approach can be used to achieve potential new quantum advantages. These are preliminary results. Our quantum algorithm offers a huge degree of freedom: to be instantiated, it requires only a homogeneous space, that is, a group acting transitively on a set.",
-   "genre_ids": [
-    "algo",
-    "qec",
     "pqc"
    ]
   }

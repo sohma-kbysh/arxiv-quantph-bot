@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T14:38:27Z",
+ "generated_at": "2026-12-26T07:08:55Z",
  "papers": [
   {
    "arxiv_id": "2612.40447",
@@ -252,50 +252,6 @@
    "abstract": "Security proofs for quantum key distribution usually assume that an eavesdropper, Eve, knows nothing about the basis or the bit chosen by the sender, Alice. Yet quantum state preparation is inherently a physical process that generically emits electromagnetic and gravitational radiation. The electromagnetic part can be screened passively by a (super)conductor; only information about the total charge leaks out, and it cannot carry a qubit, as superselection rules forbid superpositions of different charges. Gravity differs on both counts: there is no negative mass, hence no gravitational conductor for passive screening, and its Poincar\\'e charges---energy, momentum, and angular momentum---are not superselected and can therefore carry qubits. Gravitational leakage is thus a side channel that Alice cannot passively shield. Using the BB84 protocol as a testing ground, we ask how much Eve can learn about Alice's bit solely from gravitational leakage, without ever directly intercepting Alice's signal. We work this out for a simple, concrete preparation and determine how the leak scales with the size of Alice's control apparatus and the duration of her control pulse. For this toy model, Eve can guess the bit with an advantage of order $t_{\\mathrm{P}}/t_{\\mathrm{g}}$, where $t_{\\mathrm{P}}$ is the Planck time and $t_{\\mathrm{g}}$ the duration of the control pulse---negligible in practice, but nonzero in principle.",
    "genre_ids": [
     "crypto"
-   ]
-  },
-  {
-   "arxiv_id": "2612.32467",
-   "title": "Verifiable Sampling for Large Language Models",
-   "authors": [
-    "Ziqing Guo",
-    "Anthony Lawrence",
-    "Ziwen Pan"
-   ],
-   "published_at": "2026-12-17T04:13:23Z",
-   "abstract": "We study how a third party can verify that an output of a large language model (LLM) was sampled without bias from the model and decoding settings to which it is attributed. This claim underlies benchmark scores, reinforcement-learning rollouts, and synthetic data, but it cannot currently be checked because the sampling randomness is private. We propose VeriSample, a protocol in which the prover, the party that runs the model, commits to the model, prompts, and settings before a public randomness beacon, optionally a quantum-certified one, releases the value that determines the sampling noise. A verifier then recomputes every token choice with one forward pass, using a margin $\\delta$ that tolerates numerical differences between hardware and software stacks. We prove that this margin lets the prover bias its choice among outputs of $n$ tokens by at most a factor $e^{\\delta n}$, independently of vocabulary size. We find that, on a small code model, VeriSample accepts every correctly sampled output and rejects every output produced with a self-chosen seed, a misreported temperature, a substituted model, or injected tokens.",
-   "genre_ids": [
-    "crypto"
-   ]
-  },
-  {
-   "arxiv_id": "2612.34552",
-   "title": "A Permutation-Aware Deterministic Quantum Key Distribution Protocol in High-Dimensional Multi-Qudit Systems",
-   "authors": [
-    "Neha Bag",
-    "Rohit Sarma Sarkar",
-    "Avishek Adhikari"
-   ],
-   "published_at": "2026-12-21T11:19:11Z",
-   "abstract": "We introduce a novel QKD protocol in which information is encoded in the permutation structure of multi-qudit states rather than in individual subsystems. The protocol encodes secret information via permutation embedded in the ordering structure of \\(n\\)-qudit systems drawn from a subset of distinct-tuples, enabling intrinsic eavesdropping detection and key generation within the same measurement phase without auxiliary control modes. An explicit circuit-level realization is incorporated, wherein Bob encodes his message through a permutation unitary implemented via qudit SWAP gates, while Alice and Bob apply Haar-random unitaries to symmetrize the state space and conceal structural information. Security is analyzed under a symmetric universal quantum cloning attack model, with adversarial information bounded via Haar-averaged analysis and the Devetak--Winter rate. The protocol deterministically generates $\\log_2(n!)$ secret bits per successful round, eliminating basis sifting and reducing classical post-processing requirements. Our results demonstrate that permutation-based encoding, combined with Haar-randomization and circuit-level implementability, unifies key generation and security verification at a structural level, providing a scalable and efficient framework for high-dimensional QKD with improved resilience against cloning and man-in-the-middle attacks.",
-   "genre_ids": [
-    "crypto"
-   ]
-  },
-  {
-   "arxiv_id": "2612.32459",
-   "title": "Phase-error budgets and quantum memory control in decoy-state BB84 under temporally correlated noise",
-   "authors": [
-    "Jharold Axel Alvarez-Quichca",
-    "Gabriel Manayay-Cadillo",
-    "Rosario Mercedes Morales Orvezo",
-    "Freddy Herrera Cueva"
-   ],
-   "published_at": "2026-12-19T18:05:04Z",
-   "abstract": "In quantum repeaters and memory-assisted quantum key distribution (QKD), a node may need to store a qubit until a classical signal arrives. During storage, environmental noise randomizes the qubit phase. We study a decoy-state BB84 receiver that stores every qubit for a fixed time $\\tau$ before measuring it. Our question is how much residual memory phase error this receiver can tolerate at a target key rate, modeling memory noise as a Gaussian Ornstein--Uhlenbeck process. Under ideal dynamical decoupling (DD), the resulting phase error enters the key rate through vacuum-plus-weak-decoy estimation. Since DD acts only on the stored phase, the detection probabilities are unchanged and the raw decoy-state bound on the single-photon error rate varies linearly with the memory phase error. Inverting the asymptotic key rate and optimizing the source intensities gives a phase-error budget, the upper limit on residual memory error for exceeding the target rate. For example, at 140 km, more than ten secret bits per million emitted gates requires a residual phase-error probability below $P_{\\mathrm{crit}}\\approx0.2362\\%$. For memories with equal free-evolution error, the required control depends on the noise correlation time $\\tau_c$. No tested sequence meets this target at $\\tau_c=0.1\\tau$, and a single Hahn echo is enough at $\\tau_c=10\\tau$. In the intermediate case, $\\tau_c=\\tau$, CPMG-4 is the sequence with the fewest pulses that meets it, among Hahn echo and CPMG with 2, 4 or 8 pulses. At the same correlation time, with intensities optimized separately for each case, CPMG-4 extends the reach from 127.72 to 140.42 km. In addition, the distinct roles of decoy-state estimation and trusted-memory phase protection are illustrated by complementary PNS-inspired and effective intercept-resend tests. The results are conditional design requirements derived from an asymptotic key-rate bound.",
-   "genre_ids": [
-    "crypto",
-    "network"
    ]
   }
  ]

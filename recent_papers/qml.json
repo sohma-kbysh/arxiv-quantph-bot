@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T14:38:27Z",
+ "generated_at": "2026-12-26T07:08:55Z",
  "papers": [
   {
    "arxiv_id": "2612.41253",
@@ -301,68 +301,6 @@
    "abstract": "Large neural networks have been used as ans\\\"atze for ground states of quantum Hamiltonians, by optimising them with gradient descent on the variational energy. However, little is known about the dynamics of how properties of ground states are learned as a function of training time. In the setting of \"lazy\" wide networks, we study problems where the training dynamics can be understood in detail, and demonstrate that the network converges to the ground state as a power law in training time. This solvable reference allows us to build a picture of how neural networks learn quantum ground states for a variety of problems.",
    "genre_ids": [
     "nisq",
-    "qml"
-   ]
-  },
-  {
-   "arxiv_id": "2612.35464",
-   "title": "Statistical and numerical precision for scaling classical IQP training on GPUs",
-   "authors": [
-    "Oriol Ball\\'o-Gimbernat",
-    "Marcelo S\\'anchez",
-    "Fernando Vilari\\~no"
-   ],
-   "published_at": null,
-   "abstract": "Instantaneous quantum polynomial-time (IQP) circuits can be trained classically with the maximum mean discrepancy (MMD), even when sampling from them is conjectured to be hard. Each training step estimates the loss from two Monte Carlo averages, drawing reference samples for circuit expectations and observables for the kernel, while floating-point precision governs rounding error. In practice, however, counts are chosen heuristically and arithmetic is kept at full precision. Here we derive data-driven sampling counts and relate the required numerical precision to the loss attainable with finite data. Drawing as many reference samples as training points matches the worst-case standard error of the targets, while the effective dimensionality of the data under the kernel sets how many observables are needed. Most published IQP models we study use fewer reference samples and more observables than these scales prescribe. For the arithmetic, we show that training can use the low-precision tensor cores of modern graphics processing units (GPUs). Combining 16-bit (fp16) forward and 4-bit (NVFP4) backward inputs raises final $\\mathrm{MMD}^2$ by a median of at most 2.6% relative to fp32 across our benchmarks, while accelerating 1024-qubit training steps by $3.3\\times$ to $4.5\\times$ on NVIDIA Blackwell GPUs. Because the observable count applies to any sampled-observable MMD objective and mixed precision transfers to other classically trainable models, such as spectral Born machines, these results make large-scale classical training of quantum generative models practical on existing GPUs.",
-   "genre_ids": [
-    "qml"
-   ]
-  },
-  {
-   "arxiv_id": "2612.35169",
-   "title": "A unifying approach to generative denoising and classical and quantum annealing",
-   "authors": [
-    "Alfredo Fiorentino",
-    "Timo Reents",
-    "Filippo Montorsi",
-    "Enrico Drigo",
-    "Giovanni Pizzi",
-    "Federico Grasselli",
-    "Nicola Marzari"
-   ],
-   "published_at": null,
-   "abstract": "Finding the optimal atomic configuration under given thermodynamic or chemical conditions is a central challenge in materials science. A wide range of approaches has been proposed for this task, from simulated and quantum annealing to score-based denoising with generative models. However, no method is considered universally optimal, and systematic comparisons are often lacking, limiting our ability to understand, select, and improve these strategies. In this work, we propose a unifying perspective on annealing and denoising methods through a twofold analysis. First, we highlight their common adiabatic structure by using the mapping between the Fokker--Planck equation and an imaginary-time quantum evolution, whose Hamiltonian depends on the control parameter of each method. This unified adiabatic framework allows us to identify qualitative differences between the methods and to design more efficient control-parameter schedules for illustrative problems. Second, we analyze the properties of the force field driving the optimization. Simulated annealing, quantum annealing, and simulated quantum annealing rely on the Born--Oppenheimer potential, whereas score-based generative models are driven by the score, a data-dependent pseudo-force field. Taking silicon recrystallization as a challenging test case, we characterize the ruggedness of the score field and of a machine-learning interatomic potential through an analysis of local minima and diffusivity. This twofold analysis paves the way toward systematic improvements of control-parameter schedules and toward an informed choice of the most suitable landscape.",
-   "genre_ids": [
-    "nisq",
-    "qml"
-   ]
-  },
-  {
-   "arxiv_id": "2612.34612",
-   "title": "Quantum Epistasis Model: Learning Higher-Order Protein Fitness Dependencies from Pairwise Quantum Interactions",
-   "authors": [
-    "Muhammad Daud",
-    "Cedric Damour",
-    "Du Huynh",
-    "Jingbo Wang",
-    "Frederic Cadet"
-   ],
-   "published_at": "2026-12-21T11:59:46Z",
-   "abstract": "Reconstructing protein fitness landscapes from limited experimental measurements is challenging due to the combinatorial growth of genotype space and higher-order epistatic interactions. Walsh expansions provide an established framework for modeling these dependencies, but explicitly incorporating higher-order interactions increases the number of candidate features. We introduce the Quantum Epistasis Model (QEM), a supervised variational quantum framework that represents genotype-to-fitness relationships through computational-basis probabilities. QEM combines a parameterized epistatic phase Hamiltonian with continuous-time quantum-walk evolution on the genotype hypercube, allowing nonlinear fitness dependencies to emerge from pairwise phase interactions. Using progressive layerwise optimization, we evaluate QEM on the experimentally characterized mTagBFP2-mKate2 landscape of $2^{13}=8192$ genotypes. QEM achieves a test $R^2$ of 0.9384 using 106 variational parameters, outperforming pairwise Walsh regression and achieving accuracy comparable to third-order Walsh models. The nonlinear MoCHI benchmark achieves higher predictive accuracy with more parameters in the investigated pairwise configuration. Progressive layerwise optimization achieves approximately 26-fold lower training mean squared error than direct full-circuit optimization at depth $L=15$ in the investigated comparison. Walsh spectral analysis reveals higher-order components in the learned fitness representation despite the pairwise phase Hamiltonian. Removing these components increases test RMSE by 43.7\\%, demonstrating their contribution to predictive accuracy. These findings establish QEM as a structured quantum approach to epistatic fitness prediction, capable of generating useful higher-order dependencies without explicitly parameterizing higher-order phase interactions.",
-   "genre_ids": [
-    "qml"
-   ]
-  },
-  {
-   "arxiv_id": "2612.31419",
-   "title": "Amortized Quantum Layer Training for Language Models",
-   "authors": [
-    "Keun Jun Park",
-    "Hangyeol Park"
-   ],
-   "published_at": "2026-11-02T03:29:14Z",
-   "abstract": "The integration of quantum computing with large language models has been gaining significant research interest. Recent studies have shown that replacing linear projection layers in LLM components with parameterized quantum circuits results in similar accuracy to classical LLMs while reducing the number of parameters. Yet existing work focuses on accuracy, and there is insufficient work on training cost, such as running circuits per token, which limits scaling as models and token counts grow. This work introduces a method that builds each quantum layer's matrix once per training step and reuses it for every token. Against TorchQuantum running the circuit once per token, our method speeds up the forward pass of a quantum layer by 25x at 4,096 tokens per step and 77x at 65,536 tokens. Building the matrix once contributes 1.2x and 13.3x of these speedups, and our engine the rest. With the baselines building the matrix once as well, our method still makes the training step 6.2x faster than TorchQuantum and 12.9x faster than PennyLane, and each added layer 38.9x and 84.7x cheaper, while maintaining output within a 1.5x10^-7 difference from baseline methods. At twelve qubits, our method also needs over 4x less GPU memory than both baselines.",
-   "genre_ids": [
     "qml"
    ]
   }

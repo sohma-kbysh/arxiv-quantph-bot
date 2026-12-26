@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T14:38:27Z",
+ "generated_at": "2026-12-26T07:08:55Z",
  "papers": [
   {
    "arxiv_id": "2612.41114",
@@ -450,65 +450,6 @@
    ],
    "published_at": null,
    "abstract": "Large neural networks have been used as ans\\\"atze for ground states of quantum Hamiltonians, by optimising them with gradient descent on the variational energy. However, little is known about the dynamics of how properties of ground states are learned as a function of training time. In the setting of \"lazy\" wide networks, we study problems where the training dynamics can be understood in detail, and demonstrate that the network converges to the ground state as a power law in training time. This solvable reference allows us to build a picture of how neural networks learn quantum ground states for a variety of problems.",
-   "genre_ids": [
-    "nisq",
-    "qml"
-   ]
-  },
-  {
-   "arxiv_id": "2612.33563",
-   "title": "Hardware Rescaling Sets the Gap Cost of One-Hot Penalties in Quantum Annealing",
-   "authors": [
-    "Zeyu Yang"
-   ],
-   "published_at": "2026-12-20T18:49:35Z",
-   "abstract": "Constrained problems are usually sent to quantum annealers as quadratic unconstrained binary optimization (QUBO) problems, with the constraints added as a penalty. A driver that commutes with the constraint, such as an XY driver for one-hot groups, removes the penalty and has often been found to give a larger minimum gap. We ask where this difference comes from. For transverse-field annealing with a one-hot penalty of weight $A$, we prove that after rescaling to a fixed hardware range the minimum gap is at most $4\\delta_C/(2A-w)$, where $\\delta_C$ is the cost gap between the two best feasible solutions and $w$ the largest within-group cost coupling. Without rescaling the bound does not depend on $A$. Exact diagonalization of random one-hot assignment problems, with the penalty weight tuned per instance, agrees. Under D-Wave-style rescaling the XY gap is a median 2.28 times larger, against 1.25 without rescaling, and the XY driver reaches 90% success 2.9 times sooner, against 1.3. Most of the gap lost to the penalty is thus lost to the dynamic range it occupies.",
-   "genre_ids": [
-    "nisq"
-   ]
-  },
-  {
-   "arxiv_id": "2612.32089",
-   "title": "Gradient-free sequential optimization in a variational quantum algorithm for solving the Poisson equation",
-   "authors": [
-    "Pei Luo",
-    "Haifeng Lang",
-    "Kenji Hirohata",
-    "Takeshi Sato"
-   ],
-   "published_at": "2026-12-19T11:46:32Z",
-   "abstract": "Variational quantum algorithms (VQAs) have been proposed as a promising approach for solving partial differential equations on quantum computers, including the Poisson equation based on a variational energy formulation. In practice, however, their performance depends strongly on the classical optimization procedure, especially under finite-shot sampling. In this work, we study gradient-free optimization for a VQA solving the Poisson equation, focusing on a sequential optimization method that takes advantage of the trigonometric structure of the cost function with respect to individual circuit parameters. For the Poisson cost considered here, the one-parameter cost profile is a ratio of sinusoidal linear forms and can therefore be reconstructed from five cost-function evaluations. We compare this optimizer with BFGS, supplied with analytic gradients, and COBYLA in simulations of a hardware-efficient ansatz (HEA) under ideal and finite-shot sampling conditions. With only 1000 shots per measurement, all runs of the sequential optimizer reach a fidelity above 0.99, whereas none of the BFGS or COBYLA runs do, and the sequential optimizer requires fewer cost-function evaluations than BFGS. It also scales better than BFGS: with 1000 shots, it maintains median fidelities of at least 0.98 for up to 6 qubits with 2-8 layers, whereas BFGS fails in all runs for the 4-6-qubit circuits tested, even with a rescaled cost. We show that BFGS fails under sampling because the decrease of the cost in its line search is smaller than the shot noise, even though the gradient itself is estimated accurately.",
-   "genre_ids": [
-    "nisq"
-   ]
-  },
-  {
-   "arxiv_id": "2612.32995",
-   "title": "The One and the Many: Polynomial-Time Shadow Tomography",
-   "authors": [
-    "Dantong Li"
-   ],
-   "published_at": "2026-12-20T08:05:49Z",
-   "abstract": "Shadow tomography asks us to estimate the means of $M$ given observables on an unknown $n$-qubit state. Our polynomial-time algorithms estimate all $M$ observable means to additive error $\\varepsilon$ with probability at least $2/3$. For arbitrary Pauli lists we use $O(\\varepsilon^{-4}\\log^2 M)$ samples, at most two copies at a time, and $2n$ qubits including workspace. For general observables given by circuits we improve the polynomial-time sample bound from $O(\\varepsilon^{-2}\\sqrt M)$ to $O(\\varepsilon^{-2}\\log^5 M)$ in batches of $O(\\varepsilon^{-2}\\log^4 M)$. At fixed accuracy and polylogarithmic sample complexity, our worst-case batch sizes are optimal for Paulis and optimal up to logarithmic factors in general. Both algorithms exploit the uncertainty principle. The incompatibility that obstructs simultaneous measurement also constrains how the observable means can move. Our measurement is gentle in one direction. As we weakly measure the list, we protect the expectation of a single squared loss chosen by online learning from earlier readings. This limits the average squared drift across the list. To catch individual errors the average can still hide, we use Bell comparisons for Paulis and threshold tests for general observables. We apply both algorithms to gradient estimation in ADAPT-VQE.",
-   "genre_ids": [
-    "algo",
-    "nisq"
-   ]
-  },
-  {
-   "arxiv_id": "2612.35169",
-   "title": "A unifying approach to generative denoising and classical and quantum annealing",
-   "authors": [
-    "Alfredo Fiorentino",
-    "Timo Reents",
-    "Filippo Montorsi",
-    "Enrico Drigo",
-    "Giovanni Pizzi",
-    "Federico Grasselli",
-    "Nicola Marzari"
-   ],
-   "published_at": null,
-   "abstract": "Finding the optimal atomic configuration under given thermodynamic or chemical conditions is a central challenge in materials science. A wide range of approaches has been proposed for this task, from simulated and quantum annealing to score-based denoising with generative models. However, no method is considered universally optimal, and systematic comparisons are often lacking, limiting our ability to understand, select, and improve these strategies. In this work, we propose a unifying perspective on annealing and denoising methods through a twofold analysis. First, we highlight their common adiabatic structure by using the mapping between the Fokker--Planck equation and an imaginary-time quantum evolution, whose Hamiltonian depends on the control parameter of each method. This unified adiabatic framework allows us to identify qualitative differences between the methods and to design more efficient control-parameter schedules for illustrative problems. Second, we analyze the properties of the force field driving the optimization. Simulated annealing, quantum annealing, and simulated quantum annealing rely on the Born--Oppenheimer potential, whereas score-based generative models are driven by the score, a data-dependent pseudo-force field. Taking silicon recrystallization as a challenging test case, we characterize the ruggedness of the score field and of a machine-learning interatomic potential through an analysis of local minima and diffusivity. This twofold analysis paves the way toward systematic improvements of control-parameter schedules and toward an informed choice of the most suitable landscape.",
    "genre_ids": [
     "nisq",
     "qml"

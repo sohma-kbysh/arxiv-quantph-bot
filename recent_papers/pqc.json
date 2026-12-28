@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T14:00:43Z",
+ "generated_at": "2026-12-28T07:57:01Z",
  "papers": [
   {
    "arxiv_id": "2612.40263",
@@ -58,57 +58,6 @@
    ],
    "published_at": "2026-12-23T23:10:24Z",
    "abstract": "The OpenID Foundation (OIDF) and its Connect Working Group began active work on post-quantum (PQ) migration in 2026, following the publication of ML-DSA for JOSE (RFC 9964) and hybrid ML-KEM key agreement for TLS 1.3 (RFC 10024). Most of the debate concerns interoperability and crypto agility; quantitative data on the cost of migration remains scarce. We measure that cost at three layers: JWS token signatures, TLS 1.3 handshakes, and a complete OpenID Connect Authorization Code flow with private_key_jwt client authentication. We compare seven configurations, from classical (RS256/ES256, ECDSA certificates, X25519) to full PQ (ML-DSA-65 tokens and certificates, X25519MLKEM768), on five machines with an identical pinned toolchain. Hybrid key agreement adds about 2.3 KB and 43-267 microseconds of CPU (17-31%) per handshake. ML-DSA-44 ID Tokens are 5.9 times larger than ES256 tokens; signing is 15-23 times slower, but verification only 1.25-1.74 times slower. Full PQ at ML-DSA-44 adds 1.5-9.3 ms to an end-to-end login over ES256 (+40-91%) and 0.4-5.0 ms over RS256. The dominant risk is size rather than computation. ML-DSA-65 and ML-DSA-87 certificate chains exceed the typical TCP initial congestion window and add one round trip per connection (about +150 ms per login on a 60 ms mobile link in our model); ML-DSA-44 chains fit only without SCTs. ML-DSA-65 ID Tokens also exceed the 4,096-byte cookie size that browsers must support. We also show that platform-specific builds of the bundled OpenSSL can distort PQ benchmarks by up to an order of magnitude. We relate these findings to open questions in the OIDF discussion: algorithm negotiation (OSKAN), JWK Set robustness, hybrid versus composite signatures, and cache-bounded algorithm withdrawal. We release our benchmark harness.",
-   "genre_ids": [
-    "pqc"
-   ]
-  },
-  {
-   "arxiv_id": "2612.41018",
-   "title": "LPMGen: Generating Vectorized NTT-Based Polynomial Multipliers for Lattice Cryptography",
-   "authors": [
-    "Jieyu Zheng"
-   ],
-   "published_at": "2026-12-24T14:07:02Z",
-   "abstract": "Building efficient vectorized implementations of NTT-based polynomial multiplication in lattice-based cryptography still demands extensive manual optimization whenever the polynomial ring or target vector architecture changes. We present LPMGen, an automatic code generator targeting AVX2 and AVX-512 with both C and Jasmin backends. It jointly optimizes coefficient layouts and modular reductions across the forward NTT, multiplication in the NTT domain, and inverse NTT, pairing a cost model that shortlists schedules with an autotuner that selects compiled kernels on the target processor. We evaluate complete AVX2 products across 23 distinct dimension--modulus pairs on an Intel Xeon Platinum~8380 processor. In this setting, the generated C code reduces cycle counts compared with \\texttt{pq-crystals} assembly by 6.9\\% for ML-KEM and 5.6\\% for ML-DSA; on AVX2, the Jasmin backend uses 9.5\\% fewer cycles than \\texttt{libjade} for ML-KEM and 20.4\\% fewer than \\texttt{formosa-mldsa} for ML-DSA. Under Anthropic's FastPQ interfaces, the generated forward transforms lower cycle counts by 10.1\\%--19.1\\% on AVX2. Against three NGCC submissions with matched product interfaces and AVX2 forward and inverse NTTs, LPMGen uses 17.1\\%--42.0\\% fewer cycles. For the KpqC parameter set HAETAE-2, it uses 1.5\\% fewer cycles per product than a baseline built from SUPERCOP's AVX2 kernels. For Saber on AVX2 with Clang, LPMGen uses 27.7\\% fewer cycles than Toom--Cook and 7.1\\% fewer than the multi-modulus NTT, whereas with GCC it stays within 1\\% of Toom--Cook and requires 8.2\\% more cycles than the multi-modulus NTT.",
-   "genre_ids": [
-    "pqc"
-   ]
-  },
-  {
-   "arxiv_id": "2612.38191",
-   "title": "LaWMTS: Non-Interactive Lattice Stake Certificates with Verifier-Chosen Thresholds",
-   "authors": [
-    "Khadijeh Bagheri",
-    "Hassan Khodaiemehr",
-    "Chen Feng"
-   ],
-   "published_at": "2026-12-23T02:34:22Z",
-   "abstract": "Proof-of-stake consensus needs a certificate that validators holding a given fraction of the stake signed a block. A post-quantum replacement for aggregate BLS should let validators sign without interaction, count stake as weight, let the verifier choose the threshold, and be checkable against a short commitment to the validator registry. Lattice synchronized multi-signatures (Squirrel, Chipmunk, Lemur, Lemur+) certify only a list of keys, and the only lattice weighted threshold signature needs two signing rounds. We present LaWMTS, which keeps Lemur's non-interactive one-time signing and Lemur+'s opening proof and replaces the aggregate-key computation by a proof. The registry is committed once per epoch with Greyhound; a ring-valued sumcheck with challenges from a set of size q^8 reduces the claim about the aggregate key and the total weight W to one evaluation of the commitment, which is proved together with Lemur+'s opening in a single LaBRADOR proof with a separate norm check per part. The verifier holds only the registry commitment, does O(N alpha_w) work, and accepts for any threshold T <= W. We prove unforgeability in the ROM under MSIS and (search) MLWE: against slot-fresh forgeries in the plain public-key model, and against equivocation with registered keys and, for N=2^10, in the plain model. To do so we reduce a multi-hash variant of Lemur's Dual Hint-MLWE to MLWE, with both smoothing conditions of Peikert's convolution theorem made explicit. Our end-to-end implementation, with all components at 128-bit core-SVP and the widths of the registered-key and slot-fresh results, gives aggregates of 85-97 KiB and verification in 0.3-1.1 s for 2^10-2^15 validators.",
-   "genre_ids": [
-    "pqc"
-   ]
-  },
-  {
-   "arxiv_id": "2612.38018",
-   "title": "Reusable-Input Two-Round MPC with Input-Succinct Communication from LWE",
-   "authors": [
-    "Damiano Abram",
-    "Agni Datta"
-   ],
-   "published_at": "2026-12-22T22:48:20Z",
-   "abstract": "We study reusable simultaneous-message and succinct secure computation (reusable SMS) in the multiparty setting, where one server holds a long input and each of $n$ clients holds a short input. The parties encode their inputs once and then evaluate many polynomial-size computations over the same inputs, with input communication essentially independent of the server's input length. We make two contributions. - Bounded-depth circuits. First, assuming the hardness of Learning With Errors (LWE) with a subexponential modulus-to-noise ratio, we construct a reusable $(n+1)$-party SMS protocol for Boolean circuits of bounded depth without indistinguishability obfuscation. Its reusable input round communicates the clients' inputs essentially at rate one, up to an additive overhead polynomial in the security parameter, the circuit depth, and the number of parties, and its output communication is linear in the output length up to a polynomial factor. - Unbounded-depth circuits. Second, under a variant of circular LWE, we remove the depth bound, so that one reusable input transcript supports polynomial-size circuits of any depth and the input communication no longer depends on the depth. Both constructions achieve static semi-honest simulation security under honestly generated keys, with public output reconstruction, and use ideal authenticated private channels only to exchange one seed per pair of parties. To the best of our knowledge, these are the first multiparty reusable SMS protocols with essentially optimal input-succinct communication from lattice assumptions without indistinguishability obfuscation.",
-   "genre_ids": [
-    "pqc"
-   ]
-  },
-  {
-   "arxiv_id": "2612.38273",
-   "title": "Testing Security Conditions for Bitcoin's Post-Quantum Migration: Spending Paths, Adoption and Residual Access",
-   "authors": [
-    "Nazmus Salehin Sammo"
-   ],
-   "published_at": "2026-12-23T04:02:02Z",
-   "abstract": "Bitcoin's transition to post-quantum (PQ) signatures can expose coins during coexistence and strand owners when older spending paths retire. We define six consensus states with separate authorisation and continued-access conditions. In Tamarin models, a hybrid spend can disclose a curve key that still unlocks a live curve-only leaf, including in outputs built on the Waystone proposal if a wallet shares one P-521 key across both paths. In the enumerated leaf language, no fixed policy both resists a joint break of the curves and leaves a usable signing set after loss of its sole PQ credential. We replay 3,393 days of historical fees on 169.86 million outputs at height 900,000. With assumed 18 per cent dormancy, 109 virtual bytes (vB) per migrated input and a 10 per cent fee budget, 45.20 per cent of original outputs move. Outputs of exactly 546 satoshis make up 29 per cent of that population. A 25 per cent budget reaches an illustrative target of 80 per cent of value and 60 per cent of outputs on day 3,244. It misses that target when the fee record is reversed and within the 550 days of fees after the snapshot. At that crossing, only 38.252 per cent of originals can individually fund a later 2,136-vB PQ spend at 0.5 sat/vB. We also test our own experimental rules in patched Bitcoin Core on regtest. A cutoff that checked only the witness version accepted a migration into an output that could no longer be spent. A holder of the compromised legacy key registered a rival recovery claim and recovered the coins. A transaction admitted under our relaxed relay policy broke block-template construction at activation. Later test rules fixed the destination and template faults, but the ownership conflict remained. The findings apply to the stated symbolic models, adoption and fee assumptions and isolated regtest chains.",
    "genre_ids": [
     "pqc"
    ]

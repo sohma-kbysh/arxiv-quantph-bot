@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T07:57:01Z",
+ "generated_at": "2026-12-28T12:52:35Z",
  "papers": [
   {
    "arxiv_id": "2612.41114",
@@ -43,61 +43,6 @@
    "abstract": "Quantum computation and many-body simulation are limited by the number of qubits available in current quantum devices, making it highly desirable to reduce the number of qubits that quantum algorithms require. In this work, we consider circuits of matchgates (equivalent to non-interacting fermionic evolutions) supplemented with non-Gaussian gates acting on the first two qubits, which constitute a universal model of quantum computation. We propose two methods that remove qubits from such circuits (i.e., reduce their width) with the help of efficient classical processing. The first method identifies and removes all qubits that the non-Gaussianity does not reach under operator spreading. The second method, which is utilized to determine expectation values, eliminates $k$ further qubits at a sampling overhead controlled by the robustness of non-Gaussianity. This overhead is at most exponential in $k$. For local observables, this method extends to circuits with non-Gaussian gates acting anywhere, at an overhead at most exponential in $k^2$. Both methods can be adapted, with a rigorously bounded approximation error, to digital and analog quantum simulation of quench dynamics under fermionic Hamiltonians with an interacting impurity. Our scheme trades fermionic non-Gaussianity for runtime, in analogy to the trading of magic in Pauli-based computation, to extend the effective simulation scale reachable by near-term quantum devices.",
    "genre_ids": [
     "sim",
-    "nisq"
-   ]
-  },
-  {
-   "arxiv_id": "2612.40957",
-   "title": "When Is a Fixed Measurement Strategy Enough? Direct and Cut Execution for Pauli Groups under a Shared Time Budget",
-   "authors": [
-    "Markiian Tsymbalista",
-    "Ihor Katernyak"
-   ],
-   "published_at": null,
-   "abstract": "Should a quantum runtime vary the execution method across measurement groups, across circuits, or both? We estimate the normalised intrablock energy of a transverse-field Ising model from ZZ correlations and X magnetisation. On 256 simulated 12-qubit circuits at one nominal second each, a forecast-based choice between two recipe pairs reduced the average root mean squared error (RMSE) across circuits by 8.46% relative to a selector over 32 homogeneous pairs and by 4.05% relative to the best fixed pair among 64. Both comparisons used the original cut estimator without bias subtraction. In a retrospective analysis at zero subtraction, refining that estimator made one mixed pair sufficient for every source circuit. At its archived counts it beat each alternative even with continuous time allocation available to its rivals. Its mean RMSE was 7.58% below the circuit-wise homogeneous bound. At archived counts the same pair attained every minimum in only one of four transfer settings. Full forecast bias subtraction favoured a direct pair on average on the source panel. Measurements in two selected Kingston families give directional evidence with intervals spanning zero.",
-   "genre_ids": [
-    "nisq"
-   ]
-  },
-  {
-   "arxiv_id": "2612.38289",
-   "title": "Study of $N \\Omega$ dibaryons using a quantum-computing method",
-   "authors": [
-    "S. Kumano"
-   ],
-   "published_at": null,
-   "abstract": "As an application of quantum computing to exotic hadrons, $N \\Omega$ dibaryons are investigated by using phenomenological potentials describing the $N$ and $\\Omega$ interaction. This work is not intended to show a supremacy of quantum computers over the classical ones, and it should be considered as the first step toward a possible application to the exotic-hadron field. We test the applicability of the variational quantum eigensolver (VQE) method, which has been used as an established tool for studying quantum many-body systems by quantum computers, with a unitary coupled-cluster (UCC) method for molecular exotic hadrons by taking the $N\\Omega$ dibaryons $n\\Omega^-$ and $p\\Omega^-$ as an example. The binding energies are calculated by using the VQE method with the UCC. As for the basis wave functions, harmonic-oscillator wave functions are used in the variational method. The binding energies of the $N \\Omega$ dibaryon systems, $n\\Omega^-$ and $p\\Omega^-$, are calculated as a function of the oscillator frequency $\\omega$ using two- and three-qubit quantum circuits with variational parameters. The numerical calculations are done by using two simulators, blueqat and Qiskit. For appropriate $\\omega$ values, it is possible that realistic binding energies could be obtained for the $N \\Omega$ dibaryons $n\\Omega^-$ and $p\\Omega^-$. However, the calculated binding energies depend much on $\\omega$ and the number of the qubits, so that improvements of the analysis method are needed to use the quantum computers for exotic hadron systems.",
-   "genre_ids": [
-    "other",
-    "nisq"
-   ]
-  },
-  {
-   "arxiv_id": "2612.40258",
-   "title": "DQI-Inspired Polynomial Filters for Molecular Trial States",
-   "authors": [
-    "Yusheng Yang",
-    "Xuhong Song"
-   ],
-   "published_at": null,
-   "abstract": "We construct molecular trial states by weighting basis states with a polynomial of their diagonal energies. At fixed label probabilities, we bound the energy gain obtainable by changing relative signs with Pauli $Z$ gates. For a degree-four diagonal fit in a Clifford basis, the bound certifies an energy below the lowest allowed diagonal entry at 35 of 39 geometries of $\\mathrm{H}_4$, $\\mathrm{H}_6$ and $\\mathrm{H}_2\\mathrm{O}$. A conditional expectation algorithm finds such signs at all 39. When we optimize the full energy, selecting determinants lowers the mean error, while rotating the selected basis gives no further mean improvement. We simulate two ways to prepare the resulting degree-four $\\mathrm{H}_4$ states. Decoded quantum interferometry (DQI) with postselection costs 65.7 CNOTs per copy on average. Grouping coefficients classically before loading costs 13.",
-   "genre_ids": [
-    "nisq",
-    "algo"
-   ]
-  },
-  {
-   "arxiv_id": "2612.40655",
-   "title": "Neural Network Prediction of Quantum Entanglement from Randomized Measurement Statistics",
-   "authors": [
-    "Shruti Aggarwal",
-    "R. K. Agrawal",
-    "S. Indu"
-   ],
-   "published_at": null,
-   "abstract": "Entanglement sits at the heart of quantum information science, unlocking applications across modern physics. However, robust methods for its detection and quantification remain elusive. Measuring entanglement in a generic mixed state experimentally requires reconstructive quantum tomography, which demands an exponentially large number of measurements. We propose a machine learning assisted protocol that circumvents this bottleneck, quantifying entanglement between arbitrary subsystems using only a number of shots linear in subsystem size, and with no prior knowledge of the state or its spectrum. Randomized measurements characterize large quantum systems by analyzing the statistics of random operations, enabling access to quantities such as partial transpose (PT) moments, which we use to estimate entanglement. In this work, we employ a neural network that learns the nonlinear mapping between experimentally accessible PT moments and the concurrence based entanglement measure, bypassing the need for full state reconstruction. Our experiments demonstrate that PT moments carry sufficient information to predict bipartite as well as genuine multipartite concurrence measure of quantum entanglement. Interestingly, our results show that PT moments can be used to quantify entanglement in the regime where it goes undetected by the well known moment based detection criteria. Hence, the resulting framework makes entanglement quantification practical for a broad class of quantum systems, including those on near-term quantum devices.",
-   "genre_ids": [
-    "qml",
     "nisq"
    ]
   }

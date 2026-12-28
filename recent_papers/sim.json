@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T07:57:01Z",
+ "generated_at": "2026-12-28T12:52:35Z",
  "papers": [
   {
    "arxiv_id": "2612.41324",
@@ -42,53 +42,6 @@
    "abstract": "Pure dephasing is the decoherence that every solid-state quantum emitter experiences, from quantum dots to color centers. Quantum photonic neural networks (QPNNs) use such emitters as nonlinear nodes between trainable linear meshes, a promising route to deterministic photonic quantum gates, yet no network-level model includes emitter pure dephasing, and whether training can compensate for it has been unknown. We show that it cannot. For two-level emitters chirally coupled to a waveguide, we develop a network-level treatment that includes pure dephasing exactly in the coherent sector and to first order in the incoherent sector, validate it against all-orders matrix-product-state calculations, and apply it to a controlled-Z (CZ) gate and Bell-state analyzers with up to three nonlinear layers. Emitter-based gates lose their advantage over linear optics at a pure-dephasing rate of only $\\gamma_\\phi \\approx 0.017\\gamma$, five to ten times below that of the best present waveguide-coupled quantum dots, even for perfect waveguide coupling. Neither training, time gating nor network depth recovers the loss, and the strongest engineered alternative, repeated scattering off one emitter with a temporal trap, loses its advantage by $\\gamma_\\phi \\approx 0.005\\gamma$. The reason is general. Pure dephasing leaves the nonlinear phase intact but creates incoherent scattering events that stay in the circuit, arrive with the signal and carry no nonlinear interference. All results follow a single budget law, in which the fidelity falls toward a task-dependent fallback in proportion to the probability of such an event, set by the ratio $\\gamma_\\phi/\\gamma$. The law yields hardware targets: a CZ gate needs a five- to thirtyfold larger radiative rate than present devices. The cost of pure dephasing cannot be trained away; it must be engineered away, through Purcell enhancement and fewer emitter passages.",
    "genre_ids": [
     "hardware",
-    "sim"
-   ]
-  },
-  {
-   "arxiv_id": "2612.40866",
-   "title": "One Quantum Circuit, Two Hamiltonians: When Discretization Creates Integrability",
-   "authors": [
-    "Pratik Patnaik",
-    "Logan E. Hillberry",
-    "Toma\\v{z} Prosen",
-    "Lincoln D. Carr"
-   ],
-   "published_at": null,
-   "abstract": "Quantum computers simulate the dynamics of materials by discretizing time, replacing the continuous evolution by a quantum circuit of gates applied in layers, through Trotterization. The simulation is faithful only if the circuit maintains the conservation laws of the material. Quantum cellular automata share the layered form of a Trotter step and have been run on quantum processors. In the Goldilocks automata a qubit is rotated when its two neighbors differ, and for two families of gates these circuits are integrable, with an extensive set of conservation laws. We ask whether the continuous-time dynamics that these circuits discretize is integrable as well. For the first family it is. The dynamics is the cluster-state model of measurement-based quantum computing in a transverse field, tuned exactly to its quantum critical point. It is solvable as non-interacting fermions, and its conservation laws persist smoothly through Trotterization, each with a partner in the circuit at every step size. For the second family, which differs from the first only by an extra half turn of each qubit, our numerical evidence shows that the continuous-time dynamics is chaotic, so here discretization creates integrability. The reason is the half turn, which in the circuit becomes a phase gate between each pair of neighboring qubits, and these phases cancel between successive layers. Under the Jordan--Wigner map only the first family of gates gives non-interacting fermions in continuous time, and among rules on three neighboring qubits only the Goldilocks rule and its complement do. When we break integrability by mixing in a second rule, the sectors of the conserved currents fall into islands that the perturbation never connects at any strength, which the circuits cannot realize because they update every other qubit. Inside each island the dynamics becomes chaotic as the strength of the second rule grows.",
-   "genre_ids": [
-    "sim"
-   ]
-  },
-  {
-   "arxiv_id": "2612.40480",
-   "title": "A Quantum Algorithm for Non-Markovian Open-System Dynamics via Pseudomode Embedding",
-   "authors": [
-    "Wencheng Zhao",
-    "Jiajun Ren",
-    "Wei-Hai Fang"
-   ],
-   "published_at": null,
-   "abstract": "Accurate simulation of non-Markovian open quantum dynamics has long been computationally demanding for classical computers. Although quantum computing offers the potential to accelerate such simulations, efficiently representing environmental memory on quantum circuits remains a key challenge. In this work, we develop a quantum algorithm that combines pseudomode embedding with Stinespring dilation. We represent the environment by a set of coupled, damped oscillators whose parameters are optimized to reproduce the bath correlation functions. The resulting Lindblad dynamics of the enlarged system is then propagated without postselection. Benchmarks on the spin--boson model and nonadiabatic dynamics near a conical intersection in pyrazine show good agreement with analytical and time-dependent matrix product state results, respectively. We systematically assess the errors arising from environmental representation, quantum propagation, and finite sampling. For fixed system operators and a fixed number of environmental channels, both the qubit count and the number of Pauli strings in the dilation generator grow at most polynomially with the number of pseudomodes and the local Fock dimension. Importantly, the absence of postselection ensures that the number of samples sufficient to estimate a observable at a given time to a prescribed statistical precision is independent of the number of propagation steps. Our work provides a systematic framework for simulating non-Markovian dynamics on quantum computers.",
-   "genre_ids": [
-    "sim"
-   ]
-  },
-  {
-   "arxiv_id": "2612.39794",
-   "title": "Super-resolution estimation of energy differences within and between Hamiltonians",
-   "authors": [
-    "D\\'aire Scully",
-    "Emily Haworth",
-    "Luis Escalera-Moreno",
-    "Bruno Murta",
-    "Peter Jung",
-    "Christian Gogolin",
-    "Martin Kliesch"
-   ],
-   "published_at": null,
-   "abstract": "Calculating the energy spectra of quantum-mechanical Hamiltonians is a promising application of quantum computers. Algorithmic shadow spectroscopy aims to achieve this by extracting energy differences from a large collection of time-evolved observables measured via classical shadows. In this work, we significantly improve upon the post-processing of algorithmic shadow spectroscopy by integrating it with super-resolution methods MUSIC and ESPRIT. For maximum evolution time $T$, these methods can achieve the Cram\\'{e}r--Rao bound scaling $\\propto T^{-1.5}$, compared with the original $\\propto T^{-1}$ scaling. As an application, we directly estimate ground-state energy differences $E_{0}-F_{0}$ between distinct Hamiltonians by generalizing the original setting. This is done by time-evolving a block-diagonal Hamiltonian which embeds the two target Hamiltonians. We benchmark this direct approach against estimating $E_{0}-F_{0}$ via estimation of $E_{0}$ and $F_{0}$ independently. When preparing exact ground states, we find that direct estimation can reduce $T$ by up to a factor of $2^{2/3}$ at the same shot count per time step as indirect estimation, or alternatively the total shot count can be reduced by up to a factor of $4$ for the same $T$. We find that these improvements decay with the overlap of the ground states $\\left|\\langle E_{0}| F_{0}\\rangle\\right|$. Lastly, when preparing initial states supported over many energy eigenstates, we identify a practical barrier to advantage with direct estimation.",
-   "genre_ids": [
     "sim"
    ]
   }

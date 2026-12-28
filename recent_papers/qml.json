@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T07:57:01Z",
+ "generated_at": "2026-12-28T12:52:35Z",
  "papers": [
   {
    "arxiv_id": "2612.41253",
@@ -13,21 +13,6 @@
    "abstract": "Quantum feature-map bandwidth controls the geometry and sensitivity of quantum representations, yet it is typically selected using validation data from the source distribution. Whether this bandwidth remains suitable under distribution shift is less understood. We investigate this question using periodic ($R_Y$) and Gaussian radial basis function (RBF) fidelity kernels across three medical imaging distribution shifts and four same-source controls. All experiments used noiseless simulations, with preprocessing fitted exclusively on source data and hyperparameters selected through source validation. Across all three shifts, both kernel families exhibited bandwidth overshoot. The source-selected bandwidth exceeded the best-performing target bandwidth within the tested grid. The resulting loss in area under the receiver operating characteristic curve (AUC) ranged from 0.004 to 0.010 for the Organ view shifts and from 0.080 to 0.111 for the external oral-lesion cohort. At source-selected bandwidths, Gram matrices exhibited substantially higher effective ranks than at target-optimal bandwidths, consistent with a preference for smoother representations under shift. Trained four-qubit $R_Y$ and instantaneous quantum polynomial-time (IQP) circuits exhibited the same overshoot direction across five random seeds on the oral task. A retrospective $R_Y$-kernel probe closely tracked the trained circuit's target AUC across bandwidths (Spearman correlation = 0.964), although it required target labels. Logistic regression on the same frozen features outperformed both source-selected quantum kernels across all three shifts. These findings reveal a limitation of source validation for quantum encoding-scale selection. Bandwidths that perform well in distribution can produce overly sharp representations under distribution shift.",
    "genre_ids": [
     "qml"
-   ]
-  },
-  {
-   "arxiv_id": "2612.40655",
-   "title": "Neural Network Prediction of Quantum Entanglement from Randomized Measurement Statistics",
-   "authors": [
-    "Shruti Aggarwal",
-    "R. K. Agrawal",
-    "S. Indu"
-   ],
-   "published_at": null,
-   "abstract": "Entanglement sits at the heart of quantum information science, unlocking applications across modern physics. However, robust methods for its detection and quantification remain elusive. Measuring entanglement in a generic mixed state experimentally requires reconstructive quantum tomography, which demands an exponentially large number of measurements. We propose a machine learning assisted protocol that circumvents this bottleneck, quantifying entanglement between arbitrary subsystems using only a number of shots linear in subsystem size, and with no prior knowledge of the state or its spectrum. Randomized measurements characterize large quantum systems by analyzing the statistics of random operations, enabling access to quantities such as partial transpose (PT) moments, which we use to estimate entanglement. In this work, we employ a neural network that learns the nonlinear mapping between experimentally accessible PT moments and the concurrence based entanglement measure, bypassing the need for full state reconstruction. Our experiments demonstrate that PT moments carry sufficient information to predict bipartite as well as genuine multipartite concurrence measure of quantum entanglement. Interestingly, our results show that PT moments can be used to quantify entanglement in the regime where it goes undetected by the well known moment based detection criteria. Hence, the resulting framework makes entanglement quantification practical for a broad class of quantum systems, including those on near-term quantum devices.",
-   "genre_ids": [
-    "qml",
-    "nisq"
    ]
   }
  ]

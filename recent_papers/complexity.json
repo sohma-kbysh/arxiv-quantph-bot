@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T07:57:01Z",
+ "generated_at": "2026-12-28T12:52:35Z",
  "papers": [
   {
    "arxiv_id": "2612.41299",
@@ -41,50 +41,6 @@
    "published_at": null,
    "abstract": "Estimating the ground energy of a local Hamiltonian is the canonical QMA-complete problem, as established by [Kitaev 2002]. Aharonov, Gottesman, Irani and Kempe [Commun. Math. Phys. 2009] showed that the problem remains QMA-complete for nearest-neighbor interactions on a one-dimensional chain of constant-dimensional particles. Hallgren, Nagaj and Narayanaswami [Quantum Inf. Comput. 2013] subsequently reduced the local dimension to eight. Whether the problem remains QMA-complete for qubits has been open for nearly two decades. In this work, we resolve this question affirmatively, even when restricted to XYZ interactions and local fields. Our proof is a polynomial-time reduction from eight-level chains that replaces each qudit by a constant number of qubits. The key idea is to \"reshape\" arbitrary Hamiltonian interactions into diagonal ones, formally achieved via an appropriate logical encoding. We then show how to realize such diagonal Hamiltonians using only nearest-neighbor interactions and local fields, while preserving the ground energy to inverse-polynomial precision. All 2-body interactions in our output Hamiltonian are fixed; the input Hamiltonian we reduce from is encoded only via the length of the qubit chain, and the weight of single site Z fields.",
    "genre_ids": [
-    "complexity"
-   ]
-  },
-  {
-   "arxiv_id": "2612.40968",
-   "title": "Approximate Sampling Hardness of Ising Spin Dynamics at Polynomially Short Times",
-   "authors": [
-    "Minhyeok Kang",
-    "Joonsuk Huh"
-   ],
-   "published_at": null,
-   "abstract": "We show the conditional approximate sampling hardness of Ising spin dynamics at polynomially short times in the average case over i.i.d. real Gaussian coupling strengths. For $2n$ spins starting from the all-up state, the suitably rescaled output probability of a state with $m$ down-spins in each group for the balanced bipartite case, or of a state with $2m$ down-spins for the general case, at time $t = O((mn)^{-1/2})$ estimates the squared permanent or the squared hafnian, respectively, within additive error of a constant fraction of its mean. Based on this, under a variant of the permanent-of-Gaussians conjecture with the matrix size drawn uniformly from a window, the permanent anticoncentration conjecture and their hafnian analogues, an efficient approximate classical sampler of Ising spin dynamics at a polynomially short time within an inverse-polynomial total variation distance would collapse the polynomial hierarchy to the third level. The hard instance is hidden among these states for $m$ in a window. We further show that the probability of obtaining a state in this window is bounded below by a constant independent of the system size for a large fraction of Gaussian coupling strengths, by computing the average and variance of the sum of the squared matrix functions over all submatrices of the same size.",
-   "genre_ids": [
-    "algo",
-    "complexity"
-   ]
-  },
-  {
-   "arxiv_id": "2612.40272",
-   "title": "Gap-Agnostic Ground-State Preparation via Quantum Bandits",
-   "authors": [
-    "Mohsen Heidari",
-    "Mehrdad Moharrami",
-    "Alireza Tavakoli",
-    "Qin Zhang"
-   ],
-   "published_at": null,
-   "abstract": "Preparing the ground state of a Hamiltonian is a central task in quantum computation. Existing near-optimal algorithms assume both a known lower bound on the spectral gap and access to an initial state with guaranteed ground-state overlap. We give ground-state preparation algorithms that require neither. For an $n$-dimensional Hamiltonian $H$ with $\\|H\\|\\le\\alpha$, accessed through Hamiltonian evolution, our algorithm prepares a unique ground state using $\\tilde{O}(\\alpha\\sqrt{d_{\\rm eff}}/\\Delta)$ queries, where $\\Delta$ is the unknown spectral gap and $d_{\\rm eff}\\le n-1$ is an effective excitation dimension that weights each excited level by its inverse squared distance from the ground energy. For a class of Hamiltonians, we prove lower bound $\\Omega(\\alpha\\sqrt{d_{\\rm eff}}/\\Delta)$ matching this dependence up to polylogarithmic factors. This upper bound is never worse than the cold-start baseline $\\tilde{O}(\\alpha\\sqrt{n}/\\Delta)$ and can be quadratically better. Without any uniqueness promise, we prepare a state whose energy is at most $\\varepsilon$ above the ground energy using $\\tilde{O}(\\alpha\\sqrt{n}/\\varepsilon)$ queries, which is optimal up to polylogarithmic factors. When a guiding state with $\\gamma>0$ overlap with the ground state is available, our methods exploit it while still requiring no gap bound, achieving an instance-dependent upper bound $\\tilde{O}((\\alpha/\\gamma)\\sqrt{\\mathcal{L}_H})$, where $\\mathcal{L}_H$ depends on all excitation levels of $H$. The leading term in this bound never exceeds that of prior gap-free algorithms. Our starting point is a reduction from ground-state preparation to best-arm identification in a new model of hidden-basis quantum multi-armed bandits, in which the arms are unknown orthonormal states rather than named basis states. The same approach also gives improved bounds for preparing the stationary state of reversible Markov chains.",
-   "genre_ids": [
-    "algo",
-    "complexity"
-   ]
-  },
-  {
-   "arxiv_id": "2612.39952",
-   "title": "What It Costs Quantum Observers to Disagree",
-   "authors": [
-    "Marcel Mordarski",
-    "Ismail Akhalwaya"
-   ],
-   "published_at": null,
-   "abstract": "Quantum theory allows an observer to describe another observer and their laboratory as a quantum system. Frauchiger and Renner showed that agents who borrow certainty from one another under natural assumptions reach a conclusion that disagrees with Born probabilities. This article derives a criterion that decides when one agent may adopt a proposition that another has established with certainty. Its object is the quantum channel between the recording of an outcome and the inference that uses it. The leakage of the record across this channel, an expectation value measurable without tomography, sets the price of the borrowed certainty: a transfer avoids a sure loss against the recipient's Born probabilities if and only if the leakage vanishes. Deciding the leakage across an inverse-polynomial gap is $\\mathsf{BQP}$-complete, deciding whether it vanishes is $\\mathsf{coNQP}$-complete, and certifying a channel, unitary or general, across all states that make the record certain is $\\mathsf{QMA}$-complete. In the paradox, the criterion refuses the transfer of a single prediction, whose leakage, weighted by the probability of the triggering outcome, equals the Born probability of the contradiction. Licensed propositions are consistent in each recipient's state, and a leakage--information tradeoff explains why the refused transfer loses half of its certainty.",
-   "genre_ids": [
-    "foundations",
     "complexity"
    ]
   }

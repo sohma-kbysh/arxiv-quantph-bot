@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T07:57:01Z",
+ "generated_at": "2026-12-28T12:52:35Z",
  "papers": [
   {
    "arxiv_id": "2612.40263",
@@ -26,39 +26,6 @@
    "abstract": "We present LOWER (Layer-wise Optimization With Exploration and Refinement), a matrix-decomposition framework for synthesizing low-depth, ancillafree controlled-NOT (CNOT) circuits for cryptographic linear layers. LOWER jointly selects compatible row or column operations from the same matrix state and updates the matrix once per layer. It combines probabilistic exploration during layer construction with depth-oriented local refinement and global rescheduling to reduce circuit depth and CNOT gate count. Across 73 targets, LOWER improves the best reported CNOT depth for 45, matches it for 14, and provides the first reported ancilla-free CNOT circuits for the remaining 14. For the MixColumn transformation of the Advanced Encryption Standard (AES), LOWER reduces depth from 10 to 9 and CNOT gate count from 105 to 98 relative to the previous depth-oriented circuit. Our circuit for the full 320 * 320 Ascon linear layer uses 1,326 CNOT gates at depth 15. For all four SHA-256 linear functions, LOWER improves on prior ancilla-free CNOT circuits in both depth and CNOT gate count. To our knowledge, it also provides the first reported ancilla-free CNOT circuits for all four SHA-512 linear functions. We further evaluate the impact of our optimized MixColumn circuits on the overall gate count and depth of existing quantum implementations of AES-128.",
    "genre_ids": [
     "algo",
-    "pqc"
-   ]
-  },
-  {
-   "arxiv_id": "2612.41225",
-   "title": "Post-quantum migration of a deployed quantum-computing web platform: key-storage repair, ML-DSA attestation and remote readiness measurement",
-   "authors": [
-    "Hussain Billah",
-    "Murad Hossain Sarker",
-    "Nasrullah Masud",
-    "Mahmudul Hasan"
-   ],
-   "published_at": "2026-12-24T16:36:22Z",
-   "abstract": "Data encrypted today can be recorded and decrypted once a large quantum computer exists, and the standards that answer this threat, ML-KEM (FIPS 203) and ML-DSA (FIPS 204), were published in 2024. We give a reproducible account of a partial, measured migration of a small platform that runs on managed cloud services and uses IBM Quantum hardware. An audit first found two serious flaws: stored API keys were encrypted under a key derivable from a public JSON Web Token header, and result certificates could be forged by anyone. We replaced the first with AES-256-GCM under a vault-held master key and per-user HKDF subkeys, and the second with ML-DSA-65 attestations over facts the server reads itself, checkable by any FIPS 204 implementation. That path was exercised with synthetic records through the production code; no signed proof has yet been observed from a live hardware job, and a valid signature attests what the server recorded, not the correctness of the computation. We also measure readiness remotely, separating what a server supports from what a connection uses: one-message probes found all six endpoints the platform depends on selecting X25519MLKEM768, and 11 of 12 completed TLS 1.3 handshakes used it, one token service excepted. The platform's own outbound connections are the gap: the open-source build of its edge runtime negotiated only X25519. Against servers we configured, the probe's positive verdicts held, while its negative one conflated a server offering no hybrid with one that declined TLS 1.3. Public-key authentication remains classical throughout. Verifying an attestation in pure JavaScript took a median of 2.5-5.4 ms in three runs on one laptop, 1.1-1.6 times Ed25519; signing took 8-13 times as long, once per result. Code and data are released with the paper.",
-   "genre_ids": [
-    "pqc"
-   ]
-  },
-  {
-   "arxiv_id": "2612.40065",
-   "title": "Post-Quantum OpenID Connect: Measuring the Performance Overhead of ML-DSA Token Signatures and Hybrid TLS in Authorization Code Flows",
-   "authors": [
-    "Naohiro Fujie (1",
-    "2)",
-    "Shigeya Suzuki (3) ((1) MIRAI Design Laboratory",
-    "ITOCHU Techno-Solutions Corporation",
-    "(2) OpenID Foundation Japan",
-    "(3) Global Research Institute",
-    "Keio University)"
-   ],
-   "published_at": "2026-12-23T23:10:24Z",
-   "abstract": "The OpenID Foundation (OIDF) and its Connect Working Group began active work on post-quantum (PQ) migration in 2026, following the publication of ML-DSA for JOSE (RFC 9964) and hybrid ML-KEM key agreement for TLS 1.3 (RFC 10024). Most of the debate concerns interoperability and crypto agility; quantitative data on the cost of migration remains scarce. We measure that cost at three layers: JWS token signatures, TLS 1.3 handshakes, and a complete OpenID Connect Authorization Code flow with private_key_jwt client authentication. We compare seven configurations, from classical (RS256/ES256, ECDSA certificates, X25519) to full PQ (ML-DSA-65 tokens and certificates, X25519MLKEM768), on five machines with an identical pinned toolchain. Hybrid key agreement adds about 2.3 KB and 43-267 microseconds of CPU (17-31%) per handshake. ML-DSA-44 ID Tokens are 5.9 times larger than ES256 tokens; signing is 15-23 times slower, but verification only 1.25-1.74 times slower. Full PQ at ML-DSA-44 adds 1.5-9.3 ms to an end-to-end login over ES256 (+40-91%) and 0.4-5.0 ms over RS256. The dominant risk is size rather than computation. ML-DSA-65 and ML-DSA-87 certificate chains exceed the typical TCP initial congestion window and add one round trip per connection (about +150 ms per login on a 60 ms mobile link in our model); ML-DSA-44 chains fit only without SCTs. ML-DSA-65 ID Tokens also exceed the 4,096-byte cookie size that browsers must support. We also show that platform-specific builds of the bundled OpenSSL can distort PQ benchmarks by up to an order of magnitude. We relate these findings to open questions in the OIDF discussion: algorithm negotiation (OSKAN), JWK Set robustness, hybrid versus composite signatures, and cache-bounded algorithm withdrawal. We release our benchmark harness.",
-   "genre_ids": [
     "pqc"
    ]
   }

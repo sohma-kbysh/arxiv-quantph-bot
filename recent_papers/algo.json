@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T07:57:01Z",
+ "generated_at": "2026-12-28T12:52:35Z",
  "papers": [
   {
    "arxiv_id": "2612.40265",
@@ -42,50 +42,6 @@
    ],
    "published_at": null,
    "abstract": "We study classical simulation of quantum query algorithms in the random oracle model, where the input is a uniformly random bit string. Aaronson and Ambainis conjectured that such a simulation is possible on most inputs with only polynomial query overhead. Their conjecture has since been proved, leaving open the question of how large a polynomial speedup is possible. The TRIBES function gives a quadratic separation between quantum and classical query complexity in this setting. Do $O(T^2)$ classical queries always suffice to simulate a $T$-query quantum algorithm? We show that classical simulation can require $\\Omega(T^{2+\\delta})$ queries in expectation for an absolute constant $\\delta>0$. This holds for any fixed additive error below $1/2$ and any fixed success probability above $1/2$. The same lower bound holds for evaluating a Boolean function with any fixed advantage over random guessing, even when the quantum algorithm succeeds with probability arbitrarily close to $1$. We also show that, for suitable fixed error parameters, the optimal separation exponent is the same for classical simulation, evaluation of Boolean functions on most inputs, and evaluation of partial Boolean functions defined on a constant fraction of inputs.",
-   "genre_ids": [
-    "algo",
-    "complexity"
-   ]
-  },
-  {
-   "arxiv_id": "2612.40258",
-   "title": "DQI-Inspired Polynomial Filters for Molecular Trial States",
-   "authors": [
-    "Yusheng Yang",
-    "Xuhong Song"
-   ],
-   "published_at": null,
-   "abstract": "We construct molecular trial states by weighting basis states with a polynomial of their diagonal energies. At fixed label probabilities, we bound the energy gain obtainable by changing relative signs with Pauli $Z$ gates. For a degree-four diagonal fit in a Clifford basis, the bound certifies an energy below the lowest allowed diagonal entry at 35 of 39 geometries of $\\mathrm{H}_4$, $\\mathrm{H}_6$ and $\\mathrm{H}_2\\mathrm{O}$. A conditional expectation algorithm finds such signs at all 39. When we optimize the full energy, selecting determinants lowers the mean error, while rotating the selected basis gives no further mean improvement. We simulate two ways to prepare the resulting degree-four $\\mathrm{H}_4$ states. Decoded quantum interferometry (DQI) with postselection costs 65.7 CNOTs per copy on average. Grouping coefficients classically before loading costs 13.",
-   "genre_ids": [
-    "nisq",
-    "algo"
-   ]
-  },
-  {
-   "arxiv_id": "2612.40968",
-   "title": "Approximate Sampling Hardness of Ising Spin Dynamics at Polynomially Short Times",
-   "authors": [
-    "Minhyeok Kang",
-    "Joonsuk Huh"
-   ],
-   "published_at": null,
-   "abstract": "We show the conditional approximate sampling hardness of Ising spin dynamics at polynomially short times in the average case over i.i.d. real Gaussian coupling strengths. For $2n$ spins starting from the all-up state, the suitably rescaled output probability of a state with $m$ down-spins in each group for the balanced bipartite case, or of a state with $2m$ down-spins for the general case, at time $t = O((mn)^{-1/2})$ estimates the squared permanent or the squared hafnian, respectively, within additive error of a constant fraction of its mean. Based on this, under a variant of the permanent-of-Gaussians conjecture with the matrix size drawn uniformly from a window, the permanent anticoncentration conjecture and their hafnian analogues, an efficient approximate classical sampler of Ising spin dynamics at a polynomially short time within an inverse-polynomial total variation distance would collapse the polynomial hierarchy to the third level. The hard instance is hidden among these states for $m$ in a window. We further show that the probability of obtaining a state in this window is bounded below by a constant independent of the system size for a large fraction of Gaussian coupling strengths, by computing the average and variance of the sum of the squared matrix functions over all submatrices of the same size.",
-   "genre_ids": [
-    "algo",
-    "complexity"
-   ]
-  },
-  {
-   "arxiv_id": "2612.40272",
-   "title": "Gap-Agnostic Ground-State Preparation via Quantum Bandits",
-   "authors": [
-    "Mohsen Heidari",
-    "Mehrdad Moharrami",
-    "Alireza Tavakoli",
-    "Qin Zhang"
-   ],
-   "published_at": null,
-   "abstract": "Preparing the ground state of a Hamiltonian is a central task in quantum computation. Existing near-optimal algorithms assume both a known lower bound on the spectral gap and access to an initial state with guaranteed ground-state overlap. We give ground-state preparation algorithms that require neither. For an $n$-dimensional Hamiltonian $H$ with $\\|H\\|\\le\\alpha$, accessed through Hamiltonian evolution, our algorithm prepares a unique ground state using $\\tilde{O}(\\alpha\\sqrt{d_{\\rm eff}}/\\Delta)$ queries, where $\\Delta$ is the unknown spectral gap and $d_{\\rm eff}\\le n-1$ is an effective excitation dimension that weights each excited level by its inverse squared distance from the ground energy. For a class of Hamiltonians, we prove lower bound $\\Omega(\\alpha\\sqrt{d_{\\rm eff}}/\\Delta)$ matching this dependence up to polylogarithmic factors. This upper bound is never worse than the cold-start baseline $\\tilde{O}(\\alpha\\sqrt{n}/\\Delta)$ and can be quadratically better. Without any uniqueness promise, we prepare a state whose energy is at most $\\varepsilon$ above the ground energy using $\\tilde{O}(\\alpha\\sqrt{n}/\\varepsilon)$ queries, which is optimal up to polylogarithmic factors. When a guiding state with $\\gamma>0$ overlap with the ground state is available, our methods exploit it while still requiring no gap bound, achieving an instance-dependent upper bound $\\tilde{O}((\\alpha/\\gamma)\\sqrt{\\mathcal{L}_H})$, where $\\mathcal{L}_H$ depends on all excitation levels of $H$. The leading term in this bound never exceeds that of prior gap-free algorithms. Our starting point is a reduction from ground-state preparation to best-arm identification in a new model of hidden-basis quantum multi-armed bandits, in which the arms are unknown orthonormal states rather than named basis states. The same approach also gives improved bounds for preparing the stationary state of reversible Markov chains.",
    "genre_ids": [
     "algo",
     "complexity"

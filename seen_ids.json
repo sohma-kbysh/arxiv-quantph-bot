@@ -38223,21 +38223,352 @@
     }
    },
    "queued_at": "2026-12-29T08:10:09Z"
+  },
+  "2612.45283": {
+   "paper": {
+    "id": "2612.45283",
+    "title": "MonSobel: Quantum-Assisted Sobel Edge Detection on NISQ Hardware",
+    "link": "https://arxiv.org/abs/2612.45283",
+    "authors": "Christian Mabasa Pestano, E. Wes Bethel, Jan Balewski, Talita Perciano",
+    "announce_type": "new",
+    "categories": [
+     "quant-ph",
+     "cs.CV"
+    ],
+    "primary": "quant-ph",
+    "abstract": "We present MonSobel, a quantum-assisted approach to edge detection that implements the Sobel operator with angle-encoded quantum circuits. This operator uses a smoothed finite difference to estimate the first-order spatial gradients of the image intensity in two orthogonal directions, and MonSobel computes either gradient for all pixels in an image region in parallel within a single circuit. The pipeline encodes six shifted copies of the input image onto parallel data qubits in a single angle-encoded QCrank circuit, and then performs Sobel weighted-summation arithmetic directly on the encoded pixel values. To accommodate the limited circuit depth of current noisy intermediate-scale quantum (NISQ) hardware, we partition larger images into small tiles, each processed by an independent circuit. We verify correctness via ideal statevector simulation and characterize practical performance on three IBM Heron quantum processing units (QPUs) (Marrakesh, Kingston, and Pittsburgh) across shot counts, Pauli twirling depths, and tile sizes. The reconstructed gradients of 2x2 tiles reach a residual standard deviation of ~0.05 with respect to the classical Sobel output on a gradient scale of [-1,1], compared with ~0.03 in ideal simulation. A 64x64 pixel test image reconstructed from 2x2 tiles achieves a structural similarity index measure (SSIM) of 0.82 and a peak signal-to-noise ratio (PSNR) of 24.4 dB with respect to the classical Sobel output, compared with 0.90 and 29.8 dB in ideal simulation. Although MonSobel does not yet outperform the classical operator, these results indicate a viable path toward whole-image quantum Sobel processing as fault-tolerant hardware matures.",
+    "source_feed": "quant-ph"
+   },
+   "genre_ids": [
+    "algo",
+    "nisq"
+   ],
+   "classifier": "gemini-3.5-flash-lite",
+   "classification": {
+    "policy": "fd2c562c07888784fcf6",
+    "base_genre_ids": [
+     "algo",
+     "nisq"
+    ],
+    "final_genre_ids": [
+     "algo",
+     "nisq"
+    ],
+    "postprocess": []
+   },
+   "abstract_translated": null,
+   "title_translated": null,
+   "need_translation": true,
+   "allow_untranslated": false,
+   "channels": {
+    "algo": {
+     "status": "pending"
+    },
+    "nisq": {
+     "status": "pending"
+    }
+   },
+   "queued_at": "2026-12-29T12:06:05Z"
+  },
+  "2612.45321": {
+   "paper": {
+    "id": "2612.45321",
+    "title": "The Maximum Purity Conjecture for Absolutely PPT States",
+    "link": "https://arxiv.org/abs/2612.45321",
+    "authors": "Anh T. Tran",
+    "announce_type": "new",
+    "categories": [
+     "quant-ph",
+     "math-ph",
+     "math.MP"
+    ],
+    "primary": "quant-ph",
+    "abstract": "A bipartite state is absolutely PPT if every unitary conjugate has positive partial transpose. The maximum purity conjecture of Ahiable, Kothakonda, and Winter asserts that the maximum of $\\mathrm{Tr}(\\rho^2)$ over all absolutely PPT states $\\rho$ is attained at one of two prescribed spectra. We prove that for $2\\le m\\le n$ and $n>2$ the conjecture fails on $\\mathbb{C}^m\\otimes\\mathbb{C}^n$ if and only if $m\\ge10$ and \\[ \\min\\left\\{\\frac{262m-729}{5m},\\,28+\\frac{570}{m}\\right\\} \\le n\\le\\frac{m(m-2)(m+4)}{4(m-3)} . \\] For each such pair $(m,n)$, we construct an absolutely PPT state with three distinct eigenvalues and purity greater than that of either candidate. In all other cases, the maximizing spectrum is unique and every maximizer is absolutely separable.",
+    "source_feed": "quant-ph"
+   },
+   "genre_ids": [
+    "qit"
+   ],
+   "classifier": "gemini-3.5-flash-lite",
+   "classification": {
+    "policy": "fd2c562c07888784fcf6",
+    "base_genre_ids": [
+     "qit"
+    ],
+    "final_genre_ids": [
+     "qit"
+    ],
+    "postprocess": []
+   },
+   "abstract_translated": null,
+   "title_translated": null,
+   "need_translation": true,
+   "allow_untranslated": false,
+   "channels": {
+    "qit": {
+     "status": "pending"
+    }
+   },
+   "queued_at": "2026-12-29T12:06:05Z"
+  },
+  "2612.45339": {
+   "paper": {
+    "id": "2612.45339",
+    "title": "Fast Learning Requires Good Memory, Even Quantum Memory: A Tight Time-Space Lower Bound for Parity Learning",
+    "link": "https://arxiv.org/abs/2612.45339",
+    "authors": "Yassine Hamoudi, Fr\\'ed\\'eric Magniez, Thomas Vidick, Pei Wu",
+    "announce_type": "new",
+    "categories": [
+     "quant-ph",
+     "cs.CC"
+    ],
+    "primary": "quant-ph",
+    "abstract": "We study the problem of learning an unknown string $x\\in\\mathbb{F}_2^n$ from a stream of classical samples, each a random linear equation $a\\cdot x=b$ satisfied by $x$. We prove that a learner whose memory consists of at most $n^2/10$ qubits in total finds $x$ with exponentially small probability, even after observing $2^{cn}$ samples, for a constant $c>0$. Previously, such a quadratic lower bound on the memory was known only for classical memory, by a theorem of Raz (FOCS 2016, JACM 2019), and for classical-quantum hybrid memory with at most $\\delta n$ qubits for a small constant $\\delta>0$, by a result of Liu, Raz and Zhan (STOC 2023). Our proof treats classical and quantum memory alike. It compares the learner with a simulated process in which the memory could have been prepared from a hidden system of at most $n/4$ linear equations satisfied by $x$. Before each sample, the simulated process forgets some of the equations and redraws $x$ among the solutions of the rest, in order to make room in the hidden system for the next sample. We show that the joint state of $x$ and the memory remains exponentially close in the two processes. Since in the simulated process the memory depends on $x$ only through the hidden system, and $x$ is uniform over at least $2^{3n/4}$ candidates conditioned on this system, the learner outputs $x$ with exponentially small probability.",
+    "source_feed": "quant-ph"
+   },
+   "genre_ids": [
+    "complexity"
+   ],
+   "classifier": "gemini-3.5-flash-lite",
+   "classification": {
+    "policy": "fd2c562c07888784fcf6",
+    "base_genre_ids": [
+     "complexity"
+    ],
+    "final_genre_ids": [
+     "complexity"
+    ],
+    "postprocess": []
+   },
+   "abstract_translated": null,
+   "title_translated": null,
+   "need_translation": true,
+   "allow_untranslated": false,
+   "channels": {
+    "complexity": {
+     "status": "pending"
+    }
+   },
+   "queued_at": "2026-12-29T12:06:05Z"
+  },
+  "2612.45360": {
+   "paper": {
+    "id": "2612.45360",
+    "title": "Emergence of Programmable Hydrodynamics from Qubit Decoherence",
+    "link": "https://arxiv.org/abs/2612.45360",
+    "authors": "Xiantao Li",
+    "announce_type": "new",
+    "categories": [
+     "quant-ph"
+    ],
+    "primary": "quant-ph",
+    "abstract": "In simulating dissipative flows on a quantum computer, one may expend considerable effort suppressing dissipation in the processor only to reproduce it through unitary gates and postselection. We show how kinetic transport emerges naturally in a superconducting qubit, with the hardware itself supplying the required dissipation. Experiments on IBM Chicago, together with an analysis of the underlying Lindblad dynamics, reveal a family of discrete-velocity kinetic equations in which coherent rotations implement streaming and decoherence supplies the collisions. Remarkably, the coherence that survives each collision makes the resulting transport properties programmable. Measurements of shear-wave decay and momentum flux support a predicted variation in viscosity exceeding an order of magnitude at fixed hardware relaxation rates.",
+    "source_feed": "quant-ph"
+   },
+   "genre_ids": [
+    "hardware",
+    "other"
+   ],
+   "classifier": "gemini-3.5-flash-lite",
+   "classification": {
+    "policy": "fd2c562c07888784fcf6",
+    "base_genre_ids": [
+     "hardware",
+     "other"
+    ],
+    "final_genre_ids": [
+     "hardware",
+     "other"
+    ],
+    "postprocess": []
+   },
+   "abstract_translated": null,
+   "title_translated": null,
+   "need_translation": true,
+   "allow_untranslated": false,
+   "channels": {
+    "hardware": {
+     "status": "pending"
+    },
+    "other": {
+     "status": "pending"
+    }
+   },
+   "queued_at": "2026-12-29T12:06:05Z"
+  },
+  "2612.45378": {
+   "paper": {
+    "id": "2612.45378",
+    "title": "A New Exactly Solvable Model of a Linear Harmonic Oscillator with Position-Dependent Mass and a Limiting Relation between Laguerre and Hermite Polynomials",
+    "link": "https://arxiv.org/abs/2612.45378",
+    "authors": "Shakir M. Nagiyev, Rashid Hafizov, Sevda Suleymanova, Narmin Nasibova, Mirbaba M. Babayev",
+    "announce_type": "new",
+    "categories": [
+     "quant-ph",
+     "math-ph",
+     "math.MP"
+    ],
+    "primary": "quant-ph",
+    "abstract": "We constructed a new exactly solvable model of the non-relativistic quantum linear harmonic oscillator with a position-dependent mass $M(x) = m_{0}\\exp( - \\alpha x)$. For this model, we solved the Schr\\\"odinger equation in the absence and presence of a deformed external homogeneous field. It is shown that, in both cases, the wave functions of the bound states are expressed in terms of Laguerre polynomials, and the corresponding energy spectra are equidistant. It is also demonstrated that, in the limit $\\alpha \\rightarrow 0$ the wave functions and energy spectra reduce to the corresponding expressions for the linear harmonic oscillator with the constant mass $m_{0}$ in the absence and presence of an external homogeneous field. Furthermore, a new limit relation is presented, which allows for the reduction of Laguerre polynomials directly to Hermite polynomials with shifted argument.",
+    "source_feed": "quant-ph"
+   },
+   "genre_ids": [
+    "other"
+   ],
+   "classifier": "gemini-3.5-flash-lite",
+   "classification": {
+    "policy": "fd2c562c07888784fcf6",
+    "base_genre_ids": [
+     "other"
+    ],
+    "final_genre_ids": [
+     "other"
+    ],
+    "postprocess": []
+   },
+   "abstract_translated": null,
+   "title_translated": null,
+   "need_translation": true,
+   "allow_untranslated": false,
+   "channels": {
+    "other": {
+     "status": "pending"
+    }
+   },
+   "queued_at": "2026-12-29T12:06:05Z"
+  },
+  "2612.45379": {
+   "paper": {
+    "id": "2612.45379",
+    "title": "Arbitrated quantum digital signature based on a secret sharing protocol",
+    "link": "https://arxiv.org/abs/2612.45379",
+    "authors": "Hristo Tonchev, Petar Danev",
+    "announce_type": "new",
+    "categories": [
+     "quant-ph"
+    ],
+    "primary": "quant-ph",
+    "abstract": "In this work we propose a new quantum digital signature protocol based on the quantum secret sharing protocol and Grover's search. We describe the protocol in detail and analyze its security against disavowal and forgery attacks. Our analytical and numerical calculations show that the protocol is secure against both types of attacks for sufficiently long keys.",
+    "source_feed": "quant-ph"
+   },
+   "genre_ids": [
+    "crypto"
+   ],
+   "classifier": "gemini-3.5-flash-lite",
+   "classification": {
+    "policy": "fd2c562c07888784fcf6",
+    "base_genre_ids": [
+     "crypto"
+    ],
+    "final_genre_ids": [
+     "crypto"
+    ],
+    "postprocess": []
+   },
+   "abstract_translated": null,
+   "title_translated": null,
+   "need_translation": true,
+   "allow_untranslated": false,
+   "channels": {
+    "crypto": {
+     "status": "pending"
+    }
+   },
+   "queued_at": "2026-12-29T12:06:05Z"
+  },
+  "2612.45393": {
+   "paper": {
+    "id": "2612.45393",
+    "title": "Bigger Polygons, Better Holography: Qudit Error-Correcting Codes from Graph States",
+    "link": "https://arxiv.org/abs/2612.45393",
+    "authors": "Arjun D. Shettigar, Sourin Das",
+    "announce_type": "new",
+    "categories": [
+     "quant-ph"
+    ],
+    "primary": "quant-ph",
+    "abstract": "In the AdS/CFT correspondence, an operator at the centre of the bulk can be reconstructed from any connected region covering more than half of the boundary, wherever it lies. Perfect tensor-network models reproduce this only roughly. In the HaPPY code, the required fraction varies from $0.524$ to $0.724$ with the position of the region. Here we construct qudit holographic codes in which this fraction is less dependent on the position. The building blocks are absolutely maximally entangled (AME) graph states of $2m$ qudits of prime dimension $p$, chosen so that the codewords of the associated $[[2m-1,1]]_p$ code are invariant under cyclic permutations, matching the symmetry of the tiling. We derive the necessary and sufficient condition for this symmetry and prove that no such AME graph states exist for $2m=4,8,10,12$. We find solutions for $2m=6$ for every prime $p$, and for $2m=14$ and $18$ for $p=5,7,11$. The latter yield codes on the $\\{13,4\\}$ and $\\{17,4\\}$ hyperbolic tilings, where the fraction varies only from $0.469$ to $0.546$ and from $0.475$ to $0.534$, respectively. The worst case value is closer to $0.5$ as compared to the HaPPY code and the difference between the best and worst case, which signifies the positional dependence of the boundary region, is also smaller. No-cloning requires the best and worst-case fractions to sum to more than 1. Our codes reach $1.016$ and $1.008$, hence satisfying it. Unlike the HaPPY code, both have a nonzero erasure threshold, with lower bounds of $1/70$ and $1/117$ and a failure probability that falls doubly exponentially with the number of layers.",
+    "source_feed": "quant-ph"
+   },
+   "genre_ids": [
+    "qec"
+   ],
+   "classifier": "gemini-3.5-flash-lite",
+   "classification": {
+    "policy": "fd2c562c07888784fcf6",
+    "base_genre_ids": [
+     "qec"
+    ],
+    "final_genre_ids": [
+     "qec"
+    ],
+    "postprocess": []
+   },
+   "abstract_translated": null,
+   "title_translated": null,
+   "need_translation": true,
+   "allow_untranslated": false,
+   "channels": {
+    "qec": {
+     "status": "pending"
+    }
+   },
+   "queued_at": "2026-12-29T12:06:05Z"
+  },
+  "2612.45311": {
+   "paper": {
+    "id": "2612.45311",
+    "title": "Geometric Resummation, Coherent Krylov Return, and Non-Gaussian Correlations in a Gauge-Invariant Chiral-Current Ensemble",
+    "link": "https://arxiv.org/abs/2612.45311",
+    "authors": "Chen-Huan Wu",
+    "announce_type": "cross",
+    "categories": [
+     "cond-mat.stat-mech",
+     "quant-ph"
+    ],
+    "primary": "cond-mat.stat-mech",
+    "abstract": "We introduce a gauge-invariant return diagnostic for a one-dimensional random ensemble of chiral-current flavours. Repeated flavour-space transitions form an operator-valued geometric series which, after removal of the stationary mode, gives the connected resolvent \\(\\mathcal R_{\\rm c}=(I-P+\\Pi)^{-1}-\\Pi\\). For the power-law profile \\(w(r)=[1+(r/b)^{2\\alpha}]^{-1}\\), the integrated connected return stays bounded for \\(1/2<\\alpha<1\\), grows as \\(\\ln M\\) at \\(\\alpha=1\\), and grows as a power of \\(M\\) for \\(\\alpha>1\\). Direct diagonalization independently shows a flow from Gaussian-unitary level statistics and extended eigenvectors toward Poisson statistics and localization. A coherent Krylov resolvent detects loop phases discarded by the intensity kernel, and the time-averaged local quantum return gives the mean inverse participation ratio. We also relate the kernel's relaxation spectrum to a Markov reference for slow-drive Fisher information. For a weak, gauge-invariant density interaction, we derive an antisymmetrized orbital overlap tensor and show that its disjoint pair-transfer matrix elements set the initial slopes of the corresponding four-point Wick residuals. A four-mode benchmark separates phase-insensitive convolution non-Gaussianity from stabilizer purity in a fixed occupation frame. In the one-particle sector the ensemble-averaged stabilizer purity is \\(6\\E[I_2^2]-5\\E[I_4]\\). The second moment of the intensity resolvent starts to diverge at \\(\\alpha=3/4\\), within the extended regime.",
+    "source_feed": "quant-ph"
+   },
+   "genre_ids": [
+    "foundations"
+   ],
+   "classifier": "gemini-3.5-flash-lite",
+   "classification": {
+    "policy": "fd2c562c07888784fcf6",
+    "base_genre_ids": [
+     "foundations"
+    ],
+    "final_genre_ids": [
+     "foundations"
+    ],
+    "postprocess": []
+   },
+   "abstract_translated": null,
+   "title_translated": null,
+   "need_translation": true,
+   "allow_untranslated": false,
+   "channels": {
+    "foundations": {
+     "status": "pending"
+    }
+   },
+   "queued_at": "2026-12-29T12:06:05Z"
   }
  },
  "external_cursors": {
-  "cs.CR": "2026-12-29T08:05:16Z",
-  "cs.CC": "2026-12-29T08:05:19Z",
-  "cs.IT": "2026-12-29T08:05:23Z"
+  "cs.CR": "2026-12-29T12:05:51Z",
+  "cs.CC": "2026-12-29T12:05:54Z",
+  "cs.IT": "2026-12-29T12:05:57Z"
  },
  "feed_cursors": {
   "quant-ph": "2026-11-11T07:41:15.607094+00:00"
  },
  "oai_cursors": {
-  "physics:quant-ph": "2026-12-29T08:05:09Z",
-  "cs:cs:CR": "2026-12-29T08:05:13Z",
-  "cs:cs:CC": "2026-12-29T08:05:16Z",
-  "cs:cs:IT": "2026-12-29T08:05:20Z"
+  "physics:quant-ph": "2026-12-29T12:05:44Z",
+  "cs:cs:CR": "2026-12-29T12:05:48Z",
+  "cs:cs:CC": "2026-12-29T12:05:51Z",
+  "cs:cs:IT": "2026-12-29T12:05:54Z"
  },
  "translation_alerts": {},
  "translation_status": {

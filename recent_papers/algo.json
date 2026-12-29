@@ -1,6 +1,66 @@
 {
- "generated_at": "2026-12-29T12:08:57Z",
+ "generated_at": "2026-12-29T15:43:35Z",
  "papers": [
+  {
+   "arxiv_id": "2612.45283",
+   "title": "MonSobel: Quantum-Assisted Sobel Edge Detection on NISQ Hardware",
+   "authors": [
+    "Christian Mabasa Pestano",
+    "E. Wes Bethel",
+    "Jan Balewski",
+    "Talita Perciano"
+   ],
+   "published_at": null,
+   "abstract": "We present MonSobel, a quantum-assisted approach to edge detection that implements the Sobel operator with angle-encoded quantum circuits. This operator uses a smoothed finite difference to estimate the first-order spatial gradients of the image intensity in two orthogonal directions, and MonSobel computes either gradient for all pixels in an image region in parallel within a single circuit. The pipeline encodes six shifted copies of the input image onto parallel data qubits in a single angle-encoded QCrank circuit, and then performs Sobel weighted-summation arithmetic directly on the encoded pixel values. To accommodate the limited circuit depth of current noisy intermediate-scale quantum (NISQ) hardware, we partition larger images into small tiles, each processed by an independent circuit. We verify correctness via ideal statevector simulation and characterize practical performance on three IBM Heron quantum processing units (QPUs) (Marrakesh, Kingston, and Pittsburgh) across shot counts, Pauli twirling depths, and tile sizes. The reconstructed gradients of 2x2 tiles reach a residual standard deviation of ~0.05 with respect to the classical Sobel output on a gradient scale of [-1,1], compared with ~0.03 in ideal simulation. A 64x64 pixel test image reconstructed from 2x2 tiles achieves a structural similarity index measure (SSIM) of 0.82 and a peak signal-to-noise ratio (PSNR) of 24.4 dB with respect to the classical Sobel output, compared with 0.90 and 29.8 dB in ideal simulation. Although MonSobel does not yet outperform the classical operator, these results indicate a viable path toward whole-image quantum Sobel processing as fault-tolerant hardware matures.",
+   "genre_ids": [
+    "algo",
+    "nisq"
+   ]
+  },
+  {
+   "arxiv_id": "2612.44459",
+   "title": "A Taylor-based quantum solver for linear differential equations with optimal query scaling in precision",
+   "authors": [
+    "Xiaojing Dong",
+    "Yizhe Peng",
+    "Yue Yu"
+   ],
+   "published_at": "2026-12-28T08:22:52Z",
+   "abstract": "We revisit the quantum algorithm of Berry, Childs, Ostrander, and Wang (BCOW) for linear ordinary differential equations of the form $\\boldsymbol{x}'(t)=A\\boldsymbol{x}(t)+\\boldsymbol{b}$, where $A$ is an arbitrary time-independent matrix and $\\boldsymbol{b}$ is constant. Rescaling the auxiliary variables in the BCOW linear system removes the Taylor order from the condition-number bound without changing the approximation at any time step. Let $C(A)$ and $g$ be known constant-factor upper bounds on $\\sup_{0\\le t\\le T}\\|\\mathrm{e}^{At}\\|$ and $(\\|\\boldsymbol{x}(0)\\|+T\\|\\boldsymbol{b}\\|)/\\|\\boldsymbol{x}(T)\\|$, respectively. The analysis assumes access to a quantum linear systems algorithm that is simultaneously query-optimal for the matrix and the right-hand side. Under this assumption, our algorithm prepares the normalized solution at time $T$ with error at most $\\epsilon$ and constant success probability. It uses $\\mathcal O(C(A)^2g\\alpha_AT\\log(1/\\epsilon))$ queries to a block-encoding of $A$ with normalization $\\alpha_A$ and $\\mathcal O(C(A)g)$ queries to each state-preparation oracle. The matrix-query bound is linear in $\\log(1/\\epsilon)$, and both state-preparation query bounds are independent of $\\epsilon$. These bounds establish that our Taylor-expansion-based algorithm achieves optimal precision dependence in query complexity.",
+   "genre_ids": [
+    "algo"
+   ]
+  },
+  {
+   "arxiv_id": "2612.43555",
+   "title": "Tight Quantum Query Bounds for Maximum Matching",
+   "authors": [
+    "Tianhang Lu",
+    "Runtian Ren",
+    "Shengcai Liu",
+    "Ke Tang"
+   ],
+   "published_at": "2026-12-27T13:41:24Z",
+   "abstract": "We give a bounded-error quantum algorithm that finds a maximum matching in any simple undirected graph on $n$ vertices using $\\widetilde{O}(n^{3/2})$ queries to its adjacency matrix. This improves the $O(n^{7/4})$ upper bound of Kimmel and Witter and matches the $\\Omega(n^{3/2})$ lower bound up to polylogarithmic factors. The algorithm simulates a classical decision tree that assigns a weight to each query before seeing its answer. The tree learns a subgraph and certifies that its matching number equals that of the input graph. A matching dual normally requires every edge to have price at least one. We allow lower prices on unqueried pairs and control the total shortfall on a maximum matching without knowing its edges. In each batch, every pair that remains unqueried either has its allowed shortfall halved or receives a price above one from a dual solution. Summing the excess prices over a fixed maximum matching bounds the remaining error. Short walks on known edges and a common vertex partition let us encode odd-set prices compactly enough to bound the weighted cost of the tree.",
+   "genre_ids": [
+    "algo"
+   ]
+  },
+  {
+   "arxiv_id": "2612.42337",
+   "title": "Universal Dephasing Crossover in Qubit Detector Calibration",
+   "authors": [
+    "Tariq Aziz",
+    "Augusto Smerzi",
+    "and Dong Wang"
+   ],
+   "published_at": "2026-12-25T18:53:25Z",
+   "abstract": "Quantum memory offers a means of improving detector calibration, yet how this advantage develops as detector noise decreases and the number of uses increases remains unresolved. By separating rotations of the detector effects from other parameter variations, we show that the optimal calibration enhancement among full-rank qubit detectors at high contrast is determined by phase estimation under independent dephasing. This correspondence establishes a universal crossover from coherent accumulation, with enhancement proportional to the number of uses, to a noise-limited regime with enhancement approaching one quarter of the detector contrast ratio. A simple rotating binary detector realizes this crossover. Adaptive control gains a lasting advantage over every parallel strategy including entangled ones when the number of uses stays near a third of the contrast ratio instead of growing at fixed noise. Our finding sets universal precision limits for full-rank qubit detectors of any design, and the adaptive advantage, intrinsic to phase estimation, extends beyond calibration.",
+   "genre_ids": [
+    "sensing",
+    "algo"
+   ]
+  },
   {
    "arxiv_id": "2612.44994",
    "title": "Certified Classical Baselines for Quantum-Inspired QUBO Solvers in Fixed-Budget Fraud Feature Selection",

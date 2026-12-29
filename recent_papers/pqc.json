@@ -1,6 +1,59 @@
 {
- "generated_at": "2026-12-29T12:08:57Z",
+ "generated_at": "2026-12-29T15:43:35Z",
  "papers": [
+  {
+   "arxiv_id": "2612.43959",
+   "title": "Iterated Generative Grammars as Cryptographic Keys: A Non-Algebraic Post-Quantum Symmetric Scheme Anchored on Symbolic Path Inversion",
+   "authors": [
+    "Filippo A. Pretolani",
+    "Francesco Maria De Collibus"
+   ],
+   "published_at": "2026-12-27T20:52:01Z",
+   "abstract": "We propose a symmetric encryption scheme whose key is neither an integer nor a lattice vector, but an iterated generative grammar: a parametric discrete dynamical system $F_\\theta:X\\to X$ whose orbits exhibit a stable fractal attractor of non-integer dimension. Plaintexts are masked by the iterated orbit; legitimate decryption is linear in message length, while an adversary observing only ciphertext faces the inverse problem of grammatical inference from sampled orbits. We state this asymmetry as a forward-easy / inverse-hard hypothesis and anchor a conservative security claim to the Symbolic Path Inversion Problem (SPIP) of Bouke (2025), proved #P-hard and PSPACE-hard, together with its key-recovery extension HFKR, which covers exactly the subclass of contractive affine IFS over $\\mathbb{Z}^2$. We then map five candidate families of iterated grammars (complex polynomial iteration, IFS, stochastic L-systems, cellular automata, expanding toral maps) against five selection criteria, distinguishing the case where security reduces directly to SPIP from the cases where it rests on independent hardness conjectures rooted in classical grammatical inference. The proposal is explicitly distinguished from the Alvarez-Li critique of chaos-based cryptography. We present a pilot toy model (a deterministic context-free L-system cipher with a known-plaintext brute-force attacker), in which the ratio of attack time to encryption time is measured up to about 5 orders of magnitude and extrapolated to more than 16. We close with three open problems: stochastic productions and smarter attackers, a hardness reduction for stochastic context-free L-systems, and a metric characterization of proximity between IFS.",
+   "genre_ids": [
+    "pqc"
+   ]
+  },
+  {
+   "arxiv_id": "2612.45071",
+   "title": "Beyond the Error Weight: Sequential Monte Carlo Lower Bounds on HQC's Decoding Failure Rate",
+   "authors": [
+    "Yunfan Zhang",
+    "Weijun Fang"
+   ],
+   "published_at": "2026-12-28T16:01:19Z",
+   "abstract": "At the target decoding failure rates (DFRs) of $2^{-127}$, $2^{-192}$, and $2^{-256}$ for Hamming Quasi-Cyclic (HQC, v5.1), direct Monte Carlo simulation cannot observe a failure. We develop a sequential Monte Carlo (SMC) method on finite fixed-weight spaces that guides particles through increasing decoder-margin thresholds, tests terminal failures with the reference decoder on fresh uniform messages, and converts independent runs into one-sided lower confidence bounds via a grouped product Markov inequality. Joint SMC over all five sparse vectors certifies simultaneous 99% overall DFR lower bounds of $2^{-121.38}$, $2^{-172.72}$, and $2^{-229.48}$ for HQC-1, HQC-3, and HQC-5, exceeding the targets by 5.62, 19.28, and 26.52 bits. To explain why failure rates vary sharply beyond total error weight, we derive the exact conditional block-weight mean vector and covariance matrix $\\Sigma$ for fixed keys and fixed encryption randomness. Across 384 uniform draws, the largest single-block variance $S_{\\mathrm{blk}} = \\max_i \\Sigma_{ii}$ ranks conditional DFRs with Spearman correlations 0.904--0.965, versus -0.083--0.258 for total-weight variance. Screening $10^8$ candidates per set with $S_{\\mathrm{blk}}$ yields simultaneous 99% lower bounds reaching $2^{-109.28}$, $2^{-169.54}$, and $2^{-235.94}$ for weak keys and $2^{-110.50}$, $2^{-169.55}$, and $2^{-235.08}$ for weak ciphertexts (16.5--22.5 bits above the limits), beating same-pool total-weight-variance and short-interval-density baselines. Finally, one fixed public coordinate permutation per set preserves total error weight identically yet collapses $S_{\\mathrm{blk}}$ dispersion, suppresses these weak instances, and lowers overall DFR point estimates to $2^{-130.90}$, $2^{-198.49}$, and $2^{-262.02}$ at 5--9% KEM and 8--16% PKE overhead; certifying an upper bound remains open.",
+   "genre_ids": [
+    "pqc",
+    "qec"
+   ]
+  },
+  {
+   "arxiv_id": "2612.43068",
+   "title": "Quantum Indifferentiability of the Sponge and Duplex Constructions",
+   "authors": [
+    "Ritam Bhaumik"
+   ],
+   "published_at": "2026-12-26T22:51:40Z",
+   "abstract": "The sponge construction of Bertoni et al. builds a hash function of any input and output length from a single public permutation, and it is the basis of the SHA-3 standard. Bertoni et al. (Eurocrypt '08) showed that the sponge on a random permutation is indifferentiable from a random oracle. The related Duplex construction (Bertoni et al., SAC '11) returns an output after every input block, and Degabriele et al. (Asiacrypt '23) proved its indifferentiability from an online random oracle. For a quantum distinguisher, who queries the permutation and its inverse in superposition, the question was harder. Czajkowski et al. proved quantum indifferentiability of the sponge on a random function with no inverse, and at FOCS '25 Alagic et al. published a proof up to about 2^(b/18) queries for the sponge on a b-bit random permutation and its inverse. In this paper we revisit the quantum indifferentiability of the sponge and study that of Duplex. First, we show that the proof of Alagic et al. has a gap: their comparison of the real and ideal states fails for a distinguisher that makes a constant number of queries, and the same failure occurs for every comparison that maps database basis states to basis states. This distinguisher has only a small advantage, so the gap lies in the proof itself. We give a different proof, which keeps their decomposition of the permutation but uses a comparison that coherently erases the records along an absorption path. For equal rate and capacity and inputs of polynomial length, our bound guarantees security up to about 2^(b/12) queries. For Duplex, we reduce a quantum query for the outputs at all prefixes of a sequence of blocks to the sponge, with a bound of the same form. For the classical online interface of Degabriele et al., interleaved with quantum permutation queries, our bound is cubic in the number of queries and charges each online call once.",
+   "genre_ids": [
+    "crypto",
+    "pqc"
+   ]
+  },
+  {
+   "arxiv_id": "2612.44965",
+   "title": "Quantum Attacks on P-256 and secp256k1: An Apples-to-Apples Fault-Tolerant Cost Audit Through 2026",
+   "authors": [
+    "Konstantinos Karagiannis"
+   ],
+   "published_at": "2026-12-28T14:54:40Z",
+   "abstract": "Estimates of the quantum resources needed to break 256-bit elliptic curves fell sharply in 2026, but the headline figures mix logical and physical qubits, secp256k1 and NIST P-256, single-shot and expected runtimes, and different error-correction stacks. We re-cost 20 circuit variants from 11 studies (2017-2026) under one fault-tolerant model with three surface-code stacks, the most aggressive calibrated to Gidney's 2025 RSA-2048 layout. (1) Google's figure of fewer than 500,000 physical qubits at p=10^-3 is consistent with our model only with a leaner layout, looser fault budget or denser cold storage than our default (lowest in our grid: 420k for its low-qubit circuit, 505k for its low-gate circuit). Splitting the attack into 102 short runs (Guang et al.) reaches 479k at default settings if runs corrupted by hardware faults can be detected and discarded; if the 102 runs must instead share a single fault budget, it needs 813k. (2) If cultivated T states have the error reported at p=10^-3, the ten single-run 2026 circuits that use them directly have expected runtimes 1.3-2.4x their single-shot times, mostly from magic-state faults. (3) Fewer logical qubits do not mean fewer physical qubits: Chevignard et al.'s 1,193-qubit P-256 circuit ranks 3rd in logical and 13th in physical qubits, and needs about 6-11 years over its 22 runs even if faulty runs can be discarded. (4) Across two matched circuit pairs and twelve scenarios, P-256 needs the same physical qubits as secp256k1 to within 4% and 1.45-1.93x the expected runtime. (5) Khattar et al.'s 21-second primed attack needs about 7.3M physical qubits across 13 machines, and if every machine must run fault-free it succeeds with probability 0.04 per attempt. We also correct accounting errors in the literature, including the attribution of Chevignard et al.'s P-224 figures to 256-bit curves. Code and data are provided as ancillary files.",
+   "genre_ids": [
+    "ft",
+    "pqc"
+   ]
+  },
   {
    "arxiv_id": "2612.42945",
    "title": "Beyond Hybrid TLS: Fail-Closed Post-Quantum Tunnels to Web Sites from an Unmodified Browser",

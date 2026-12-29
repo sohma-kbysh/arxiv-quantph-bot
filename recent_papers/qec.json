@@ -1,6 +1,75 @@
 {
- "generated_at": "2026-12-29T12:08:57Z",
+ "generated_at": "2026-12-29T15:43:35Z",
  "papers": [
+  {
+   "arxiv_id": "2612.45071",
+   "title": "Beyond the Error Weight: Sequential Monte Carlo Lower Bounds on HQC's Decoding Failure Rate",
+   "authors": [
+    "Yunfan Zhang",
+    "Weijun Fang"
+   ],
+   "published_at": "2026-12-28T16:01:19Z",
+   "abstract": "At the target decoding failure rates (DFRs) of $2^{-127}$, $2^{-192}$, and $2^{-256}$ for Hamming Quasi-Cyclic (HQC, v5.1), direct Monte Carlo simulation cannot observe a failure. We develop a sequential Monte Carlo (SMC) method on finite fixed-weight spaces that guides particles through increasing decoder-margin thresholds, tests terminal failures with the reference decoder on fresh uniform messages, and converts independent runs into one-sided lower confidence bounds via a grouped product Markov inequality. Joint SMC over all five sparse vectors certifies simultaneous 99% overall DFR lower bounds of $2^{-121.38}$, $2^{-172.72}$, and $2^{-229.48}$ for HQC-1, HQC-3, and HQC-5, exceeding the targets by 5.62, 19.28, and 26.52 bits. To explain why failure rates vary sharply beyond total error weight, we derive the exact conditional block-weight mean vector and covariance matrix $\\Sigma$ for fixed keys and fixed encryption randomness. Across 384 uniform draws, the largest single-block variance $S_{\\mathrm{blk}} = \\max_i \\Sigma_{ii}$ ranks conditional DFRs with Spearman correlations 0.904--0.965, versus -0.083--0.258 for total-weight variance. Screening $10^8$ candidates per set with $S_{\\mathrm{blk}}$ yields simultaneous 99% lower bounds reaching $2^{-109.28}$, $2^{-169.54}$, and $2^{-235.94}$ for weak keys and $2^{-110.50}$, $2^{-169.55}$, and $2^{-235.08}$ for weak ciphertexts (16.5--22.5 bits above the limits), beating same-pool total-weight-variance and short-interval-density baselines. Finally, one fixed public coordinate permutation per set preserves total error weight identically yet collapses $S_{\\mathrm{blk}}$ dispersion, suppresses these weak instances, and lowers overall DFR point estimates to $2^{-130.90}$, $2^{-198.49}$, and $2^{-262.02}$ at 5--9% KEM and 8--16% PKE overhead; certifying an upper bound remains open.",
+   "genre_ids": [
+    "pqc",
+    "qec"
+   ]
+  },
+  {
+   "arxiv_id": "2612.42186",
+   "title": "On the classification of rigid LCD codes",
+   "authors": [
+    "Kanat Abdukhalikov",
+    "Duy Ho"
+   ],
+   "published_at": "2026-12-25T14:41:56Z",
+   "abstract": "A linear complementary dual (LCD) code is rigid if every monomially equivalent code is also LCD. We classify rigid Hermitian LCD codes over $\\mathbb{F}_{q^2}$ for all prime powers $q$. For $q=2$, every Hermitian LCD code is rigid. For $q>2$, the rigid Hermitian LCD codes are precisely the coordinate subspaces. We use orthogonal projection matrices to classify rigid Hermitian LCD codes and to show how to rescale any non-coordinate Hermitian LCD code to an equivalent code with one-dimensional hull. We give bounds on the maximum attainable Hermitian hull dimension and on the minimum number of coordinates that must be rescaled to attain a prescribed hull dimension. We obtain analogous results in the Euclidean case for even $q\\ge4$, extending earlier results of Chen and of Bhowmick, Dalai and Mesnager. As an application, we obtain new qutrit entanglement-assisted quantum error-correcting codes that improve on the corresponding entries in Grassl's table.",
+   "genre_ids": [
+    "qec"
+   ]
+  },
+  {
+   "arxiv_id": "2612.44210",
+   "title": "The Emergence of Quantum Error Correction from First-Order Protection of Bell Nonlocality",
+   "authors": [
+    "Hing Man Mavis Tsui",
+    "Yihan Huang",
+    "Ravishankar Ramanathan"
+   ],
+   "published_at": "2026-12-28T04:12:22Z",
+   "abstract": "A Bell experiment returns only classical outcomes, while quantum error correction preserves an entire quantum state. The natural question arises whether quantum nonlocal correlations can be protected using fewer resources than full error correction. Here we offer two complementary answers. First, we show that whenever a maximal Bell score self-tests a pure entangled state, preventing the score from decreasing linearly with the strength of weak local noise requires quantum error correction. This holds for any number of parties, inputs and outputs in the Bell experiment. Specifically, even when no encoding is assumed in advance, first-order protection of the maximal Bell score is possible if and only if the shared state already contains the target entangled state encoded in a way that allows the leading local errors to be corrected. Under independent depolarising noise, this implies that five physical qubits per laboratory are necessary and sufficient to prevent a maximal CHSH violation from decreasing linearly with the noise strength. Second, we show that at finite noise, recovery to a logical qubit alone need not achieve the highest Bell score. For independent phase flips on one side of a CHSH experiment, every additional physical qubit improves the highest score. Increasing the number of noisy qubits from any odd number to the next even one cuts the leading-order CHSH loss by 41.4%, even though it improves neither the optimal entanglement fidelity nor the worst-case memory error. The advantage comes from keeping classical information about the errors, rather than discarding it, and adapting the Bell measurement accordingly.",
+   "genre_ids": [
+    "qec",
+    "foundations"
+   ]
+  },
+  {
+   "arxiv_id": "2612.42953",
+   "title": "From Distance Verification to Quantum LDPC Code Design",
+   "authors": [
+    "Tenka Ogawa",
+    "Kenta Kasai"
+   ],
+   "published_at": "2026-12-26T17:45:48Z",
+   "abstract": "Certifying that a high-rate quantum low-density parity-check (LDPC) code meets a target distance requires ruling out every nontrivial logical operator of lower weight. In the method of Hu and Zhang, the qubits on a short cycle form a search seed. One representative suffices for seeds related by a code symmetry. We use the target distance to identify the relevant seed sizes and choose a cyclic symmetry before constructing the code. For pair-partition (PP) codes, we supplement the within-column translations inherent in circulant permutation matrices with a symmetry that cycles the two halves of the block columns in parallel. For lifted product (LP) codes, we take the direct product of a finite group $K$ with a cyclic group of order $m$. This guarantees a central cyclic subgroup of order $m$ and lets us choose the period independently of the check weights. For seeds of size $j$, a shift of period $m$ groups at least $m/\\gcd(m,j)$ translation classes in the PP construction and at least $m/\\gcd(m,j)$ individual seeds in the LP construction. Using this bound, we construct four codes with rates of at least $1/5$ and certified minimum distances of at least 36. They include a $[[2920,734,d]]$ PP code built from affine permutation matrices with check weight 8 and $36\\le d\\le40$, and a $[[2310,462,36]]$ LP code with checks of weights 9 and 10.",
+   "genre_ids": [
+    "qec"
+   ]
+  },
+  {
+   "arxiv_id": "2612.44030",
+   "title": "Addressable transversal gates from the diagonal Clifford hierarchy on asymptotically good projective quantum LDPC codes",
+   "authors": [
+    "Po-Shen Hsin",
+    "Guanyu Zhu"
+   ],
+   "published_at": "2026-12-27T23:39:31Z",
+   "abstract": "Generalizing the higher Pontryagin power and self-intersection mechanism on complex projective space in arXiv:2411.15848, we construct asymptotically good projective quantum low-density parity-check (qLDPC) codes on six-dimensional arithmetic cubical complexes with a linear number of individually addressable transversal $T$, $CS$, and $CCZ$ gates on a single code block. The protected logical qubits are arranged in triples. Within each triple, we can apply $T$ to any qubit, $CS$ to any pair, and $CCZ$ to the entire triple. More generally, for every fixed level $h \\geq 3$ of the Clifford hierarchy, we construct asymptotically good qLDPC codes on $2h$-dimensional arithmetic complexes admitting linearly many addressable logical phase rotations $R_h$ through angle $2\\pi/2^h$ and multi-controlled phase rotations $C^m R_r$ for all $m,r \\geq 1$ satisfying $m+r=h$. While the higher Pontryagin power realizes $R_h$ via a constant-depth circuit on $CP^{2^{h-1}}$, of real dimension $2^h$, we introduce a twisted Pontryagin power that circumvents this exponential growth by pairing two degree-$h$ cocycles, each defined modulo $2^h$. The resulting operation acts on a single dynamical two-form gauge field and detects the self-intersection of one logical class in space dimension $2h$. This linear scaling matches that of the Bravyi-Konig bound for topological stabilizer codes. The physical rotation step is $2\\pi/2^h$, avoiding doubly exponentially small rotation angles. Allowing constant-depth circuits at fixed $h$, we further obtain stabilizer generators of weight at most six independently of $h$. This opens up the possibility of implementing algorithmically efficient logical gates, including native fine controlled rotations that can simplify the compilation of quantum Fourier transforms and phase estimation.",
+   "genre_ids": [
+    "qec",
+    "ft"
+   ]
+  },
   {
    "arxiv_id": "2612.42949",
    "title": "Learning When to Invoke OSD: Selective Postprocessing for qLDPC Decoding",

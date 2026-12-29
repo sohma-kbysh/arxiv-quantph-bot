@@ -1,6 +1,33 @@
 {
- "generated_at": "2026-12-29T08:14:48Z",
+ "generated_at": "2026-12-29T12:08:57Z",
  "papers": [
+  {
+   "arxiv_id": "2612.43956",
+   "title": "Quantum versus Classical Solvers for Real Sparse Linear Systems: A Benchmark with Measured Classical Costs",
+   "authors": [
+    "Md Symum Hossain",
+    "Md Forhad Rabbi",
+    "Kyunghwan Choi"
+   ],
+   "published_at": "2026-12-27T20:44:14Z",
+   "abstract": "A quantum computer can prepare a quantum state that holds the solution of a sparse linear system $Ax=b$, in time that grows only with the logarithm of its size. The first method is due to Harrow, Hassidim and Lloyd (HHL). On paper this is an exponential speedup. In practice it needs four things: a matrix that can be loaded cheaply, a small condition number, a use for the quantum state itself, and a win against the best classical method. To test this, we start from all 498 matrices of the Matrix Market collection, give a reason for every exclusion, and keep 294 nonsingular systems. For each one, we measure the cheapest of up to 13 classical solvers and compare it with the modelled cost of a near-optimal quantum solver. The assumptions mostly favour the quantum side. Textbook formulas predict a quantum advantage on 19% to 82% of these matrices. With measured classical costs, the share is 16-17% if one gate costs as much as one classical operation, and 6% if it costs 100. With matrix entries looked up in a table, the quantum solver is estimated to be at least 200 times slower on all 294 matrices, in all 15 scenarios. For growing Poisson problems at fixed accuracy, no practical crossover exists without preconditioning. With a quantum preconditioner, we project a crossover near $10^8$ to $10^{10}$ unknowns, but only when the matrix entries come from a formula, only a few output numbers are needed, and the problem truly needs such a fine grid. All code and data are open.",
+   "genre_ids": [
+    "algo",
+    "complexity"
+   ]
+  },
+  {
+   "arxiv_id": "2612.42871",
+   "title": "Polynomial-time quantum advantage in language recognition for all sublogarithmic space bounds",
+   "authors": [
+    "A. C. Cem Say"
+   ],
+   "published_at": "2026-12-26T15:10:24Z",
+   "abstract": "We prove that quantum finite automata can recognize non-context-free languages on a unary alphabet with bounded error, resolving a question that has been open since 2013. For this purpose, we provide computable-amplitude, bounded-error, quadratic-time two-way finite automata with quantum and classical states (2QCFAs) for all members of a family $\\mathcal{F}$ of languages introduced by Bertoni, Bianchi and D'Alessandro. Emblematically, the set \\textit{FIBONACCI} of all strings whose lengths are Fibonacci numbers is a member of $\\mathcal{F}$. We then prove that no sublogarithmic-space probabilistic Turing machine can recognize \\textit{FIBONACCI} with bounded error, even when unlimited runtime budgets and unrestricted transition probabilities are allowed. This lets us conclude that polynomial-time quantum computers are superior to their classical counterparts when operating under any common space bound in $o(\\log n)$, improving over previous work that settled the $o(\\log \\log n)$-space case.",
+   "genre_ids": [
+    "complexity"
+   ]
+  },
   {
    "arxiv_id": "2612.44523",
    "title": "Krylov complexity runs late. Part I. The wormhole of double-scaled SYK",

@@ -1,6 +1,53 @@
 {
- "generated_at": "2026-12-29T08:14:48Z",
+ "generated_at": "2026-12-29T12:08:57Z",
  "papers": [
+  {
+   "arxiv_id": "2612.44228",
+   "title": "Quantum Computing-Based Discovery of Crystalline Network Topologies",
+   "authors": [
+    "Shinyoung Kang",
+    "Jihan Kim"
+   ],
+   "published_at": "2026-12-28T04:27:59Z",
+   "abstract": "Here, we introduce Quantum Computing-based Crystalline Topology Design (QCTD), a hybrid quantum-classical framework that formulates topology discovery as a combinatorial optimization problem over symmetry-constrained graph connectivity. QCTD assigns one qubit to each orbit of symmetry-equivalent edges and encodes constraints on node coordination, edge-translation rank and connectivity in a Hamiltonian. Classical optimization of node positions and unit-cell parameters then yields crystallographic embeddings. Using variational quantum algorithms, we validated the framework through noiseless simulations and IBM quantum hardware calculations. For the known hcb, bcu, kgd, and sdb nets, QCTD successfully recovered the target connectivities as the ground-state solutions. Furthermore, QCTD identified two novel crystalline topologies, qctd-1 and qctd-2, under rationally selected design conditions. Both are three-dimensional binodal nets with orthorhombic symmetry and coordination-number combinations of (7, 8) and (6, 7), respectively. These results highlight the potential of QCTD for the rational design of crystalline topologies without predefined parent nets.",
+   "genre_ids": [
+    "nisq"
+   ]
+  },
+  {
+   "arxiv_id": "2612.41531",
+   "title": "Distributed Quantum-Centric Supercomputing for Electronic Structure",
+   "authors": [
+    "Grier M. Jones",
+    "Aditya K. Rao",
+    "Jenny R. Moore",
+    "Sean J. Wagner",
+    "Ibrahim Shehzad",
+    "Hans-Arno Jacobsen"
+   ],
+   "published_at": "2026-12-24T20:52:28Z",
+   "abstract": "Sample-based quantum diagonalization (SQD) samples electronic configurations on a quantum processor and diagonalizes the Hamiltonian in the sampled subspace classically, but its circuits are bounded by the qubits of one processor and by noise. We distribute one circuit over two processors by cutting the local unitary cluster Jastrow (LUCJ) ansatz between its $\\alpha$- and $\\beta$-spin orbitals and recombining the samples of the two spin-sector subcircuits with a quasi-probability decomposition, which gives the distributed LUCJ (dLUCJ) ansatz. On 156-qubit IBM Heron processors, all 578 LUCJ and dLUCJ calculations on 35 diatomic molecules and H$_{2}$-H$_{18}$ (up to 36 qubits) reach chemical accuracy, and dLUCJ agrees with LUCJ to within 0.24 m$E_h$, although for the diatomics uniformly random bitstrings recover nearly the full configuration space as well, so they test the pipeline rather than the samples. For H$_{34}$ (68 qubits) with $8\\times10^{4}$ evaluations, dLUCJ recovers 80-87% of the correlation energy against 38-52% for LUCJ, taking the best value over the number of batches in each basis set, and repeated post-processing moved single values by up to 12 percentage points. LUCJ rerun on the dLUCJ processor gives 49-61%, which reproduces the qualitative LUCJ result on the same device. With $10^{6}$ evaluations on different processors, the order reverses (LUCJ 83-87%, dLUCJ 66-77%). From 84 qubits on, the samples contain no single excitations of the HF determinant and recovery falls to at most 16%. From H$_{34}$ on, the hardware energies lie outside chemical accuracy of the classical references, so no quantum advantage is reached. We map where noise, the sampling overhead of the cut and the classical post-processing end the regime in which dLUCJ reproduces the monolithic circuit, and give the Bell-pair success probability above which gate teleportation would outpace cutting.",
+   "genre_ids": [
+    "nisq"
+   ]
+  },
+  {
+   "arxiv_id": "2612.42902",
+   "title": "What machine learning contributes to quantum computing",
+   "authors": [
+    "Yanjun Ji",
+    "Dennis Willsch",
+    "Marco Roth",
+    "David A. Kreplin",
+    "Kristel Michielsen"
+   ],
+   "published_at": "2026-12-26T16:01:35Z",
+   "abstract": "The field of machine learning has developed methods that use data to guide search and decisions. The field of quantum computing faces search and decision problems in designing circuits, operating devices and interpreting measurements. This review connects the two fields by examining when machine learning can make a quantum computation more reliable or less costly. To go beyond the descriptive summaries that large language models (LLMs) can readily produce, we examine whether reported gains come from better information or from better use of the same information. We find that some learned rules have interpreted the same experimental data more accurately than competitive conventional methods, although the overall benefit of machine learning often remains uncertain because many comparisons omit costs or stronger alternatives. Machine learning can approach the accuracy limit set by the available information, but raising this limit takes better information or a change to the computation. Looking ahead, we explore quantum computations designed not only to solve the problem at hand but also to inform later computations and to run reliably with less information.",
+   "genre_ids": [
+    "nisq",
+    "qml"
+   ]
+  },
   {
    "arxiv_id": "2612.44092",
    "title": "HollowReset: Semantics-Preserving Attacks on Dynamic Qubit-Reuse Compilers",

@@ -1,4 +1,30 @@
 {
- "generated_at": "2026-12-29T08:14:48Z",
- "papers": []
+ "generated_at": "2026-12-29T12:08:57Z",
+ "papers": [
+  {
+   "arxiv_id": "2612.42945",
+   "title": "Beyond Hybrid TLS: Fail-Closed Post-Quantum Tunnels to Web Sites from an Unmodified Browser",
+   "authors": [
+    "Manuel Herrador"
+   ],
+   "published_at": "2026-12-26T17:26:10Z",
+   "abstract": "Hybrid post-quantum key exchange has become common on the web, but the rest of the web's trust model is unchanged: a middlebox with a locally installed root can end TLS unnoticed, traffic keys live as long as their connection, and a server without post-quantum support quietly gets a classical connection. We present pqn://, which delivers individual web sites through a post-quantum tunnel that fails closed, from an unmodified browser. An extension and a local program open a pinned WebTransport connection that offers only X25519MLKEM768, run the pqIK pattern of Post-Quantum Noise over X-Wing inside it, and key an unmodified BoringTun tunnel with the result; keys change every 95 to 110 s. Both ends' TLS exporters are sealed into the exchange, so an interceptor whose certificate the visitor was made to accept is caught before one byte of the page moves, and both ends learn of it: the server tells the visitor, sealed under its pinned key, which certificate it has and where the connection came from, and the visitor tells the server, sealed, what it had been given, so that the server's log names the cause. Two Tamarin models prove secrecy, authentication, hybrid security and the authenticity of both reports for one exchange, and, across consecutive epochs with retries, that there are never two keys for one epoch, that abandoned attempts never commit and that a stolen site key cannot take over a running session. Opening a site takes 6.1 round trips against 3.0 for HTTPS; at 150 ms, post-quantum cryptography accounts for about 0.9 ms of the 455.7 ms difference. A download over a 100 Mbit/s link reaches 87 Mbit/s against 95 Mbit/s, and none of 3,435 rotations broke a connection.",
+   "genre_ids": [
+    "pqc"
+   ]
+  },
+  {
+   "arxiv_id": "2612.41522",
+   "title": "Nyx: Sub-Second Non-Interactive Homomorphic LLM Inference on a Single GPU",
+   "authors": [
+    "Sunghyeon Jo"
+   ],
+   "published_at": "2026-12-23T04:05:51Z",
+   "abstract": "Fully homomorphic encryption (FHE) enables an untrusted GPU server to run language models on private prompts without hardware trust assumptions, yet non-interactive encrypted generation on a frozen 8B model has remained far below one token per second on a single GPU. We present Nyx, the first single-GPU, zero-round FHE inference engine to exceed one token per second on unmodified Llama-3.1-8B-Instruct with per-client keys and 128-bit security. Starting from a single-B200 Perseus baseline at 4.92 s/tok (214 bootstraps, 9.48 TB logical traffic/tok), two algorithmic redesigns accelerate the 32-layer decoder 7.0x to 676.3 ms: factoring batch-1 projections into a 16x smaller subring (D=4,096, d_num=2) with late-conjugation BSGS cuts projections 25.2x with zero full-ring rotations, while bootstrap collapse shrinks refreshes from 214 to 66 per token. To close the loop with zero client round-trips, Nyx pairs CKKS concentration with a TFHE programmable-bootstrap descent and quarter tournament in one 28,643-node CUDA graph (268.9 ms, 17.1x faster than CutMax, deterministic tie-breaking). End-to-end, Nyx reaches 945.65 ms/tok (1.057 tok/s) on one NVIDIA B200 with 7.70 GB per-client evaluation keys (5.8x smaller than Bel-0) and 57.2 kB/tok compact 17-bit LWE outputs (146.2x smaller than audited transcripts). Every key clears 128-bit HE-Standard security (BDGL16 >= 129.3 bits; MATZOV >= 133.5 bits on all TFHE and subring keys), and we prove that early end-of-sequence termination creates a 420-request IND-CPA key-recovery oracle. We further integrate 32-layer batched 128-token encrypted prefill (46.9 s on one B200) with a 7.07 ms in-VRAM KV handoff, completing joint 128->32 generation in 80.6 s with 79/79 verbatim BF16 parity. Across 25,600 live FP64-audited tokens, Nyx records zero glitches and beats plaintext BF16 in free-running FP64 parity (67.18% vs. 65.68%).",
+   "genre_ids": [
+    "pqc",
+    "qec"
+   ]
+  }
+ ]
 }

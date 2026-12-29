@@ -1,6 +1,65 @@
 {
- "generated_at": "2026-12-29T08:14:48Z",
+ "generated_at": "2026-12-29T12:08:57Z",
  "papers": [
+  {
+   "arxiv_id": "2612.44994",
+   "title": "Certified Classical Baselines for Quantum-Inspired QUBO Solvers in Fixed-Budget Fraud Feature Selection",
+   "authors": [
+    "Cheng-Ying Wu",
+    "Chi-Mao Lai",
+    "Yen-Jui Chang"
+   ],
+   "published_at": "2026-12-28T15:17:48Z",
+   "abstract": "Banks can hold thousands of candidate fraud features, but the scoring system admits only a fixed number K, since each input must be computed for every transaction; the selection must be fast while maintaining detection performance. Written as a quadratic unconstrained binary optimization (QUBO) problem with a cardinality penalty, this selection becomes an Ising problem for quantum annealers and for quantum-inspired QUBO solvers, which run Ising heuristics on classical hardware. On IEEE-CIS fraud data grown synthetically to 3,000 features and 4.2 million selection rows, we measure a Compal GPU annealer (CGA), a quantum-inspired QUBO solver, against two classical baselines, simulated annealing (SA) and a widely used minimum-redundancy maximum-relevance (mRMR) package, and certify solution quality with a semidefinite relaxation. With a 1s budget, CGA comes within 0.69% of the certified lower bound in all 36 configurations. With 17--28% of the features, the median selection of every QUBO configuration keeps at least 98% of the full model's test ROC AUC. Tuned SA and CGA beat the mRMR package in test ROC AUC at 24 and 23 of 24 budgets, but not in top-1\\% recall on 3,000 features. Better solutions did not give better models: tuned SA, 3.5--9% better in objective than default SA, has the higher four-fold mean average precision in only 18 of 36 matched configurations, 35 of them within the noise floor. A quantum annealer need not reach the optimum to match them in model quality and could gain on time or energy.",
+   "genre_ids": [
+    "algo"
+   ]
+  },
+  {
+   "arxiv_id": "2612.43648",
+   "title": "Scalable Generation of Spectrally Non-Trivial Graph Laplacian Hamiltonians with Polylogarithmic Pauli Decompositions",
+   "authors": [
+    "Ohad Lev",
+    "Noga Entin",
+    "and Adi Makmal"
+   ],
+   "published_at": "2026-12-27T14:44:07Z",
+   "abstract": "The Hermiticity of the adjacency and Laplacian matrices of undirected graphs provides a natural bridge between spectral graph theory and quantum computing, offering a compelling framework for analyzing and processing graphs via quantum algorithms. However, encoding these matrices as Hamiltonians requires a Pauli decomposition that scales up to quadratically with the number of nodes, yielding an exponential complexity in terms of qubits, thus undermining potential quantum speedups. Moreover, constructing Hamiltonians from arbitrary Pauli strings rarely yields valid graph structures. To overcome these limitations, we present a proof-of-concept, scalable methodology to construct a class of $N$-node graphs using $\\log_2N$ qubits, structured such that the Pauli decomposition remains polynomial in the number of qubits. We provide numerical evidence that our formulation generates graphs with non-trivial spectral properties: their spectra closely resemble those of density-matched Erd\\H{o}s--R\\'enyi graphs. This approach addresses a key bottleneck in graph-related quantum algorithms and is a step toward processing exponentially large graphs on quantum hardware.",
+   "genre_ids": [
+    "algo"
+   ]
+  },
+  {
+   "arxiv_id": "2612.42898",
+   "title": "Function optimization based on higher-order quantum genetic algorithm",
+   "authors": [
+    "Valerii Tkachuk",
+    "Mykola Kozlenko",
+    "Mykola Kuz",
+    "Ihor Lazarovych",
+    "Mariia Dutchak"
+   ],
+   "published_at": "2026-12-26T15:53:52Z",
+   "abstract": "Quantum genetic algorithms (QGA) are typically built using the traditional representation of the quantum chromosome in the form of system of independent qubits. This makes it impossible to use a very powerful quantum calculations mechanism, namely quantum state entanglement. In this paper we implement a higher-order QGA and illustrate efficiency of the algorithm on the basis of example of optimization problem solved for a test functions set. An adaptive quantum gate operator, which does not require a lookup table is also proposed. In comparison to traditional QGA, the transition to higher (more than two) orders in the algorithm implementation shows much better results in terms of the running time, convergence speed and solution precision.",
+   "genre_ids": [
+    "algo"
+   ]
+  },
+  {
+   "arxiv_id": "2612.43956",
+   "title": "Quantum versus Classical Solvers for Real Sparse Linear Systems: A Benchmark with Measured Classical Costs",
+   "authors": [
+    "Md Symum Hossain",
+    "Md Forhad Rabbi",
+    "Kyunghwan Choi"
+   ],
+   "published_at": "2026-12-27T20:44:14Z",
+   "abstract": "A quantum computer can prepare a quantum state that holds the solution of a sparse linear system $Ax=b$, in time that grows only with the logarithm of its size. The first method is due to Harrow, Hassidim and Lloyd (HHL). On paper this is an exponential speedup. In practice it needs four things: a matrix that can be loaded cheaply, a small condition number, a use for the quantum state itself, and a win against the best classical method. To test this, we start from all 498 matrices of the Matrix Market collection, give a reason for every exclusion, and keep 294 nonsingular systems. For each one, we measure the cheapest of up to 13 classical solvers and compare it with the modelled cost of a near-optimal quantum solver. The assumptions mostly favour the quantum side. Textbook formulas predict a quantum advantage on 19% to 82% of these matrices. With measured classical costs, the share is 16-17% if one gate costs as much as one classical operation, and 6% if it costs 100. With matrix entries looked up in a table, the quantum solver is estimated to be at least 200 times slower on all 294 matrices, in all 15 scenarios. For growing Poisson problems at fixed accuracy, no practical crossover exists without preconditioning. With a quantum preconditioner, we project a crossover near $10^8$ to $10^{10}$ unknowns, but only when the matrix entries come from a formula, only a few output numbers are needed, and the problem truly needs such a fine grid. All code and data are open.",
+   "genre_ids": [
+    "algo",
+    "complexity"
+   ]
+  },
   {
    "arxiv_id": "2612.45088",
    "title": "Exact transducers from approximate unitaries with an application to the quantum Fourier transform",

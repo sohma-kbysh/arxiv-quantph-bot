@@ -1,4 +1,87 @@
 {
- "generated_at": "2026-12-28T17:36:08Z",
- "papers": []
+ "generated_at": "2026-12-29T08:14:48Z",
+ "papers": [
+  {
+   "arxiv_id": "2612.42362",
+   "title": "Depth-Adaptive Parallel BP (DAP-BP): Quorum-Gated Quantum LDPC Decoding",
+   "authors": [
+    "Minghai Qin"
+   ],
+   "published_at": "2026-12-25T19:54:04Z",
+   "abstract": "Relay-BP decodes quantum low-density parity-check (LDPC) and surface codes by relaying one belief-propagation (BP) trajectory through a chain of disordered-memory legs until it has collected M syndrome-consistent corrections. Its accuracy is bought with serial depth: Relay-BP-5 is more accurate than Relay-BP-1 but needs several times the iterations, and its decode time has a heavy tail. We propose depth-adaptive parallel BP (DAP-BP), which spends the budget on width rather than serial depth and adapts the depth to each syndrome. In its fixed-depth form (M,K,Q), K independent Relay-BP trajectories each stop after M corrections, and the decoder selects the lowest-weight correction among the first Q trajectories that return one and cancels the rest. Adaptive depth decides syndromes with an early quorum at M=1 and continues late ones to a larger M without truth labels; random first-leg memory strengths diversify lanes that otherwise return the same answer on short codes. We evaluate three bivariate-bicycle (BB) codes and a surface code with separate X/Z or joint XYZ decoding. On BB144 with joint XYZ decoding at p=0.3%, a fixed-depth setting reduces Relay-BP-1's logical error rate (LER) by 51% within its mean critical-path iteration budget, and another reaches Relay-BP-5's LER with 80% fewer mean iterations; at lower LER, adaptive depth matches the fastest fixed-depth setting with 64% fewer mean iterations. On BB72 with joint XYZ decoding at p=0.2%, random first-leg strengths reduce LER by 47% relative to the best fixed setting within Relay-BP-1's budget. In a cycle-level ASAP7 model, a BB144 setting with no higher LER than Relay-BP-5 has an 82% lower 99th-percentile decode time than Relay-BP-5. On a measured batch-1 A100 kernel, a BB288 setting with separate X/Z decoding at p=0.5% reduces Relay-BP-1's LER by 75% within its GPU time.",
+   "genre_ids": [
+    "qec"
+   ]
+  },
+  {
+   "arxiv_id": "2612.44978",
+   "title": "Fundamental Limits on Quantum Information Storage in Two-Dimensional Gapped Systems",
+   "authors": [
+    "Caisheng Cheng",
+    "Chenxu Li"
+   ],
+   "published_at": "2026-12-28T15:04:06Z",
+   "abstract": "Quantum error correction has been remarkably successful in protecting quantum information from noise. Of particular interest are quantum low-density parity-check (qLDPC) codes, for which each check acts on a bounded number of qubits. In asymptotically good qLDPC codes, both the number $k$ of logical qubits and the code distance $d$ grow linearly with the block length $m$. How much space would a two-dimensional quantum memory need to achieve the same capacity and code distance? For codes defined by commuting local projectors, Bravyi, Poulin, and Terhal [Phys. Rev. Lett. 104, 050503 (2010)] showed that the average number of sites required per logical qubit grows at least quadratically with $d$. In this work, we prove that $kd^2\\leq Cn$ for the entire ground space of any uniformly gapped local Hamiltonian on a two-dimensional square lattice of $n$ sites. Our result holds even for frustrated Hamiltonians with noncommuting interactions. To match the capacity and distance of an asymptotically good qLDPC code of length $m$, we therefore need $\\Omega(m^3)$ sites. We also show that any local circuit encoding these logical qubits requires depth $\\Omega(m)$. Both bounds can be attained simultaneously up to constant factors.",
+   "genre_ids": [
+    "qec"
+   ]
+  },
+  {
+   "arxiv_id": "2612.43703",
+   "title": "Isometric Tensor Networks for Local Two-Dimensional Stabilizer States",
+   "authors": [
+    "Kaito Kobayashi",
+    "Frank Pollmann"
+   ],
+   "published_at": "2026-12-27T15:38:45Z",
+   "abstract": "Isometric tensor network states (isoTNS) impose local isometry constraints that simplify tensor contractions and allow for efficient sequential quantum state preparation, properties not guaranteed by general two-dimensional tensor networks. However, their expressive power remains incompletely understood, with exact representations known for only a few classes of states. Here we prove by explicit construction that every two-dimensional stabilizer state whose full stabilizer group has bounded-range generators admits an exact isoTNS representation with system-size-independent bond dimensions. We further show that this representability is preserved under finite-depth local-unitary deformations, thereby extending the reach of exact isoTNS representations to a broad family of stabilizer and nonstabilizer many-body states.",
+   "genre_ids": [
+    "qec"
+   ]
+  },
+  {
+   "arxiv_id": "2612.45178",
+   "title": "Decoding high-rate quantum LDPC codes by Pauli-frame adjudication",
+   "authors": [
+    "Yuguo Shao",
+    "Zimu Li",
+    "Zhengyi Han",
+    "Zi-Wen Liu"
+   ],
+   "published_at": "2026-12-28T17:18:02Z",
+   "abstract": "Quantum low-density parity-check (qLDPC) codes promise scalable, low-overhead quantum memories, yet fast and accurate decoding remains a key bottleneck. In multi-round decoding, a significant source of logical errors is the difficulty of identifying the correct logical class among available candidates. Here we introduce Pauli-frame adjudication, a general spacetime scheme for boosting decoding accuracy under circuit-level noise. Rather than requiring a more accurate underlying decoder, it refines candidate error configurations in the Pauli frame, both within and across logical classes, before comparing their costs. Combined with lightweight tiered belief propagation (BP), it yields a single training-free decoder that lowers the circuit-level logical error rate on the bivariate bicycle $[\\![144,12,12]\\!]$ code by up to $40\\times$ relative to Relay-BP, reaching $8.7\\times10^{-10}$ per cycle at $p=0.1\\%$ (0.76 ms one-shot). For recent ultrahigh-rate codes, this decoder reaches $7.9\\times10^{-10}$ per cycle on the Mitten $[\\![300,60,14]\\!]$ code ($p=0.2\\%$, 3.6 ms one-shot), a factor of $39$ below the rate reported for the telescoping decoder with integer programming, and $1.0\\times10^{-10}$ logical errors per logical qubit per round on the Kasai $[\\![1152,580]\\!]$ code under phenomenological noise ($p=1.5\\%$, 0.73 ms one-shot), below the recently reported neural triage rate.",
+   "genre_ids": [
+    "qec",
+    "ft"
+   ]
+  },
+  {
+   "arxiv_id": "2612.44122",
+   "title": "Optimal Stopping Times for Syndrome Extraction in Two Planar Non-Pauli Codes",
+   "authors": [
+    "Chunxing Yan",
+    "Haoqian Pan"
+   ],
+   "published_at": "2026-12-28T02:23:48Z",
+   "abstract": "A quantum memory repeats noisy checks to identify errors, delaying the next operation. How much of this delay can be avoided if the next device can finish recovery? We study two planar non-Pauli codes with 300 data qubits each and two measurement orders per round. We allow up to two circuit faults in total or up to two phase errors per region, with a budget $B\\ge6$ for the three largest readout error counts in a region with two phase errors. We construct stopping rules and prove matching lower bounds using histories that give identical reports but require incompatible corrections. If an ideal receiver may finish recovery without the earlier reports, the optimal worst-case release time is $B+8$ rounds. It rises to $2B+7$ if the controller must also restore the state at release whenever the final round is fault-free in the two-fault model. Saving $B-1$ rounds at release need not shorten the time to full recovery.",
+   "genre_ids": [
+    "qec",
+    "ft"
+   ]
+  },
+  {
+   "arxiv_id": "2612.42545",
+   "title": "Physical $Z$-Rotations Suffice to Transversally Realize Logical Diagonal Gates in CSS Codes",
+   "authors": [
+    "K. Sai Mineesh Reddy",
+    "Navin Kashyap"
+   ],
+   "published_at": "2026-12-26T05:34:20Z",
+   "abstract": "Many known constructions of Calderbank--Shor--Steane (CSS) codes realize logical diagonal gates via transversal physical gates---that is, tensor products of single-qubit unitaries. Such code constructions typically restrict the physical operators to be transversal $Z$-rotations, where each tensor factor is a single-qubit $Z$-rotation. We show that this restriction incurs no loss of generality. Specifically, let $(C_1,C_2)_{\\mathrm{CSS}}$ be a CSS code of length $n$ with $C_2 \\subseteq C_1$, and suppose a transversal physical gate $U = U_1 \\otimes \\cdots \\otimes U_n$, with arbitrary single-qubit unitaries $U_i$, realizes a logical gate that is diagonal in the coset-state basis. We prove that the same logical diagonal gate can be realized on $(C_1,C_2)_{\\mathrm{CSS}}$ by a transversal physical $Z$-rotation, which can be chosen to replace every factor $U_i$ that is neither diagonal nor anti-diagonal by the identity or the Pauli-$Z$ gate. When the $Z$-distance $d_Z$ of the code is at least $2$, we further construct a transversal physical $Z$-rotation that realizes the same logical gate using rotation angles that are integer multiples of $\\pi/2^{k_1-2}$, where $k_1 = \\dim(C_1)$. Thus, transversal physical dyadic $Z$-rotations suffice whenever $d_Z \\ge 2$, even though a realizing transversal physical $Z$-rotation need not itself have dyadic angles. As a corollary, for CSS codes with $Z$-distance at least $2$, every logical diagonal gate realizable via a transversal physical gate is a product of logical single-qubit and multi-controlled $Z$-rotations with dyadic angles.",
+   "genre_ids": [
+    "qec",
+    "ft"
+   ]
+  }
+ ]
 }

@@ -1,4 +1,68 @@
 {
- "generated_at": "2026-12-28T17:36:08Z",
- "papers": []
+ "generated_at": "2026-12-29T08:14:48Z",
+ "papers": [
+  {
+   "arxiv_id": "2612.41458",
+   "title": "Unconditionally Secure Authentication for AI Emergency Shutdown Commands",
+   "authors": [
+    "Lucas Truax",
+    "Laszlo B. Kish"
+   ],
+   "published_at": "2026-12-23T19:05:52Z",
+   "abstract": "Legislative initiatives have proposed explicit shutdown capabilities for frontier AI models, while the EU AI Act already provides for human interruption of high-risk AI systems through a stop button or similar safe-stop procedure. The command that activates such a switch is a high-value target, and its authentication must remain secure even against an adversary aided by advanced AI. Computationally secure methods, including post-quantum cryptography, depend on unproven hardness assumptions and are therefore insufficient as the sole root of trust. We argue that the shutdown command must be protected by unconditionally (information-theoretically) secure authentication, whose shared secret keys are renewed by an unconditionally secure key exchange. We propose the Kirchhoff-Law-Johnson-Noise (KLJN) scheme as the primary renewal mechanism. Quantum key distribution (QKD) is identified as an alternative key-renewal layer for the same architecture, probably at higher cost and complexity. Because authentication cannot prevent a command from being blocked, the independent controller also requires a periodic authenticated permission to operate, and enters a safe state when that permission lapses. Detection of dangerous AI behavior and the choice of triggering authority are acknowledged but outside the scope of this paper.",
+   "genre_ids": [
+    "crypto"
+   ]
+  },
+  {
+   "arxiv_id": "2612.43669",
+   "title": "Finite-Key Side-Channel-Secure Quantum Key Distribution with Asymptotically Optimal Privacy Entropy",
+   "authors": [
+    "Cong Jiang",
+    "Xiang-Bin Wang"
+   ],
+   "published_at": "2026-12-27T15:08:01Z",
+   "abstract": "We propose a unified side-channel-secure quantum key distribution protocol with asymptotically optimal privacy entropy (AOPE-SCS). The protocol supports two encoding methods, intensity coding (IC) and phase coding (PC). A single proof establishes composable finite-key security for both methods against arbitrary coherent attacks. Using a common two-state virtual-source model, we combine complex operator interpolation with continuous binomial spectral filtering to preserve coherence between the error-free and bit-error subspaces. Both methods use all retained rounds for key generation without random test sampling. We compare finite-key rates with Gram benchmarks at matched one-way reconciliation cost. In simulations with $10^{12}$ pulse pairs and $4\\%$ misalignment, both methods achieve more than $99\\%$ of their respective asymptotic Gram-matrix limits at $100$ km. At this distance, the IC and PC methods achieve $2.05$ and $4.41$ times the key rates of the corresponding earlier protocols, respectively. The maximum distance for a positive key increases by $36$ km for IC and $47$ km for PC. PC gives higher rates at low misalignment, while IC tolerates larger phase errors.",
+   "genre_ids": [
+    "crypto"
+   ]
+  },
+  {
+   "arxiv_id": "2612.41856",
+   "title": "Private randomness certification from joint spatiotemporal correlations",
+   "authors": [
+    "Zhi-Bo Chen",
+    "Jian-Qiu Li",
+    "Jun-Li Jiang",
+    "Lei Wang",
+    "Xiuyong Ding",
+    "Xue Yang",
+    "Yan-Han Yang",
+    "Ming-Xing Luo"
+   ],
+   "published_at": "2026-12-25T07:00:42Z",
+   "abstract": "Both spatial and temporal correlations have been used to certify private randomness. This work investigates the following question: can the joint use of spatial and temporal data enhance certification capability when neither type of data alone is sufficient for certification? First, we construct a family of behaviors whose spatial and temporal correlations each admit classical models, but their combination rules out a common classical model without forward communication. Under a trusted-receiver assumption, we show that the joint data certify one full bit of private randomness, even in a regime where neither spatial nor temporal data alone certify any randomness. The construction requires neither quantum correlations between Alice and Bob nor incompatibility between early and late measurements. Furthermore, we establish a strictly positive asymptotic smooth min-entropy rate against sequential attacks with quantum memory. Extending the classical framework to allow forward communication yields a strict hierarchy of classical models. A generalized $W$-state construction shows that even with unlimited forward communication, one can still rule out any common classical model while all pairwise behaviors remain classical. These results provide a basis for private randomness certification at trusted network receivers supplied with quantum systems from untrusted sources.",
+   "genre_ids": [
+    "crypto",
+    "foundations"
+   ]
+  },
+  {
+   "arxiv_id": "2612.44209",
+   "title": "Device-independent quantum secure PAC learning of classical concepts",
+   "authors": [
+    "Goeun Lee",
+    "Wooyeong Song",
+    "Kyoungho Cho",
+    "Minsu Kim",
+    "and Jeongho Bang"
+   ],
+   "published_at": "2026-12-28T04:12:18Z",
+   "abstract": "How many labeled examples are sufficient for an authorized learner to generalize, yet insufficient for an eavesdropper to do so? We address this question in the framework of probably approximately correct (PAC) learning by exploiting Bell correlations. Our central idea is to use the same quantum correlations to transmit classical labels and to certify a difference in the ability to learn from them. For a target drawn uniformly from a growing family of orthogonal Boolean functions, we identify a range of sample sizes in which the authorized learner succeeds and the eavesdropper fails with probability approaching unity, provided that the devices pass a Bell test reliably. This separation holds even for uncharacterized devices with memory. Remarkably, the width of the certified interval, measured in target bits per training label, equals the information advantage guaranteed for a single unbiased label. These findings bring the ability to generalize within the scope of device-independent certification and suggest a design principle for secure machine learning over quantum networks, linking the sample budget to the quality of quantum communication.",
+   "genre_ids": [
+    "crypto",
+    "qml"
+   ]
+  }
+ ]
 }

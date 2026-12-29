@@ -1,4 +1,50 @@
 {
- "generated_at": "2026-12-28T17:36:08Z",
- "papers": []
+ "generated_at": "2026-12-29T08:14:48Z",
+ "papers": [
+  {
+   "arxiv_id": "2612.44958",
+   "title": "Learning Fermion-to-Qubit Mappings with Stochastic Invertible Circuits",
+   "authors": [
+    "Thilo R. M\\\"uller",
+    "Patrick McClure",
+    "Sergii Strelchuk"
+   ],
+   "published_at": "2026-12-28T14:52:23Z",
+   "abstract": "The choice of fermion-to-qubit mapping can substantially affect the resources required to simulate a fermionic Hamiltonian on a quantum computer. We formulate mapping design as a discrete learning problem in which the encoding is tailored to the Hamiltonian and the connectivity of the target device. Starting from a reference encoding, we learn a probability distribution over finite-depth controlled-NOT (CNOT) circuits. Every sampled circuit defines an exact mapping and preserves the computational-basis representation of occupation-number states. Unbiased stochastic gradient estimation allows us to optimize non-differentiable mapping objectives, while bit-parallel propagation of Pauli operators enables efficient evaluation of large batches of candidate mappings. We benchmark the approach on two-dimensional Fermi-Hubbard systems with up to 1,250 fermionic modes and molecular Hamiltonians containing up to 183,029 Pauli terms. The learned mappings reduce mean Pauli weight by 1.6-9.5% across all investigated Hubbard lattice sizes and improve upon the best available reference mapping for six of seven molecules in each of two basis sets. Optimizing a connectivity-aware routing objective reduces compiled CNOT counts by 9.3-20.6% across the four Hubbard circuit benchmarks on grid and heavy-hex layouts. The corresponding changes in two-qubit depth depend on the hardware topology. These results demonstrate that gradient-based learning over exact discrete encodings can adapt fermion-to-qubit mappings to both Hamiltonian structure and downstream circuit requirements.",
+   "genre_ids": [
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.44244",
+   "title": "Cluster method for the dipole-conserving Bose-Hubbard model",
+   "authors": [
+    "Binayyak Roy",
+    "Hrushikesh Sable",
+    "Sumanta Tewari",
+    "and Vito Scarola"
+   ],
+   "published_at": "2026-12-28T04:42:38Z",
+   "abstract": "We apply a cluster Gutzwiller mean-field (CGMF) approach to determine quantum phases of the dipole-conserving Bose-Hubbard model, treating correlated hopping processes within finite clusters exactly while incorporating intercluster processes through self-consistent bond fields. This framework captures short-range quantum correlations associated with dipole-conserving hopping while remaining computationally tractable in one and two dimensions. In one dimension, we characterize the ground-state phase diagram, identifying a dipole Mott (d-Mott) phase, an integer-filling dipole-coherent regime consistent with a dipole Luttinger liquid, and a noninteger-filling dipole supersolid phase exhibiting dipolar coherence and periodic density modulation. Cluster-size scaling reveals the systematic evolution of the d-Mott phase boundary as the fraction of exactly treated correlated hopping processes increases. Extending the analysis to two dimensions, we identify d-Mott, integer-filling dipole-condensed, and noninteger-filling dipole-coherent regimes. The finite-cluster calculations further reveal substantial shifts in the phase boundaries with increasing cluster size, highlighting the role of intracluster quantum correlations. Our results demonstrate the applicability of CGMF method to exotic dipole-conserving lattice models, and provide a systematic framework for investigating their ground-state phase structure beyond conventional mean-field theories.",
+   "genre_ids": [
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.42053",
+   "title": "Discrete $k$-gap solitons in a trapped-ion quantum phononic time crystal",
+   "authors": [
+    "Yiming Pan",
+    "Danni Chen",
+    "Hongtao Xu",
+    "Jie Zhang"
+   ],
+   "published_at": "2026-12-25T11:18:16Z",
+   "abstract": "Photonic time crystals open momentum gaps ($k$-gaps) and support nonlinear temporal localization, yet ultrafast modulation requirements and optical losses limit access to the quantum regime. Here we propose a trapped-ion quantum phononic time crystal that hosts discrete $k$-gap solitons and entangled phonon-pair dynamics. In a $^{40}\\mathrm{Ca}^+$ chain, Coulomb coupling mediates kilohertz radial-phonon hopping, percent-level trap modulation near twice the 3 MHz confinement frequency drives resonant phonon-pair creation, and an optical standing wave supplies local Kerr nonlinearity. For a seeded lattice wave, Kerr phase shifts arrest and reverse parametric growth, forming a sub-millisecond discrete $k$-gap soliton. When the lattice starts in the motional vacuum, parametric driving generates entangled counterpropagating phonon pairs. Kerr-induced phase diffusion prevents a complete return to the vacuum and drives burst-and-revival oscillations. A minimal quantum dimer captures this temporal localization and exhibits parity-locked site correlations that phonon-number-resolved readout can reveal. Our work thus opens a quantum-simulation route to nonlinear dynamics and active wave control via momentum gaps.",
+   "genre_ids": [
+    "sim",
+    "hardware"
+   ]
+  }
+ ]
 }

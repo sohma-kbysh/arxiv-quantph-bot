@@ -1,4 +1,34 @@
 {
- "generated_at": "2026-12-28T17:36:08Z",
- "papers": []
+ "generated_at": "2026-12-29T08:14:48Z",
+ "papers": [
+  {
+   "arxiv_id": "2612.44092",
+   "title": "HollowReset: Semantics-Preserving Attacks on Dynamic Qubit-Reuse Compilers",
+   "authors": [
+    "Ben Dong",
+    "Anan Zhou",
+    "Yuntao Liu",
+    "Qian Wang"
+   ],
+   "published_at": "2026-12-28T01:39:49Z",
+   "abstract": "Dynamic quantum circuits rely on mid-circuit measurement and classical feed-forward to recycle physical qubits mid-execution. Users who delegate this optimization to an untrusted compiler typically validate the compiled binary through noiseless output-equivalence checking. We show that a malicious quantum compiler can exploit this verification boundary to preserve ideal circuit correctness while deliberately reducing execution reliability on real hardware. We present STALE, a malicious qubit-reuse compiler that replaces atomic measurement- and-reset boundaries with a semantics-preserving Stale-Reset Gadget. Specifically, STALE lowers unconditional hardware resets into classical feed-forward corrections (Xr ) driven by a saved measurement record and inserts redundant same-basis measurements into private classical workspace. Under ideal semantics, projector invariance preserves the declared public output distribution, allowing sabotaged binaries to pass equivalence checks and survive standard optimization passes. On ibm_fez, however, removing active reset disables physical state recovery, allowing thermal relaxation and measurement-induced disturbance to desynchronize the qubit from its saved record and degrade output accuracy by up to 62.3 percentage points ( pp) across ten dynamic workloads.",
+   "genre_ids": [
+    "ft",
+    "nisq"
+   ]
+  },
+  {
+   "arxiv_id": "2612.43852",
+   "title": "Radical-pair spin dynamics as an exactly verifiable hardware benchmark for open-system quantum simulation",
+   "authors": [
+    "Chi-Sheng Chen"
+   ],
+   "published_at": "2026-12-27T18:12:21Z",
+   "abstract": "Benchmarks for open-system quantum simulation need a reference that is exact and a score that asks whether a physical prediction came out right. The radical pair of spin chemistry provides both. Two electron spins coupled to spin-1/2 nuclei and recombining through Haberkorn's non-Hermitian generator fit on four qubits; the singlet yield against field angle solves a linear-algebra problem exactly and is mirror-symmetric. We score a device by the anisotropy visibility V of the singlet yield, obtained from a fit, and by the sign of its angular shape, and implement the recombination in three ways: unitary circuits with a classical decay kernel, a quantum-jump unravelling, and a post-selected non-Hermitian route. All three converge to the exact solution, the first within 16 Trotter steps (about 200 two-qubit gates) in a scaled regime far from biological conditions. Under simulated gate noise V keeps about 80% of its value where the fidelity of the deepest circuits has halved. On IBM Heron processors the first route passed on ibm_kingston (shape correlation 0.98; V = 0.063 +/- 0.003, 64% of the 0.098 that the same circuits give without noise; the exact value is 0.067) and on ibm_marrakesh (0.97). It failed on ibm_fez with an inverted curve, traced to a faulty hub qubit that neither the calibration data nor the yield level flagged; a rerun without that qubit passed. The post-selected route first failed on ibm_kingston, also inverted; same-day controls show that idle time alone inverts the curve, and with dynamical decoupling and half the checks it passes (V = 0.073 +/- 0.013 against 0.094 without noise, correlation 0.69). Simulated circuits also converge at 8 and 12 qubits, where the exact reference takes 0.14 s and 87 s per angle; memory limits our dense solver to about 16 qubits.",
+   "genre_ids": [
+    "nisq",
+    "hardware"
+   ]
+  }
+ ]
 }

@@ -1,6 +1,52 @@
 {
- "generated_at": "2026-12-29T15:43:35Z",
+ "generated_at": "2026-12-30T07:53:51Z",
  "papers": [
+  {
+   "arxiv_id": "2612.47101",
+   "title": "Small sublogarithmic magic-state distillation codes in prime dimension",
+   "authors": [
+    "Aanha Islam",
+    "Henry Lamm"
+   ],
+   "published_at": null,
+   "abstract": "Qudits of prime dimension $p$ allow magic state distillation codes whose overhead exponent $\\gamma = \\ln(n/k)/\\ln d$ is below one. However, for odd $p$ and a diagonal logical gate, nearly all known examples have very large block lengths or require $p \\ge 23$. In this work, we show that such codes can be small. We construct $\\gamma < 1$ codes with fewer than 2000 qudits at $p = 7$, 17 and 19, which at $p = 7$ is about $10^{8}$ times smaller than earlier constructions. A factory built on the best $p = 7$ code, $[[592,94,8]]_{7}$, reaches $10^{-30}$ with about four times fewer raw magic states than the best previously known codes, and the code has a threshold of at least $1.47\\%$. At $p = 3$, 11 and 13, small punctured Reed--Muller codes do not reach $\\gamma < 1$ in our searches, and at $p = 11$ and 13 we reach it instead with codes of about $10^4$ qudits. Exact output-error curves, checked against Monte Carlo sampling, show that the gain from $\\gamma < 1$ appears mainly at low target errors.",
+   "genre_ids": [
+    "ft",
+    "qec"
+   ]
+  },
+  {
+   "arxiv_id": "2612.46409",
+   "title": "QShell: An FPGA Shell for Quantum Error Correction",
+   "authors": [
+    "Theofilos Augoustis",
+    "Peter Wegmann",
+    "Anubhav Panda",
+    "Emmanouil Giortamis",
+    "Pramod Bhatotia"
+   ],
+   "published_at": null,
+   "abstract": "Fault-Tolerant Quantum Computing (FTQC) relies on repeated quantum measurements that produce a continuous syndrome stream, which classical decoders must process fast enough to avoid backlog. Dedicating an FPGA to each decoder fixes resource allocation while demand changes across program phases, code distances, and decoder families, leaving resources underutilized and unable to adapt to changing workloads. We propose QShell, an FPGA shell co-designed with a host control plane and programming interface that connects decoding requirements to hardware execution through virtual decoders realized as decoder services. Each service wraps a decoder implementation with a common interface and a contract describing its capabilities and timing characteristics, allowing operators to allocate and share resources independently of FPGA bitstreams. The control plane selects compatible services and schedules workloads dynamically, while the shell schedules decoder access, routes syndromes to decoders and tracks corrections in a Pauli frame, implementing a syndrome fast path without any host intervention. We evaluate QShell with Helios and MicroBlossom, representing clustering and matching decoders, on U280 and V80 FPGAs using implementation reports, RTL simulation, and resource-based models. The capacity model fits ten Helios services within 50.9% of V80 LUT resources, increasing the number of decoders supported without adding FPGA hardware. Sharing requires modest additional hardware, the shell and adapters costing approximately 1.8 percentage points of V80 LUT capacity for both decoder families. For Helios d=9, we measure only 44 ns of adapter overhead, approximately 3% of native decoding and interface latency.",
+   "genre_ids": [
+    "ft",
+    "qec"
+   ]
+  },
+  {
+   "arxiv_id": "2612.45424",
+   "title": "Leveraging Flexible Auxiliary Qubit Placement for Lattice Surgery Compilation on Color Codes",
+   "authors": [
+    "Hsuan-Chu Chen",
+    "Laura S. Herzog",
+    "Robert Wille"
+   ],
+   "published_at": null,
+   "abstract": "Topological quantum error correcting codes are among the leading candidates for fault-tolerant large-scale quantum computation. Lattice surgery has emerged as a core paradigm for performing logical operations on two-dimensional architectures with nearest-neighbor connectivity using topological codes in general. Yet compilation efforts in this context have so far focused almost exclusively on the surface code. The color code, however, offers advantages over the surface code in this setting - in particular, the more flexible structure of its logical operators and the availability of transversal single-qubit Clifford gates. Yet color code compilation remains largely underexplored. In this work, we utilize the flexibility to move logical qubits during the measurement-based execution of the CNOT gate, applied to color codes. While this offers substantial potential, existing compilers utilize this degree of freedom just in a \"coarse-grained\" fashion, i.e., they do not explicitly specify the position of the auxiliary qubit during CNOT execution, effectively treating the entire path as blocked throughout as a simplifying assumption. Here, we leverage this flexibility: by separating the two phases of the lattice surgery CNOT, many crossing paths can be routed in parallel by a suitable choice of auxiliary qubit positions. This \"fine-grained\" routing applies directly to static logical qubit allocations, where control and target qubits remain fixed, and the auxiliary qubit is chosen somewhere along the shortest available path. Furthermore, the flexibility to place the auxiliary qubit can naturally be extended beyond the path itself, leading to the exploitation of movable logical qubits. Evaluations demonstrate that the \"fine-grained\" approach substantially reduces routed circuit depth compared to both the static and dynamic \"coarse-grained\" compilation schemes.",
+   "genre_ids": [
+    "ft",
+    "qec"
+   ]
+  },
   {
    "arxiv_id": "2612.44965",
    "title": "Quantum Attacks on P-256 and secp256k1: An Apples-to-Apples Fault-Tolerant Cost Audit Through 2026",

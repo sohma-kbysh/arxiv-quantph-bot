@@ -1,6 +1,35 @@
 {
- "generated_at": "2026-12-29T15:43:35Z",
+ "generated_at": "2026-12-30T07:53:51Z",
  "papers": [
+  {
+   "arxiv_id": "2612.46490",
+   "title": "Quantum Equilibrium Propagation without Waiting for a Steady State",
+   "authors": [
+    "Shi-Gen Li",
+    "Shengjun Wu",
+    "Hua-Lei Yin",
+    "Zeng-Bing Chen"
+   ],
+   "published_at": null,
+   "abstract": "Quantum equilibrium propagation probes the full training gradient with one output perturbation. We show that a single interaction between a maximally mixed system and a ground-state ancilla qubit suffices without waiting for a steady state. When the ancilla couples through a fixed Hermitian unitary that anticommutes with the system Hamiltonian, reciprocity is exact at any interaction time and after any finite number of rounds. This condition permits universal approximation even in a single round. Our method could substantially ease the experimental demands of training quantum neural networks.",
+   "genre_ids": [
+    "qml",
+    "nisq"
+   ]
+  },
+  {
+   "arxiv_id": "2612.45824",
+   "title": "Learning the quantum information geometry of QAOA",
+   "authors": [
+    "Cong Luo"
+   ],
+   "published_at": null,
+   "abstract": "The quantum Fisher information matrix (QFIM) describes the local distinguishability of parameterized quantum states and supplies the geometry underlying quantum natural gradient for optimization. Acquiring this matrix during optimization, however, introduces additional quantum circuit evaluation overhead. We investigate whether the normalized QFIM of the Quantum Approximate Optimization Algorithm (QAOA) can be learned on small systems and predicted at larger system sizes and an unseen intermediate circuit depth. Our model combines a graph representation of the problem Hamiltonian with QAOA parameter embeddings through cross-attention, and constructs a symmetric positive semidefinite matrix. Shared network weights accommodate different numbers of qubits and circuit parameters. Trained on data from statevector simulations of 6, 8, and 10 qubits and QAOA depths 10 and 20, the model transfers without retraining to systems of up to 18 qubits at those depths. It also predicts geometry at the unseen intermediate depth 15, including at unseen system sizes. On larger systems at the training depths, matrix cosine similarity ranges from 0.91 to 0.96 when averaged over Trotterized quantum annealing initializations and early optimization checkpoints. We assess matrix reconstruction and preconditioned gradient alignment separately from downstream optimization tasks. Experiments on spin-glass and Max-Cut Hamiltonians demonstrate useful learned preconditioning under logical quantum query budgets, while showing that geometric accuracy alone does not necessarily translate into greater one-step energy decrease at a fixed Euclidean step length. These results suggest that QAOA geometry learned on small systems can guide optimization on larger systems without additional evaluation for estimating the QFIM during optimization.",
+   "genre_ids": [
+    "nisq",
+    "qml"
+   ]
+  },
   {
    "arxiv_id": "2612.43044",
    "title": "Recurrence-free quantum reservoir computing for time-series forecasting of chaotic dynamics from partial differential equations",

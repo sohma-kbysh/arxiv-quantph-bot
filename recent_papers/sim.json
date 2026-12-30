@@ -1,6 +1,86 @@
 {
- "generated_at": "2026-12-30T11:39:17Z",
+ "generated_at": "2026-12-30T14:58:15Z",
  "papers": [
+  {
+   "arxiv_id": "2612.46754",
+   "title": "Quantum Global Symmetry Constraints Equal Classical Subsystem Symmetries",
+   "authors": [
+    "Kshitij V. Sharma",
+    "Vijay B. Shenoy"
+   ],
+   "published_at": null,
+   "abstract": "We show that an equilibrium quantum system on a $d$-dimensional lattice, with a many-body Hamiltonian that has a global symmetry group $G$ and a Hilbert space carrying only the identity representation of $G$, i.e., the $G$-singlet sector, is equivalent to an unconstrained classical system on a $(d+1)$-dimensional lattice with a $G$ subsystem symmetry. The additional dimension is imaginary time, and the subsystem symmetry is the action of $G$ on the configuration at a fixed imaginary time. We use this equivalence to formulate a singlet Monte Carlo (SMC) approach that avoids the entangled singlet basis states by sampling the classical system without breaking the subsystem symmetry. For the singlet transverse field Ising model in $1$ and $2$ dimensions, we find a phase transition even though there is no symmetry to break in the singlet sector. The critical exponents that we compute agree with analytical results in $1$ dimension and are close to those available in the literature in $2$ dimensions. We also give the subsystem-symmetric construction for a general group (finite or compact Lie group), demonstrated with examples.",
+   "genre_ids": [
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.46451",
+   "title": "Hamiltonian engineering on Rydberg atom arrays with sub-ensemble controls",
+   "authors": [
+    "Alessandro Santini",
+    "Harold Erbin",
+    "Guillaume Villaret",
+    "Vittorio Vitale"
+   ],
+   "published_at": null,
+   "abstract": "We present a practical protocol to engineer the interaction graph of Rydberg atom arrays, where the native couplings are fixed by the atomic positions. The protocol requires only the periodic driving of a few sub-ensembles of atoms, each with its own piecewise-constant Rabi frequency, and no site-resolved control. In the average Hamiltonian, each bond is weighted by the fraction of the period in which its two sites rotate at the same rate. For the van der Waals Ising interaction, a two-window protocol on the square lattice realizes a frustrated $J_1$-$J_2$-$J_3$ spin model, with a frustration ratio set by the window duration. We then adapt the protocol to realistic hardware. A sign reversal of the drive and a time-symmetric ordering of the windows remove the leading Floquet correction. We design the waveforms for the finite bandwidth of the modulators, and we quantify the effects of position disorder and amplitude noise. Exact simulations of a $4\\times4$ register with filtered pulses and the noise parameters of current devices confirm the effective description. The construction can be extended to any two-body spin Hamiltonian under periodic local controls, and to arbitrary sub-ensembles and control windows.",
+   "genre_ids": [
+    "hardware",
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.46167",
+   "title": "Classical simulation of long-time quench dynamics in two dimensions",
+   "authors": [
+    "Runze Chi",
+    "Xiao-Yu Ouyang",
+    "Yilun Yang",
+    "Lin Lin",
+    "Garnet Kin-Lic Chan"
+   ],
+   "published_at": null,
+   "abstract": "Entanglement growth makes it difficult to classically simulate long-time quantum dynamics after a quench. To improve such simulations, we introduce alternating state-operator compression (ASOC), in which the state and observable alternately guide the choice of subspace retained in each other's compression. We demonstrate the power of this simple scheme in classical simulations of two-dimensional spin quench dynamics in three models: a benchmark critical field Ising quench with 121 spins, a 97-qubit 2D $XY$ non-equilibrium magnon relaxation recently studied on Google's Willow processor, and a 56-qubit digitized Ising magnetism experiment recently studied on Quantinuum's H2 processor. For the critical field quench, we extend the time-scale of reliable observable dynamics by a factor of $\\approx 5$ compared to prior state-of-the-art. For Google's $XY$ experiment, we converge the dynamics of the lowest-frequency magnon mode over a full oscillation period, a regime previously estimated to be infeasible for tensor networks. For Quantinuum's 56-qubit Ising experiment, we converge classical predictions for the squared magnetization beyond the timescale of the experiment.",
+   "genre_ids": [
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.46835",
+   "title": "Quantum simulation of atomic nuclei with near-optimal algorithms",
+   "authors": [
+    "Christopher F. Kane",
+    "Zhi-Yuan Wei",
+    "Andrew M. Childs",
+    "Alexey V. Gorshkov",
+    "Zohreh Davoudi"
+   ],
+   "published_at": null,
+   "abstract": "We develop and cost end-to-end quantum-simulation algorithms for nuclear lattice effective field theories (EFTs) in second quantization using qubitization-based algorithms. By extending techniques from quantum chemistry and lattice field theory, we construct optimized circuits for block encoding EFT Hamiltonians within pionless and chiral EFTs with static and dynamical pions. The circuits developed are used as building blocks for time evolution, phase estimation, and eigenstate filtering, hence enabling an end-to-end simulation-cost analysis, i.e., from state preparation to dynamics to spectroscopy. Our results generally yield great resource reductions compared with product-formula methods. For the static-pion chiral EFT, our methods reduce the T-gate cost of time evolution on an $8\\times 8\\times 8$ lattice with $10\\%$ error by thirteen orders of magnitude relative to previous product-formula estimates. For the dynamical-pion chiral EFT, the improvements come along two axes. First, our improved boson-truncation error bounds reduce the cost of existing product-formula methods and our qubitization-based methods on the same lattice by five and three orders of magnitude, respectively. Second, at fixed (improved) truncation error, our qubitization-based approach reduces the T-gate cost by a further fifteen orders of magnitude relative to product-formula estimates. Our results demonstrate that time evolution for system sizes needed for phenomenologically relevant nuclear systems---such as medium-mass nuclei with the static-pion chiral EFT Hamiltonian---can be implemented using $\\sim 10^3-10^4$ logical qubits and $\\sim10^{10}-10^{12}$ T gates.",
+   "genre_ids": [
+    "sim",
+    "algo"
+   ]
+  },
+  {
+   "arxiv_id": "2612.47183",
+   "title": "Quantum Simulation of Heavy Element Chemistry with the X2C Hamiltonian",
+   "authors": [
+    "Rishabh Bhardwaj",
+    "Cianan Conefrey-Shinozaki",
+    "Alexander Kunitsa",
+    "Diksha Dhawan",
+    "Torin F. Stetina",
+    "John Golden"
+   ],
+   "published_at": null,
+   "abstract": "Quantum algorithms for chemistry have mostly targeted the nonrelativistic Coulomb Hamiltonian, which fails for heavy elements, where strong correlation and spin-orbit coupling require a nonperturbative treatment. The exact two-component (X2C) Hamiltonian captures relativistic effects but breaks $S^2$ and $S_z$ symmetry, requires complex-valued algebra, and reduces two-electron integral symmetry from eightfold to fourfold. These changes heavily penalize classical multireference solvers but add no qubits under standard fermion-to-qubit mappings such as Jordan-Wigner. This favors quantum simulation if compact representations and efficient algorithms keep gate counts low. We generalize block-invariant symmetry shifts (BLISS) and double factorization to complex two-electron integrals that need not be positive semidefinite. We develop signed complex double factorization ($\\mathbb{C}$-XDF) for qubitization and complex compressed double factorization ($\\mathbb{C}$-CDF) for near-integrable Trotterization ($\\mathbb{C}$-PRINT). We also adapt fully and partially randomized Pauli evolution using a novel shared phase-gradient register. Each method absorbs the reduced symmetry at modest constant-factor cost. Using PennyLane's resource-estimation tools, we benchmark these methods for estimating the ground-state energy of the uranium dimer (U$_2$) to chemical accuracy in a classically demanding CAS(12, 52) active space. We find complementary space-time tradeoffs: qubitization minimizes total gate count ($3.30 \\times 10^{10}$ Toffolis, 355 logical qubits), $\\mathbb{C}$-PRINT minimizes qubit count (130 qubits, $1.53 \\times 10^{11}$ Toffolis), and partial randomization minimizes coherent circuit depth (longest circuit $5.02 \\times 10^8$ Toffolis, total $1.58 \\times 10^{11}$, 131 qubits). U$_2$ thus emerges as a classically challenging yet cost-effective benchmark for fault-tolerant quantum computing.",
+   "genre_ids": [
+    "sim",
+    "ft"
+   ]
+  },
   {
    "arxiv_id": "2612.46588",
    "title": "Improving the success probability of Haag-Ruelle wave-packet preparation on quantum computers",

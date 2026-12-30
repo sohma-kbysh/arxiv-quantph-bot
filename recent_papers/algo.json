@@ -1,6 +1,36 @@
 {
- "generated_at": "2026-12-30T11:39:17Z",
+ "generated_at": "2026-12-30T14:58:15Z",
  "papers": [
+  {
+   "arxiv_id": "2612.46835",
+   "title": "Quantum simulation of atomic nuclei with near-optimal algorithms",
+   "authors": [
+    "Christopher F. Kane",
+    "Zhi-Yuan Wei",
+    "Andrew M. Childs",
+    "Alexey V. Gorshkov",
+    "Zohreh Davoudi"
+   ],
+   "published_at": null,
+   "abstract": "We develop and cost end-to-end quantum-simulation algorithms for nuclear lattice effective field theories (EFTs) in second quantization using qubitization-based algorithms. By extending techniques from quantum chemistry and lattice field theory, we construct optimized circuits for block encoding EFT Hamiltonians within pionless and chiral EFTs with static and dynamical pions. The circuits developed are used as building blocks for time evolution, phase estimation, and eigenstate filtering, hence enabling an end-to-end simulation-cost analysis, i.e., from state preparation to dynamics to spectroscopy. Our results generally yield great resource reductions compared with product-formula methods. For the static-pion chiral EFT, our methods reduce the T-gate cost of time evolution on an $8\\times 8\\times 8$ lattice with $10\\%$ error by thirteen orders of magnitude relative to previous product-formula estimates. For the dynamical-pion chiral EFT, the improvements come along two axes. First, our improved boson-truncation error bounds reduce the cost of existing product-formula methods and our qubitization-based methods on the same lattice by five and three orders of magnitude, respectively. Second, at fixed (improved) truncation error, our qubitization-based approach reduces the T-gate cost by a further fifteen orders of magnitude relative to product-formula estimates. Our results demonstrate that time evolution for system sizes needed for phenomenologically relevant nuclear systems---such as medium-mass nuclei with the static-pion chiral EFT Hamiltonian---can be implemented using $\\sim 10^3-10^4$ logical qubits and $\\sim10^{10}-10^{12}$ T gates.",
+   "genre_ids": [
+    "sim",
+    "algo"
+   ]
+  },
+  {
+   "arxiv_id": "2612.45821",
+   "title": "Pathological Examples of Quantum Phase Estimation Ringing Error",
+   "authors": [
+    "Elijah Pelofske",
+    "Stephan Eidenbenz"
+   ],
+   "published_at": null,
+   "abstract": "We describe time evolution choices in standard Trotterized Quantum Phase Estimation (QPE), where the goal is to compute the minimum eigenvalue of a quantum Hamiltonian, which result in surprisingly large eigenvalue estimation errors. This occurs due to the inherent ringing in standard QPE, which becomes maximally amplified for evolution times that place the QPE phase in between two grid-points because of boundary discontinuity effects, and small evolution times then cause coarse energy resolution further amplifying decoded eigenvalue errors. In addition to spectral leakage, these mid-point evolution times also naturally maximize phase discretization error. We show that these pathological unitary evolution times can result in ringing, with $14$ phase qubits, which translates into eigenvalue estimates whose absolute magnitude are up to four orders of magnitude greater than either the true minimum or maximum eigenvalues of a quantum Hamiltonian, with a probability that is dependent on the exact time evolution used. This ringing error is an inherent property of standard Hadamard-initialized phase register QPE, and is not due to other types of QPE error such as Trotter error or imperfect initial state overlap. This evolution time choice is pathological in the sense that it is an extremely careful choice, which in fact requires knowing the minimum eigenvalue, and therefore does not report average case or best case QPE error rates. Instead, this shows worst-case evolution time parameter setting of QPE, and further motivates the use of existing techniques such as evolution time randomization, tapered coherent QPE, and optimizing the time evolution.",
+   "genre_ids": [
+    "algo"
+   ]
+  },
   {
    "arxiv_id": "2612.46795",
    "title": "Eigenphase geometry and the query cost of block-encoded matrix functions",

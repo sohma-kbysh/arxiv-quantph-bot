@@ -1,6 +1,41 @@
 {
- "generated_at": "2026-12-30T11:39:17Z",
+ "generated_at": "2026-12-30T14:58:15Z",
  "papers": [
+  {
+   "arxiv_id": "2612.46761",
+   "title": "A Multiobjective Optimization Framework for Penalty Calibration in Quantum Annealing",
+   "authors": [
+    "Pascal Halffmann",
+    "David Ribes Marz\\'a",
+    "Michael Trebing",
+    "Pedro Crespo del Granado",
+    "Tatiana Gonz\\'alez Grand\\'on"
+   ],
+   "published_at": null,
+   "abstract": "Quantum annealers often handle constraints through penalty terms in a quadratic unconstrained binary optimization (QUBO) model. Weak penalties can favor infeasible solutions, while excessive penalties can obscure cost differences. With several constraint groups, the weights also determine which violations take precedence. We interpret penalty calibration as a lexicographic multiobjective optimization problem and develop a sequential calibration algorithm based on one-directional dichotomic search that preserves earlier priorities under arbitrary tie breaking. For real-valued QUBO criteria, we establish a polynomial bound on the number of exact weighted-sum solves, independent of coefficient magnitudes and without requiring prior knowledge of objective gaps. For inexact solves, we derive necessary and sufficient conditions for preserving the higher-priority optimum under a prescribed additive error tolerance and quantify the resulting loss in the lower-priority objective. Building on this framework, we develop iterative biobjective and multiobjective calibration methods that adapt penalty factors using sampled solutions and repaired reference points. We further propose a modified Nelder--Mead algorithm that exploits lexicographic comparisons to optimize multiple penalty factors jointly without requiring prior knowledge of an optimal solution. We evaluate these methods on 185 unit commitment instances using a D-Wave quantum annealer. Further, we develop a problem-specific repair mechanism. Biobjective calibration and modified Nelder--Mead each find feasible schedules on 182 instances. Biobjective calibration reaches $95\\%$ coverage in fewer calls, while Nelder--Mead more frequently returns the cheaper schedule when both methods succeed. A randomized classical baseline achieves comparable feasibility rates, while Gurobi solves the corresponding MIPs faster on every instance.",
+   "genre_ids": [
+    "nisq"
+   ]
+  },
+  {
+   "arxiv_id": "2612.46149",
+   "title": "Acoustic impedance inversion method based on quantum neural networks and tree tensor networks on superconducting quantum computers",
+   "authors": [
+    "Zhen Liu",
+    "Xinming Wu",
+    "Jing Yang",
+    "Cun Yang",
+    "Shili Pang",
+    "Lei Wang",
+    "Jiale Zhou"
+   ],
+   "published_at": null,
+   "abstract": "Acoustic impedance inversion is limited by band-limited reflections and nonuniqueness: reflection data cannot recover the low-frequency background, whereas seismic-to-impedance mapping is strongly nonlinear and data-intensive. An initial-model-constrained quantum residual inversion framework is developed to address these limitations. A relative-geologic-time (RGT)-constrained 3D model built strictly from training wells supplies the low-frequency background, reducing the learning task to the standardized log-impedance residual. Seventeen principal components of 27 seismic attributes plus one initial-model feature form an 18-dimensional input; a ring-entangled quantum neural network (QNN) and a hierarchical tree tensor network (TTN) re-upload attributes onto six or eight qubits and map Pauli-Z expectations to the residual via affine readout, benchmarked against linear ridge regression, parameter-matched MLPs, and a 1D dilated CNN. Frozen circuits are executed on two superconducting processors, Tianyan-287 and Shishan-002 (11,600 circuits each). On the ideal simulator, QNN and TTN raise SEAM test-trace $R^2$ from 0.558 (initial model) and 0.736 (ridge) to 0.967 and 0.948--tracking a parameter-matched MLP (0.974) and CNN (0.988) with 1.03%-4.03% of the CNN parameter count. Directly decoded six-qubit Teapot Dome hardware runs achieve simulator-referenced $R^2 = 0.945/0.865$ on Tianyan-287 and $0.958/0.976$ on Shishan-002 ($0.992/0.995$ with readout mitigation), while eight-qubit SEAM TTN on Shishan-002 preserves layered trends ($R^2 = 0.527$, $r = 0.810$) and reduces ground-truth window RMSE by 57% relative to the initial model ($1.44$ to $0.62 \\times 10^6$ SI). Assigning low-frequency structure to a geological prior enables compact quantum circuits to recover band-limited impedance detail on noisy superconducting hardware.",
+   "genre_ids": [
+    "qml",
+    "nisq"
+   ]
+  },
   {
    "arxiv_id": "2612.45841",
    "title": "Beyond LXEB: Likelihood-Based Tests for Certified Randomness from Random Circuit Sampling",

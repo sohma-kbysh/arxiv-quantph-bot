@@ -1,6 +1,37 @@
 {
- "generated_at": "2026-12-30T11:39:17Z",
+ "generated_at": "2026-12-30T14:58:15Z",
  "papers": [
+  {
+   "arxiv_id": "2612.47071",
+   "title": "Exponential Predictive Advantage of Qubits over Bits",
+   "authors": [
+    "Anubhav Chaturvedi"
+   ],
+   "published_at": null,
+   "abstract": "A learner that keeps $q$ qubits after training can outscore the best learner with $2^{q/2}$ classical bits by exponentially many correct answers on average, although its gain in accuracy at any specified step is exponentially small. Both learners train on the same classical data and answer yes-or-no questions without feedback. We draw the questions independently from a known distribution common to all labelling rules and training samples. Four classical bits per qubit suffice to keep the gain in accuracy below one third at any one step. Keeping the expected lead below one third of an answer over the whole test takes order $2^q$ bits in the worst case. Over finite problems and test lengths, the supremum of the lead over $m$ bits is of order $\\sqrt{2^q/(m\\ln m)}$ for $q\\le m\\le 2^{(1-\\varepsilon)q}$ and fixed $0<\\varepsilon<1$. On a linear classification task the quantum learner attains this order in $2^q-1$ questions by probing one direction of its register at a time, even if the classical learner knows the weights before choosing what to store. If we fix the problem and give both learners the same fixed memory dimension, even the optimal total lead tends to zero as the test grows.",
+   "genre_ids": [
+    "qml"
+   ]
+  },
+  {
+   "arxiv_id": "2612.46149",
+   "title": "Acoustic impedance inversion method based on quantum neural networks and tree tensor networks on superconducting quantum computers",
+   "authors": [
+    "Zhen Liu",
+    "Xinming Wu",
+    "Jing Yang",
+    "Cun Yang",
+    "Shili Pang",
+    "Lei Wang",
+    "Jiale Zhou"
+   ],
+   "published_at": null,
+   "abstract": "Acoustic impedance inversion is limited by band-limited reflections and nonuniqueness: reflection data cannot recover the low-frequency background, whereas seismic-to-impedance mapping is strongly nonlinear and data-intensive. An initial-model-constrained quantum residual inversion framework is developed to address these limitations. A relative-geologic-time (RGT)-constrained 3D model built strictly from training wells supplies the low-frequency background, reducing the learning task to the standardized log-impedance residual. Seventeen principal components of 27 seismic attributes plus one initial-model feature form an 18-dimensional input; a ring-entangled quantum neural network (QNN) and a hierarchical tree tensor network (TTN) re-upload attributes onto six or eight qubits and map Pauli-Z expectations to the residual via affine readout, benchmarked against linear ridge regression, parameter-matched MLPs, and a 1D dilated CNN. Frozen circuits are executed on two superconducting processors, Tianyan-287 and Shishan-002 (11,600 circuits each). On the ideal simulator, QNN and TTN raise SEAM test-trace $R^2$ from 0.558 (initial model) and 0.736 (ridge) to 0.967 and 0.948--tracking a parameter-matched MLP (0.974) and CNN (0.988) with 1.03%-4.03% of the CNN parameter count. Directly decoded six-qubit Teapot Dome hardware runs achieve simulator-referenced $R^2 = 0.945/0.865$ on Tianyan-287 and $0.958/0.976$ on Shishan-002 ($0.992/0.995$ with readout mitigation), while eight-qubit SEAM TTN on Shishan-002 preserves layered trends ($R^2 = 0.527$, $r = 0.810$) and reduces ground-truth window RMSE by 57% relative to the initial model ($1.44$ to $0.62 \\times 10^6$ SI). Assigning low-frequency structure to a geological prior enables compact quantum circuits to recover band-limited impedance detail on noisy superconducting hardware.",
+   "genre_ids": [
+    "qml",
+    "nisq"
+   ]
+  },
   {
    "arxiv_id": "2612.46871",
    "title": "Higher Order Quantum Boltzmann Machines",

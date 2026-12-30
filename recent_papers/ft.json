@@ -1,6 +1,55 @@
 {
- "generated_at": "2026-12-30T11:39:17Z",
+ "generated_at": "2026-12-30T14:58:15Z",
  "papers": [
+  {
+   "arxiv_id": "2612.47183",
+   "title": "Quantum Simulation of Heavy Element Chemistry with the X2C Hamiltonian",
+   "authors": [
+    "Rishabh Bhardwaj",
+    "Cianan Conefrey-Shinozaki",
+    "Alexander Kunitsa",
+    "Diksha Dhawan",
+    "Torin F. Stetina",
+    "John Golden"
+   ],
+   "published_at": null,
+   "abstract": "Quantum algorithms for chemistry have mostly targeted the nonrelativistic Coulomb Hamiltonian, which fails for heavy elements, where strong correlation and spin-orbit coupling require a nonperturbative treatment. The exact two-component (X2C) Hamiltonian captures relativistic effects but breaks $S^2$ and $S_z$ symmetry, requires complex-valued algebra, and reduces two-electron integral symmetry from eightfold to fourfold. These changes heavily penalize classical multireference solvers but add no qubits under standard fermion-to-qubit mappings such as Jordan-Wigner. This favors quantum simulation if compact representations and efficient algorithms keep gate counts low. We generalize block-invariant symmetry shifts (BLISS) and double factorization to complex two-electron integrals that need not be positive semidefinite. We develop signed complex double factorization ($\\mathbb{C}$-XDF) for qubitization and complex compressed double factorization ($\\mathbb{C}$-CDF) for near-integrable Trotterization ($\\mathbb{C}$-PRINT). We also adapt fully and partially randomized Pauli evolution using a novel shared phase-gradient register. Each method absorbs the reduced symmetry at modest constant-factor cost. Using PennyLane's resource-estimation tools, we benchmark these methods for estimating the ground-state energy of the uranium dimer (U$_2$) to chemical accuracy in a classically demanding CAS(12, 52) active space. We find complementary space-time tradeoffs: qubitization minimizes total gate count ($3.30 \\times 10^{10}$ Toffolis, 355 logical qubits), $\\mathbb{C}$-PRINT minimizes qubit count (130 qubits, $1.53 \\times 10^{11}$ Toffolis), and partial randomization minimizes coherent circuit depth (longest circuit $5.02 \\times 10^8$ Toffolis, total $1.58 \\times 10^{11}$, 131 qubits). U$_2$ thus emerges as a classically challenging yet cost-effective benchmark for fault-tolerant quantum computing.",
+   "genre_ids": [
+    "sim",
+    "ft"
+   ]
+  },
+  {
+   "arxiv_id": "2612.46937",
+   "title": "Classical Verification of Quantum Sampling with Negligible Error",
+   "authors": [
+    "Kai-Min Chung",
+    "Alexandru Cojocaru",
+    "Yi Lee",
+    "Han-Hsuan Lin",
+    "Giulio Malavolta"
+   ],
+   "published_at": null,
+   "abstract": "We propose an interactive protocol for verifying any quantum computation with a fully classical verifier and a single quantum prover. Most existing protocols only verify decision problems, where the correct output is a single deterministic bit. In contrast, our protocol verifies quantum sampling problems, where the task is to sample from the output distribution of a quantum computation, and achieves negligible soundness error, improving on the inverse-polynomial error of earlier work. The security guarantee, which assumes only the existence of quantum-secure trapdoor claw-free functions, is that the verifier's output is computationally indistinguishable from an ideal experiment that either rejects or runs the quantum computation honestly. At a technical level, we first present an information-theoretically secure construction in a model where the verifier only prepares and sends single qubits from a fixed finite set. The challenge here is to design a coherent error reduction procedure, which we achieve by combining measurement-based quantum computation with authenticated magic state distillation. We then show how to make the verifier fully classical by combining the above protocol with remote state preparation and computational self-testing. The main difficulty is that self-testing only guarantees each prepared qubit up to an inverse-polynomial error, so all preparations may fail at once with inverse-polynomial probability. To handle such correlated failures, we write each preparation as an ideal preparation plus a deviation, use the self-test to bound the terms with many deviations, and show that our distillation procedure removes the errors in the terms with few deviations.",
+   "genre_ids": [
+    "ft",
+    "complexity"
+   ]
+  },
+  {
+   "arxiv_id": "2612.46273",
+   "title": "Fundamental limits on locality-preserving logical gates of quantum codes",
+   "authors": [
+    "Koki Ehara",
+    "Junichi Haruna"
+   ],
+   "published_at": null,
+   "abstract": "For every quantum code on a finite-dimensional Hilbert space, we show that locality-preserving logical gates belong to a Clifford hierarchy where the Pauli group is replaced by the logical actions of transversal gates. Such a gate belongs to the mth level when any m transversal gates can be supported on sets whose neighborhoods intersect in a correctable set. In D dimensions, a counterpart of the cleaning lemma restricts these gates to the Dth level, which generalizes the Bravyi-K\\\"onig theorem. We demonstrate restrictions on gates and circuit depths in non-Abelian topological codes.",
+   "genre_ids": [
+    "ft",
+    "qec"
+   ]
+  },
   {
    "arxiv_id": "2612.47138",
    "title": "Projective Quantum Phase Estimation and Corresponding Fault Tolerant Cost",

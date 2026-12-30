@@ -1,6 +1,61 @@
 {
- "generated_at": "2026-12-30T07:53:51Z",
+ "generated_at": "2026-12-30T11:39:17Z",
  "papers": [
+  {
+   "arxiv_id": "2612.46588",
+   "title": "Improving the success probability of Haag-Ruelle wave-packet preparation on quantum computers",
+   "authors": [
+    "Saurabh Rai"
+   ],
+   "published_at": null,
+   "abstract": "Preparing wave packets of composite particles on an interacting vacuum is the first step of a real-time quantum simulation of hadron scattering. Haag-Ruelle creation operators for lattice gauge theories, QCD included, have been formulated for quantum computation as a linear combination of unitaries (LCU), whose success probability is suppressed by the squared one-norms of the spatial smearing and of the unitary decomposition of the interpolator and decreases with the packet volume in the regime studied here. Because the vacuum is an energy eigenstate, a separable Haag-Ruelle source acting on it is a spectral filter applied to a smeared local excitation; in a finite box we take such filtered sources as targets. We create the excitation with a unitary kick, select its odd part with one ancilla, and apply the filter with generalized quantum signal processing. Since the filter removes much of the distortion caused by a finite kick, the kick angle need not be small. For static sources we prove a lower bound on the success probability at fixed fidelity in terms of the spectral weight of the excitation inside the energy window and the sixth moment of the source, and we estimate the optimum with a Poisson model. In sparse-matrix simulations of the lattice Schwinger model, the success probability for stationary packets stays approximately constant as they widen, at fidelities above $0.997$, whereas that of the LCU decreases steadily. For two counter-propagating packets on $20$ sites, a sequential kick-and-filter preparation reaches the fidelity of a termwise spatial LCU with the same filters with more than ten times its success probability. The phase convention of the smearing functions leaves the target unchanged but strongly affects the finite kicks. A gate-level circuit reproduces the single-packet result, and we discuss when the gains would carry over to mesonic sources in QCD.",
+   "genre_ids": [
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.46410",
+   "title": "A Two-Subspace Quantum Krylov Method for Finite-Temperature Dynamical Correlations",
+   "authors": [
+    "Hadi Rammal",
+    "Matthieu Saubanere"
+   ],
+   "published_at": null,
+   "abstract": "Evaluating finite-temperature dynamical correlation functions on quantum computers remains challenging, particularly due to the difficulty of preparing thermal states of interacting many-body systems. Inspired by the classical finite-temperature Lanczos method (FTLM), we introduce a quantum Krylov framework based on the construction of two Krylov subspaces, the estimation of cross-Krylov matrix elements, and stochastic trace estimation. The proposed approach avoids explicit thermal-state preparation and physical real-time evolution, enabling the reconstruction of the full temperature and frequency dependence from a single set of quantum measurements. We establish explicit convergence bounds demonstrating that the sufficient quantum query depth scales at most polynomially with the Hamiltonian norm, inverse temperature, and inverse spectral broadening, and at most logarithmically with the inverse systematic spectral accuracy. Numerical benchmarks for the one-dimensional Hubbard model demonstrate the robustness of the Chebyshev-based formulation against finite-sampling errors, with spectral accuracy systematically improving with increasing Krylov dimension even under a fixed measurement budget per matrix element.",
+   "genre_ids": [
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.46106",
+   "title": "Compact Matrix Product Operators for Higher-Dimensional Polarons in and out of Equilibrium",
+   "authors": [
+    "Zhangyu Yang",
+    "Weitang Li",
+    "Zhigang Shuai",
+    "Feng Chen"
+   ],
+   "published_at": null,
+   "abstract": "Simulations of mobile quantum impurities in two and three dimensions remain challenging, particularly at strong coupling and out of equilibrium. Here we show that, in the frame moving with the impurity, the all-to-all interactions induced by impurity recoil possess a low-rank structure that admits an exact and compact matrix product operator representation. For Fermi and Fr\\\"ohlich polarons in $d$ dimensions, the corresponding bond dimensions are bounded by $d+4$ and $d+2$, respectively, independent of the number of momentum modes. This enables systematically improvable matrix product state simulations of equilibrium properties, spectral functions, and nonequilibrium dynamics in two and three dimensions. We resolve the polaron--molecule transition and the onset of Anderson orthogonality in two-dimensional Fermi gases and reproduce diagrammatic Monte Carlo benchmarks for Fr\\\"ohlich polarons. Finally, direct real-time simulations of strongly driven Fermi polarons in a three-dimensional $^{6}$Li gas obtain excellent agreement with the experimentally measured Rabi frequency and damping rate, including the regime where in-medium $T$-matrix theory substantially underestimates the damping.",
+   "genre_ids": [
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.46795",
+   "title": "Eigenphase geometry and the query cost of block-encoded matrix functions",
+   "authors": [
+    "Xabier Guti\\'errez",
+    "Lier Urquijo",
+    "Mikel Sanz"
+   ],
+   "published_at": null,
+   "abstract": "Quantum signal processing and quantum singular value transformation have emerged as a unifying framework for quantum algorithm design, connecting it to approximation theory. They implement a polynomial $p(A)$ of an operator $A$ from its block-encoding, at a query cost set by the degree of $p$. We consider operators that satisfy a polynomial identity $p(A)=0$, so that their spectrum lies in a known set $S$ of $d$ points, the roots of $p$. Every function of $A$ is then a polynomial of degree $d-1$ in $A$, which these methods implement with $O(d\\Lambda)$ queries, where $\\Lambda$ is the Lebesgue constant of $S$: nearly optimal for Chebyshev nodes, exponentially large for equispaced ones. Higher degree allows polynomials bounded by one, at lower cost. We construct positive-kernel approximants with controlled error, and exact interpolants from super-resolution dual certificates. Matching upper and lower bounds show that the query cost is $\\Theta(1/\\delta)$, where $\\delta$ is the minimal separation of the encoded eigenphases: it is set by eigenphase geometry, not by algebraic degree. Since these phases depend on the encoding, so does the cost. We apply this framework to Hamiltonian simulation, where black-box methods need $\\Omega(t)$ queries: for a Hamiltonian $H_0$ with known eigenphase separation our constructions give a cost independent of $t$, so that $H_0$ is fast-forwarded for all times whenever $1/\\delta$ is polynomial in the number $n$ of qubits. These methods are robust to perturbations: for $H=H_0+\\eta V$ the polynomial built for $H_0$ approximates $e^{-itH}$ within $\\epsilon$ for times up to order $\\epsilon/\\eta$. Finally, we show that the invariants deciding fast-forwarding are recovered from the Chebyshev moments of the Hamiltonian, which makes the decision classical and polynomial in the number of qubits for Hamiltonians in the Bose--Mesner algebra of a distance-regular graph.",
+   "genre_ids": [
+    "sim",
+    "algo"
+   ]
+  },
   {
    "arxiv_id": "2612.47144",
    "title": "Query-Optimal Simulation of Non-Unitary Dynamics with Noncommuting Transport and Dissipation via Passive Quantum Feedback",

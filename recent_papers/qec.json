@@ -1,6 +1,45 @@
 {
- "generated_at": "2026-12-30T07:53:51Z",
+ "generated_at": "2026-12-30T11:39:17Z",
  "papers": [
+  {
+   "arxiv_id": "2612.45816",
+   "title": "Observational entropy and optimal logical recovery with compressed syndromes",
+   "authors": [
+    "Xiang Zhou",
+    "Xiao-Lu Tan",
+    "Yu-Xun Lin"
+   ],
+   "published_at": null,
+   "abstract": "After a stabilizer syndrome selects a fixed Pauli correction, which part of the record should reach a second controller? We optimize the entanglement fidelity attainable from one further bit. Two dephasing instruments have identical Choi spectra and entry magnitudes under every classical reweighting yet require different optimal partitions. This ambiguity persists near a common unitary. For a family with a reversible branch, majority decides the partition in the direct calibration experiment. A classical record attains the joint minimax optimum for the partition and recovery maps if and only if it determines the signed count. We prove that the exact empirical observational entropy of a binary projective detector with unequal positive ranks on a qubit register determines this count for every known sample size. A lossless index costs as many bits as the count itself. With the report type fixed, two known detector settings admit one numerical entropy threshold with opposite decision directions. On a common sequence of sample sizes, exact purity has a positive error floor at one setting and exact half-order R\\'enyi entropy has inverse-square-root error at the other. A third-order test uses one decision rule throughout the intervening interval. Steane-code calculations show why preserving calibration information and ranking syndrome partitions by an entropy score are different tasks.",
+   "genre_ids": [
+    "qec"
+   ]
+  },
+  {
+   "arxiv_id": "2612.45429",
+   "title": "QEDO: software for certified audits of decoder optimality",
+   "authors": [
+    "David Dentelski"
+   ],
+   "published_at": null,
+   "abstract": "How far is a quantum error-correcting decoder from the best possible one? The optimal, coset maximum-likelihood error rate cannot be computed at useful sizes, so decoders are compared only with one another. We introduce QEDO, an open-source software package that gives a statistically certified upper bound on the headroom of any fixed decoder: the fraction of its logical failures that any decoder could avoid. On each simulated failure, it searches for competing fault configurations and marks the failure with a probability chosen so that marked failures are no more frequent than failures of the optimal decoder, even when the search is incomplete. The marks also bound the optimal logical error rate from below, so together with any decoder's error rate they give a certified interval for it. QEDO treats the decoder as a black box, or audits only the failed shots of a decoder run elsewhere, and accepts stabilizer codes and circuit-level noise models written as Stim circuits, including correlated channels with mutually exclusive outcomes. Applied to rotated surface, color, bivariate bicycle and hypergraph product codes, QEDO certifies, at 95% confidence per setting, that Guided Frontier is within 6% of optimal on the surface and color codes up to distance 7, while a better decoder could avoid at least 13% to 68% of the failures of correlated matching, BP+OSD and Relay-BP, depending on the code.",
+   "genre_ids": [
+    "qec"
+   ]
+  },
+  {
+   "arxiv_id": "2612.46505",
+   "title": "No free lunch: what Willow's error-correction data teach about scaling",
+   "authors": [
+    "Amit Hagar"
+   ],
+   "published_at": null,
+   "abstract": "I reanalyze three public records of error-correction runs on Google Quantum AI's Willow processors for guidance on how to build larger machines. All three runs protect idle qubits with a stream of microwave pulses (dynamical decoupling). The records show two problems that to my knowledge are still absent from resource estimates for transmon-based active quantum error correction: first, decoupling draws cooling power, its heat alone limits one refrigerator to far fewer logical qubits than those estimated to be required by factoring; second, the same check (running the same circuit on the same qubits) fails more often if the code around it is larger. Google expects this rise in physical error rate to saturate, but the rise, which appears in all three records, survives calibration by reinforcement learning on one side of the chip and shows no saturation up to 97 qubits. If it continues, enlarging the code stops lowering the logical error within the code distances used by estimates for factoring. I propose a simple rule for that limit from two measured numbers. Both problems can be studied on present and near-future hardware, and the paper lists measurements that would locate their causes.",
+   "genre_ids": [
+    "qec",
+    "ft"
+   ]
+  },
   {
    "arxiv_id": "2612.47182",
    "title": "New Characterization of the Minimum Distance of Matrix-Product Codes and Related Quantum Error-Correcting Codes",

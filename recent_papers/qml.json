@@ -1,6 +1,52 @@
 {
- "generated_at": "2026-12-30T14:58:15Z",
+ "generated_at": "2026-12-31T07:58:36Z",
  "papers": [
+  {
+   "arxiv_id": "2612.49122",
+   "title": "Accelerating Neural Quantum States learning with Hamiltonian geometry",
+   "authors": [
+    "M. Drissi",
+    "J. Rozal\\'en Sarmiento",
+    "A. Rios"
+   ],
+   "published_at": null,
+   "abstract": "Neural Quantum States have achieved state-of-the-art accuracy in solving quantum many-body problems. To accelerate calculations, optimization algorithms are undergoing renewed scrutiny. In this work, we design a novel geometry capturing the global shape of the energy landscape to guide the optimization process. We demonstrate the versatility of the resulting Decisional Gradient Descent on discrete spin lattices and continuous nuclear systems, finding more robust and faster convergence than Stochastic Reconfiguration, with up to an order of magnitude fewer iterations for atomic nuclei. This demonstrates its potential to accelerate Neural Quantum States in realistic physics applications.",
+   "genre_ids": [
+    "qml"
+   ]
+  },
+  {
+   "arxiv_id": "2612.48722",
+   "title": "An Exponential Memory Hierarchy in Quantum Learning: Causal Limits on Qubit Reuse",
+   "authors": [
+    "Zhenhuan Liu",
+    "Chang Liu",
+    "Yifan Tang"
+   ],
+   "published_at": null,
+   "abstract": "Quantum learning can benefit exponentially from quantum memory, measured by the total number of working qubits in the processor. Yet many analyses of this advantage limit the number of copies per joint measurement, leaving the processor size implicit. By resetting some registers while preserving others, a processor of fixed width can coherently process arbitrarily many copies. We show that an exponential hierarchy in quantum memory persists even with unlimited state resets. For every fixed integer $k\\geq3$, we construct a multipartite entanglement monotone of $n$-qubit pure states whose estimation at fixed accuracy and confidence requires only a constant number of copies with $kn$ working qubits, but $2^{\\Theta_k(\\eta n)}$ copies with $\\lfloor(k-\\eta)n\\rfloor$ qubits for any fixed $0<\\eta\\leq1$. We trace this hierarchy to causality, which requires all quantum information needed to compare earlier and later copies to pass through the limited memory retained between arrivals. To isolate the role of causality, we keep the input sequence fixed and show that coherent control of the reset order alone reduces the sample complexity from exponential to constant with just $n+1$ working qubits accessible to the learner. With causality restrictions, the exponential memory hierarchy extends beyond estimating a single monotone to recognizing multipartite entanglement structure. Quantum memory thus provides a quantitative link among multipartite entanglement, quantum learning, and causality.",
+   "genre_ids": [
+    "qml",
+    "qit"
+   ]
+  },
+  {
+   "arxiv_id": "2612.47470",
+   "title": "Scalable Quantum Feature Mapping for Predictive Analytics and Risk Intelligence in Healthcare",
+   "authors": [
+    "Arthur Guilherme da Frota Brito Machado",
+    "Rafael S. do Carmo",
+    "Eduardo Balbino de Andrade",
+    "Marlon Melo Moura",
+    "Luis Francisco S. L. Gomes",
+    "Victor Hugo C. de Albuquerque"
+   ],
+   "published_at": null,
+   "abstract": "We investigate a Heisenberg projected quantum feature map (PQFM) for healthcare predictive analytics using two Brazilian datasets: chemotherapy authorizations (SIA-SUS) and health insurance claim denials (ANS). To enable scalable feature extraction, we extend the previously developed Python library pqfmlib by incorporating a TileLang backend alongside the existing Qiskit and CUDA-Q implementations. On a Colab A100, TileLang extracted features for ten fixed inputs in 3.4 ms on SIA-SUS and 4.3--4.4 ms on ANS. On the same local circuits, it was $14.6$--$16.7\\times$ faster than Qiskit Aer and $35.8$--$39.1\\times$ faster than CUDA-Q. We compare quantum and principal component analysis (PCA)-based feature engineering, employing SHAP-based feature selection to maintain a fixed number of predictors. Five classifiers are evaluated over ten consecutive test semesters. On SIA-SUS, the PCA-based approach outperforms the Heisenberg PQFM across four of the five classifiers, despite modest improvements of the latter over conventional classical models in some cases. On ANS, neither feature engineering approach surpasses the conventional classical baseline for four of the five classifiers. These findings highlight the importance of classical feature engineering controls for reliably assessing the predictive benefits of quantum feature maps in healthcare applications.",
+   "genre_ids": [
+    "qml"
+   ]
+  },
   {
    "arxiv_id": "2612.47071",
    "title": "Exponential Predictive Advantage of Qubits over Bits",

@@ -1,6 +1,77 @@
 {
- "generated_at": "2026-12-30T14:58:15Z",
+ "generated_at": "2026-12-31T07:58:36Z",
  "papers": [
+  {
+   "arxiv_id": "2612.48775",
+   "title": "Locality-Redundancy Trade-Offs in Encoding (1+1)-Dimensional SU(N) Lattice Gauge Theories",
+   "authors": [
+    "Tianyin Li"
+   ],
+   "published_at": null,
+   "abstract": "Simulating lattice gauge theories poses a trade-off between eliminating unphysical states and preserving locality. For open $(1+1)$-dimensional $\\SUN$ lattice gauge theories with staggered fermions on $L$ sites, we prove that every redundancy-free encoding with bounded register dimensions requires an interaction radius of $\\Omega(\\log L)$ for the full Hamiltonian. Reading out the electric Casimir at each link requires a radius of $\\Omega(L)$. Both obstructions persist even when the full outgoing color multiplet is retained, in which case the physical Hilbert space factorizes exactly over sites. Introducing $\\Theta(\\log L)$ ancillary qubits per lattice site suffices to reduce the Casimir readout radius to a constant. More generally, we construct a periodic encoding that explicitly quantifies the trade-off between the Casimir readout radius and the required storage overhead.",
+   "genre_ids": [
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.47973",
+   "title": "Dark Fragment Sizes from Blockade-Organized Quantum Interference in Rydberg Atom Arrays",
+   "authors": [
+    "Dan-Bo Zhang"
+   ],
+   "published_at": null,
+   "abstract": "Fragmentation is ubiquitous in classical and quantum systems, yet quantum dynamics allows amplitudes from distinct splitting and recombination histories to interfere. Here we show that Rydberg blockade organizes these histories to produce dark fragment sizes in a single uninterrupted quench of a chain. At certain times, specific allowed fragment lengths are strongly suppressed between well-populated neighboring sizes. We construct a reduced configuration graph that predicts the times of local recombination zeros, and we show how surrounding atoms convert these zeros into finite-depth many-body minima. A staggered phase imprinted on intermediate configurations modulates this interference, changing both the timing and the depth of the minima. Furthermore, the size-four deficit survives finite van der Waals interactions and dynamical noise, remaining resolvable in finite-shot simulations with calibrated readout mitigation. These results establish inclusive fragment-size statistics as a sensitive probe of blockade-organized many-body quantum interference.",
+   "genre_ids": [
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.47232",
+   "title": "A Brief Full of BLUs: Quantum Computing-Enhanced Parameterization of Ensemble Kohn-Sham Density Functional Approximations for Molecular Excited States",
+   "authors": [
+    "Martin J. Uttendorfer",
+    "Marc Landmann",
+    "Daniel Barragan-Yani"
+   ],
+   "published_at": null,
+   "abstract": "We present a hybrid quantum-classical workflow for computing molecular ground- and excited-state energies within ensemble Kohn-Sham density functional theory (DFT). We use data obtained from simulations of variational quantum deflation (VQD) to parameterize local density and generalized gradient approximations to the ensemble exchange-correlation functional. This workflow extends the applicability of these functionals to larger molecular systems and higher excited states than those represented in the training data. When parameterized using noiseless data, both approximations yield lower median absolute errors in excited-state total energies than time-dependent DFT, while achieving comparable or better overall accuracy for energy differences. Simulations with a hardware-informed noise model demonstrate that, following additional corrections, competitive accuracy can be retained for excitation energies despite substantial systematic errors in the total energies. These findings highlight the potential of the proposed hybrid approach to mitigate the impact of hardware noise in quantum-assisted excited-state calculations. By employing quantum algorithms specifically to generate training data for parameterizing ensemble exchange-correlation functionals, the proposed workflow enables a systematic, quantum-enhanced characterization of molecular excited states at system sizes for whichthe direct application of VQD remains challenging on current noisy intermediate-scale quantum (NISQ) devices.",
+   "genre_ids": [
+    "nisq",
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.48234",
+   "title": "Fault-Tolerant Resource Estimates for the Complete Orbital Spaces of Cytochrome P450 and FeMoco",
+   "authors": [
+    "Michael Streif",
+    "Gian-Luca R. Anselmetti",
+    "Matthias Degroote",
+    "Nikolaj Moll",
+    "Raffaele Santagati",
+    "Markus R. Hermann",
+    "Christofer S. Tautermann"
+   ],
+   "published_at": null,
+   "abstract": "Fault-tolerant quantum resource estimates for molecules are almost always reported for small active-space models. However, the dynamic correlation outside them matters for chemistry, and a scheme that recovers it is worth using only if it costs less than encoding the full space. That full-space cost has not been computed beyond a few hundred orbitals, because the standard construction of the double-factorized Hamiltonian needs the dense four-index integral tensor. Here we combine a matrix-free pivoted Cholesky decomposition of the atomic-orbital integrals with an eigendecomposition of the Gram matrix of the Cholesky vectors, which is much smaller than the supermatrix and recovers its eigenvectors, into a pipeline that never forms a four-index object. The Cholesky factors also provide an alternative first factorization with a lower one-norm. With this method we cost the complete orbital spaces of P450 Compound I up to cc-pVQZ, the FeMoco model up to def2-TZVP and a model series that grows P450 from its 43-atom model into a more realistic protein surrounding. To our knowledge these are the first computed estimates for complete Gaussian orbital spaces of transition-metal complexes at this size. We find that the complete space of P450 costs three orders of magnitude more than its largest published active space, which sets the budget that a scheme recovering the dynamic correlation outside the active space has to stay below. We also compare the Gaussian-orbital estimates for P450 in the three basis sets with estimates for a first-quantized plane-wave algorithm. Matched on the Hartree-Fock total energy and on the Hartree-Fock spin gaps of Compound I, the plane-wave cost approaches the Gaussian cost as the basis set grows, at far fewer logical qubits.",
+   "genre_ids": [
+    "ft",
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.47544",
+   "title": "Lattice surgery for ground-state preparation of Abelian lattice gauge theories",
+   "authors": [
+    "Mahn-Soo Choi"
+   ],
+   "published_at": null,
+   "abstract": "We show that in $\\mathbb{Z}_n$ lattice gauge theories gauge-invariant states of separate blocks can be merged by lattice surgery without violating the Gauss law and at constant depth: links across the seam are inserted with zero electric flux, new plaquettes are measured, and the outcomes are removed by one-qudit gates. Numerically, the fidelity of the merged state with the ground state decays only with the seam length (area law), not the block size, as expected for a gapped system. The merge thus provides a route to preparing ground states of large lattices from those of smaller blocks.",
+   "genre_ids": [
+    "ft",
+    "sim"
+   ]
+  },
   {
    "arxiv_id": "2612.46754",
    "title": "Quantum Global Symmetry Constraints Equal Classical Subsystem Symmetries",

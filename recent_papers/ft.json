@@ -1,6 +1,52 @@
 {
- "generated_at": "2026-12-30T14:58:15Z",
+ "generated_at": "2026-12-31T07:58:36Z",
  "papers": [
+  {
+   "arxiv_id": "2612.49029",
+   "title": "When error detection beats error mitigation in Hamiltonian simulation",
+   "authors": [
+    "Yichen Xie",
+    "Songqinghao Yang"
+   ],
+   "published_at": null,
+   "abstract": "Simulating quantum dynamics on near-term and early fault-tolerant processors requires suppressing gate noise without the heavy qubit cost of full error correction. Two common approaches are quantum error detection (QED), which adds check gates and discards faulty runs, and probabilistic error cancellation (PEC), which removes noise on average at an exponential sampling cost. Yet benchmarks usually compare them by shot variance or logical fidelity, leaving unclear which method actually uses fewer physical gates to reach a target accuracy. Counting total physical CNOTs needed to reach a root-mean-square error of 0.01 across seven Trotterized spin and fermion models, we show that lower variance often fails to save gates. Even though compiled gate counts accurately predict where Iceberg-code QED beats unencoded PEC in variance, errors that slip past the checks leave a systematic bias that already exceeds 0.01 at over half of those crossovers. Combining QED with a targeted PEC inverse that cancels only undetected faults suppresses this bias without paying to cancel errors that checks already discard. An exact finite-sample analysis of the resulting ratio estimator shows that this hybrid cuts four-spin CNOT costs against exact evolution by 2.9x to 3.8x when encoding adds few gates (XXZ and fermion ring), but loses to unencoded methods when local fields inflate the circuit (transverse-field Ising). On noisy hardware, stopping failed runs early recovers most of the CNOT efficiency lost to 1% mid-circuit readout errors, whereas generic qubit routing on sparse chips introduces undetected faults inside check circuits. Finally, by tracking only the four stabilizer syndrome outcomes in time linear in the gate count, we select the check schedule and guarantee more than twofold CNOT savings over termwise-compiled, gatewise PEC on four-spin XXZ beforehand, without simulating the quantum state.",
+   "genre_ids": [
+    "nisq",
+    "ft"
+   ]
+  },
+  {
+   "arxiv_id": "2612.48234",
+   "title": "Fault-Tolerant Resource Estimates for the Complete Orbital Spaces of Cytochrome P450 and FeMoco",
+   "authors": [
+    "Michael Streif",
+    "Gian-Luca R. Anselmetti",
+    "Matthias Degroote",
+    "Nikolaj Moll",
+    "Raffaele Santagati",
+    "Markus R. Hermann",
+    "Christofer S. Tautermann"
+   ],
+   "published_at": null,
+   "abstract": "Fault-tolerant quantum resource estimates for molecules are almost always reported for small active-space models. However, the dynamic correlation outside them matters for chemistry, and a scheme that recovers it is worth using only if it costs less than encoding the full space. That full-space cost has not been computed beyond a few hundred orbitals, because the standard construction of the double-factorized Hamiltonian needs the dense four-index integral tensor. Here we combine a matrix-free pivoted Cholesky decomposition of the atomic-orbital integrals with an eigendecomposition of the Gram matrix of the Cholesky vectors, which is much smaller than the supermatrix and recovers its eigenvectors, into a pipeline that never forms a four-index object. The Cholesky factors also provide an alternative first factorization with a lower one-norm. With this method we cost the complete orbital spaces of P450 Compound I up to cc-pVQZ, the FeMoco model up to def2-TZVP and a model series that grows P450 from its 43-atom model into a more realistic protein surrounding. To our knowledge these are the first computed estimates for complete Gaussian orbital spaces of transition-metal complexes at this size. We find that the complete space of P450 costs three orders of magnitude more than its largest published active space, which sets the budget that a scheme recovering the dynamic correlation outside the active space has to stay below. We also compare the Gaussian-orbital estimates for P450 in the three basis sets with estimates for a first-quantized plane-wave algorithm. Matched on the Hartree-Fock total energy and on the Hartree-Fock spin gaps of Compound I, the plane-wave cost approaches the Gaussian cost as the basis set grows, at far fewer logical qubits.",
+   "genre_ids": [
+    "ft",
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.47544",
+   "title": "Lattice surgery for ground-state preparation of Abelian lattice gauge theories",
+   "authors": [
+    "Mahn-Soo Choi"
+   ],
+   "published_at": null,
+   "abstract": "We show that in $\\mathbb{Z}_n$ lattice gauge theories gauge-invariant states of separate blocks can be merged by lattice surgery without violating the Gauss law and at constant depth: links across the seam are inserted with zero electric flux, new plaquettes are measured, and the outcomes are removed by one-qudit gates. Numerically, the fidelity of the merged state with the ground state decays only with the seam length (area law), not the block size, as expected for a gapped system. The merge thus provides a route to preparing ground states of large lattices from those of smaller blocks.",
+   "genre_ids": [
+    "ft",
+    "sim"
+   ]
+  },
   {
    "arxiv_id": "2612.47183",
    "title": "Quantum Simulation of Heavy Element Chemistry with the X2C Hamiltonian",

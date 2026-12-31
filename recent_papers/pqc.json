@@ -1,6 +1,35 @@
 {
- "generated_at": "2026-12-30T14:58:15Z",
+ "generated_at": "2026-12-31T07:58:36Z",
  "papers": [
+  {
+   "arxiv_id": "2612.48789",
+   "title": "EPA: Extensible Post-Quantum Authorization",
+   "authors": [
+    "Marco A. Marques",
+    "Marcos A. Simplicio Jr.",
+    "Fatih Turkmen"
+   ],
+   "published_at": "2026-12-30T16:28:59Z",
+   "abstract": "Multi-agent workflows require agents to transfer restricted authority while preserving verifiable authorization across successive handoffs. In post-quantum settings, signatures and public keys can substantially increase the evidence accumulated by extensible authorization tokens. This paper presents Extensible Post-Quantum Authorization (EPA), a construction that separates reusable request authentication from hash-based one-time signatures for authorization extensions. Each holder can provision multiple continuation keys, each used once to authenticate a successor authorization bound to recipient-generated keys. Protected services can verify the complete authorization lineage offline, without contacting the issuer or preceding agents. We analyze continuation authenticity under explicit cryptographic and key-custody assumptions and integrate EPA into five existing Agent-to-Agent (A2A) applications. The evaluation compares four Leighton--Micali one-time signature (LM-OTS) profiles with reusable FN-DSA-512 and ML-DSA-65 continuation signatures in cryptographic benchmarks, and evaluates two of these profiles against the same baselines and post-quantum authorization-server reissuance (PQ-AS) in A2A workflows, including a two-hop topology. At eight extensions, LM-OTS N24/W8 and N32/W8 produce public tokens 79.8% and 71.8% smaller than ML-DSA-65, respectively, under the evaluated inline-key representation. PQ-AS achieves lower mean workflow latency in all five applications with a locally available authorization server. EPA instead carries cryptographic evidence of successive authorization transfers within the token, whereas PQ-AS requires separate records to reconstruct earlier transfers.",
+   "genre_ids": [
+    "pqc"
+   ]
+  },
+  {
+   "arxiv_id": "2612.47245",
+   "title": "Practical code-based cryptosystems with a search-to-decision reduction",
+   "authors": [
+    "Felix Frelot",
+    "Philippe Gaborit",
+    "Gilles Z\\'emor"
+   ],
+   "published_at": "2026-12-29T19:06:53Z",
+   "abstract": "Search-to-decision reductions guarantee that the decisional problems underlying IND-CPA security are as hard as the search problems targeted by attacks. Alekhnovich's cryptosystem, whose security relies solely on decoding random linear codes, enjoys such a reduction, but its known variants require more than 15MB for public key plus ciphertext. Structured schemes such as HQC are compact but lose this reduction with their current parameters. We show that both settings can benefit from it at a reasonable cost. First, we introduce Square-Noise, an Alekhnovich-like scheme with a search-to-decision reduction and a provable decryption failure rate, obtained through a concatenated Reed-Muller/Reed-Solomon code whose structure is instrumental in the analysis. At NIST level 1, its public key plus ciphertext is 578kB, about twice that of Classic McEliece. Second, building on recent work of Bombar, Couvreur and Debris-Alazard, we propose HQC parameters with a search-to-decision reduction, at a cost of only a few percent at NIST level 5.",
+   "genre_ids": [
+    "qec",
+    "pqc"
+   ]
+  },
   {
    "arxiv_id": "2612.46855",
    "title": "More Bang for Your Buck: Advanced Cryptography from Subexponential Hardness of an NP-Complete Problem",

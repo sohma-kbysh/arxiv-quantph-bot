@@ -1,6 +1,49 @@
 {
- "generated_at": "2026-12-31T07:58:36Z",
+ "generated_at": "2026-12-31T12:00:58Z",
  "papers": [
+  {
+   "arxiv_id": "2612.48963",
+   "title": "Exploring the Phase Diagram of the Extended Su-Schrieffer-Heeger Spin Model on a Digital Quantum Processor",
+   "authors": [
+    "Xue Qiu",
+    "Yijie Han",
+    "Yijiang Liang",
+    "Jinlong Yu"
+   ],
+   "published_at": null,
+   "abstract": "The Haldane-type symmetry-protected topological (SPT) phase of the extended Su-Schrieffer-Heeger (SSH) spin model competes with a gapped topologically trivial phase and an antiferromagnetic N\\'eel phase that spontaneously breaks spin-flip symmetry. The partial reflection many-body topological invariant (MBTI) $\\tilde {Z_{R}}$ has limiting values of $-1$, $+1$, and $0$ in these three phases, respectively. Measuring $\\tilde {Z_{R}}$ requires the partial reflection overlap and the subsystem purities used for normalization, typically obtained via many-body quantum state tomography or randomized measurements in many different bases. We introduce a $Z$-basis phase marker $Q$ that combines the staggered structure factor and a cell-string correlation, both obtained from measurements in the Pauli-$Z$ basis alone. For an eight-site chain, $Q$ distinguishes the same three regimes as $\\tilde {Z_{R}}$ and approaches the same values deep in each phase. On the Baihua digital quantum processor, we use classically optimized variational circuits to prepare states representative of all three phases along two cuts of the ground-state phase diagram. The trends in $Q$ extracted from rescaled correlations in selected scans agree qualitatively with noiseless simulations and track the finite-size crossovers of the extended SSH spin model. This $Z$-basis measurement protocol extends directly to larger quantum circuits and could also probe topological states prepared with ultracold atoms in optical lattices or with Rydberg atom arrays.",
+   "genre_ids": [
+    "nisq"
+   ]
+  },
+  {
+   "arxiv_id": "2612.48077",
+   "title": "Counterdiabatic gates inside bias-field quantum optimization: An in-loop classical null test on treewidth-two benchmarks",
+   "authors": [
+    "Gerhard Hellstern"
+   ],
+   "published_at": null,
+   "abstract": "Bias-field digitized counterdiabatic quantum optimization (BF-DCQO) has been reported to outperform classical heuristics and quantum annealing on a one-dimensional three-body spin glass with 156 qubits on IBM hardware [Romero et al., Commun. Phys. 8, 348 (2025)]. We test what its multi-qubit counterdiabatic gates contribute inside the iterative loop. We replace the circuit with gate-free classical samplers and compare them with a matrix-product-state simulation of the full protocol on 30 paired disorder seeds with 156 and 433 spins. At the published shot budget, the gates reduce the residual error of an uncorrelated sampler four- to sevenfold (1.7-fold at the coarsest gate cutoff). Against a sampler that learns three-spin correlations from selected samples only, the pre-specified comparison at 433 spins depends on the shot budget and on a cutoff convention that the original work leaves open: the circuit is better at small budgets, the classical sampler at large ones. In a further control, the advantage at small budgets disappears once the classical sampler knows the couplings. A thermal sampler that receives the same feedback as the circuit, and whose temperature is matched to the mean energy of the circuit in the first iteration, reaches a lower residual error at every size, cutoff, and budget we ran. At 433 spins, this persists when the energy is matched in every iteration, and against a sampler with a single local sweep per shot the circuit has no detectable advantage. On these instances, the gates thus supply coupling information that a classical sampler supplies at least as well. All one-dimensional benchmark families have treewidth two: dynamic programming solves them in milliseconds, and a level-3 Sherali-Adams linearization lets Gurobi certify optimality at the root node.",
+   "genre_ids": [
+    "nisq"
+   ]
+  },
+  {
+   "arxiv_id": "2612.47369",
+   "title": "Characterizing Conical Intersections in Water Beyond Energy Gaps with Quantum Algorithms",
+   "authors": [
+    "Samir Belaloui",
+    "Nacer Eddine Belaloui",
+    "Mohamed Taha Rouabah",
+    "Achour Benslama"
+   ],
+   "published_at": null,
+   "abstract": "We study the conical intersections (CIs) of the water molecule with variational quantum algorithms (VQAs), in a CAS(8,6)/6-31G** model mapped to 12 qubits and with noiseless statevector simulations. A small energy gap is not enough to prove a CI. We therefore write the properties of a two-state CI as eleven conditions, and we apply them to every candidate found in a classical SA-CASSCF scan of the three internal coordinates. Five points among eight are accepted. They are the two known intersections between the ground state and the second excited state at the linear H--O--H and O--H--H arrangements, one crossing between the second and third states of $A^{\\prime}$ symmetry, and two points of the seam between the first two states of $A^{\\prime\\prime}$ symmetry. We then locate four intersections, one of each kind, with an adaptive subspace-search VQE that conserves the spin and the spatial symmetry, using only energies and overlaps. The two slopes of each cone agree with the analytic values within 0.3%, and both states of each pair have a Berry phase of $\\pi$ on the loops around the intersection and zero on the control loops. The $A^{\\prime\\prime}$ seam is followed from short H--H distances to the region of the single point known from the literature. It lies about 3 eV lower in energy, and we show that this difference comes mostly from the atomization energy, which our valence model underestimates. We also describe the situations where a quantum algorithm misses the intersection, and we compare with the variational quantum deflation and the quantum subspace expansion.",
+   "genre_ids": [
+    "sim",
+    "nisq"
+   ]
+  },
   {
    "arxiv_id": "2612.48607",
    "title": "Parallel, information-efficient characterization of qubit coherence, frequency offset and gate error with calibrated uncertainties and drift detection",

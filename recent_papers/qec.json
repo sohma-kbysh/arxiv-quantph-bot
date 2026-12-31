@@ -1,6 +1,63 @@
 {
- "generated_at": "2026-12-31T12:00:58Z",
+ "generated_at": "2026-12-31T15:10:48Z",
  "papers": [
+  {
+   "arxiv_id": "2612.48554",
+   "title": "Uniform Exponential Loss of Logical Information in the Two-Dimensional Toric Code under Thermal Noise",
+   "authors": [
+    "Qixiang Zhang",
+    "Zibo Miao"
+   ],
+   "published_at": null,
+   "abstract": "We study two logical qubits encoded in the ground space of the two-dimensional toric code. Single-edge $X$ and $Z$ errors evolve independently in the two sectors, with fixed pair creation, hopping and annihilation rates $0 < A \\le H \\le B$ in each sector. We allow arbitrary quantum recovery at readout and no earlier intervention. Uniformly in the side length $L \\ge 2$, the encoded channel converges exponentially in diamond norm to a time-dependent replacement channel that retains the actual syndrome distribution. At fixed rates, the time required to reach diamond error $\\varepsilon$ at every size scales as $\\Theta(\\log(1/\\varepsilon))$ as $\\varepsilon \\downarrow 0$. The supremum over sizes of the time for the optimal entanglement fidelity to fall to $1/16+\\varepsilon$ has the same order. We adapt the conditional entropy and loop averaging method of Douglas and Mghirbi. A deterministic shell estimate gives a common observation time for translated boxes in each sector. Loop averaging then suppresses the winding bias exponentially in $L$. A signed spectral estimate controls the remaining sizes. Positive signed return probabilities at the empty syndrome give lower bounds for both criteria.",
+   "genre_ids": [
+    "qec"
+   ]
+  },
+  {
+   "arxiv_id": "2612.47748",
+   "title": "Neural Calibration of Priors for Circuit-Level Quantum LDPC Decoding",
+   "authors": [
+    "Xiangjun Mi",
+    "Huiyang Zhou",
+    "Frank Mueller"
+   ],
+   "published_at": null,
+   "abstract": "We propose a syndrome-conditioned framework for the calibration of priors used in the decoding of error syndromes for quantum low-density parity-check (qLDPC) codes to increase both accuracy and speed. The method exploits a spacetime graph neural network (GNN) to adjust circuit error-mechanism probabilities on a per-shot basis. The framework may also extend to non-Clifford syndrome-extraction circuits admitting compatible spacetime representations. For three representative bivariate bicycle (BB) codes, including the Gross code, we train a 30-block GNN at one physical error rate and evaluate it without retraining across seven different error rates. Using identical decoding shots, GNN calibration of priors reduces the logical error rate (LER) per round for belief propagation (BP) in all combinations of code--rate settings, with a mean relative reduction of $71.7\\%$. For BP with ordered-statistics decoding (BP-OSD), calibration achieves a mean reduction of $48.8\\%$ across all settings with nonzero baseline LER. Both variants record zero logical failures over one million shots in the remaining setting. Accounting for the generation and delivery of priors, calibration reduces mean end-to-end latency in 19 of 21 settings for each decoder, yielding geometric mean speedups of $3.10\\times$ for BP and $3.68\\times$ for BP-OSD. Notably, calibrated BP outperforms original-prior BP-OSD in both accuracy and latency in 10 of 21 settings. Under a decoding deadline of 20\\,ms, calibration also increases the fraction of shots decoded correctly from $42.84\\%$ to $98.29\\%$ for Relay-BP and from $0.96\\%$ to $99.70\\%$ for Tesseract. These results demonstrate that the calibration of priors improves BP decoding accuracy and efficiency, reduces reliance on OSD post-processing, and enhances decoding performance under stringent time constraints.",
+   "genre_ids": [
+    "qec"
+   ]
+  },
+  {
+   "arxiv_id": "2612.47383",
+   "title": "Classical and Quantum Error Correction for Image Transmission Over Quantum Channels: A Comparison at Equal Qubit Cost",
+   "authors": [
+    "Firdous Kausar",
+    "Hafiz M. Asif",
+    "Mayasa Al-Hinai",
+    "Kamran Abid"
+   ],
+   "published_at": null,
+   "abstract": "Several studies transmit a compressed image over a quantum channel by mapping each bit to a qubit and protecting the bits with a quantum error-correcting code. The payload is classical, and the receiver measures every qubit in one basis. This paper investigates which kind of code protects such an image better at equal qubit cost, measured in extra qubits per payload bit. We show that under amplitude and phase damping with transversal X-basis readout, the link acts on the measured string as a binary symmetric channel for any encoding, so quantum and classical codes can be compared on one channel. At the codeword level, the [[144, 12, 12]] bivariate bicycle code is compared with repetition codes of equal cost, and rate-1/3 polar codes with three-fold repetition. At the image level, JPEG-coded blocks from three medical image datasets are sent with uniform or importance-guided selective protection, and each scheme is scored by whether a classifier returns the same label before and after transmission. At a damping parameter of 0.12, twelve-fold repetition fails about 360 times less often than the quantum code at equal cost. A BCH(255, 131) code with about 0.95 extra qubits per payload bit keeps the class-balanced agreement above 0.998 on all three test sets. Full quantum protection costs about 12 for a slightly lower agreement, and selective quantum protection at about 3 reaches 0.435 to 0.879. Importance maps select blocks better than pixel variance, but selection rarely improves on uniform classical protection of equal cost. The results concern classical payloads with single-basis readout and make no statement about quantum codes for quantum data.",
+   "genre_ids": [
+    "qec"
+   ]
+  },
+  {
+   "arxiv_id": "2612.48678",
+   "title": "Trading magic for measurements in quantum error correction",
+   "authors": [
+    "Zhenhuan Liu",
+    "Boren Gu",
+    "Zi-Wen Liu"
+   ],
+   "published_at": null,
+   "abstract": "Quantum error correction relies on measurements to extract error syndromes, yet they can incur substantial noise and latency on realistic physical platforms. We show that magic gates can reduce the number of measurements by enabling coherent evaluation of nonlinear correction rules, but a fundamental tradeoff limits how many measurements a given amount of magic can replace. For any $[\\![n,k,d]\\!]$ stabilizer code, exact recovery at the full correction radius requires $M+T=\\Omega(d)$, where $M$ and $T$ denote the worst-case counts of binary Pauli measurements and elementary magic gates, respectively. This bound holds even when the two types of operations are interleaved adaptively. A stronger $\\Omega(d+k)$ lower bound applies to $T$ alone when few measurements are used and to $M+T$ at any measurement budget when both resources have constant effective weight. Motivated by this tradeoff, we define the recovery complexity of a stabilizer code as the minimum of $M+T$ over all exact decoders. For constant-rate codes with $d\\geq5$, the parameters $n$, $k$, and $d$ fully determine how the recovery complexity scales. At vanishing rate, however, we construct different families of codes sharing the parameters $[\\![d^2,1,d]\\!]$ in which varying the code structure alone yields every scaling from $\\Theta(d)$ to $\\Theta(d\\log d)$. These results connect the resource theory of magic to quantum error correction by quantifying the cost of replacing classical feedback with coherent control.",
+   "genre_ids": [
+    "qec",
+    "ft"
+   ]
+  },
   {
    "arxiv_id": "2612.48546",
    "title": "Equivalence of Quantum Rank-Metric Codes from Gabidulin Spaces and Paired Twists",

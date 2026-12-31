@@ -1,6 +1,19 @@
 {
- "generated_at": "2026-12-31T12:00:58Z",
+ "generated_at": "2026-12-31T15:10:48Z",
  "papers": [
+  {
+   "arxiv_id": "2612.47454",
+   "title": "Same Hardware, New Trust: Towards Post-Quantum Secure Boot with U-Boot",
+   "authors": [
+    "Sai Siril Ganjai",
+    "Ajesh Koyatan Chathoth"
+   ],
+   "published_at": "2026-12-29T22:59:09Z",
+   "abstract": "Cryptographically relevant quantum computers pose a new threat of private key extraction in RSA-based firmware authentication. Although post quantum cryptography (PQC) is proposed as a mitigation to address this threat, adapting such PQC techniques into immutable classical Boot ROMs of embedded controllers is challenging. We implement and evaluate ML-DSA-65 kernel authentication in U-Boot for embedded devices whose immutable Boot ROMs still rely on classical signatures. U-Boot extracts the signing key from a self-signed X.509 certificate, checks the SHA-256 digest of the complete DER-encoded Public key (SPKI) against an independently supplied hash, and verifies the detached kernel signature. We also propose a two-phase deployment protocol that separates protected hash provisioning from activation of ML-DSA enforcement. On a Raspberry Pi~4 Model~B, verification of the same 28{,}916{,}224-byte uncompressed kernel took 283~ms with RSA-2048 and 1{,}925~ms with ML-DSA-65. The ML-DSA-65 path took $6.8\\times$ as long as the RSA-2048 path. These measurements include certificate parsing, SPKI hashing and pin comparison, and signature verification; they do not isolate the cost of the signature algorithm. The Raspberry Pi experiment used unsigned U-Boot and an unprotected hash loaded from an SD card. The results characterize kernel authentication in a research prototype; they do not establish full-chain post-quantum secure boot.",
+   "genre_ids": [
+    "pqc"
+   ]
+  },
   {
    "arxiv_id": "2612.48789",
    "title": "EPA: Extensible Post-Quantum Authorization",

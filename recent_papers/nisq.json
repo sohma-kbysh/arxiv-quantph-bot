@@ -1,6 +1,56 @@
 {
- "generated_at": "2026-12-31T12:00:58Z",
+ "generated_at": "2026-12-31T15:10:48Z",
  "papers": [
+  {
+   "arxiv_id": "2612.48436",
+   "title": "Low-Frequency Spectral Variational Quantum Solver for Poisson Equations",
+   "authors": [
+    "Shan Jin",
+    "Yuchen He",
+    "Dan Wang",
+    "Xiaoting Wang"
+   ],
+   "published_at": null,
+   "abstract": "We propose a low-frequency spectral variational quantum solver for the Poisson equation that performs the optimization directly in the sine eigenbasis. Exploiting the characteristic high-frequency suppression of Poisson solutions, we construct a frequency-domain ansatz that concentrates variational resources on the dominant low-frequency modes while retaining access to higher-frequency corrections. Two quantum discrete sine transforms based on the quantum Fourier transform (QFT) map the optimized spectral state to physical space, providing complementary deterministic and postselected implementations. Truncating the QFT further reduces the gate count per attempt in the postselected circuit, and we bound the resulting error in the corrected output state. The spectral formulation also simplifies objective evaluation: the Poisson-operator expectation value can be obtained directly from computational-basis measurements in its eigenbasis, avoiding explicit operator decomposition. Numerical comparisons with representative physical-space ansatzes show that the spectral ansatz reaches high fidelity in fewer iterations at comparable two-qubit gate counts and achieves higher final fidelity at comparable parameter counts.",
+   "genre_ids": [
+    "nisq"
+   ]
+  },
+  {
+   "arxiv_id": "2612.47372",
+   "title": "The Value and Limits of Application-Aware Planning for Hybrid Quantum Execution",
+   "authors": [
+    "Markiian Tsymbalista",
+    "Ihor Katernyak"
+   ],
+   "published_at": null,
+   "abstract": "How much of a hybrid quantum planner's accuracy comes from choosing an execution mode, and how much from ranking plans within it? We exchanged these decisions in both orders on 144 simulated workloads with direct execution, circuit cutting and entanglement-assisted gates. The contribution attributed to mode choice depended on whether mode selection or within-mode ranking was changed first. Reranking only entanglement-assisted plans in a calibrated physical heuristic recovered 91.32% of a global random forest's advantage without changing any mode choice. We fixed this post hoc revision before simulating 320 new workloads. On 128 XXZ chains, global ranking reduced mean normalized error by 27.5% and 29.7% relative to the initial heuristic at two budgets. Keeping the initial mode choices, the revised heuristic reduced error by 23.6% and 22.2% relative to global ranking. Across budgets, the revised heuristic achieved lower mean error on depth-two MaxCut, while global ranking performed better at both Ising depths. The planned pooled comparison was not possible because no new depth-one MaxCut graph met the eligibility criteria. On ten Ising workloads executed on IBM Kingston, global ranking reduced mean error relative to both local controls, but joint statistical superiority was not established. Two simulated risk-aware planning studies (512 and 384 workloads) ruled out the targeted 10% reduction in mean loss among the worst 5% of returns relative to mean-only selection. In a service model with persistent link scarcity, flexible retry limits and actual-use accounting reduced mean loss by 56.35% relative to charging the full reservation at a fixed cap of four. Expected link attempts rose by 92.66%. With the revised rules, exact dynamic programming added little over the best tested conventional controller.",
+   "genre_ids": [
+    "nisq",
+    "hardware"
+   ]
+  },
+  {
+   "arxiv_id": "2612.48526",
+   "title": "Enhancing Data Re-uploading Quantum Classifiers through Fourier Coefficient Flexibility and Margin-Based Learning",
+   "authors": [
+    "Xue Yang",
+    "Rigui Zhou",
+    "Dax Enshan Koh",
+    "Siong Thye Goh",
+    "Lai Wei",
+    "ShiZheng Jia",
+    "Young-Wook Cho",
+    "Xuezhi Ma",
+    "Hongyu Chen"
+   ],
+   "published_at": null,
+   "abstract": "Data re-uploading enables parameterized quantum circuits (PQCs) to represent complex nonlinear functions with only a few qubits by repeatedly encoding input data. However, even when repeated encoding provides access to a rich set of Fourier frequencies, the variational circuit architecture may still constrain the tunability of the corresponding Fourier coefficients. For multiclass classification, it is equally important to translate the expressive power of quantum circuits into discriminative capability through an effective learning objective. To address these challenges, we propose FM-DRU, a data re-uploading quantum classification framework that integrates enhanced Fourier coefficient parameterization with measurement-based margin learning. First, we analyze the role of trainable rotation gates in parameterizing Fourier coefficients and design enhanced variational blocks to improve coefficient flexibility without expanding the accessible frequency set. Second, we construct class scores directly from computational-basis measurement probabilities and introduce a multiclass margin loss to widen the probability gap between the correct class and its strongest competitor. Our theoretical analysis further establishes a quantitative relationship between the classification margin in probability space and the distinguishability of quantum states belonging to different classes. Numerical experiments on MNIST and Fashion-MNIST demonstrate that both strategies independently improve classification performance, with further gains in accuracy achieved when combined. Using a single five-qubit circuit, FM-DRU achieves test accuracies of 95.20% and 84.49% on ten-class MNIST and Fashion-MNIST, respectively, attaining classification performance comparable to that of a classical multilayer perceptron with approximately ten times as many trainable parameters.",
+   "genre_ids": [
+    "qml",
+    "nisq"
+   ]
+  },
   {
    "arxiv_id": "2612.48963",
    "title": "Exploring the Phase Diagram of the Extended Su-Schrieffer-Heeger Spin Model on a Digital Quantum Processor",

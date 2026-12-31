@@ -1,6 +1,38 @@
 {
- "generated_at": "2026-12-31T12:00:58Z",
+ "generated_at": "2026-12-31T15:10:48Z",
  "papers": [
+  {
+   "arxiv_id": "2612.49084",
+   "title": "Efficient design of quantum repeater protocols under realistic noise",
+   "authors": [
+    "Lorenzo La Corte",
+    "Pritam Halder",
+    "Kenneth Goodenough",
+    "Marii Koyama",
+    "Siddhartha Santra",
+    "Patrick Eugster",
+    "David Elkouss"
+   ],
+   "published_at": null,
+   "abstract": "Quantum repeater chains form the backbone of quantum networks, motivating the study of their performance in realistic settings. Such studies typically resort to simplified error models or to computationally expensive simulations. This makes it challenging to study chains in which entanglement is generated according to recent demonstrations (e.g., using trapped ions), where noise is best described as a combination of amplitude damping and Pauli noise. Here, we show that such noise processes can still be tracked efficiently, by generalizing the Pauli-Fourier representation often used for Pauli noise to also include amplitude damping, and implementing it in an efficient algorithm. This allows us to design protocols that deliver entangled states even when simplified models predict otherwise. We show that combining a cutoff with distillation or postselection can enable entanglement distribution in regimes where neither mechanism alone suffices, highlighting how our work can guide the efficient design of quantum repeater protocols.",
+   "genre_ids": [
+    "network",
+    "qit"
+   ]
+  },
+  {
+   "arxiv_id": "2612.47306",
+   "title": "A Shared-Memory Programming Model for Distributed Quantum Computing",
+   "authors": [
+    "Le Chang",
+    "Runzhou Tao"
+   ],
+   "published_at": null,
+   "abstract": "Distributed quantum computing (DQC) is essential for scaling quantum programs beyond the capacity of a single QPU, and communication between QPUs dominates its cost. Most existing DQC compilers fix placement and communication plans before execution, even though entanglement generation is probabilistic and available resources change as programs arrive and finish. DQC lacks a programming model in which programs name quantum objects and the system decides where each object lives and how each remote access is served. In this work, we present Quantum Shared Memory (QSM), a shared-memory programming model that gives a program one logical quantum memory across all QPUs. This programming model leaves every communication decision to the runtime, which decides object placement, communication protocols, and auxiliary reuse online from current resources. To keep these decisions correct, QSM classifies every access to a quantum object as read-like or write-like, just like a shared memory distinguishes reads from writes. Read-like accesses preserve an object's computational-basis values and can reuse entangled auxiliaries across compatible operations. Write-like accesses require exclusive use and must follow program order relative to conflicting accesses. We prove that every completed execution the runtime selects yields the same result as the sequential program. We evaluate QSM against three static DQC compilers on six quantum benchmarks. Under a real trapped-ion setting QSM reduces completion time by 56.8% on average compared with QuComm, with speedups of up to 9.39x. QSM also reduces completion time by 56.1% on average compared with IRIS and by 66.6% compared with the DQC stack of Andreesen et al. QSM uses fewer entangled pairs than all three systems on nearly every benchmark. When three programs share two QPUs, placement decided at run time frees two of them from remote communication.",
+   "genre_ids": [
+    "network"
+   ]
+  },
   {
    "arxiv_id": "2612.48520",
    "title": "From Hong--Ou--Mandel Interference to Entanglement Swapping",

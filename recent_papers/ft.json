@@ -1,6 +1,73 @@
 {
- "generated_at": "2027-01-01T12:19:28Z",
+ "generated_at": "2027-01-01T15:42:42Z",
  "papers": [
+  {
+   "arxiv_id": "2612.50999",
+   "title": "An atomic quantum processing architecture with streamed ancilla arrays",
+   "authors": [
+    "Xiye Hu",
+    "Lintao Li",
+    "Zhubing Jia",
+    "Jacob Zheng",
+    "Xin Wang",
+    "Tian Xue",
+    "Aakash",
+    "Narisak Hiri-O-Tuppa",
+    "Yuhao Dong",
+    "Jacob P. Covey"
+   ],
+   "published_at": null,
+   "abstract": "A distinct feature of neutral atom arrays is the decoupling of the motion of the atoms from the quantum operations that utilize their internal states. Combined with the highly parallelizable nature of such operations for transversal quantum logic, this decoupling enables architectures in which the atoms are moving during operations. We propose and demonstrate the key features of a 'streaming' architecture in which ancilla qubits move past stationary data qubits at constant velocity. With atoms moving at 0.55 m/s, we demonstrate Doppler-enabled local control, two-qubit gates with fidelity of $\\gtrsim97$%, the creation of four-atom GHZ states, and two methods for qubit measurement in the streaming architecture. One such method involves the measurement of atoms moving at 0.55 m/s in which the fluorescence stays at a fixed position on the camera via a scanning galvo mirror in the imaging system. Our work sets the stage for streamlined operations in large-scale atomic quantum processors that may reduce complexity and increase the clock rate.",
+   "genre_ids": [
+    "hardware",
+    "ft"
+   ]
+  },
+  {
+   "arxiv_id": "2612.50544",
+   "title": "An exact T-count of 95 for an AlphaTensor-Quantum benchmark block",
+   "authors": [
+    "Xubin Luo",
+    "Cheng Yang"
+   ],
+   "published_at": null,
+   "abstract": "The 59-wire block (hamming_15_high_block9) in the AlphaTensor-Quantum benchmark has minimum T-count 95 in the phase-polynomial model. Wang's public decomposition has 97 terms. We count each T gate or its inverse once, with no joint discounts. We allow ancillas initialized to fixed computational-basis states and exclude Hadamard gates and measurements. We prove that the binary symmetric tensor rank of the cubic signature and the minimum rank of a consistent fourth-moment matrix both equal 95. Local tests over $\\mathbb{F}_4$ force vectors into the radical of a residual pairing. A 32-dimensional restriction has minimum length 67. Seven extensions, each increasing the minimum by four, recover the original optimum. Lean verifies both minima and a replacement circuit with identical outputs and phases on all inputs. For one further extension, fixing the old fourth moments of different optimal solutions gives minimum lengths of 99, 100 or 101.",
+   "genre_ids": [
+    "ft"
+   ]
+  },
+  {
+   "arxiv_id": "2612.50099",
+   "title": "Universal Logical Gates with Bounded Error Propagation in Stabilizer Codes",
+   "authors": [
+    "Qingyun Qian",
+    "Xiao Huang",
+    "Xiang Hao",
+    "Yueheng Shi",
+    "Yixiong Chen",
+    "Alan Yuille"
+   ],
+   "published_at": null,
+   "abstract": "The Eastin--Knill theorem rules out universal transversal gates on any error detecting quantum code, motivating logical gates that relax transversality while keeping error propagation bounded. Here we ask whether unitary gates preserving one fixed stabilizer codespace can be universal as the code distance $d$ grows when each gate spreads a single qubit fault to at most $s$ qubits and ideal recovery acts between gates. We construct a stabilizer code family encoding $\\Theta(\\log d)$ logical qubits with three generators of spread $s\\le2$ that form a dense logical group at every size by advancing parallel logical qubits along stages of a protected Hadamard circuit. Under local stochastic input noise at rate $p<1/210$, the logical error per gate vanishes as $d$ grows. A variant with five generators of depth one also achieves growing partition distance in every layer. Conversely, for any stabilizer code and universal gates with spread $s$ larger than one, even acting jointly across arbitrarily many identical blocks, both the logical qubits per block and the worst case gate count for addressed single qubit $\\pi/4$ rotations grow at least logarithmically in the minimum fractional disjointness of the logical Pauli operators, matching our construction. For stabilizer codes with geometrically local checks in any spatial dimension $D$ of two or higher, we show this disjointness is $\\Omega(d^{1/(D-1)})$ regardless of excitation mobility, forcing logarithmic scaling of both resources in $d$ even with nonlocal gates.",
+   "genre_ids": [
+    "ft",
+    "qec"
+   ]
+  },
+  {
+   "arxiv_id": "2612.49592",
+   "title": "Certifying a Frozen Dynamic Quantum Circuit with Deferred Corrections in Lean",
+   "authors": [
+    "Jung Jun Park (Independent Researcher",
+    "Seoul",
+    "Republic of Korea)"
+   ],
+   "published_at": null,
+   "abstract": "Measurement-based uncomputation reduces the cost of fault-tolerant arithmetic circuits: an ancilla is erased by a mid-circuit measurement, and the sign that the measurement may leave on the state is corrected afterwards. Automated search now finds compact circuits of this kind, but usually checks them only by classical testing. Existing Lean proofs mostly cover corrections that directly follow their measurement; when a correction is deferred, the gates in between can change the wires on which the sign depends. We present a framework, built on an existing Lean library, for proving circuits with deferred corrections correct without modifying them. The framework rests on a single rule: for any well-formed list of classical gates, resets, $X$-measurements and conditional phases, quantum realization of the classical run follows from a condition on that run. In particular, each measured bit must equal modulo 2 the sum of the sign exponents of the later corrections that read its outcome, each evaluated when it runs. We apply the framework to a 108-qubit, 38,376-instruction arcsine circuit, frozen before any proof of it, in which 133 measurements have deferred corrections. Lean verifies the classical condition for every input with clean ancillas, and a solution built on the unmodified circuit passes an arcsine benchmark's official check for correctness and cost.",
+   "genre_ids": [
+    "ft"
+   ]
+  },
   {
    "arxiv_id": "2612.50706",
    "title": "Strong Universality of the Andersen-Kashaev TQFT",
@@ -387,61 +454,6 @@
    "genre_ids": [
     "ft",
     "qec"
-   ]
-  },
-  {
-   "arxiv_id": "2612.44965",
-   "title": "Quantum Attacks on P-256 and secp256k1: An Apples-to-Apples Fault-Tolerant Cost Audit Through 2026",
-   "authors": [
-    "Konstantinos Karagiannis"
-   ],
-   "published_at": "2026-12-28T14:54:40Z",
-   "abstract": "Estimates of the quantum resources needed to break 256-bit elliptic curves fell sharply in 2026, but the headline figures mix logical and physical qubits, secp256k1 and NIST P-256, single-shot and expected runtimes, and different error-correction stacks. We re-cost 20 circuit variants from 11 studies (2017-2026) under one fault-tolerant model with three surface-code stacks, the most aggressive calibrated to Gidney's 2025 RSA-2048 layout. (1) Google's figure of fewer than 500,000 physical qubits at p=10^-3 is consistent with our model only with a leaner layout, looser fault budget or denser cold storage than our default (lowest in our grid: 420k for its low-qubit circuit, 505k for its low-gate circuit). Splitting the attack into 102 short runs (Guang et al.) reaches 479k at default settings if runs corrupted by hardware faults can be detected and discarded; if the 102 runs must instead share a single fault budget, it needs 813k. (2) If cultivated T states have the error reported at p=10^-3, the ten single-run 2026 circuits that use them directly have expected runtimes 1.3-2.4x their single-shot times, mostly from magic-state faults. (3) Fewer logical qubits do not mean fewer physical qubits: Chevignard et al.'s 1,193-qubit P-256 circuit ranks 3rd in logical and 13th in physical qubits, and needs about 6-11 years over its 22 runs even if faulty runs can be discarded. (4) Across two matched circuit pairs and twelve scenarios, P-256 needs the same physical qubits as secp256k1 to within 4% and 1.45-1.93x the expected runtime. (5) Khattar et al.'s 21-second primed attack needs about 7.3M physical qubits across 13 machines, and if every machine must run fault-free it succeeds with probability 0.04 per attempt. We also correct accounting errors in the literature, including the attribution of Chevignard et al.'s P-224 figures to 256-bit curves. Code and data are provided as ancillary files.",
-   "genre_ids": [
-    "ft",
-    "pqc"
-   ]
-  },
-  {
-   "arxiv_id": "2612.44030",
-   "title": "Addressable transversal gates from the diagonal Clifford hierarchy on asymptotically good projective quantum LDPC codes",
-   "authors": [
-    "Po-Shen Hsin",
-    "Guanyu Zhu"
-   ],
-   "published_at": "2026-12-27T23:39:31Z",
-   "abstract": "Generalizing the higher Pontryagin power and self-intersection mechanism on complex projective space in arXiv:2411.15848, we construct asymptotically good projective quantum low-density parity-check (qLDPC) codes on six-dimensional arithmetic cubical complexes with a linear number of individually addressable transversal $T$, $CS$, and $CCZ$ gates on a single code block. The protected logical qubits are arranged in triples. Within each triple, we can apply $T$ to any qubit, $CS$ to any pair, and $CCZ$ to the entire triple. More generally, for every fixed level $h \\geq 3$ of the Clifford hierarchy, we construct asymptotically good qLDPC codes on $2h$-dimensional arithmetic complexes admitting linearly many addressable logical phase rotations $R_h$ through angle $2\\pi/2^h$ and multi-controlled phase rotations $C^m R_r$ for all $m,r \\geq 1$ satisfying $m+r=h$. While the higher Pontryagin power realizes $R_h$ via a constant-depth circuit on $CP^{2^{h-1}}$, of real dimension $2^h$, we introduce a twisted Pontryagin power that circumvents this exponential growth by pairing two degree-$h$ cocycles, each defined modulo $2^h$. The resulting operation acts on a single dynamical two-form gauge field and detects the self-intersection of one logical class in space dimension $2h$. This linear scaling matches that of the Bravyi-Konig bound for topological stabilizer codes. The physical rotation step is $2\\pi/2^h$, avoiding doubly exponentially small rotation angles. Allowing constant-depth circuits at fixed $h$, we further obtain stabilizer generators of weight at most six independently of $h$. This opens up the possibility of implementing algorithmically efficient logical gates, including native fine controlled rotations that can simplify the compilation of quantum Fourier transforms and phase estimation.",
-   "genre_ids": [
-    "qec",
-    "ft"
-   ]
-  },
-  {
-   "arxiv_id": "2612.43102",
-   "title": "Limits on Linear-Optical Qudit Fusion with Minimal Ancillas",
-   "authors": [
-    "G\\\"ozde \\\"Ust\\\"un",
-    "Michael J. Gullans"
-   ],
-   "published_at": "2026-12-27T01:15:07Z",
-   "abstract": "Qudit fusion is a destructive, probabilistic entangling measurement performed on photonic qudits using linear optics. However, the fundamental limits on its success probability with minimal number of ancillary photons remain an open question. We prove that fusion of two single-photon $d$-rail qudits using an arbitrary ancillary state containing minimal number of photons, $d-2$-photons, satisfies $P_{\\mathrm{succ}}\\leq1/d$. The bound holds for any fixed passive interferometer followed by photon-number-resolving detection. We further show that the bound holds when local extra-dimensional corrections are used to probabilistically convert non-maximally entangled projections into Bell measurements. These results provide a quantitative benchmark for qudit fusion efficiency and inform the design of fault-tolerant architectures for high-dimensional fusion-based quantum computing.",
-   "genre_ids": [
-    "ft",
-    "hardware"
-   ]
-  },
-  {
-   "arxiv_id": "2612.42357",
-   "title": "Repeat-until-success for arbitrary single-qubit unitary synthesis with Clifford$+T$",
-   "authors": [
-    "Christoph Fleckenstein",
-    "Enrique Naranjo-Bejarano",
-    "Wolfgang Lechner"
-   ],
-   "published_at": "2026-12-25T19:39:18Z",
-   "abstract": "Repeat-until-success circuits and circuits with fallback approximate single-qubit gates with fewer $T$ gates than ancilla-free Clifford$+T$ circuits, but existing protocols approximate $z$ rotations, so a general unitary needs three of them. We compile an arbitrary single-qubit unitary directly into one two-qubit repeat-until-success circuit with a single ancilla. Because the success probability does not have to be $1$, candidate solutions no longer need unit norm, which enlarges the search region compared with deterministic synthesis. This halves the $T$-count per bit of precision: one attempt scales as $1.55\\log_2(1/\\varepsilon)$ for precision $\\varepsilon$, against $3\\log_2(1/\\varepsilon)$ for deterministic synthesis. With retries after failures or a deterministic fallback, the prefactor grows only mildly, to $1.57$. Mixing protocols halves the cost once more, to $0.77\\log_2(1/\\varepsilon)$.",
-   "genre_ids": [
-    "ft"
    ]
   }
  ]

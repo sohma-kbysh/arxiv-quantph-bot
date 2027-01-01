@@ -1,6 +1,51 @@
 {
- "generated_at": "2027-01-01T12:19:28Z",
+ "generated_at": "2027-01-01T15:42:42Z",
  "papers": [
+  {
+   "arxiv_id": "2612.50571",
+   "title": "Generating and Protecting Higher-Order Quantum Multicriticality in Finite-Component Light-Matter Systems",
+   "authors": [
+    "Yuan Jiang",
+    "Maoxin Liu"
+   ],
+   "published_at": null,
+   "abstract": "We derive an exact operator factorization of the Hamiltonian in an interacting Rabi model, yielding globally stable $\\phi^{2N+2}$ multicritical points for $N$ qubits. Employing the same factorization, we propose a collective relaxation mechanism to protect dissipative multicriticality against cavity loss. For $N=3$, the $\\phi^8$ point organizes a rich phase diagram with tricritical, critical end-point, and two-step transitions. At this point, the critical photon-number scaling with the frequency ratio $\\eta$ shifts from $\\eta^{3/5}$ in the closed system to $\\eta^{3/4}$ in the protected open system.",
+   "genre_ids": [
+    "foundations",
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.49740",
+   "title": "Microscopic quantum dynamics of the monitored Bose-Hubbard model",
+   "authors": [
+    "Ziqi Zhou (Stony Brook University)",
+    "Pushkar Mohile (Stony Brook University)",
+    "Paul M. Goldbart (Stony Brook University)"
+   ],
+   "published_at": null,
+   "abstract": "We investigate the impact of random quantum measurements of on-site occupation numbers on the microscopic dynamics of the Bose-Hubbard model with fixed particle number, focusing on the long-time behavior. By employing the quantum trajectory method with matrix product states, we survey the dynamics for one-dimensional lattices across a range of values of hopping parameter and measurement rate. We track the half-chain entanglement entropy as well as three related measures of the local occupation-number fluctuations: canonical (i.e., total), Edwards-Anderson (EA), and quantum variance. These quantities enable us to identify distinct regimes which characterize the ensemble of states that result from the randomness in the monitoring of the otherwise-unitarily evolving system. On tuning the measurement rate from lower to higher values, we find a crossover, from a hopping-dominated regime of high entanglement to a regime of low entanglement, and a corresponding redistribution of the total on-site number variance, between the EA and quantum types. Additionally, we find a pronounced enhancement of the amplitude of the one-body coherence within the crossover region, relative to its values in the more frequent and less frequent measurement regimes. We present explanations of these behaviors gleaned from the study of the microscopic dynamics of small subsystems. The presence of appreciable entanglement entropy and number fluctuations even in the strongly interaction-dominated, infrequent-measurement regime, indicates a substantial departure from the Mott-insulating state. An accompanying analysis of this regime raises the possibility of complex mesoscale dynamics there.",
+   "genre_ids": [
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.49803",
+   "title": "Dual-branch Neural Quantum States",
+   "authors": [
+    "Wenli Duan",
+    "Lu Zhong",
+    "Lei Wang",
+    "Pan Zhang",
+    "Ying Tang"
+   ],
+   "published_at": null,
+   "abstract": "Neural quantum states (NQS) provide a powerful framework for quantum many-body systems. Conventional NQS naturally incorporate physical symmetries but rely on costly Markov chain Monte Carlo sampling, whereas autoregressive models allow efficient ancestral sampling but face a fundamental tension between sequential generation and physical symmetries. Here, we introduce DuoNQS, a new framework that reconciles these two as dual branches of a single network, serving as both a symmetry-preserving wave function and an autoregressive sampler. This unification enables highly efficient ancestral sampling without sacrificing accuracy. For the spin-$1/2$ square-lattice $J_1$-$J_2$ Heisenberg model on periodic lattices at $J_2/J_1=0.5$, DuoNQS can simulate $20\\times20$ sites on a single GPU and reach at least a 14.77-fold speedup over the best baseline per variational step. Finite-size scaling shows suppressed magnetic and valence-bond orders with an algebraic decay of spin correlations, implying a gapless quantum spin liquid. Through symmetry-preserving autoregressive modeling, DuoNQS opens new avenues for exploring large-scale quantum many-body systems.",
+   "genre_ids": [
+    "qml",
+    "sim"
+   ]
+  },
   {
    "arxiv_id": "2612.50955",
    "title": "From holonomy to electric flux: Analytical construction and tensor networks for periodic SU(2) lattice gauge theory",
@@ -482,64 +527,6 @@
    "abstract": "We construct explicit quantum circuits and derive exact gate counts to assess how Bramble--Pasciak--Xu (BPX) preconditioning affects the cost of solving the $d$-dimensional Poisson equation by finite differences. We prove that the condition number of the preconditioned matrix on its positive spectrum is $O(d)$ uniformly in the mesh size $h=2^{-L}$. This bound is sharp when $dh^2\\le 1$. Applying quantum singular value transformation (QSVT) to the preconditioned gradient and its adjoint, we prepare the normalized multilevel coefficient state to accuracy $\\epsilon$ with constant success probability. Including amplitude amplification, the algorithm uses $O(d)$ calls to the preparation oracle for the preconditioned right-hand side or its adjoint and $O(d^{5/2}\\sqrt{L}\\,(L+\\log d)\\log(d/\\epsilon))$ additional elementary gates. We compare the oracle requirements and query costs of representative quantum linear solvers. Circuit simulations show second-order spatial convergence. In our benchmarks, BPX--QSVT makes substantially fewer matrix queries than direct QSVT, reducing their total gate count despite the higher cost per query.",
    "genre_ids": [
     "algo",
-    "sim"
-   ]
-  },
-  {
-   "arxiv_id": "2612.44907",
-   "title": "Error Suppression by Frequency Separation in Perturbative Quantum Simulation",
-   "authors": [
-    "Kaiyi Guo",
-    "Qi Zhao"
-   ],
-   "published_at": "2026-12-28T14:24:36Z",
-   "abstract": "We show how a penalty Hamiltonian of strength $\\lambda$ can protect interactions generated at second order in perturbation theory. We first match the effective Hamiltonian to the target and exclude transitions to unused states at the same penalty energy. For detectable static errors, we then choose odd coupling harmonics distinct from the frequencies of errors and direct interactions. One pulse prepares the virtual amplitudes. At fixed system size, we improve the worst-case infidelity bound from $O(\\lambda^{-1})$ to $O(\\lambda^{-2})$ uniformly over any fixed time interval. Building on the four-qubit encoding of Cao et al., we alternate two-body penalties to eliminate a resonance with single-qubit errors. The same pattern supports open Ising chains with arbitrary real couplings and transverse fields. Simulations on 8, 12, and 16 qubits show inverse-square scaling. On eight qubits at $\\lambda=3200$, accounting for logical evolution during preparation and readout reduces mean infidelity 38-fold relative to the uncorrected pulse pair.",
-   "genre_ids": [
-    "sim"
-   ]
-  },
-  {
-   "arxiv_id": "2612.43840",
-   "title": "Dynamical low-rank methods for the Wigner equation II: Low-regularity potentials",
-   "authors": [
-    "Sihong Shao",
-    "Yuehan Shao"
-   ],
-   "published_at": "2026-12-27T17:59:21Z",
-   "abstract": "In this second paper, we develop a dynamical low-rank approximation method for the Wigner equation tailored to low-regularity potentials. Instead of separating the spatial coordinate $\\mathbf{x}$ from the relative coordinate $\\mathbf{y}$ in the difference potential $D_V(\\mathbf{x},\\mathbf{y})$, we separate the Wigner kernel $V_w(\\mathbf{x},\\mathbf{k})$ across the Fourier conjugate pairs $z_\\ell=(x_\\ell,k_\\ell)$, $\\ell=1,\\ldots,d$, where $d\\geq 2$ is the spatial dimension. Although $V_w$ depends on twice as many scalar variables as $V$, its ranks admit explicit bounds. Under suitable integrability assumptions, we show that the real canonical polyadic rank of $V_w$ is at most $2^{d-1}$ times that of $V$ and that each tensor train (TT) rank is at most twice the corresponding rank of $V$. The $d$-dimensional convolution in the pseudodifferential operator then reduces to 1D convolutions acting on the TT cores of the Wigner function, which we evolve using a TT projector-splitting integrator. For the 2D logarithmic and 3D Coulomb potentials, we approximate the singular radial factor of the kernel by a sum of Gaussians, bound the resulting convolution error, and compress the expansion. In 4D phase space, the method agrees well with full-grid solutions for the reduced Wigner functions while substantially reducing both storage requirements and computational time per step. In 6D phase space, it resolves the reflection of a Gaussian wave packet at a rectangular barrier on a $200^6$ grid and its motion in an attractive Coulomb field on a $100^6$ grid.",
-   "genre_ids": [
-    "sim"
-   ]
-  },
-  {
-   "arxiv_id": "2612.41936",
-   "title": "Measurement-Efficient Strategy for an Adaptive Trotter Algorithm",
-   "authors": [
-    "Silin Ren",
-    "Marin Bukov",
-    "Markus Heyl",
-    "Roderich Moessner",
-    "Hongzheng Zhao"
-   ],
-   "published_at": "2026-12-25T08:30:23Z",
-   "abstract": "Many quantum algorithms rely on measurement-based feedback to adaptively optimize control parameters. In digital quantum simulation, the adaptive Trotterization algorithm follows this paradigm by dynamically adjusting the Trotter step size while constraining deviations in conserved quantities. On quantum hardware, estimating state-dependent error profiles requires repeated measurements at every evolution step, posing a practical bottleneck to implementing ADA-Trotter. Here, we address this by developing a measurement-efficient framework that combines Derandomized Classical Shadows with Bayesian Optimization. We find that, despite their strong state dependence, Trotter error profiles are well approximated by low-order polynomials, a structure rooted in the Magnus expansion of the Trotterized evolution. Exploiting this physical structure in a Bayesian surrogate model allows us to concentrate measurements on identifying the largest permissible time step without reconstructing the entire error profile. We demonstrate our approach in a non-integrable quantum Ising chain, accurately reproducing many-body dynamics while reducing the measurement cost by more than an order of magnitude compared with direct polynomial fitting. More broadly, our results highlight how physics-informed classical analysis can enable measurement-efficient feedback in adaptive and variational quantum algorithms.",
-   "genre_ids": [
-    "sim",
-    "nisq"
-   ]
-  },
-  {
-   "arxiv_id": "2612.43044",
-   "title": "Recurrence-free quantum reservoir computing for time-series forecasting of chaotic dynamics from partial differential equations",
-   "authors": [
-    "Adrien Venot Marco",
-    "Osama Ahmed",
-    "Luca Magri"
-   ],
-   "published_at": "2026-12-26T21:31:31Z",
-   "abstract": "Small errors in the initial condition limit how long chaotic flows can be forecast. Recurrence-free quantum reservoir computers (RF-QRCs) learn low-dimensional chaotic dynamics and their invariant properties from data with few qubits. However, the number of rotations that encode the input in the quantum circuit grows with the dimension of the system. In this paper, we introduce the convolutional autoencoded recurrence-free quantum reservoir computer (CAE-RFQRC) to forecast high-dimensional chaotic dynamics. The CAE-RFQRC nonlinearly compresses the field onto a low-dimensional latent space with a convolutional autoencoder, propagates the latent state in time with an RF-QRC, and decodes the forecast. We test the CAE-RFQRC on the Kuramoto-Sivashinsky equation, simulating the quantum circuits exactly, without sampling noise. First, the autoencoder compresses the field from 512 degrees of freedom to 8 or 10 latent variables, which preserve the Kaplan-Yorke dimension of the attractor. Second, with these latent spaces, the time-accurate forecast in closed loop lengthens as qubits are added, up to approximately 5 Lyapunov times on average with 13 qubits. Third, the RF-QRCs reproduce the long-term statistics and the invariant properties: for each latent space, the leading Lyapunov exponent averaged over the RF-QRCs with the two largest numbers of qubits is within approximately 1% of that of the reference solution, and the Kaplan-Yorke dimension within 0.5%. Even with 10^7 measurements per time step, one RF-QRC trained on exact probabilities loses accuracy within a fraction of a Lyapunov time. This work opens opportunities for forecasting high-dimensional chaotic systems, and inferring their invariant properties, with RF-QRCs of few qubits.",
-   "genre_ids": [
-    "qml",
     "sim"
    ]
   }

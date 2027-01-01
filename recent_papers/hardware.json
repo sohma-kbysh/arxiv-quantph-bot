@@ -1,6 +1,69 @@
 {
- "generated_at": "2027-01-01T12:19:28Z",
+ "generated_at": "2027-01-01T15:42:42Z",
  "papers": [
+  {
+   "arxiv_id": "2612.50610",
+   "title": "Machine-learning-based characterization and tuning of quantum dot arrays from simulated charge-sensor data",
+   "authors": [
+    "Jacob R. Taylor",
+    "Katharina Laubscher",
+    "Sankar Das Sarma"
+   ],
+   "published_at": null,
+   "abstract": "We develop a machine-learning framework for the automated characterization and tuning of quantum dot arrays from realistically simulated charge-sensor data generated with the electrostatic modeling package QDFlow. First, a sensor-to-occupation network reconstructs absolute charge occupations from the noisy sensor signals, achieving a classification accuracy of $\\approx98\\%$ on the test set. The network can identify charge sectors even when no recognizable zero-occupation reference is present and retains reconstruction fidelities above $95\\%$ on local four-dot windows in arrays containing up to 20 dots. Second, using the reconstructed occupations as inputs to separate networks, we infer effective onsite energies and charging interactions with only a modest reduction in accuracy compared with exact occupation inputs. Finally, a target-conditioned tuning network predicts plunger-voltage adjustments that bring the normalized onsite energies toward specified targets. Using reconstructed occupations, iterative tuning reduces the RMSE of the normalized onsite energies from $2.221$ initially to $0.283$ after one plunger-voltage update and $0.280$ after three updates. Together, these results provide a proof-of-principle demonstration of a machine-learning pipeline for quantum-dot array characterization and tuning based on simulated charge-sensor measurements.",
+   "genre_ids": [
+    "hardware"
+   ]
+  },
+  {
+   "arxiv_id": "2612.49501",
+   "title": "Reducing master-clock phase-noise infidelity in quantum processors with a room-temperature sapphire oscillator",
+   "authors": [
+    "P. S. Borisov",
+    "A. R. Safin"
+   ],
+   "published_at": null,
+   "abstract": "The phase noise of the master clock, which sets the time base for all control signals, directly induces qubit dephasing and degrades gate fidelity in quantum processors. In this paper, we use the filter-function formalism to quantify master-clock-induced process infidelities across microwave-controlled qubit platforms. By combining single-sideband phase-noise spectra at a $10~\\mathrm{GHz}$ carrier with first-order longitudinal filter functions for five standard control protocols, we evaluate a room-temperature sapphire-loaded cavity oscillator (SLCO) in both free-running and interferometrically stabilized configurations against a commercial synthesizer. While commercial synthesizers are limited by broad phase-locked-loop noise pedestals at microsecond and millisecond timescales, the room-temperature SLCO achieves a $-163~\\mathrm{dBc/Hz}$ broadband white phase-noise floor and suppresses close-to-carrier $1/f^3$ fluctuations by over $20~\\mathrm{dB}$ under interferometric stabilization. As a result, the SLCO reduces single-qubit gate infidelities by two to four orders of magnitude, maintaining errors at the $10^{-9}$-$10^{-7}$ level from $50~\\mathrm{ns}$ superconducting gates to $100~\\mathrm{ms}$ atomic sequences. This performance effectively removes master-clock phase noise from the qubit error budget without requiring cryogenic oscillator infrastructure.",
+   "genre_ids": [
+    "hardware"
+   ]
+  },
+  {
+   "arxiv_id": "2612.50334",
+   "title": "Brightness and purity optimization in resonantly driven neutral-exciton sources",
+   "authors": [
+    "Rayah H. Alhandhal",
+    "Adetunmise C. Dada"
+   ],
+   "published_at": null,
+   "abstract": "Resonant excitation of a neutral quantum dot creates a coherent superposition of its fine-structure-split bright excitons, delaying pump-orthogonal fluorescence relative to the excitation pulse. Here, we use a number-resolved master-equation model to identify the operating window in which this polarization dynamics preserves brightness while suppressing multiphoton emission caused by re-excitation, and to compare neutral and charged excitons using equivalent optical resources. The useful regime requires a pulse broad enough to excite both bright-exciton transitions coherently and fine-structure evolution fast enough to rotate the exciton into the collection polarization before radiative decay. A comparison of pulse shapes and durations identifies an approximately 10 ps Gaussian as the lowest-excitation choice meeting the brightness and purity targets for a lifetime-limited approximately 0.8 ns emitter. Relative to the one-half attenuation resulting from cross-polarised collection, this FSS-assisted selection preserves essentially the same single-photon output while suppressing the multiphoton probability by more than two orders of magnitude. A passive four-detector BB84 calculation shows that this improvement reduces both potentially insecure multiphoton emissions and events with no unique detector outcome. At 30 dB downstream loss, the filtered neutral-exciton source provides over an order of magnitude more potentially usable BB84 events than an equal-field trion. These results establish quantitative design rules for optimizing the brightness and multiphoton purity of FSS-filtered neutral-exciton sources, complementing the higher Hong-Ou-Mandel indistinguishability already demonstrated for this platform.",
+   "genre_ids": [
+    "hardware",
+    "crypto"
+   ]
+  },
+  {
+   "arxiv_id": "2612.50999",
+   "title": "An atomic quantum processing architecture with streamed ancilla arrays",
+   "authors": [
+    "Xiye Hu",
+    "Lintao Li",
+    "Zhubing Jia",
+    "Jacob Zheng",
+    "Xin Wang",
+    "Tian Xue",
+    "Aakash",
+    "Narisak Hiri-O-Tuppa",
+    "Yuhao Dong",
+    "Jacob P. Covey"
+   ],
+   "published_at": null,
+   "abstract": "A distinct feature of neutral atom arrays is the decoupling of the motion of the atoms from the quantum operations that utilize their internal states. Combined with the highly parallelizable nature of such operations for transversal quantum logic, this decoupling enables architectures in which the atoms are moving during operations. We propose and demonstrate the key features of a 'streaming' architecture in which ancilla qubits move past stationary data qubits at constant velocity. With atoms moving at 0.55 m/s, we demonstrate Doppler-enabled local control, two-qubit gates with fidelity of $\\gtrsim97$%, the creation of four-atom GHZ states, and two methods for qubit measurement in the streaming architecture. One such method involves the measurement of atoms moving at 0.55 m/s in which the fluorescence stays at a fixed position on the camera via a scanning galvo mirror in the imaging system. Our work sets the stage for streamlined operations in large-scale atomic quantum processors that may reduce complexity and increase the clock rate.",
+   "genre_ids": [
+    "hardware",
+    "ft"
+   ]
+  },
   {
    "arxiv_id": "2612.50469",
    "title": "Parallel Electrical Programming of N Qubits in the Time of One",
@@ -407,124 +470,6 @@
    "published_at": null,
    "abstract": "Combining atomic species with complementary properties in optical tweezer arrays offers new opportunities for hybrid quantum information processing, quantum simulation, and molecular assembly. Here, we demonstrate independent control and programmable assembly of $^{87}\\mathrm{Rb}$ and $^{174}\\mathrm{Yb}$ atoms in a single optical tweezer system. By exploiting species-dependent optical potentials, we achieve simultaneous species-selective loading of single atoms and controlled assembly of individual Rb--Yb pairs. Simultaneous fluorescence imaging yields single-atom discrimination fidelities exceeding $99.9\\%$ for both species. Using independently controlled static and moving tweezers, we realize programmable coplanar and bilayer arrays and rearrange both species in parallel into prescribed mixed-species patterns. Species-resolved measurements of Rb--Yb pairs yield an effective lifetime of 1.37(15) s and indicate that co-confinement suppresses Rb loss while enhancing Yb loss. These results open new avenues for engineering interspecies interaction networks in programmable atom arrays and studying collisional energy exchange in the two-body limit.",
    "genre_ids": [
-    "hardware"
-   ]
-  },
-  {
-   "arxiv_id": "2612.45120",
-   "title": "Photon-scattering suppression in fast multi-atom tweezer imaging",
-   "authors": [
-    "Ligeng Yu",
-    "Chen Xu",
-    "Yufei Wang",
-    "Jingjie Zhou",
-    "Peng Zhang",
-    "Bo Song"
-   ],
-   "published_at": "2026-12-28T16:37:57Z",
-   "abstract": "Fast imaging is essential for probing quantum many-body dynamics and enabling rapid readout in neutral-atom quantum computing. Recent advances have pushed fluorescence imaging times into the microsecond regime by exploiting the high scattering rates of alkaline-earth and lanthanide atoms such as Sr, Er and Yb atoms, and also opened up new possibilities for the direct detection of multiple atoms. Here, we study the photon scattering of multiple atoms on the microsecond timescale and observe the suppression of photon scattering during fast imaging of a dense Bose-Einstein condensate containing approximately 3,000 atoms, with a peak density of $10^{16}\\,\\mathrm{cm}^{-3}$, confined in a micron-sized optical tweezer. Under such dense conditions, the suppression increases with the phase-space density and is mitigated at higher probe intensities. It arises from the interplay of collective spontaneous emission and dipole--dipole interactions. Our findings establish fast imaging as a powerful tool for rapid and precise measurements of multi-atom quantum states.",
-   "genre_ids": [
-    "hardware"
-   ]
-  },
-  {
-   "arxiv_id": "2612.44009",
-   "title": "Laser writing and welding of all-glass vapor cells for optically pumped magnetometers",
-   "authors": [
-    "Y. Taheri Mazinani",
-    "P. Chettri",
-    "D. Nodop",
-    "R. Viljoen",
-    "D. Sera",
-    "V. Tamborra",
-    "V.G. Lucivero"
-   ],
-   "published_at": "2026-12-27T23:01:25Z",
-   "abstract": "We report scalable manufacturing of all-glass atomic vapor cells combining 3D femtosecond laser irradiation followed by chemical etching (FLICE) with localized fs laser welding and activation. We demonstrate the preform fabrication of multi-design laser-written vapor cells (LWVCs) on a 4-inch fused silica wafer and execute fs laser welding under atmospheric conditions. Using the same fs laser source for both glass microwelding and surface ablation of cesium dispenser pills, we selectively getter reactive oxygen while preserving $\\eta \\approx 0.63\\text{ amg}$ of $\\text{N}_2$ buffer-gas pressure, measured via absorption spectroscopy. We report the optimization of a zero-field resonance optically pumped magnetometer using a laser-welded LWVC, reaching a picotesla level magnetic sensitivity. This hybrid FLICE and laser-welding platform establishes a scalable pathway for fabricating arbitrary, all-dielectric 3D cell geometries tailored for integrated quantum sensors, including multi-axis magnetometers, microfluidic quantum platforms, atomic gyroscopes and Rydberg-atom electrometers.",
-   "genre_ids": [
-    "hardware",
-    "sensing"
-   ]
-  },
-  {
-   "arxiv_id": "2612.43885",
-   "title": "Mechanical entanglement in uniformly driven optomechanical arrays",
-   "authors": [
-    "Muhammad Warsham Qaiser",
-    "M. Tahir Naseem"
-   ],
-   "published_at": "2026-12-27T19:04:45Z",
-   "abstract": "Can understanding how mechanical entanglement arises in small optomechanical arrays guide its generation in larger ones? We study arrays of optomechanical cavities coupled through photon hopping and driven by identical coherent fields and parametric pumps. In a three-site ring, photon hopping separates the collective optical resonances. As a result, the same pump squeezes the collective modes of mechanical motion by different amounts and along different directions. When these modes combine at individual sites, the differences in their fluctuations can generate correlations strong enough to entangle neighbouring resonators. Since entanglement varies during a pump cycle, we compare its minimum value at two pump strengths. In the three-site array, the stronger pump yields the larger minimum. At this pump strength, pairwise and genuine tripartite entanglement coexist at every sampled phase. As the array grows, additional collective modes contribute to local fluctuations but can partially cancel one another's contributions to correlations between neighbours. We show how this interplay can cause stronger pumping to reduce entanglement. At the higher pump strength in six- and seven-site rings, each resonator remains entangled with its two neighbours jointly, although all three pairs within this group are separable. Nearest-neighbour entanglement reappears as the array grows further. In the large-array limit, both pump strengths sustain entanglement throughout the cycle, but the weaker pump gives the larger minimum.",
-   "genre_ids": [
-    "hardware"
-   ]
-  },
-  {
-   "arxiv_id": "2612.43381",
-   "title": "In situ probe of global magnetic field noise in cryogenic environments using a highly coherent spin qubit in silicon",
-   "authors": [
-    "Hyoju Hwang",
-    "Shinwoo Lee",
-    "Hanseo Sohn",
-    "Hyeongyu Jang",
-    "Jaemin Park",
-    "Changgyu Mun",
-    "Changmin Hwang",
-    "Lucas E. A. Stehouwer",
-    "Davide Degli Esposti",
-    "Giordano Scappucci",
-    "and Dohun Kim"
-   ],
-   "published_at": "2026-12-27T09:04:47Z",
-   "abstract": "Distinguishing global magnetic-field noise from device-intrinsic noise is essential for understanding coherence limitations in semiconductor spin qubits. Here, two spin qubits with distinct decoherence characteristics, including a highly coherent qubit, are used to investigate the impact of global magnetic-field noise by comparing persistent and driven operation of a superconducting magnet. Analysis of qubit coherence, resonance-frequency noise spectra, and interqubit correlations reveals strongly correlated qubit-frequency fluctuations associated with global magnetic-field noise during driven operation. At an applied magnetic field of 0.44 T, the measured current fluctuations from the magnet power supply limit $T_2^*$ to approximately 2 $\\mu$s, while Bayesian frequency feedback restores qubit coherence to 58% of its persistent-mode reference value. These results quantitatively assess the coherence limitations imposed by magnet-current instability and demonstrate active frequency feedback as a compensation strategy to mitigate the resulting coherence degradation.",
-   "genre_ids": [
-    "hardware"
-   ]
-  },
-  {
-   "arxiv_id": "2612.44489",
-   "title": "Hidden structure of decoherence fluctuations in superconducting qubits",
-   "authors": [
-    "Dominik Szcz\\c{e}\\'sniak",
-    "Katarzyna Pluta",
-    "Johann Gil",
-    "Ewa A. Drzazga-Szcz\\c{e}\\'sniak",
-    "Manas Sajjan",
-    "Sabre Kais"
-   ],
-   "published_at": "2026-12-28T08:35:47Z",
-   "abstract": "Decoherence of superconducting qubits is governed by complex mechanisms that yield temporal fluctuations in their relaxation and dephasing properties. However, it is unclear to what extent the environmental dynamics manifest itself in these fluctuations. Here, this question is addressed by investigating informational and temporal structure of long-term empirical relaxation and dephasing times for IBM superconducting quantum processors. The analysis reveals that IBM platform exhibit pronounced decoherence fluctuations with stationary character manifested predominantly during short observational windows. This stochastic behavior is next found to be naturally well-captured by the concept of entropy that describes fluctuations beyond the conventional variability picture. In particular, entropy appears to not only indicate existence of the fluctuations, demonstrating substantial diversity in the effective decoherence conditions, but also allows for tracking changes in the associated environmental configurations. Furthermore, the extension of the entropy based formalism toward conditional mutual information reveals signatures of temporal memory in decoherence times, in line with the observed appreciable autocorrelations. Together, these findings demonstrate that routinely measured decoherence observables may provide extended information on the underlying physical processes, allowing to probe them with open quantum systems {\\it e.g.} toward adaptive quantum error mitigation strategies.",
-   "genre_ids": [
-    "hardware",
-    "nisq"
-   ]
-  },
-  {
-   "arxiv_id": "2612.44154",
-   "title": "Densely frequency-multiplexed nonclassical two-photon interference with independent sources",
-   "authors": [
-    "Kurama Hirano",
-    "Takashi Yamamoto",
-    "Rikizo Ikuta"
-   ],
-   "published_at": "2026-12-28T03:02:09Z",
-   "abstract": "Interference between independently generated photons in many closely spaced frequency channels is essential for densely frequency-multiplexed quantum networks. Cavity-enhanced photon-pair sources naturally provide many narrowline modes, but the resonance frequencies of independent cavities must match across these modes. Nonclassical interference between such sources has so far been demonstrated only in a single mode. Here, we demonstrate nonclassical two-photon interference between telecom photons from independent cavity-enhanced sources spectrally matched over approximately 80 modes spaced by 6.1 GHz, about one-eighth of the spacing in previous multichannel experiments with independent sources. Hong--Ou--Mandel measurements in adjacent and widely separated channels yield an average visibility of 0.85, above the classical bound. We further show that temporal postselection tailored to the exponential wavepackets of heralded photons can increase the coincidence rate while preserving temporal indistinguishability. These results provide a basis for densely multiplexed entanglement swapping.",
-   "genre_ids": [
-    "network",
-    "hardware"
-   ]
-  },
-  {
-   "arxiv_id": "2612.43102",
-   "title": "Limits on Linear-Optical Qudit Fusion with Minimal Ancillas",
-   "authors": [
-    "G\\\"ozde \\\"Ust\\\"un",
-    "Michael J. Gullans"
-   ],
-   "published_at": "2026-12-27T01:15:07Z",
-   "abstract": "Qudit fusion is a destructive, probabilistic entangling measurement performed on photonic qudits using linear optics. However, the fundamental limits on its success probability with minimal number of ancillary photons remain an open question. We prove that fusion of two single-photon $d$-rail qudits using an arbitrary ancillary state containing minimal number of photons, $d-2$-photons, satisfies $P_{\\mathrm{succ}}\\leq1/d$. The bound holds for any fixed passive interferometer followed by photon-number-resolving detection. We further show that the bound holds when local extra-dimensional corrections are used to probabilistically convert non-maximally entangled projections into Bell measurements. These results provide a quantitative benchmark for qudit fusion efficiency and inform the design of fault-tolerant architectures for high-dimensional fusion-based quantum computing.",
-   "genre_ids": [
-    "ft",
     "hardware"
    ]
   }

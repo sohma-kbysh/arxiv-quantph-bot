@@ -1,6 +1,37 @@
 {
- "generated_at": "2027-01-01T12:19:28Z",
+ "generated_at": "2027-01-01T15:42:42Z",
  "papers": [
+  {
+   "arxiv_id": "2612.50858",
+   "title": "Quantum Machine Learning through Quantum Jumps with Provable Guarantees",
+   "authors": [
+    "Muchun Yang",
+    "Xi Huang",
+    "Di Luo"
+   ],
+   "published_at": null,
+   "abstract": "Machine learning has attracted considerable interest as a potential application of quantum computing. However, training variational quantum models remains challenging and often computationally expensive. Here, we introduce quantum jump learning (QJL), a gradient-free framework for quantum machine learning with provable guarantees. For a fixed data encoding, QJL iteratively updates the quantum state through a local trace-preserving channel without requiring circuit optimization or postselection. We prove exponential convergence of the averaged dynamics, relate the prediction risk of the stationary state to the spectrum of the data Hamiltonian, and derive a uniform generalization bound. We further introduce a gradient-free search that adjusts the encoding schemes by comparing predictions across separate QJL runs without differentiating through the quantum evolution. Numerical simulations and experiments on a superconducting quantum processor demonstrate competitive performance on MNIST, Fashion-MNIST, and CIFAR-10 classification tasks. QJL combines rigorous theoretical guarantees with efficient experimental implementation, opening a path toward efficient, gradient-free quantum machine learning.",
+   "genre_ids": [
+    "qml"
+   ]
+  },
+  {
+   "arxiv_id": "2612.49803",
+   "title": "Dual-branch Neural Quantum States",
+   "authors": [
+    "Wenli Duan",
+    "Lu Zhong",
+    "Lei Wang",
+    "Pan Zhang",
+    "Ying Tang"
+   ],
+   "published_at": null,
+   "abstract": "Neural quantum states (NQS) provide a powerful framework for quantum many-body systems. Conventional NQS naturally incorporate physical symmetries but rely on costly Markov chain Monte Carlo sampling, whereas autoregressive models allow efficient ancestral sampling but face a fundamental tension between sequential generation and physical symmetries. Here, we introduce DuoNQS, a new framework that reconciles these two as dual branches of a single network, serving as both a symmetry-preserving wave function and an autoregressive sampler. This unification enables highly efficient ancestral sampling without sacrificing accuracy. For the spin-$1/2$ square-lattice $J_1$-$J_2$ Heisenberg model on periodic lattices at $J_2/J_1=0.5$, DuoNQS can simulate $20\\times20$ sites on a single GPU and reach at least a 14.77-fold speedup over the best baseline per variational step. Finite-size scaling shows suppressed magnetic and valence-bond orders with an algebraic decay of spin correlations, implying a gapless quantum spin liquid. Through symmetry-preserving autoregressive modeling, DuoNQS opens new avenues for exploring large-scale quantum many-body systems.",
+   "genre_ids": [
+    "qml",
+    "sim"
+   ]
+  },
   {
    "arxiv_id": "2612.50810",
    "title": "Evaluating the Contribution of Entangling Gates to Variational Quantum Machine Learning: Controlled Ablations and 145-Qubit Hardware Validation",
@@ -253,36 +284,6 @@
    "abstract": "The quantum Fisher information matrix (QFIM) describes the local distinguishability of parameterized quantum states and supplies the geometry underlying quantum natural gradient for optimization. Acquiring this matrix during optimization, however, introduces additional quantum circuit evaluation overhead. We investigate whether the normalized QFIM of the Quantum Approximate Optimization Algorithm (QAOA) can be learned on small systems and predicted at larger system sizes and an unseen intermediate circuit depth. Our model combines a graph representation of the problem Hamiltonian with QAOA parameter embeddings through cross-attention, and constructs a symmetric positive semidefinite matrix. Shared network weights accommodate different numbers of qubits and circuit parameters. Trained on data from statevector simulations of 6, 8, and 10 qubits and QAOA depths 10 and 20, the model transfers without retraining to systems of up to 18 qubits at those depths. It also predicts geometry at the unseen intermediate depth 15, including at unseen system sizes. On larger systems at the training depths, matrix cosine similarity ranges from 0.91 to 0.96 when averaged over Trotterized quantum annealing initializations and early optimization checkpoints. We assess matrix reconstruction and preconditioned gradient alignment separately from downstream optimization tasks. Experiments on spin-glass and Max-Cut Hamiltonians demonstrate useful learned preconditioning under logical quantum query budgets, while showing that geometric accuracy alone does not necessarily translate into greater one-step energy decrease at a fixed Euclidean step length. These results suggest that QAOA geometry learned on small systems can guide optimization on larger systems without additional evaluation for estimating the QFIM during optimization.",
    "genre_ids": [
     "nisq",
-    "qml"
-   ]
-  },
-  {
-   "arxiv_id": "2612.43044",
-   "title": "Recurrence-free quantum reservoir computing for time-series forecasting of chaotic dynamics from partial differential equations",
-   "authors": [
-    "Adrien Venot Marco",
-    "Osama Ahmed",
-    "Luca Magri"
-   ],
-   "published_at": "2026-12-26T21:31:31Z",
-   "abstract": "Small errors in the initial condition limit how long chaotic flows can be forecast. Recurrence-free quantum reservoir computers (RF-QRCs) learn low-dimensional chaotic dynamics and their invariant properties from data with few qubits. However, the number of rotations that encode the input in the quantum circuit grows with the dimension of the system. In this paper, we introduce the convolutional autoencoded recurrence-free quantum reservoir computer (CAE-RFQRC) to forecast high-dimensional chaotic dynamics. The CAE-RFQRC nonlinearly compresses the field onto a low-dimensional latent space with a convolutional autoencoder, propagates the latent state in time with an RF-QRC, and decodes the forecast. We test the CAE-RFQRC on the Kuramoto-Sivashinsky equation, simulating the quantum circuits exactly, without sampling noise. First, the autoencoder compresses the field from 512 degrees of freedom to 8 or 10 latent variables, which preserve the Kaplan-Yorke dimension of the attractor. Second, with these latent spaces, the time-accurate forecast in closed loop lengthens as qubits are added, up to approximately 5 Lyapunov times on average with 13 qubits. Third, the RF-QRCs reproduce the long-term statistics and the invariant properties: for each latent space, the leading Lyapunov exponent averaged over the RF-QRCs with the two largest numbers of qubits is within approximately 1% of that of the reference solution, and the Kaplan-Yorke dimension within 0.5%. Even with 10^7 measurements per time step, one RF-QRC trained on exact probabilities loses accuracy within a fraction of a Lyapunov time. This work opens opportunities for forecasting high-dimensional chaotic systems, and inferring their invariant properties, with RF-QRCs of few qubits.",
-   "genre_ids": [
-    "qml",
-    "sim"
-   ]
-  },
-  {
-   "arxiv_id": "2612.42099",
-   "title": "Quantum Machine Learning: Promise, Reality, and Roadmap",
-   "authors": [
-    "Mostafizur Rahaman Laskar",
-    "Sajad Daei",
-    "Gabor Fodor",
-    "Mikael Skoglund"
-   ],
-   "published_at": "2026-12-25T12:31:06Z",
-   "abstract": "Quantum machine learning (QML) addresses learning tasks such as classification, forecasting, generative modelling, and decision-making using the laws of quantum mechanics. Whether it can perform such tasks better than classical methods remains an open question. At present, QML does not replace classical machine learning tools, and no general practical advantage has been established. Progress requires rethinking the computational model itself, namely how data are accessed, which structure is exploited, and what is measured. In this article, we examine the conditions under which a quantum model can improve a learning task and the associated cost, from near-term machines to fault-tolerant quantum computers. The linearity of the Born rule, the sampling cost of measurement, the Holevo bound, decoherence, and concentration of measure determine the learning capability of a quantum model and its resource requirements. On this basis, we analyse data encoding, quantum linear algebra and its dequantisation, variational circuits, quantum kernels, reservoir computing, and generative models. We further review learning from quantum data and the use of classical machine learning in quantum technologies. Theoretical advances, numerical evidence, hardware demonstrations, and applications are reported, and selected experiments are discussed together with their classical baselines. Particular attention is given to the conditions for quantum-enhanced learning, such as few training samples, constrained parameter budgets, structured data, data of quantum origin, and weak physical signals. Finally, we present a staged roadmap of QML algorithms, organised by hardware generation from noisy processors to fault-tolerant devices, which indicates where quantum benefits for learning are likely to appear.",
-   "genre_ids": [
     "qml"
    ]
   }

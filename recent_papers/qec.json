@@ -1,6 +1,65 @@
 {
- "generated_at": "2027-01-01T12:19:28Z",
+ "generated_at": "2027-01-01T15:42:42Z",
  "papers": [
+  {
+   "arxiv_id": "2612.51143",
+   "title": "A Zero-Sum Characterization of Conference Key Distillation from Stabilizer Codes",
+   "authors": [
+    "Daniel Alabi",
+    "Lav R. Varshney"
+   ],
+   "published_at": null,
+   "abstract": "We connect conference key distillation from stabilizer codes to zero-sum combinatorics, resolving two conjectures of Makuta, Kuzaka, and Augusiak on genuinely entangled stabilizer subspaces. For normalized projectors of pure distance-two quantum maximum distance separable (MDS) stabilizer codes of prime local dimension, we characterize positive conference key capacity through zero-sum subsets and construct an explicit local Greenberger--Horne--Zeilinger (GHZ) distillation protocol. We derive a sharp existence threshold and show that neither code parameters nor subsystem entropies determine key distillability. For products of such sources, we derive an exact activation criterion and achievable rates governed by commutation rank, with deterministic GHZ extraction in the full-rank case. Remarkably, three sources with zero individual and pairwise key capacity jointly yield a perfect qutrit GHZ state.",
+   "genre_ids": [
+    "qec",
+    "qit"
+   ]
+  },
+  {
+   "arxiv_id": "2612.50799",
+   "title": "AtomLossFEED: decoding delayed erasures with an effective energy",
+   "authors": [
+    "Mingxin He",
+    "Yingfei Gu",
+    "Chao Xu"
+   ],
+   "published_at": null,
+   "abstract": "Atom loss is a leading source of errors in neutral-atom quantum computers. In many experiments, it constitutes a delayed erasure: the lost atoms are identified only at readout, and the loss times remain unknown. To find the most probable logical class, the decoder then has to sum over the loss times in addition to the fault configurations. Here we treat the loss times in the spirit of the Born-Oppenheimer approximation: we sum over them at each fixed fault configuration, which yields an effective energy for the faults. In terms of the effective energy, the decoding problem retains the form it has without loss, namely the search for the logical class of lowest free energy. We therefore introduce the AtomLossFEED decoder, which extends the free energy estimator for decoding (FEED) to atom loss and evaluates the effective energy by belief propagation over the loss times. As a post-processor, it can be combined with any decoder that returns fault configurations. On the $[[144,12,12]]$ bivariate bicycle code under circuit-level noise with loss and Pauli errors in equal parts, AtomLossFEED achieves a logical error rate $3.6$ to $5.6$ times lower than reported for BLT-8, a recent latency-limited decoder that combines a neural network with belief propagation, at physical error rates from $0.2\\%$ to $0.6\\%$. On surface codes, AtomLossFEED matches the reported accuracy of most-likely-error decoding by integer programming.",
+   "genre_ids": [
+    "qec"
+   ]
+  },
+  {
+   "arxiv_id": "2612.49938",
+   "title": "Length Bounds and Structural Characterizations of Optimal $(r,\\delta)$-Locally Repairable Codes",
+   "authors": [
+    "Kun Zhou",
+    "Meng Cao"
+   ],
+   "published_at": null,
+   "abstract": "Classical $(r,\\delta)$-locally repairable codes(LRCs) have attracted considerable attention due to their efficiency in data storage. In this paper, we investigate optimal $(r,\\delta)$-LRCs and establish the following results: For any fixed $r$, $\\delta$, $q$, and $d$ with $d>2\\delta$, the length of $q$-ary optimal $(r,\\delta)$-LRCs is bounded, where $d$ denotes the minimum distance. An optimal $(r,\\delta)$-LRC $\\mathcal{C}$ satisfying the minimum distance $d\\leq 2\\delta$ and Condition~(A) (see Section~\\ref{sec:structure}) fall into exactly five classes. We characterize the form of the parity-check matrices for each class. Every code in 2) that is Euclidean or Hermitian dual-containing and satisfies $\\lceil k/r\\rceil\\geq 4$ admits a minimal decomposition, where $k$ is the dimension.",
+   "genre_ids": [
+    "qec"
+   ]
+  },
+  {
+   "arxiv_id": "2612.50099",
+   "title": "Universal Logical Gates with Bounded Error Propagation in Stabilizer Codes",
+   "authors": [
+    "Qingyun Qian",
+    "Xiao Huang",
+    "Xiang Hao",
+    "Yueheng Shi",
+    "Yixiong Chen",
+    "Alan Yuille"
+   ],
+   "published_at": null,
+   "abstract": "The Eastin--Knill theorem rules out universal transversal gates on any error detecting quantum code, motivating logical gates that relax transversality while keeping error propagation bounded. Here we ask whether unitary gates preserving one fixed stabilizer codespace can be universal as the code distance $d$ grows when each gate spreads a single qubit fault to at most $s$ qubits and ideal recovery acts between gates. We construct a stabilizer code family encoding $\\Theta(\\log d)$ logical qubits with three generators of spread $s\\le2$ that form a dense logical group at every size by advancing parallel logical qubits along stages of a protected Hadamard circuit. Under local stochastic input noise at rate $p<1/210$, the logical error per gate vanishes as $d$ grows. A variant with five generators of depth one also achieves growing partition distance in every layer. Conversely, for any stabilizer code and universal gates with spread $s$ larger than one, even acting jointly across arbitrarily many identical blocks, both the logical qubits per block and the worst case gate count for addressed single qubit $\\pi/4$ rotations grow at least logarithmically in the minimum fractional disjointness of the logical Pauli operators, matching our construction. For stabilizer codes with geometrically local checks in any spatial dimension $D$ of two or higher, we show this disjointness is $\\Omega(d^{1/(D-1)})$ regardless of excitation mobility, forcing logarithmic scaling of both resources in $d$ even with nonlocal gates.",
+   "genre_ids": [
+    "ft",
+    "qec"
+   ]
+  },
   {
    "arxiv_id": "2612.50904",
    "title": "Quantum codes from noncommuting product checks",
@@ -491,48 +550,6 @@
    "abstract": "A linear complementary dual (LCD) code is rigid if every monomially equivalent code is also LCD. We classify rigid Hermitian LCD codes over $\\mathbb{F}_{q^2}$ for all prime powers $q$. For $q=2$, every Hermitian LCD code is rigid. For $q>2$, the rigid Hermitian LCD codes are precisely the coordinate subspaces. We use orthogonal projection matrices to classify rigid Hermitian LCD codes and to show how to rescale any non-coordinate Hermitian LCD code to an equivalent code with one-dimensional hull. We give bounds on the maximum attainable Hermitian hull dimension and on the minimum number of coordinates that must be rescaled to attain a prescribed hull dimension. We obtain analogous results in the Euclidean case for even $q\\ge4$, extending earlier results of Chen and of Bhowmick, Dalai and Mesnager. As an application, we obtain new qutrit entanglement-assisted quantum error-correcting codes that improve on the corresponding entries in Grassl's table.",
    "genre_ids": [
     "qec"
-   ]
-  },
-  {
-   "arxiv_id": "2612.44210",
-   "title": "The Emergence of Quantum Error Correction from First-Order Protection of Bell Nonlocality",
-   "authors": [
-    "Hing Man Mavis Tsui",
-    "Yihan Huang",
-    "Ravishankar Ramanathan"
-   ],
-   "published_at": "2026-12-28T04:12:22Z",
-   "abstract": "A Bell experiment returns only classical outcomes, while quantum error correction preserves an entire quantum state. The natural question arises whether quantum nonlocal correlations can be protected using fewer resources than full error correction. Here we offer two complementary answers. First, we show that whenever a maximal Bell score self-tests a pure entangled state, preventing the score from decreasing linearly with the strength of weak local noise requires quantum error correction. This holds for any number of parties, inputs and outputs in the Bell experiment. Specifically, even when no encoding is assumed in advance, first-order protection of the maximal Bell score is possible if and only if the shared state already contains the target entangled state encoded in a way that allows the leading local errors to be corrected. Under independent depolarising noise, this implies that five physical qubits per laboratory are necessary and sufficient to prevent a maximal CHSH violation from decreasing linearly with the noise strength. Second, we show that at finite noise, recovery to a logical qubit alone need not achieve the highest Bell score. For independent phase flips on one side of a CHSH experiment, every additional physical qubit improves the highest score. Increasing the number of noisy qubits from any odd number to the next even one cuts the leading-order CHSH loss by 41.4%, even though it improves neither the optimal entanglement fidelity nor the worst-case memory error. The advantage comes from keeping classical information about the errors, rather than discarding it, and adapting the Bell measurement accordingly.",
-   "genre_ids": [
-    "qec",
-    "foundations"
-   ]
-  },
-  {
-   "arxiv_id": "2612.42953",
-   "title": "From Distance Verification to Quantum LDPC Code Design",
-   "authors": [
-    "Tenka Ogawa",
-    "Kenta Kasai"
-   ],
-   "published_at": "2026-12-26T17:45:48Z",
-   "abstract": "Certifying that a high-rate quantum low-density parity-check (LDPC) code meets a target distance requires ruling out every nontrivial logical operator of lower weight. In the method of Hu and Zhang, the qubits on a short cycle form a search seed. One representative suffices for seeds related by a code symmetry. We use the target distance to identify the relevant seed sizes and choose a cyclic symmetry before constructing the code. For pair-partition (PP) codes, we supplement the within-column translations inherent in circulant permutation matrices with a symmetry that cycles the two halves of the block columns in parallel. For lifted product (LP) codes, we take the direct product of a finite group $K$ with a cyclic group of order $m$. This guarantees a central cyclic subgroup of order $m$ and lets us choose the period independently of the check weights. For seeds of size $j$, a shift of period $m$ groups at least $m/\\gcd(m,j)$ translation classes in the PP construction and at least $m/\\gcd(m,j)$ individual seeds in the LP construction. Using this bound, we construct four codes with rates of at least $1/5$ and certified minimum distances of at least 36. They include a $[[2920,734,d]]$ PP code built from affine permutation matrices with check weight 8 and $36\\le d\\le40$, and a $[[2310,462,36]]$ LP code with checks of weights 9 and 10.",
-   "genre_ids": [
-    "qec"
-   ]
-  },
-  {
-   "arxiv_id": "2612.44030",
-   "title": "Addressable transversal gates from the diagonal Clifford hierarchy on asymptotically good projective quantum LDPC codes",
-   "authors": [
-    "Po-Shen Hsin",
-    "Guanyu Zhu"
-   ],
-   "published_at": "2026-12-27T23:39:31Z",
-   "abstract": "Generalizing the higher Pontryagin power and self-intersection mechanism on complex projective space in arXiv:2411.15848, we construct asymptotically good projective quantum low-density parity-check (qLDPC) codes on six-dimensional arithmetic cubical complexes with a linear number of individually addressable transversal $T$, $CS$, and $CCZ$ gates on a single code block. The protected logical qubits are arranged in triples. Within each triple, we can apply $T$ to any qubit, $CS$ to any pair, and $CCZ$ to the entire triple. More generally, for every fixed level $h \\geq 3$ of the Clifford hierarchy, we construct asymptotically good qLDPC codes on $2h$-dimensional arithmetic complexes admitting linearly many addressable logical phase rotations $R_h$ through angle $2\\pi/2^h$ and multi-controlled phase rotations $C^m R_r$ for all $m,r \\geq 1$ satisfying $m+r=h$. While the higher Pontryagin power realizes $R_h$ via a constant-depth circuit on $CP^{2^{h-1}}$, of real dimension $2^h$, we introduce a twisted Pontryagin power that circumvents this exponential growth by pairing two degree-$h$ cocycles, each defined modulo $2^h$. The resulting operation acts on a single dynamical two-form gauge field and detects the self-intersection of one logical class in space dimension $2h$. This linear scaling matches that of the Bravyi-Konig bound for topological stabilizer codes. The physical rotation step is $2\\pi/2^h$, avoiding doubly exponentially small rotation angles. Allowing constant-depth circuits at fixed $h$, we further obtain stabilizer generators of weight at most six independently of $h$. This opens up the possibility of implementing algorithmically efficient logical gates, including native fine controlled rotations that can simplify the compilation of quantum Fourier transforms and phase estimation.",
-   "genre_ids": [
-    "qec",
-    "ft"
    ]
   }
  ]

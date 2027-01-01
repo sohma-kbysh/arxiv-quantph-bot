@@ -1,6 +1,89 @@
 {
- "generated_at": "2027-01-01T08:18:07Z",
+ "generated_at": "2027-01-01T12:19:28Z",
  "papers": [
+  {
+   "arxiv_id": "2612.50904",
+   "title": "Quantum codes from noncommuting product checks",
+   "authors": [
+    "Tron Omland"
+   ],
+   "published_at": null,
+   "abstract": "We investigate how large a quantum code can be if it is the common fixed space of a group of products of single-qubit unitaries that need not commute. At distance at least two, commuting checks of this form give only Pauli stabilizer codes up to local unitaries. For odd $n\\geq 5$, every such $n$-qubit code of distance at least two and dimension above the Pauli optimum $2^{n-3}$ is locally equivalent to the known code $Q_n$ of dimension $(2^{n-1}-1)/3$, whose two checks generate the symmetric group $S_3$. Every larger code of distance two at these lengths has at most one nonidentity product check and fills less than half of the common fixed space of its checks. For codes with exactly one such check we give the sharp dimension bound.",
+   "genre_ids": [
+    "qec"
+   ]
+  },
+  {
+   "arxiv_id": "2612.50631",
+   "title": "Optimal Size and Lifetime of the Two-Dimensional Toric Code at Low Temperature",
+   "authors": [
+    "Qixiang Zhang",
+    "Zibo Miao"
+   ],
+   "published_at": null,
+   "abstract": "Increasing the side length of a toric code lengthens a logical error path but also increases the number of bonds on which a pair can form. Which size stores both logical qubits longest? We consider independent single-edge $X$ and $Z$ jumps with common creation, hopping and annihilation rates $0 < A \\le H \\le B$. We allow arbitrary recovery at readout, with no intervention during storage. For each fixed entanglement-fidelity threshold in $(1/16,1)$, the longest lifetime over all square tori is of order $B/(AH)$ as $A/B \\to 0$, uniformly in $H/B$. Only sides two and three can attain it, with parallel bonds counted separately. A local entropy estimate rules out diverging sequences of sizes. We then compare signed network energies analytically and show that side three outperforms every fixed side $L \\ge 4$. When $H=A$, omitting four-defect states overestimates the leading lifetime by a factor between $39/23$ and $143/69$, even though their equilibrium mass at fixed size is of order $(A/B)^2$. As $H/B$ increases, the optimum switches exactly once. We compute the first finite-temperature shift of this boundary and show that its direction depends on the readout threshold.",
+   "genre_ids": [
+    "qec"
+   ]
+  },
+  {
+   "arxiv_id": "2612.49666",
+   "title": "Perfect Quantum Encrypted Cloning: Share Dimension and Clifford Realizations",
+   "authors": [
+    "Yingxian Hui",
+    "Yuwen Huang"
+   ],
+   "published_at": null,
+   "abstract": "For any positive integer $n$, quantum encrypted cloning maps an unknown quantum state into $2n$ shares arranged in $n$ copy-key pairs. The $n$ key subsystems form a single-use decryption key that allows recovery of the state from any one encrypted copy. A subset is authorized if it contains at least one complete pair and at least one share from every other pair. Ideally, every authorized subset recovers the input state exactly, whereas every other subset reveals no information about the input state. For a single-qubit input, the Yamaguchi-Kempf (YK) protocol [Phys. Rev. Lett. 136, 010801 (2026)] uses single-qubit shares and achieves exact recovery and zero information leakage for even $n$. However, Gianini et al. [arXiv:2604.10155] showed that certain unauthorized subsets leak partial information for odd $n$. Whether single-qubit shares suffice for odd $n$ remains open. In this paper, we prove that for every odd $n$, no protocol using single-qubit subsystems achieves exact recovery and zero information leakage for a single-qubit input state. We then construct a three-level (qutrit) protocol that achieves both properties for every $n \\geq 1$. Together with the even-$n$ YK protocol, these results show that the minimum share dimension for a single-qubit input state is two for even $n$ and three for odd $n$. For qubit-based hardware, we also construct a stabilizer-code protocol with two-qubit subsystems that achieves exact recovery and zero information leakage for any two-qubit input state (and hence any single-qubit input state) for every $n \\geq 1$. The circuits of this stabilizer-code protocol use only controlled-$X$ gates, with linear gate complexity and logarithmic depth. In noisy simulations at $n = 50$ and two-qubit gate error rate $0.002$, our logarithmic-depth circuit attains entanglement fidelity $0.6016$ versus $0.4254$ for a two-copy YK baseline.",
+   "genre_ids": [
+    "qec",
+    "crypto"
+   ]
+  },
+  {
+   "arxiv_id": "2612.50706",
+   "title": "Strong Universality of the Andersen-Kashaev TQFT",
+   "authors": [
+    "J\\orgen Ellegaard Andersen",
+    "Konstantin Wernli"
+   ],
+   "published_at": null,
+   "abstract": "For every real $b>0$ and every number of modes $m\\ge2$, we prove that the group generated by the Andersen--Kashaev gates $A_j$ and $T_{ij}$, together with permutations of the modes, is strongly dense in $U(L^2(\\mathbb{R}^m))$. Thus every unitary can be approximated on any prescribed finite-dimensional input space by a single finite word in these gates, without additional scalar phases or auxiliary modes. We also give an independent proof that the group acts irreducibly. We expect these results to be relevant for the development of topological error-correcting codes for continuous-variable quantum computing.",
+   "genre_ids": [
+    "qec",
+    "ft"
+   ]
+  },
+  {
+   "arxiv_id": "2612.50397",
+   "title": "High-Performance Neural Decoding with Fault-Configuration Estimates and Crosstalk-Aware Training",
+   "authors": [
+    "Gao-Xiang Tang",
+    "Wen-Ding Zhao"
+   ],
+   "published_at": null,
+   "abstract": "Fault-tolerant quantum computing requires fast and accurate decoders, and machine learning (ML) offers a competitive approach. Many high-performance ML decoders are trained to predict only final logical flips, which do not provide the intermediate corrections needed for non-Clifford feedforward. We propose an ML decoder based on message passing that returns an estimated fault configuration and achieves lower logical error rates in memory experiments and more accurate feedforward information in lattice surgery than Tesseract and RelayBP. Furthermore, our model can be trained for specific noise models. Under a noise model with many crosstalk channels, training the decoder at the expected crosstalk strength lowers the logical error rate without enlarging the decoding graph.",
+   "genre_ids": [
+    "qec",
+    "ft"
+   ]
+  },
+  {
+   "arxiv_id": "2612.50010",
+   "title": "Sampling Principles for Low-Noise Neural Quantum Decoding",
+   "authors": [
+    "Zhong-Yi Ni",
+    "Jia-Han Chen",
+    "Xin Wang",
+    "Jin-Guo Liu"
+   ],
+   "published_at": null,
+   "abstract": "A rare syndrome can arise from several fault histories that imply different logical outcomes. Oversampling faults to train a neural decoder can reverse the preferred outcome, even between training ensembles with identical fault-count distributions. We instead condition on the number of active detectors in a mask chosen so that no fault mechanism can trigger two of them. For independent mechanisms, this gives an exact sampler without rejection and preserves the physical posterior at every syndrome. How often can it produce a particular syndrome? Let $k$ be the fewest faults explaining it and $\\alpha$ the largest number of its active detectors that can share a mask. For a fixed circuit with mechanism rates linear in noise $p$ to leading order, the optimal sample size at fixed confidence scales as $p^{-(k-\\alpha)}$, even with adaptive masks. Across three simulated quantum memories, stratified training reduces logical errors by 64%-77% relative to natural training. In a separate surface-code comparison at five matched fault-count distributions, syndrome sampling gives lower mean negative log-likelihood at every setting, including one where hard decisions yield nearly identical error rates.",
+   "genre_ids": [
+    "qec",
+    "ft"
+   ]
+  },
   {
    "arxiv_id": "2612.50839",
    "title": "Uniform stability of self-correcting quantum memories",
@@ -447,104 +530,6 @@
    ],
    "published_at": "2026-12-27T23:39:31Z",
    "abstract": "Generalizing the higher Pontryagin power and self-intersection mechanism on complex projective space in arXiv:2411.15848, we construct asymptotically good projective quantum low-density parity-check (qLDPC) codes on six-dimensional arithmetic cubical complexes with a linear number of individually addressable transversal $T$, $CS$, and $CCZ$ gates on a single code block. The protected logical qubits are arranged in triples. Within each triple, we can apply $T$ to any qubit, $CS$ to any pair, and $CCZ$ to the entire triple. More generally, for every fixed level $h \\geq 3$ of the Clifford hierarchy, we construct asymptotically good qLDPC codes on $2h$-dimensional arithmetic complexes admitting linearly many addressable logical phase rotations $R_h$ through angle $2\\pi/2^h$ and multi-controlled phase rotations $C^m R_r$ for all $m,r \\geq 1$ satisfying $m+r=h$. While the higher Pontryagin power realizes $R_h$ via a constant-depth circuit on $CP^{2^{h-1}}$, of real dimension $2^h$, we introduce a twisted Pontryagin power that circumvents this exponential growth by pairing two degree-$h$ cocycles, each defined modulo $2^h$. The resulting operation acts on a single dynamical two-form gauge field and detects the self-intersection of one logical class in space dimension $2h$. This linear scaling matches that of the Bravyi-Konig bound for topological stabilizer codes. The physical rotation step is $2\\pi/2^h$, avoiding doubly exponentially small rotation angles. Allowing constant-depth circuits at fixed $h$, we further obtain stabilizer generators of weight at most six independently of $h$. This opens up the possibility of implementing algorithmically efficient logical gates, including native fine controlled rotations that can simplify the compilation of quantum Fourier transforms and phase estimation.",
-   "genre_ids": [
-    "qec",
-    "ft"
-   ]
-  },
-  {
-   "arxiv_id": "2612.42949",
-   "title": "Learning When to Invoke OSD: Selective Postprocessing for qLDPC Decoding",
-   "authors": [
-    "Bryan Pan",
-    "Yufeng Xin"
-   ],
-   "published_at": "2026-12-26T17:37:00Z",
-   "abstract": "Belief propagation with ordered-statistics decoding (BP+OSD) is a strong finite-length decoder for quantum low-density parity-check (qLDPC) codes. Higher-order OSD can improve decoding performance but also incur substantial computational cost, and its marginal benefit varies considerably across decoding trials. This tradeoff has not been studied quantitatively under a unified budgeted evaluation framework. In this paper, we formulate the budgeted OSD escalation problem: after running BP/OSD-0, which syndrome instances should be escalated to OSD-1 when only a prescribed fraction may receive the deeper post-processing? We propose a learning-based solution that trains a machine learning model to estimate the probability that escalation corrects an OSD-0 failure. An escalation score is then defined and combined with a tie-aware, validation-calibrated rule to satisfy the budget requirement. We generate a large labeled dataset across five qLDPC code instances and three Pauli-noise families. Evaluation results support the selective OSD method as a valid extension to the BP+OSD decoder. The trained machine learning models show superior error recovery performance and promising generalizability across noise levels and QEC codes.",
-   "genre_ids": [
-    "qec"
-   ]
-  },
-  {
-   "arxiv_id": "2612.41522",
-   "title": "Nyx: Sub-Second Non-Interactive Homomorphic LLM Inference on a Single GPU",
-   "authors": [
-    "Sunghyeon Jo"
-   ],
-   "published_at": "2026-12-23T04:05:51Z",
-   "abstract": "Fully homomorphic encryption (FHE) enables an untrusted GPU server to run language models on private prompts without hardware trust assumptions, yet non-interactive encrypted generation on a frozen 8B model has remained far below one token per second on a single GPU. We present Nyx, the first single-GPU, zero-round FHE inference engine to exceed one token per second on unmodified Llama-3.1-8B-Instruct with per-client keys and 128-bit security. Starting from a single-B200 Perseus baseline at 4.92 s/tok (214 bootstraps, 9.48 TB logical traffic/tok), two algorithmic redesigns accelerate the 32-layer decoder 7.0x to 676.3 ms: factoring batch-1 projections into a 16x smaller subring (D=4,096, d_num=2) with late-conjugation BSGS cuts projections 25.2x with zero full-ring rotations, while bootstrap collapse shrinks refreshes from 214 to 66 per token. To close the loop with zero client round-trips, Nyx pairs CKKS concentration with a TFHE programmable-bootstrap descent and quarter tournament in one 28,643-node CUDA graph (268.9 ms, 17.1x faster than CutMax, deterministic tie-breaking). End-to-end, Nyx reaches 945.65 ms/tok (1.057 tok/s) on one NVIDIA B200 with 7.70 GB per-client evaluation keys (5.8x smaller than Bel-0) and 57.2 kB/tok compact 17-bit LWE outputs (146.2x smaller than audited transcripts). Every key clears 128-bit HE-Standard security (BDGL16 >= 129.3 bits; MATZOV >= 133.5 bits on all TFHE and subring keys), and we prove that early end-of-sequence termination creates a 420-request IND-CPA key-recovery oracle. We further integrate 32-layer batched 128-token encrypted prefill (46.9 s on one B200) with a 7.07 ms in-VRAM KV handoff, completing joint 128->32 generation in 80.6 s with 79/79 verbatim BF16 parity. Across 25,600 live FP64-audited tokens, Nyx records zero glitches and beats plaintext BF16 in free-running FP64 parity (67.18% vs. 65.68%).",
-   "genre_ids": [
-    "pqc",
-    "qec"
-   ]
-  },
-  {
-   "arxiv_id": "2612.45393",
-   "title": "Bigger Polygons, Better Holography: Qudit Error-Correcting Codes from Graph States",
-   "authors": [
-    "Arjun D. Shettigar",
-    "Sourin Das"
-   ],
-   "published_at": null,
-   "abstract": "In the AdS/CFT correspondence, an operator at the centre of the bulk can be reconstructed from any connected region covering more than half of the boundary, wherever it lies. Perfect tensor-network models reproduce this only roughly. In the HaPPY code, the required fraction varies from $0.524$ to $0.724$ with the position of the region. Here we construct qudit holographic codes in which this fraction is less dependent on the position. The building blocks are absolutely maximally entangled (AME) graph states of $2m$ qudits of prime dimension $p$, chosen so that the codewords of the associated $[[2m-1,1]]_p$ code are invariant under cyclic permutations, matching the symmetry of the tiling. We derive the necessary and sufficient condition for this symmetry and prove that no such AME graph states exist for $2m=4,8,10,12$. We find solutions for $2m=6$ for every prime $p$, and for $2m=14$ and $18$ for $p=5,7,11$. The latter yield codes on the $\\{13,4\\}$ and $\\{17,4\\}$ hyperbolic tilings, where the fraction varies only from $0.469$ to $0.546$ and from $0.475$ to $0.534$, respectively. The worst case value is closer to $0.5$ as compared to the HaPPY code and the difference between the best and worst case, which signifies the positional dependence of the boundary region, is also smaller. No-cloning requires the best and worst-case fractions to sum to more than 1. Our codes reach $1.016$ and $1.008$, hence satisfying it. Unlike the HaPPY code, both have a nonzero erasure threshold, with lower bounds of $1/70$ and $1/117$ and a failure probability that falls doubly exponentially with the number of layers.",
-   "genre_ids": [
-    "qec"
-   ]
-  },
-  {
-   "arxiv_id": "2612.43855",
-   "title": "What Entanglement Costs Is What It Can Save",
-   "authors": [
-    "Anubhav Chaturvedi"
-   ],
-   "published_at": "2026-12-27T18:22:14Z",
-   "abstract": "If a bipartite state $y$ costs $c$ Bell pairs per copy to prepare, it can reduce the communication needed for quantum error correction by up to $c$ qubits per copy. This holds even when no Bell pairs can be distilled from $y$. Alice and Bob each hold part of a quantum memory and want to recover its contents at Alice's laboratory. Classical messages are free. We compare how many qubits they must exchange with and without one independent copy of $y$ per stored register. Over long blocks the saving per register can approach $c$ but cannot exceed it. On any connected network, the most the laboratories can save by receiving $y$ instead of another state $x$ is exactly the cost of converting $x$ into $y$ copy for copy. This holds for both vanishing and exponentially small block error. For fixed dimensions and any prescribed tolerance, we construct one memory for each $y$. Its decoder recovers every input exactly without knowing $x$. On sufficiently long blocks the mean number of qubits sent per register gives the conversion cost to within that tolerance for every $x$. Can one encoding approach each state's full saving over unaided recovery if only the decoder knows $y$? This is possible to arbitrary accuracy in every fixed dimension if and only if unassisted classical capacities always add when two quantum channels are used together.",
-   "genre_ids": [
-    "qit",
-    "qec"
-   ]
-  },
-  {
-   "arxiv_id": "2612.41979",
-   "title": "Towards Reliable Bosonic Quantum Error Correction: A Theory of Code Reliability",
-   "authors": [
-    "Yuan-De Jin",
-    "Ze-Qun Pan",
-    "Wen-Long Ma"
-   ],
-   "published_at": "2026-12-25T09:14:28Z",
-   "abstract": "Bosonic quantum error correction (QEC) has reached the break-even point, yet a quantitative measure that directly connects the code structure and noise model to the logical lifetime in repeated QEC cycles is still lacking. Here we develop a reliability theory for bosonic QEC codes, where the reliability of a quantum memory is defined as the total weight of the quantum trajectories that remain in a survival subspace at all monitoring times. Under frequent monitoring, the reliability is governed by quantum Zeno dynamics and decomposes into the decay modes of the noise generator projected onto the survival subspace, which is spanned by the encoded state and its correctable error words. For a bosonic code correcting up to $K$ excitation losses, we analytically show that the unreliability agrees with the process infidelity of a single QEC cycle to leading order, both given by the probability of losing $K+1$ excitations. Under repetitive QEC, the reliability bounds the normalized process fidelity from below and directly gives the logical lifetime when the fidelity decay is single-exponential. We numerically demonstrate these relations for rotation-symmetric bosonic codes, with the unencoded physical qubit as a benchmark.",
-   "genre_ids": [
-    "qec"
-   ]
-  },
-  {
-   "arxiv_id": "2612.44488",
-   "title": "A parity-protected integer-fluxonium surface-code architecture with dynamically parked transmon couplers",
-   "authors": [
-    "Chih-Hsun Chien",
-    "Chiang-Yuan Hu",
-    "Yu-Chi Chang",
-    "Sheng-Chieh Chiu",
-    "Ting-Ching Huang",
-    "and Yen-Hsiang Lin"
-   ],
-   "published_at": "2026-12-28T08:35:45Z",
-   "abstract": "Integer fluxonium at zero external flux encodes a qubit in its even-parity states $|g\\rangle$ and $|f\\rangle$, suppressing single-photon charge relaxation and leaving thermally saturated $f\\to e$ decay as the main loss. We use the same parity selection rule to recover leakage passively. A 420 ns two-drive, resonator-assisted leakage reduction unit (LRU) runs during ancilla readout, leaves $\\{|g\\rangle,|f\\rangle\\}$ dark, and pumps 98.8% of $|e\\rangle$ back to $|f\\rangle$, turning each restored decay into a pure phase error. We place this LRU in a rotated fluxonium-transmon-fluxonium surface code with static zero-flux qubits and asymmetric-SQUID transmon couplers parked away from the qubits between gates and pulsed to their upper sweet spots for 95 ns CZ gates ($8.3\\times 10^{-4}$ simulated infidelity at 20 mK). Existing resonators reset excited couplers without coupler readout. With published fluxonium coherence and single-qubit errors, a 1% readout target, and assumed coupler coherence, explicit coupler-trajectory simulations with correlated matching give a logical error of $2.7\\times 10^{-5}$ per 1796 ns cycle at $d=7$ and $\\Lambda_{5/7}=5.0$ for the XZZX code ($22\\times$ below a matched transmon simulation), and $\\Lambda_{7/9}=5.8$ at $d=9$. Without the LRU, leakage accumulates over successive rounds. Temperature sweeps show that the 44-46 mK limit comes from warm resonators refilling parked couplers and driving reverse LRU pumping, not from the fluxonia. Building this processor therefore requires resonators and couplers colder than about 40 mK, readout improved from 3.7% to 1% (or a 1996 ns cycle at measurement efficiency 0.35), and 0.5% asymmetric-SQUID annealing.",
-   "genre_ids": [
-    "qec",
-    "ft"
-   ]
-  },
-  {
-   "arxiv_id": "2612.42235",
-   "title": "Inter-Module Surface-Code Communication at Full Distance with $\\boldsymbol{d}$ Noisy Links and $\\boldsymbol{d/2}$ Rounds",
-   "authors": [
-    "Yuga Hirai",
-    "Yasunari Suzuki"
-   ],
-   "published_at": "2026-12-25T15:44:50Z",
-   "abstract": "Modular architectures are a promising route to large-scale fault-tolerant quantum computers. However, the links between modules are much noisier than the gates within a module, so the number of inter-module links and rounds should be kept small. In the surface code, conventional inter-module lattice surgery requires $2d$ noisy links per round and $d$ rounds of syndrome extraction to preserve the full fault distance $d$. Although extensive efforts have been made to reduce the number of links, they cannot preserve the full fault distance, require more than $d$ links, or require $d$ syndrome-extraction rounds. Moreover, the existing literature mainly focuses on inter-module lattice surgery, and the applicability of these techniques to boundary-connected surface codes has not been well studied. Here, we propose inter-module surface-code communication protocols that require only $d$ noisy links per round and $d/2$ syndrome-extraction rounds while preserving the full fault distance. To reduce noisy links and syndrome-extraction rounds, we use the hex-grid implementation of the surface code and temporally encoded lattice surgery. This combination also keeps the decoding graphs matchable. We also show that our interfaces can be applied to boundary-connected surface codes to implement hyperbolic surface codes. Although there are weight-six and weight-eight stabilizers that span multiple modules, we provide syndrome-extraction circuits on a hex-grid lattice that preserve the fault distance with only four layers of CNOT gates. We numerically evaluate their logical error rates under circuit-level noise models and explore several physical interfaces, such as long-range couplers with direct CNOT gates and Bell-pair links that support asynchronous Bell-pair generation or Bell measurements.",
    "genre_ids": [
     "qec",
     "ft"

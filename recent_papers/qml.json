@@ -1,6 +1,30 @@
 {
- "generated_at": "2027-01-01T08:18:07Z",
+ "generated_at": "2027-01-01T12:19:28Z",
  "papers": [
+  {
+   "arxiv_id": "2612.50810",
+   "title": "Evaluating the Contribution of Entangling Gates to Variational Quantum Machine Learning: Controlled Ablations and 145-Qubit Hardware Validation",
+   "authors": [
+    "Hussain Billah (Sonicium Quantum Lab Ltd.",
+    "Dhaka",
+    "Bangladesh)",
+    "Md Murad Hossain Sarker (Sonicium Quantum Lab Ltd.",
+    "Dhaka",
+    "Bangladesh)",
+    "Nasrullah Masud (Sonicium Quantum Lab Ltd.",
+    "Dhaka",
+    "Bangladesh)",
+    "Mahmudul Hasan (Sonicium Quantum Lab Ltd.",
+    "Dhaka",
+    "Bangladesh)"
+   ],
+   "published_at": null,
+   "abstract": "An ablation is only as good as its control. The entangling gates of a variational quantum model are usually credited by comparing the full circuit with one whose parameters are all zero, which also removes the trainable single-qubit rotations. We train one 145-qubit circuit jointly on 18 supervised tasks from public datasets and compare it with a control that freezes only the 312 entangling angles. The circuit uses 156 native couplings of an IBM Heron r2 layout and two entangling layers, needs no SWAP gates, and is exactly simulable because each $\\langle Z_q\\rangle$ depends on at most 7 qubits. Against this control the entangling gates are worth +0.0108 in mean test score (14 of 18 tasks, sign test $P=0.031$), but the seed-level 95% interval (-0.026, +0.047) includes zero, so this is preliminary evidence from three seeds, not an established effect. Two earlier findings reverse: the correlation between entanglement entropy and per-task gain falls from $\\rho=0.858$ to $0.265$ ($P=0.287$), and the entangling gates add no fitting capacity, the control fitting the training splits better (0.829 vs 0.816) but generalising worse (0.719 vs 0.730). We prove that the two controls realise the same class of prediction functions. There is no quantum advantage: random forests reach 0.7600 and gradient boosting 0.7542 against 0.7296. Mean ROC-AUC over the 10 two-class tasks is 0.819, yet mean recall at the 0.5 threshold is only 0.579. All learning results are exact simulations; on ibm_fez the trained circuits reproduce 130,500 exact expectation values with correlation 0.977, at a mean score of 0.763 after readout correction against 0.773 exactly. We do not establish that 145 qubits help, that joint training beats independent training, or that per-task scores survive leakage-resistant re-splitting.",
+   "genre_ids": [
+    "qml",
+    "nisq"
+   ]
+  },
   {
    "arxiv_id": "2612.51148",
    "title": "Supervised extrapolation of quantum many-body eigenstates with neural networks",
@@ -258,47 +282,6 @@
    ],
    "published_at": "2026-12-25T12:31:06Z",
    "abstract": "Quantum machine learning (QML) addresses learning tasks such as classification, forecasting, generative modelling, and decision-making using the laws of quantum mechanics. Whether it can perform such tasks better than classical methods remains an open question. At present, QML does not replace classical machine learning tools, and no general practical advantage has been established. Progress requires rethinking the computational model itself, namely how data are accessed, which structure is exploited, and what is measured. In this article, we examine the conditions under which a quantum model can improve a learning task and the associated cost, from near-term machines to fault-tolerant quantum computers. The linearity of the Born rule, the sampling cost of measurement, the Holevo bound, decoherence, and concentration of measure determine the learning capability of a quantum model and its resource requirements. On this basis, we analyse data encoding, quantum linear algebra and its dequantisation, variational circuits, quantum kernels, reservoir computing, and generative models. We further review learning from quantum data and the use of classical machine learning in quantum technologies. Theoretical advances, numerical evidence, hardware demonstrations, and applications are reported, and selected experiments are discussed together with their classical baselines. Particular attention is given to the conditions for quantum-enhanced learning, such as few training samples, constrained parameter budgets, structured data, data of quantum origin, and weak physical signals. Finally, we present a staged roadmap of QML algorithms, organised by hardware generation from noisy processors to fault-tolerant devices, which indicates where quantum benefits for learning are likely to appear.",
-   "genre_ids": [
-    "qml"
-   ]
-  },
-  {
-   "arxiv_id": "2612.44653",
-   "title": "Energy-based quantum machine learning model for classification with qudits",
-   "authors": [
-    "Marcin P{\\l}odzie\\'n"
-   ],
-   "published_at": "2026-12-28T11:09:55Z",
-   "abstract": "In quantum machine learning the features of classical data are usually encoded in a quantum state vector. Here, each feature and each class is represented instead by a trainable Hermitian operator acting on a single qudit. An image together with a candidate label then defines a Hamiltonian, and the label with the lowest ground-state energy is predicted, as in classical energy-based models. The gradient of the loss function is given analytically by expectation values of observables, hence it can be estimated on a quantum device from the same measurements which provide the class energies. Finally, we consider two qudits which receive different inputs, and we show that they have to interact in order to decide whether both inputs belong to the same class.",
-   "genre_ids": [
-    "qml"
-   ]
-  },
-  {
-   "arxiv_id": "2612.42902",
-   "title": "What machine learning contributes to quantum computing",
-   "authors": [
-    "Yanjun Ji",
-    "Dennis Willsch",
-    "Marco Roth",
-    "David A. Kreplin",
-    "Kristel Michielsen"
-   ],
-   "published_at": "2026-12-26T16:01:35Z",
-   "abstract": "The field of machine learning has developed methods that use data to guide search and decisions. The field of quantum computing faces search and decision problems in designing circuits, operating devices and interpreting measurements. This review connects the two fields by examining when machine learning can make a quantum computation more reliable or less costly. To go beyond the descriptive summaries that large language models (LLMs) can readily produce, we examine whether reported gains come from better information or from better use of the same information. We find that some learned rules have interpreted the same experimental data more accurately than competitive conventional methods, although the overall benefit of machine learning often remains uncertain because many comparisons omit costs or stronger alternatives. Machine learning can approach the accuracy limit set by the available information, but raising this limit takes better information or a change to the computation. Looking ahead, we explore quantum computations designed not only to solve the problem at hand but also to inform later computations and to run reliably with less information.",
-   "genre_ids": [
-    "nisq",
-    "qml"
-   ]
-  },
-  {
-   "arxiv_id": "2612.41727",
-   "title": "Drift and cross-device transfer of a quantum feature map on two 156-qubit processors",
-   "authors": [
-    "Tomoya Hayata"
-   ],
-   "published_at": "2026-12-25T03:56:02Z",
-   "abstract": "We tested a quantum feature map for handwritten digit recognition on two 156-qubit processors using 20 disordered kicked-Ising circuits and all 70,000 MNIST images. On both devices, a linear classifier was more accurate on the input pixels than on the spin measurements. To probe what digit information survived seven noisy circuit steps, we trained a nonlinear classifier on the measured spins. It recognized about 90% of held-out digits, within three percentage points of direct measurement after encoding. Thus the noisy spin measurements retained distinctions between digits that the nonlinear readout could recover. We then tested whether the classifier could be reused as the spin responses changed. On each processor, centering the measurements within each batch reduced the accuracy loss due to drift. When transferring the classifier between processors, rescaling the spin responses without digit labels only partly restored accuracy. With 1,000 labeled images from the new processor, joint training with the original data improved accuracy over training on those images alone in both transfer directions.",
    "genre_ids": [
     "qml"
    ]

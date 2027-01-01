@@ -1,6 +1,18 @@
 {
- "generated_at": "2027-01-01T08:18:07Z",
+ "generated_at": "2027-01-01T12:19:28Z",
  "papers": [
+  {
+   "arxiv_id": "2612.50981",
+   "title": "Which \"Post-Quantum\"? Measuring What Password Managers' Post-Quantum Claims Protect",
+   "authors": [
+    "Animesh Shaw"
+   ],
+   "published_at": "2026-12-31T17:42:05Z",
+   "abstract": "Password managers now advertise \"post-quantum\" protection, but a vault has many cryptographic surfaces and an announcement rarely says which one it covers. We define a benchmark for such claims and report a first baseline. The benchmark fixes what to measure: two passive capture sources (a recorder of traffic and a thief of the server's store), ten vault surfaces, a key-graph model that says what each source obtains once classical private keys can be computed from public keys, a coding rubric with evidence grades, and a vocabulary that names the surface a claim covers. A reference implementation re-runs it: a checker that tests the model's propositions and every pattern it relies on (26 tests, including 3,000 random graphs per proposition, and a fault-injection check), builds a key graph per product from the coded evidence, and generates the product lists and counts used in this paper; and a TLS probe. The December 2026 baseline covers 18 products. Hybrid key exchange is accepted by 27 of 28 probed endpoints of the coded products, often without any vendor claim. Private vault keys are reached through a classical public key in the designs of 1Password, Proton Pass, NordPass, Passbolt, Padloc and Apple (the NordPass entry rests on grade-C evidence), so a stolen store is exposed whatever the master password. Of seven products that keep private vaults on a server under symmetric keys only, five still document or implement such a path for recovery (two of them by inference). A post-quantum wrapping added beside a classical one protects nothing, and nothing done later protects data already captured.",
+   "genre_ids": [
+    "pqc"
+   ]
+  },
   {
    "arxiv_id": "2612.49781",
    "title": "Cryptographic Engineering Last Exam (CELE): Benchmarking Cryptographic Reasoning and Agentic Execution in Foundation Models",
@@ -144,31 +156,6 @@
    "genre_ids": [
     "ft",
     "pqc"
-   ]
-  },
-  {
-   "arxiv_id": "2612.42945",
-   "title": "Beyond Hybrid TLS: Fail-Closed Post-Quantum Tunnels to Web Sites from an Unmodified Browser",
-   "authors": [
-    "Manuel Herrador"
-   ],
-   "published_at": "2026-12-26T17:26:10Z",
-   "abstract": "Hybrid post-quantum key exchange has become common on the web, but the rest of the web's trust model is unchanged: a middlebox with a locally installed root can end TLS unnoticed, traffic keys live as long as their connection, and a server without post-quantum support quietly gets a classical connection. We present pqn://, which delivers individual web sites through a post-quantum tunnel that fails closed, from an unmodified browser. An extension and a local program open a pinned WebTransport connection that offers only X25519MLKEM768, run the pqIK pattern of Post-Quantum Noise over X-Wing inside it, and key an unmodified BoringTun tunnel with the result; keys change every 95 to 110 s. Both ends' TLS exporters are sealed into the exchange, so an interceptor whose certificate the visitor was made to accept is caught before one byte of the page moves, and both ends learn of it: the server tells the visitor, sealed under its pinned key, which certificate it has and where the connection came from, and the visitor tells the server, sealed, what it had been given, so that the server's log names the cause. Two Tamarin models prove secrecy, authentication, hybrid security and the authenticity of both reports for one exchange, and, across consecutive epochs with retries, that there are never two keys for one epoch, that abandoned attempts never commit and that a stolen site key cannot take over a running session. Opening a site takes 6.1 round trips against 3.0 for HTTPS; at 150 ms, post-quantum cryptography accounts for about 0.9 ms of the 455.7 ms difference. A download over a 100 Mbit/s link reaches 87 Mbit/s against 95 Mbit/s, and none of 3,435 rotations broke a connection.",
-   "genre_ids": [
-    "pqc"
-   ]
-  },
-  {
-   "arxiv_id": "2612.41522",
-   "title": "Nyx: Sub-Second Non-Interactive Homomorphic LLM Inference on a Single GPU",
-   "authors": [
-    "Sunghyeon Jo"
-   ],
-   "published_at": "2026-12-23T04:05:51Z",
-   "abstract": "Fully homomorphic encryption (FHE) enables an untrusted GPU server to run language models on private prompts without hardware trust assumptions, yet non-interactive encrypted generation on a frozen 8B model has remained far below one token per second on a single GPU. We present Nyx, the first single-GPU, zero-round FHE inference engine to exceed one token per second on unmodified Llama-3.1-8B-Instruct with per-client keys and 128-bit security. Starting from a single-B200 Perseus baseline at 4.92 s/tok (214 bootstraps, 9.48 TB logical traffic/tok), two algorithmic redesigns accelerate the 32-layer decoder 7.0x to 676.3 ms: factoring batch-1 projections into a 16x smaller subring (D=4,096, d_num=2) with late-conjugation BSGS cuts projections 25.2x with zero full-ring rotations, while bootstrap collapse shrinks refreshes from 214 to 66 per token. To close the loop with zero client round-trips, Nyx pairs CKKS concentration with a TFHE programmable-bootstrap descent and quarter tournament in one 28,643-node CUDA graph (268.9 ms, 17.1x faster than CutMax, deterministic tie-breaking). End-to-end, Nyx reaches 945.65 ms/tok (1.057 tok/s) on one NVIDIA B200 with 7.70 GB per-client evaluation keys (5.8x smaller than Bel-0) and 57.2 kB/tok compact 17-bit LWE outputs (146.2x smaller than audited transcripts). Every key clears 128-bit HE-Standard security (BDGL16 >= 129.3 bits; MATZOV >= 133.5 bits on all TFHE and subring keys), and we prove that early end-of-sequence termination creates a 420-request IND-CPA key-recovery oracle. We further integrate 32-layer batched 128-token encrypted prefill (46.9 s on one B200) with a 7.07 ms in-VRAM KV handoff, completing joint 128->32 generation in 80.6 s with 79/79 verbatim BF16 parity. Across 25,600 live FP64-audited tokens, Nyx records zero glitches and beats plaintext BF16 in free-running FP64 parity (67.18% vs. 65.68%).",
-   "genre_ids": [
-    "pqc",
-    "qec"
    ]
   }
  ]

@@ -1,6 +1,85 @@
 {
- "generated_at": "2027-01-01T08:18:07Z",
+ "generated_at": "2027-01-01T12:19:28Z",
  "papers": [
+  {
+   "arxiv_id": "2612.51129",
+   "title": "Optimal fermionic overlap estimation without classical shadows",
+   "authors": [
+    "Aaron Fitzpatrick",
+    "Gerardo Adesso",
+    "Aaron Miller",
+    "Guillermo Garc\\'ia-P\\'erez"
+   ],
+   "published_at": null,
+   "abstract": "Many quantum algorithms for chemistry and materials need only the overlaps of a trial state, prepared on a quantum computer, with many classically known Slater determinants, often chosen only after the experiment. Most approaches to overlap estimation rely on some classical shadow variant. We introduce \\textit{Equinox}, a protocol that computes these overlaps from a single measurement setting where each qubit is measured in the equatorial plane of its Bloch sphere, thus requiring no entangling gates. Each shot yields an unbiased estimator of all overlaps, computed classically through one Pfaffian. Equinox offers four advantages over shadow-based approaches: (i) entangling-gate-free measurement, versus $O(n^2)$ gates for standard fermionic shadows; (ii) optimal-on-average estimator variance that does not grow with system size; (iii) orders-of-magnitude faster, numerically stable classical post-processing, with faster quantum hardware execution; and (iv) no ancilla needed even for odd particle numbers. In exact benchmarks at half filling on $8$ to $48$ qubits, matchgate and orbital-rotation shadows require $2$ to $18$ times more shots than Equinox. We test the protocol on a superconducting device with no noise mitigation. For a $20$-qubit H$_{10}$ trial state, Equinox recovers the noiseless quantum-classical auxiliary-field quantum Monte Carlo (QC-AFQMC) and tailored coupled-cluster energies within statistical error, whereas matchgate shadows with the same number of shots cannot resolve even the largest overlaps. For a stretched $24$-qubit H$_{12}$ chain, Equinox resolves overlaps in circuits of up to $415$ two-qubit gates, and QC-AFQMC converges to $0.9\\pm2.9$ mHa below the active-space density matrix renormalisation group energy.",
+   "genre_ids": [
+    "sim",
+    "algo"
+   ]
+  },
+  {
+   "arxiv_id": "2612.50751",
+   "title": "Logarithmic-depth quantum circuits for symmetric functions on a tree",
+   "authors": [
+    "Chengzhuo Xu",
+    "Xiao Chen",
+    "Zhihao Liu"
+   ],
+   "published_at": null,
+   "abstract": "With all-to-all connectivity, unitary circuits can evaluate any symmetric Boolean function exactly in logarithmic depth. On a nearest-neighbor chain or square grid, propagation delays rule out this depth for every nonconstant function. This paper shows that a perfect binary tree retains logarithmic depth with two-qubit gates confined to edges. For $n$ inputs, the Fourier construction achieves depth $O(\\log n)$ and size $O(n)$ with $m=\\lceil\\log_2(n+1)\\rceil$ clean ancillas and exact controlled phases. It borrows additional qubits within total width $O(n)$. Local counters add group weights to borrowed registers. Fourier conjugation turns the inverse of a broadcast addition into a tree sum that recovers the total weight from the changes in these registers. Including routing and uncomputation, the circuit attains asymptotically optimal depth and size for every nonconstant function. With Clifford+T alone, the segmented sum retains linear size and the same clean space at depth $O(\\log n\\log\\log n)$. The block method achieves logarithmic depth and linear size with more clean ancillas.",
+   "genre_ids": [
+    "algo"
+   ]
+  },
+  {
+   "arxiv_id": "2612.49441",
+   "title": "Fast Algorithms for Approximating Quantum Partition Functions",
+   "authors": [
+    "Ryan L. Mann"
+   ],
+   "published_at": null,
+   "abstract": "We establish a fast algorithm for approximating partition functions of quantum spin systems at high temperature. In particular, we obtain a fully polynomial randomised approximation scheme whose runtime after linear-time preprocessing is quadratic in both the number of qubits and the inverse of the approximation error. Our approach is based on importance sampling of the cluster expansion of abstract polymer models via the tree-graph identity of Penrose. The resulting estimator is unbiased, and requires neither a truncation of the cluster expansion nor the computation of Ursell functions. For quantum spin systems, we represent the partition function as a polymer model whose polymers are sequences of Pauli interactions. We apply our algorithm to (1) Pauli spin systems, (2) general quantum spin systems, and (3) geometric spin systems with decaying interactions. For fixed locality, our condition on the inverse temperature is optimal up to a constant factor under complexity-theoretic assumptions.",
+   "genre_ids": [
+    "algo",
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.49354",
+   "title": "Provably Superpolynomial Quantum Speedup for Noisy Hidden Shift via Partial Trace Pauli Filtering",
+   "authors": [
+    "Zhong-Xia Shang"
+   ],
+   "published_at": null,
+   "abstract": "We solve the noisy hidden shift problem at a constant noise rate with a superpolynomial quantum speedup. This resolves an open problem of [Montanaro, Algorithmica 2017]. In this problem, $g$ is a cyclic shift of a uniformly random binary string $f$ of length $2^n$, with each bit flipped independently with probability $p \\le \\theta$ for a constant noise threshold $\\theta < 1/2$. Classical algorithms need $\\Omega(2^{n/2})$ queries and time, and at constant noise the best previous quantum algorithms use $\\tilde{O}(2^{n/2})$. Our algorithm recovers the shift with probability $1-o(1)$ using $2^{O(\\sqrt{n})}$ quantum queries and $2^{O(n/\\log n)}$ total time, a speedup larger than any polynomial. The algorithm is based on a new quantum algorithmic primitive, partial trace Pauli filtering (PTPF), built on the non-diagonal density matrix encoding (NDME) technique in [Shang et al., Phys. Rev. Lett. 2025]. PTPF encodes information with the Pauli operators $I$ and $X$ in an off-diagonal block of a density matrix and filters it by a partial trace, which keeps $I$ and removes $X$ without postselection. The rest is classically decoding the solution from the measurement samples, using a method that we call the pairing sieve. With $n^{1+o(1)}$ queries the time is $2^{O(n/\\log\\log n)}$, and with $O(n)$ queries it is $\\tilde{O}(2^n)$. The algorithm extends to functions $f,g$ with real values in $[-1,1]$. Using $2^{O(\\sqrt{n})}$ queries and $2^{O(n/\\log n)}$ time, it lists all shifts of absolute correlation at least $a$ and none below $a/2$, for $a \\ge 1/\\mathrm{poly}(n)$ under a polynomial bound on the sum of fourth powers of the correlations.",
+   "genre_ids": [
+    "algo"
+   ]
+  },
+  {
+   "arxiv_id": "2612.50028",
+   "title": "Boson sampling: From theory to postclassical computation",
+   "authors": [
+    "Zu-En Su",
+    "Yu-Hao Deng",
+    "Chao Chen",
+    "Hua-Liang Liu",
+    "Jian Qin",
+    "Peter P. Rohde",
+    "Sven H\\\"ofling",
+    "Hui Wang",
+    "Ming-Cheng Chen",
+    "Han-Sen Zhong",
+    "Chao-Yang Lu",
+    "Jian-Wei Pan"
+   ],
+   "published_at": null,
+   "abstract": "Quantum sampling algorithms provide a rigorous framework for demonstrating computational capabilities beyond the reach of classical systems. Boson sampling, a prominent nonuniversal model for noisy intermediate-scale quantum hardware, has transitioned from theoretical proposals to physical implementation. Since the realization of multiphoton interference in the Jiuzhang experiments at scales that are intractable for exact classical simulation, Gaussian boson sampling has emerged as a primary photonic architecture for achieving quantum computational advantage. This hardware progress drives parallel advances in classical approximation algorithms, raising the threshold for genuine quantum advantage. This review presents a comprehensive examination of boson sampling, tracing its development from early complexity-theoretic foundations to recent experimental demonstrations. Efforts toward practical applications are assessed, and the physical pathways for scaling these specialized devices into universal, fault-tolerant photonic quantum computers are outlined.",
+   "genre_ids": [
+    "algo",
+    "complexity"
+   ]
+  },
   {
    "arxiv_id": "2612.51078",
    "title": "Quantum Schur transform for the partition algebra",
@@ -240,65 +319,6 @@
    "genre_ids": [
     "sensing",
     "algo"
-   ]
-  },
-  {
-   "arxiv_id": "2612.44994",
-   "title": "Certified Classical Baselines for Quantum-Inspired QUBO Solvers in Fixed-Budget Fraud Feature Selection",
-   "authors": [
-    "Cheng-Ying Wu",
-    "Chi-Mao Lai",
-    "Yen-Jui Chang"
-   ],
-   "published_at": "2026-12-28T15:17:48Z",
-   "abstract": "Banks can hold thousands of candidate fraud features, but the scoring system admits only a fixed number K, since each input must be computed for every transaction; the selection must be fast while maintaining detection performance. Written as a quadratic unconstrained binary optimization (QUBO) problem with a cardinality penalty, this selection becomes an Ising problem for quantum annealers and for quantum-inspired QUBO solvers, which run Ising heuristics on classical hardware. On IEEE-CIS fraud data grown synthetically to 3,000 features and 4.2 million selection rows, we measure a Compal GPU annealer (CGA), a quantum-inspired QUBO solver, against two classical baselines, simulated annealing (SA) and a widely used minimum-redundancy maximum-relevance (mRMR) package, and certify solution quality with a semidefinite relaxation. With a 1s budget, CGA comes within 0.69% of the certified lower bound in all 36 configurations. With 17--28% of the features, the median selection of every QUBO configuration keeps at least 98% of the full model's test ROC AUC. Tuned SA and CGA beat the mRMR package in test ROC AUC at 24 and 23 of 24 budgets, but not in top-1\\% recall on 3,000 features. Better solutions did not give better models: tuned SA, 3.5--9% better in objective than default SA, has the higher four-fold mean average precision in only 18 of 36 matched configurations, 35 of them within the noise floor. A quantum annealer need not reach the optimum to match them in model quality and could gain on time or energy.",
-   "genre_ids": [
-    "algo"
-   ]
-  },
-  {
-   "arxiv_id": "2612.43648",
-   "title": "Scalable Generation of Spectrally Non-Trivial Graph Laplacian Hamiltonians with Polylogarithmic Pauli Decompositions",
-   "authors": [
-    "Ohad Lev",
-    "Noga Entin",
-    "and Adi Makmal"
-   ],
-   "published_at": "2026-12-27T14:44:07Z",
-   "abstract": "The Hermiticity of the adjacency and Laplacian matrices of undirected graphs provides a natural bridge between spectral graph theory and quantum computing, offering a compelling framework for analyzing and processing graphs via quantum algorithms. However, encoding these matrices as Hamiltonians requires a Pauli decomposition that scales up to quadratically with the number of nodes, yielding an exponential complexity in terms of qubits, thus undermining potential quantum speedups. Moreover, constructing Hamiltonians from arbitrary Pauli strings rarely yields valid graph structures. To overcome these limitations, we present a proof-of-concept, scalable methodology to construct a class of $N$-node graphs using $\\log_2N$ qubits, structured such that the Pauli decomposition remains polynomial in the number of qubits. We provide numerical evidence that our formulation generates graphs with non-trivial spectral properties: their spectra closely resemble those of density-matched Erd\\H{o}s--R\\'enyi graphs. This approach addresses a key bottleneck in graph-related quantum algorithms and is a step toward processing exponentially large graphs on quantum hardware.",
-   "genre_ids": [
-    "algo"
-   ]
-  },
-  {
-   "arxiv_id": "2612.42898",
-   "title": "Function optimization based on higher-order quantum genetic algorithm",
-   "authors": [
-    "Valerii Tkachuk",
-    "Mykola Kozlenko",
-    "Mykola Kuz",
-    "Ihor Lazarovych",
-    "Mariia Dutchak"
-   ],
-   "published_at": "2026-12-26T15:53:52Z",
-   "abstract": "Quantum genetic algorithms (QGA) are typically built using the traditional representation of the quantum chromosome in the form of system of independent qubits. This makes it impossible to use a very powerful quantum calculations mechanism, namely quantum state entanglement. In this paper we implement a higher-order QGA and illustrate efficiency of the algorithm on the basis of example of optimization problem solved for a test functions set. An adaptive quantum gate operator, which does not require a lookup table is also proposed. In comparison to traditional QGA, the transition to higher (more than two) orders in the algorithm implementation shows much better results in terms of the running time, convergence speed and solution precision.",
-   "genre_ids": [
-    "algo"
-   ]
-  },
-  {
-   "arxiv_id": "2612.43956",
-   "title": "Quantum versus Classical Solvers for Real Sparse Linear Systems: A Benchmark with Measured Classical Costs",
-   "authors": [
-    "Md Symum Hossain",
-    "Md Forhad Rabbi",
-    "Kyunghwan Choi"
-   ],
-   "published_at": "2026-12-27T20:44:14Z",
-   "abstract": "A quantum computer can prepare a quantum state that holds the solution of a sparse linear system $Ax=b$, in time that grows only with the logarithm of its size. The first method is due to Harrow, Hassidim and Lloyd (HHL). On paper this is an exponential speedup. In practice it needs four things: a matrix that can be loaded cheaply, a small condition number, a use for the quantum state itself, and a win against the best classical method. To test this, we start from all 498 matrices of the Matrix Market collection, give a reason for every exclusion, and keep 294 nonsingular systems. For each one, we measure the cheapest of up to 13 classical solvers and compare it with the modelled cost of a near-optimal quantum solver. The assumptions mostly favour the quantum side. Textbook formulas predict a quantum advantage on 19% to 82% of these matrices. With measured classical costs, the share is 16-17% if one gate costs as much as one classical operation, and 6% if it costs 100. With matrix entries looked up in a table, the quantum solver is estimated to be at least 200 times slower on all 294 matrices, in all 15 scenarios. For growing Poisson problems at fixed accuracy, no practical crossover exists without preconditioning. With a quantum preconditioner, we project a crossover near $10^8$ to $10^{10}$ unknowns, but only when the matrix entries come from a formula, only a few output numbers are needed, and the problem truly needs such a fine grid. All code and data are open.",
-   "genre_ids": [
-    "algo",
-    "complexity"
    ]
   }
  ]

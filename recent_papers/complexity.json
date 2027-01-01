@@ -1,6 +1,43 @@
 {
- "generated_at": "2027-01-01T08:18:07Z",
+ "generated_at": "2027-01-01T12:19:28Z",
  "papers": [
+  {
+   "arxiv_id": "2612.50492",
+   "title": "Linear Quantum Memory for Low-Weight Pauli Estimation",
+   "authors": [
+    "Ye Tao",
+    "Hong Shen"
+   ],
+   "published_at": null,
+   "abstract": "To estimate all $M = 3^w \\binom{n}{w}$ weight-$w$ Pauli expectations of an $n$-qubit state to error $\\epsilon$, classical shadows use $\\Theta(3^w \\ln M / \\epsilon^2)$ copies with zero memory, whereas Bell sampling uses $O(\\ln M / \\epsilon^4)$ copies with a full $n$-qubit memory. Between these extremes, the memory threshold for $w = O(\\ln n)$ has remained open. We introduce partial Bell sampling, a two-copy reset protocol with $k$ memory qubits that stores a random $k$-qubit subset of one copy for Bell measurement against the next and measures the remaining qubits of both copies in the same random local basis. Matching these local bases yields $O(3^w \\ln M / (G(k)\\epsilon^4))$ copies with $G(k) \\approx (1 + 2k/n)^w$, giving constant-factor savings at $k = \\Theta((n/w)\\ln(1/\\epsilon))$ and polynomial savings at $k = \\Theta(n)$. In the two-copy reset model, we prove a noisy Hausdorff-Young inequality, $\\mathbb{E}_\\Sigma |\\langle T, \\Sigma T \\Sigma \\rangle_n|^2 \\le \\|T\\|_{p(q)}^4$, yielding a matching lower bound $\\Omega(3^w \\min\\{\\epsilon^{-2}, \\epsilon^{-4} G(k)^{-1}\\})$ and settling two-copy reset complexity up to $\\ln M$. For indefinitely persistent memory with arbitrary adaptive instruments and unlimited classical storage, prior resolvent bounds stall at a Gram wall $2^k \\approx \\binom{n}{w}$. We bypass this wall via an undamped midpoint backward potential, a purified Schatten-$L_1$ transfer bound, and a sharp quantum spectral-ball inequality. For $w = \\Theta(\\ln n)$ and fixed or polynomially small $\\epsilon$, every sublinear persistent memory $k = o(n)$ requires at least $3^w n^{-o(1)}/\\epsilon^2$ copies, so polynomial savings require linear memory $k = \\Theta(n)$. We also give explicit constant-factor bounds up to $k \\asymp (n\\ln w)/w^2$ and show via Hamming-ball states that this scale is the limit of single-step linear-profile bounds.",
+   "genre_ids": [
+    "complexity"
+   ]
+  },
+  {
+   "arxiv_id": "2612.50028",
+   "title": "Boson sampling: From theory to postclassical computation",
+   "authors": [
+    "Zu-En Su",
+    "Yu-Hao Deng",
+    "Chao Chen",
+    "Hua-Liang Liu",
+    "Jian Qin",
+    "Peter P. Rohde",
+    "Sven H\\\"ofling",
+    "Hui Wang",
+    "Ming-Cheng Chen",
+    "Han-Sen Zhong",
+    "Chao-Yang Lu",
+    "Jian-Wei Pan"
+   ],
+   "published_at": null,
+   "abstract": "Quantum sampling algorithms provide a rigorous framework for demonstrating computational capabilities beyond the reach of classical systems. Boson sampling, a prominent nonuniversal model for noisy intermediate-scale quantum hardware, has transitioned from theoretical proposals to physical implementation. Since the realization of multiphoton interference in the Jiuzhang experiments at scales that are intractable for exact classical simulation, Gaussian boson sampling has emerged as a primary photonic architecture for achieving quantum computational advantage. This hardware progress drives parallel advances in classical approximation algorithms, raising the threshold for genuine quantum advantage. This review presents a comprehensive examination of boson sampling, tracing its development from early complexity-theoretic foundations to recent experimental demonstrations. Efforts toward practical applications are assessed, and the physical pathways for scaling these specialized devices into universal, fault-tolerant photonic quantum computers are outlined.",
+   "genre_ids": [
+    "algo",
+    "complexity"
+   ]
+  },
   {
    "arxiv_id": "2612.50285",
    "title": "Causal-Switch Quantum Automata and an Exact Parity Law",
@@ -286,33 +323,6 @@
    ],
    "published_at": "2026-12-24T12:10:12Z",
    "abstract": "An odd-set inequality shows that, for a planar graph, the normalized rank vectors of finite-dimensional projective packings of its line graph are exactly the rational points of its matching polytope. For an arbitrary graph, the projective packing number of its line graph is at most the matching number plus half the maximum number of vertex-disjoint nonplanar subgraphs. This yields sharp bounds on the matching deficiency of graphs with quantum perfect matchings in terms of orientable and Euler genus. In particular, planar graphs and even-order toroidal graphs have quantum perfect matchings exactly when they have perfect matchings. We prove that deciding the existence of a quantum perfect matching is undecidable, even for connected cubic graphs, answering a question of Cui, Man\\v{c}inska, Nezhadi and Roberson. For fixed $k\\ge2$ and $\\varepsilon>0$, undecidability persists on even-order graphs of vertex connectivity $k$, maximum degree $k+1$ and maximum average degree at most $k+\\varepsilon$. In contrast, every even-order $k$-connected graph of maximum degree at most $k$ has a perfect matching. The reduction from quantum $3$-colorability uses equality cases of trace inequalities on subgraphs of $K_7$ and rules out any computable upper bound, in terms of graph order, on the required Hilbert space dimension. \\keywords{Quantum perfect matching, projective packing, matching polytope, graph genus, undecidability, quantum coloring}",
-   "genre_ids": [
-    "complexity"
-   ]
-  },
-  {
-   "arxiv_id": "2612.43956",
-   "title": "Quantum versus Classical Solvers for Real Sparse Linear Systems: A Benchmark with Measured Classical Costs",
-   "authors": [
-    "Md Symum Hossain",
-    "Md Forhad Rabbi",
-    "Kyunghwan Choi"
-   ],
-   "published_at": "2026-12-27T20:44:14Z",
-   "abstract": "A quantum computer can prepare a quantum state that holds the solution of a sparse linear system $Ax=b$, in time that grows only with the logarithm of its size. The first method is due to Harrow, Hassidim and Lloyd (HHL). On paper this is an exponential speedup. In practice it needs four things: a matrix that can be loaded cheaply, a small condition number, a use for the quantum state itself, and a win against the best classical method. To test this, we start from all 498 matrices of the Matrix Market collection, give a reason for every exclusion, and keep 294 nonsingular systems. For each one, we measure the cheapest of up to 13 classical solvers and compare it with the modelled cost of a near-optimal quantum solver. The assumptions mostly favour the quantum side. Textbook formulas predict a quantum advantage on 19% to 82% of these matrices. With measured classical costs, the share is 16-17% if one gate costs as much as one classical operation, and 6% if it costs 100. With matrix entries looked up in a table, the quantum solver is estimated to be at least 200 times slower on all 294 matrices, in all 15 scenarios. For growing Poisson problems at fixed accuracy, no practical crossover exists without preconditioning. With a quantum preconditioner, we project a crossover near $10^8$ to $10^{10}$ unknowns, but only when the matrix entries come from a formula, only a few output numbers are needed, and the problem truly needs such a fine grid. All code and data are open.",
-   "genre_ids": [
-    "algo",
-    "complexity"
-   ]
-  },
-  {
-   "arxiv_id": "2612.42871",
-   "title": "Polynomial-time quantum advantage in language recognition for all sublogarithmic space bounds",
-   "authors": [
-    "A. C. Cem Say"
-   ],
-   "published_at": "2026-12-26T15:10:24Z",
-   "abstract": "We prove that quantum finite automata can recognize non-context-free languages on a unary alphabet with bounded error, resolving a question that has been open since 2013. For this purpose, we provide computable-amplitude, bounded-error, quadratic-time two-way finite automata with quantum and classical states (2QCFAs) for all members of a family $\\mathcal{F}$ of languages introduced by Bertoni, Bianchi and D'Alessandro. Emblematically, the set \\textit{FIBONACCI} of all strings whose lengths are Fibonacci numbers is a member of $\\mathcal{F}$. We then prove that no sublogarithmic-space probabilistic Turing machine can recognize \\textit{FIBONACCI} with bounded error, even when unlimited runtime budgets and unrestricted transition probabilities are allowed. This lets us conclude that polynomial-time quantum computers are superior to their classical counterparts when operating under any common space bound in $o(\\log n)$, improving over previous work that settled the $o(\\log \\log n)$-space case.",
    "genre_ids": [
     "complexity"
    ]

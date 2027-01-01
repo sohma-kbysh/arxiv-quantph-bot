@@ -1,6 +1,61 @@
 {
- "generated_at": "2026-12-31T15:10:48Z",
+ "generated_at": "2027-01-01T08:18:07Z",
  "papers": [
+  {
+   "arxiv_id": "2612.50416",
+   "title": "Fast and Scalable Generation of GHZ States via Machine Learning",
+   "authors": [
+    "Zekai Wen",
+    "Yong-Chun Liu"
+   ],
+   "published_at": null,
+   "abstract": "The Greenberger-Horne-Zeilinger (GHZ) state possesses unique quantum entanglement properties and holds great potential for the development of quantum information science and quantum metrology. Existing preparation methods, however, are generally slow, lack scalability, or have limited experimental feasibility. Here we propose a machine-learning framework for the fast and scalable generation of GHZ states. Using a single trained model, we generate smooth, continuous control protocols that prepare GHZ states with near-unit fidelity across a wide range of system sizes. Our analysis reveals strongly nonadiabatic dynamics and a three-stage mechanism of critical stretching, nonadiabatic transport, and terminal capture. We further identify a smooth, low-dimensional control manifold and demonstrate robust zero-shot extrapolation to larger system sizes. This work highlights the potential of machine learning in quantum optimal control, providing an efficient new pathway for the large-scale, fast preparation of many-body entangled states.",
+   "genre_ids": [
+    "nisq"
+   ]
+  },
+  {
+   "arxiv_id": "2612.49846",
+   "title": "Partial Multi-Angle QAOA for Constrained Portfolio Optimization: Trade-off between Solution Quality and Training Cost",
+   "authors": [
+    "Shouwei Hu",
+    "Xi Li",
+    "Zhihao Liu"
+   ],
+   "published_at": null,
+   "abstract": "For constrained portfolio optimization, we introduce a partial multi-angle (PMA) parameterization within a constraint-preserving QAOA circuit comprising the Dicke state and a ring XY mixer. Each local-field term receives an independent evolution parameter, while the Ising coupling terms retain a shared parameter in each layer. PMA preserves the gate sequence and logical gate count, with a parameter count linear in the number of assets. Analysis of single-edge XY evolution relates local-field parameter variations to measurement probabilities through relative phases and interference. We compare four nested parameterizations using layerwise Adam optimization with parameter interpolation and full-parameter retraining. Experiments based on Chinese A-share market data cover nine sizes from 6 to 14 assets, with 100 paired instances per size. Under the same objective-function evaluation budget, PMA achieves the highest mean approximation ratio and optimal-solution probability at every size. Under the same number of parameter updates, full term-wise cost parameterization achieves higher overall solution quality but incurs gradient evaluation costs that grow quadratically for dense couplings, compared with linear growth for PMA. Extended training yields larger overall quality gains for full cost parameterization, whereas PMA achieves greater gains per additional evaluation across all sizes. Noisy parameter-transfer experiments preserve the main performance ranking, although differences diminish with increasing circuit size. These results support selective local-field parameterization as an effective approach to managing the trade-off between solution quality and training cost under the conditions studied.",
+   "genre_ids": [
+    "nisq"
+   ]
+  },
+  {
+   "arxiv_id": "2612.49369",
+   "title": "Error Propagation in VQLS-Based Time Stepping for Nonlinear Differential Equations",
+   "authors": [
+    "Narasimha Reddy Gosala"
+   ],
+   "published_at": null,
+   "abstract": "Quantum linear solvers are being explored as subroutines for solving differential equations. When used repeatedly in a time-stepping procedure, however, their performance depends on how local solve errors propagate through the numerical update. In this work, we investigate error propagation in a Variational Quantum Linear Solver (VQLS) based time-stepping approach using linear and nonlinear pendulum benchmarks. Our noiseless simulations show that trajectory accuracy depends jointly on the numerical parameters, variational settings and error propagation properties of the discretization. Neither deeper ansatz circuits nor local cost functions provide a uniform improvement. We derive a one-step error decomposition and an accumulated error bound that does not require the classical reference trajectory. The results highlight the importance of considering both local linear-system accuracy and the stability of the underlying numerical scheme when assessing VQLS-based time stepping.",
+   "genre_ids": [
+    "nisq",
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.49759",
+   "title": "Stochastic Optimization via Quantum Lindbladian Descent",
+   "authors": [
+    "Zecheng Li",
+    "Guneykan Ozgul",
+    "Chunhao Wang"
+   ],
+   "published_at": null,
+   "abstract": "We introduce quantum Lindbladian descent, an open-system quantum algorithm for continuous non-convex optimization with stochastic access to the objective function. The algorithm combines Hamiltonian dynamics, which can facilitate transitions between local minima, with dissipation, which drives the system toward a distribution concentrated near global minimizers. We construct a discretization that preserves the target Gibbs distribution exactly on every grid point and prove convergence of the measured distribution from any initial state. We establish explicit conditions under which the algorithm returns an $\\varepsilon$-approximate global minimizer with high probability. We also establish query complexity bounds for implementing the dissipative evolution using exact function values, mini-batches of a finite-sum objective, or noisy function evaluations. Numerical experiments on low-dimensional non-convex landscapes demonstrate that gradually switching off the Hamiltonian can substantially improve the probability of finding a global minimizer within a fixed evolution time. We further benchmark the method against quantum Hamiltonian descent and its gradient-based and stochastic variants.",
+   "genre_ids": [
+    "algo",
+    "nisq"
+   ]
+  },
   {
    "arxiv_id": "2612.48436",
    "title": "Low-Frequency Spectral Variational Quantum Solver for Poisson Equations",
@@ -430,35 +485,6 @@
    "genre_ids": [
     "nisq",
     "qml"
-   ]
-  },
-  {
-   "arxiv_id": "2612.44092",
-   "title": "HollowReset: Semantics-Preserving Attacks on Dynamic Qubit-Reuse Compilers",
-   "authors": [
-    "Ben Dong",
-    "Anan Zhou",
-    "Yuntao Liu",
-    "Qian Wang"
-   ],
-   "published_at": "2026-12-28T01:39:49Z",
-   "abstract": "Dynamic quantum circuits rely on mid-circuit measurement and classical feed-forward to recycle physical qubits mid-execution. Users who delegate this optimization to an untrusted compiler typically validate the compiled binary through noiseless output-equivalence checking. We show that a malicious quantum compiler can exploit this verification boundary to preserve ideal circuit correctness while deliberately reducing execution reliability on real hardware. We present STALE, a malicious qubit-reuse compiler that replaces atomic measurement- and-reset boundaries with a semantics-preserving Stale-Reset Gadget. Specifically, STALE lowers unconditional hardware resets into classical feed-forward corrections (Xr ) driven by a saved measurement record and inserts redundant same-basis measurements into private classical workspace. Under ideal semantics, projector invariance preserves the declared public output distribution, allowing sabotaged binaries to pass equivalence checks and survive standard optimization passes. On ibm_fez, however, removing active reset disables physical state recovery, allowing thermal relaxation and measurement-induced disturbance to desynchronize the qubit from its saved record and degrade output accuracy by up to 62.3 percentage points ( pp) across ten dynamic workloads.",
-   "genre_ids": [
-    "ft",
-    "nisq"
-   ]
-  },
-  {
-   "arxiv_id": "2612.43852",
-   "title": "Radical-pair spin dynamics as an exactly verifiable hardware benchmark for open-system quantum simulation",
-   "authors": [
-    "Chi-Sheng Chen"
-   ],
-   "published_at": "2026-12-27T18:12:21Z",
-   "abstract": "Benchmarks for open-system quantum simulation need a reference that is exact and a score that asks whether a physical prediction came out right. The radical pair of spin chemistry provides both. Two electron spins coupled to spin-1/2 nuclei and recombining through Haberkorn's non-Hermitian generator fit on four qubits; the singlet yield against field angle solves a linear-algebra problem exactly and is mirror-symmetric. We score a device by the anisotropy visibility V of the singlet yield, obtained from a fit, and by the sign of its angular shape, and implement the recombination in three ways: unitary circuits with a classical decay kernel, a quantum-jump unravelling, and a post-selected non-Hermitian route. All three converge to the exact solution, the first within 16 Trotter steps (about 200 two-qubit gates) in a scaled regime far from biological conditions. Under simulated gate noise V keeps about 80% of its value where the fidelity of the deepest circuits has halved. On IBM Heron processors the first route passed on ibm_kingston (shape correlation 0.98; V = 0.063 +/- 0.003, 64% of the 0.098 that the same circuits give without noise; the exact value is 0.067) and on ibm_marrakesh (0.97). It failed on ibm_fez with an inverted curve, traced to a faulty hub qubit that neither the calibration data nor the yield level flagged; a rerun without that qubit passed. The post-selected route first failed on ibm_kingston, also inverted; same-day controls show that idle time alone inverts the curve, and with dynamical decoupling and half the checks it passes (V = 0.073 +/- 0.013 against 0.094 without noise, correlation 0.69). Simulated circuits also converge at 8 and 12 qubits, where the exact reference takes 0.14 s and 87 s per angle; memory limits our dense solver to about 16 qubits.",
-   "genre_ids": [
-    "nisq",
-    "hardware"
    ]
   }
  ]

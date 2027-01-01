@@ -1,6 +1,46 @@
 {
- "generated_at": "2026-12-31T15:10:48Z",
+ "generated_at": "2027-01-01T08:18:07Z",
  "papers": [
+  {
+   "arxiv_id": "2612.51078",
+   "title": "Quantum Schur transform for the partition algebra",
+   "authors": [
+    "Dmitry Grinko",
+    "Maris Ozols"
+   ],
+   "published_at": null,
+   "abstract": "Schur-Weyl duality pairs the action of the unitary group on $n$ qudits with the permutations of the qudits, and the quantum Schur transform is the change of basis that separates them. This transform is a foundational primitive in quantum information and quantum algorithms. We study the analogous duality for the symmetric group $S_d$ that permutes the $d$ basis states of every qudit simultaneously, whose commutant on $(\\mathbb{C}^d)^{\\otimes n}$ is the image of the partition algebra $P_n(d)$. Our first result is a quantum Clebsch-Gordan transform that couples any irreducible representation of $S_d$ to its defining representation on $\\mathbb{C}^d$. It labels multiplicities by removable cells of the input Young diagram and uses $\\widetilde{O}(d^{3/2})$ gates. Our second result is the Schur transform for $S_d$ and $P_n(d)$, which maps a word of $n$ letters to a standard Young tableau, on which $S_d$ acts, and a vacillating tableau, on which $P_n(d)$ acts. A cascade of Clebsch-Gordan transforms implements it with $\\widetilde{O}(nd^{3/2})$ gates, and for large alphabets a second circuit on compressed tableaux uses $\\widetilde{O}(n^3)$ gates, where $\\widetilde{O}$ hides polylogarithmic factors.",
+   "genre_ids": [
+    "algo"
+   ]
+  },
+  {
+   "arxiv_id": "2612.49759",
+   "title": "Stochastic Optimization via Quantum Lindbladian Descent",
+   "authors": [
+    "Zecheng Li",
+    "Guneykan Ozgul",
+    "Chunhao Wang"
+   ],
+   "published_at": null,
+   "abstract": "We introduce quantum Lindbladian descent, an open-system quantum algorithm for continuous non-convex optimization with stochastic access to the objective function. The algorithm combines Hamiltonian dynamics, which can facilitate transitions between local minima, with dissipation, which drives the system toward a distribution concentrated near global minimizers. We construct a discretization that preserves the target Gibbs distribution exactly on every grid point and prove convergence of the measured distribution from any initial state. We establish explicit conditions under which the algorithm returns an $\\varepsilon$-approximate global minimizer with high probability. We also establish query complexity bounds for implementing the dissipative evolution using exact function values, mini-batches of a finite-sum objective, or noisy function evaluations. Numerical experiments on low-dimensional non-convex landscapes demonstrate that gradually switching off the Hamiltonian can substantially improve the probability of finding a global minimizer within a fixed evolution time. We further benchmark the method against quantum Hamiltonian descent and its gradient-based and stochastic variants.",
+   "genre_ids": [
+    "algo",
+    "nisq"
+   ]
+  },
+  {
+   "arxiv_id": "2612.49398",
+   "title": "Weighted TSP in Polynomial Space Below the Divide-and-Conquer Bound",
+   "authors": [
+    "Lingfa Meng"
+   ],
+   "published_at": null,
+   "abstract": "We study the traveling salesman problem on $k$ cities with arbitrary weights, given as signed integers in binary. In polynomial space, balanced divide and conquer takes time $O^*(4^k)$ classically and $O^*(2^k)$ quantumly without qRAM. We give polynomial-space algorithms below both bounds: randomized classical time $O^*(4^{ak})\\subseteq O^*(3.974570^k)$ and quantum time $O^*(2^{ak})\\subseteq O^*(1.993633^k)$ without qRAM, where $a=0.995399213$. They reject every infeasible instance and return an optimal tour with probability at least $1-2^{-e}$; the quantum bound counts gates and classical circuit generation. The results are unconditional. Of the subexponential algorithms for weighted TSP announced in December 2026, none is shown to combine polynomial space with polynomial dependence on the bit length of the weights, and several rest on recently claimed, unreviewed subexponential-time algorithms for satisfiability; ours depend on no such claim. The improvement is small: the exponent is multiplied by $a$, a decrease of less than half a percent, and the hidden polynomial has very large degree. The method fixes a tie-broken optimal assignment of cities to intervals of the tour whose restriction to any set of intervals is again optimal. Solutions of random overlapping subproblems then either predict which cities lie on the larger side of an unbalanced cut, or raise the probability of recovering part of that side, at less than the cost of guessing.",
+   "genre_ids": [
+    "algo"
+   ]
+  },
   {
    "arxiv_id": "2612.49110",
    "title": "On the Problem of Three-Qubit Unitary Synthesis with CNOT Gates",
@@ -259,63 +299,6 @@
    "genre_ids": [
     "algo",
     "complexity"
-   ]
-  },
-  {
-   "arxiv_id": "2612.45088",
-   "title": "Exact transducers from approximate unitaries with an application to the quantum Fourier transform",
-   "authors": [
-    "Chris de Hart",
-    "Stacey Jeffery"
-   ],
-   "published_at": "2026-12-28T16:15:02Z",
-   "abstract": "Transducers are a model of quantum computation that can sometimes represent bounded-error quantum computations exactly. An advantage of this is that approximate computations often require fewer resources than exact ones, or even ones with smaller error, and exact representations of these objects allow many of them to be combined into a single computation without errors adding up. We show how, given an approximate implementation of any unitary $U$, as well as the ability to copy the states $\\{U|a\\rangle\\}_a$ where $\\{|a\\rangle\\}_a$ is the computational basis, we can get an exact transducer for $U$. We apply this to get an exact transducer for the quantum Fourier transform ${\\sf QFT}_q$ over a cyclic group of any order $q$ whose complexity is asymptotically the same as any approximate implementation of ${\\sf QFT}_q$. For example, for $q=2^n$, the best exact implementation of ${\\sf QFT}_q$ uses $O({\\bf M}(n))$ gates, where ${\\bf M}(n)$ is the complexity of multiplying two $n$-bit integers; our exact transducer has complexity $O(\\frac{n}{\\log n}{\\bf M}(\\log n))$, or even $O(n)$ if a recently claimed linear time approximation for ${\\sf QFT}_{2^n}$ can be verified. An exact transducer is not the same as an exact circuit for ${\\sf QFT}_q$, but we would posit that for most purposes, it is just as good.",
-   "genre_ids": [
-    "algo"
-   ]
-  },
-  {
-   "arxiv_id": "2612.44107",
-   "title": "Quantum certification of financial decisions with ambiguity-adaptive cost",
-   "authors": [
-    "Xiaohan Lu",
-    "Ranyiliu Chen",
-    "Xin Wang"
-   ],
-   "published_at": "2026-12-28T02:07:24Z",
-   "abstract": "Validating a financial decision rule, such as an early-exercise or credit-exposure policy, requires certifying that its value loss relative to the optimal choice lies within a tolerance $\\epsilon$. Because the loss integrand has a nondifferentiable kink at the decision boundary, direct estimation forces classical and quantum methods into nested simulation. Here we bound the loss with a smooth quadratic certificate that remains valid for any positive magnitude predictor, even when misspecified. Uncomputing the inner simulation in a coherent quantum circuit averages future paths in amplitude before Born's rule squares the norm, reducing certification to single-layer amplitude estimation. We characterize the optimal trade-off between certificate tightness and query cost and prove a quadratic speedup over classical testing, with quantum cost scaling sublinearly in $1/\\epsilon$ when near-boundary probability mass is small. On benchmark families, our protocol uses up to $88$ times fewer simulator queries than an oracle-informed classical baseline. Applied to a two-asset Bermudan option, the certificate accurately ranks regression policies, is $3.7$--$6.2$ times tighter than non-nested martingale-dual bounds, and localizes loss by exercise date.",
-   "genre_ids": [
-    "algo"
-   ]
-  },
-  {
-   "arxiv_id": "2612.43214",
-   "title": "Radiation Treatment Planning with Quantum Walk-based Optimisation",
-   "authors": [
-    "Daniel Ralph",
-    "Jingbo Wang",
-    "Martin Ebert",
-    "and Jake Kendrick"
-   ],
-   "published_at": "2026-12-27T04:27:06Z",
-   "abstract": "Monte Carlo (MC) simulation is widely regarded as the most accurate method of patient-specific dose calculation in external beam radiation therapy (EBRT), but the large number of particle histories it requires makes it computationally expensive. Because each candidate treatment plan is conventionally simulated and assessed independently, searching over many plans is costly. We formulate EBRT treatment planning as a combinatorial optimisation problem over discretised beam parameters, which makes it amenable to quantum search techniques, and apply the non-variational quantum walk-based optimisation algorithm (NV-QWOA) to it. As a proof of concept, we compute dose distributions for 1000 single-beam plans in a two-dimensional phantom by MC simulation, assign each plan a scalar quality, and numerically simulate the action of the NV-QWOA on the resulting solution space. The algorithm amplifies the measurement probabilities of optimal and near-optimal plans relative to the uniform superposition. These results indicate that the NV-QWOA is a promising approach to combinatorial optimisation in medical physics and provide a basis for studies of larger and more clinically realistic problems.",
-   "genre_ids": [
-    "algo"
-   ]
-  },
-  {
-   "arxiv_id": "2612.42182",
-   "title": "A Quantum-Accelerated Grassmannian Framework for Data Analysis",
-   "authors": [
-    "Xiang Xiang Wang",
-    "Hsuan-Cheng Wu",
-    "Xiantao Li",
-    "Guo-Wei Wei"
-   ],
-   "published_at": "2026-12-25T14:34:21Z",
-   "abstract": "Grassmannian representations take data analysis beyond Euclidean space: each data object is encoded as a linear subspace, a point on the Grassmannian, and objects are compared through the geometry of this curved space. When the subspaces are built from spectral invariants of persistent Laplacians, this requires the smallest positive eigenvalue of every Laplacian in a filtration, a large number of sparse eigenvalue problems. We propose QuantumGrassTop, a hybrid framework that delegates these problems to a quantum algorithm and keeps all other steps classical. Quantum eigenvalue algorithms usually target the smallest eigenvalue of a matrix, but for a persistent Laplacian of order zero this is always zero, not the one needed. For these Laplacians, we show that adding a low-rank matrix, at negligible classical cost, makes the required eigenvalue the smallest one, and that each problem separates into blocks given by the connected components. On 16,353 viral genomes, we show that this eigenvalue is an effective feature for classification and determine how accurately it must be computed. In an ideal classical simulation on the same genomes, a quantum algorithm based on singular value transformation reaches this accuracy and leaves the classification essentially unchanged. Its number of queries grows more slowly with the matrix size than the operation counts of the classical solvers. A synthetic example, the detection of a pore in three-dimensional point clouds, uses persistent Laplacians of order one. Under a nominal cost model, the quantum computation is estimated to be cheaper than the classical solvers we tried for most of these clouds. These results indicate where quantum computation could accelerate the construction of Grassmannian representations.",
-   "genre_ids": [
-    "algo"
    ]
   }
  ]

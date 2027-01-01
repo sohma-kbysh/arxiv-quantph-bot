@@ -1,6 +1,77 @@
 {
- "generated_at": "2026-12-31T15:10:48Z",
+ "generated_at": "2027-01-01T08:18:07Z",
  "papers": [
+  {
+   "arxiv_id": "2612.50811",
+   "title": "Trapped-ion quantum simulation of the traversable wormhole protocol in a binary sparse SYK model with symmetry verification",
+   "authors": [
+    "Moongul Byun",
+    "Hyeonsoo Lee",
+    "Keun-Young Kim"
+   ],
+   "published_at": null,
+   "abstract": "The traversable-wormhole (TW) protocol allows us to experimentally probe wormhole-like phenomena by simulating the Sachdev--Ye--Kitaev (SYK) model on quantum processors. The deep quantum circuits involved make the TW protocol highly sensitive to hardware noise, providing a benchmark for quantum many-body simulations across present-day quantum platforms. In this work, we realize the TW protocol on IonQ trapped-ion quantum processors using a chaotic binary sparse $N = 8$ SYK Hamiltonian. By combining native all-to-all qubit connectivity, circuit optimization, and error mitigation, we observe a clear sign-dependent teleportation signal quantified by mutual information despite substantial hardware noise. In particular, we apply symmetry-based quantum subspace expansion (S-QSE) to the TW protocol and improve both the mutual information and the accuracy of the measured state without additional quantum circuits or hardware runs. Furthermore, we identify the recovery of quantum coherence through S-QSE as a key mechanism underlying the enhancement of the wormhole-like teleportation signal. These results show that, alongside Hamiltonian sparsification, hardware architecture and post-processing symmetry verification play a central role in holographically motivated quantum simulations with limited resources.",
+   "genre_ids": [
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.49806",
+   "title": "Quantum Simulation of Nonlinear Klein--Gordon Dynamics: Digitization Systematics and Qubit-Register Circuits",
+   "authors": [
+    "Thitiwuth Chaiyatho",
+    "Wiwittawin Sukmas",
+    "Xiao-Ye Xu",
+    "Jin-Shi Xu"
+   ],
+   "published_at": null,
+   "abstract": "An error-resolved framework is presented for quantum simulation of nonlinear Klein--Gordon dynamics on position-grid qubit registers, separating field digitization, state preparation, propagator synthesis, and noise. An exact momentum-space tight-binding formulation and wrapped-Gaussian asymptotics distinguish field-range from momentum-window errors. The predicted gap-shift decay exponent, $0.08839$, agrees with the fitted value $0.08824$. The maximum theory--exact-diagonalization residual is $4.5\\times10^{-5}$ of the shift. State-support diagnostics show that coarse registers can appear artificially efficient in adiabatic preparation because their target states are less distorted. Closed-form Walsh gate counts, polynomial Walsh support of the $\\phi^4$ kick, and parallel on-site scheduling provide an exact circuit-synthesis baseline. Held-out benchmarks for a splitting variational quantum algorithm (splitting-sVQA) identify an observed crossover near a $55\\%$ nonlinear-kick error share. Its depth ratio relative to Yoshida propagation is $2.85$--$2.91$ across the scan. At the finest tested Duffing register, Trotter refinement increases worst-time fidelity from $0.6985$ to $0.9026$. Sampled and density-matrix responses further reveal wrong-sign linear zero-noise extrapolation after the folded observable crosses zero. The framework connects analytic error control, auditable circuit accounting, and independent validation for qubit-based scalar-field simulation. All results are exact classical calculations or classical circuit simulations, not hardware measurements or evidence of quantum advantage.",
+   "genre_ids": [
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.49369",
+   "title": "Error Propagation in VQLS-Based Time Stepping for Nonlinear Differential Equations",
+   "authors": [
+    "Narasimha Reddy Gosala"
+   ],
+   "published_at": null,
+   "abstract": "Quantum linear solvers are being explored as subroutines for solving differential equations. When used repeatedly in a time-stepping procedure, however, their performance depends on how local solve errors propagate through the numerical update. In this work, we investigate error propagation in a Variational Quantum Linear Solver (VQLS) based time-stepping approach using linear and nonlinear pendulum benchmarks. Our noiseless simulations show that trajectory accuracy depends jointly on the numerical parameters, variational settings and error propagation properties of the discretization. Neither deeper ansatz circuits nor local cost functions provide a uniform improvement. We derive a one-step error decomposition and an accumulated error bound that does not require the classical reference trajectory. The results highlight the importance of considering both local linear-system accuracy and the stability of the underlying numerical scheme when assessing VQLS-based time stepping.",
+   "genre_ids": [
+    "nisq",
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.51148",
+   "title": "Supervised extrapolation of quantum many-body eigenstates with neural networks",
+   "authors": [
+    "Shouvik Sur",
+    "Sayan Mitra",
+    "Chandan Setty"
+   ],
+   "published_at": null,
+   "abstract": "Amongst quantum manybody methods exact diagonalization enjoys the unique advantage of producing the exact eigenstates of many-body Hamiltonians when not limited by the exponential growth of the many-body Hilbert space. Here, we investigate the extent to which neural quantum states, trained on exact diagonalization data at computationally affordable sizes of strongly correlated electronic systems, can generalize to larger system sizes that lie beyond the capacity of present-day computing hardware. We develop a class of convolutional neural network quantum states (NQSs) that map each configuration of an interacting fermion system to its signed amplitude in the many-body wavefunction. As a concrete implementation, we apply this method to the one dimensional $t-t'-U$ Hubbard model, and demonstrate the NQS's capacity for approximating the manybody ground-state wavefunction at larger system sizes to within a few percentage infidelity and energy/site errors. As a method for extrapolating the manybody wavefunction itself, we show that the trained NQS can reliably reproduce observables that were not part of its training, and discuss its relevance to learning the excited states of the Hamiltonian.",
+   "genre_ids": [
+    "qml",
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.51020",
+   "title": "SOFT v3: Fast and Exact Simulation of Fault-Tolerant Quantum Circuits under Coherent Noise",
+   "authors": [
+    "Riling Li",
+    "Xiaoming Sun"
+   ],
+   "published_at": null,
+   "abstract": "Coherent noise complicates the classical simulation of fault-tolerant quantum circuits. In our model, residual $ZZ$ interactions during CNOT gates add 2,150 non-Clifford rotations to the 42-qubit circuit for magic state cultivation at distance $d=5$. We resent SOFT v3, an exact simulator for circuits that compile to commuting $X$-type rotations with deferrable measurements. We combine the generalized stabilizer tableau with tensor network contraction to reduce the readout space and reuse conditional states. We benchmark magic state cultivation and surface-code memory at $d=3$ and $5$ on CPUs and a GPU. Our speedups measure steady-state throughput for long runs that amortize precomputation. With stochastic Pauli noise at $p=0.1\\%$ and $\\exp(0.02\\mathrm{i}ZZ)$ rotations, SOFT v3 returns complete cultivation records $875\\times$ and $321\\times$ as fast as the fastest competing simulator tested on 64 CPU cores at $d=3$ and $5$, respectively. On one core the corresponding speedups are $785\\times$ and $272\\times$ for cultivation and $461\\times$ and $49.9\\times$ for memory. For $d=5$ cultivation at $p=0.1\\%$, replacing $\\exp(0.01\\mathrm{i}ZZ)$ with $\\exp(0.02\\mathrm{i}ZZ)$ raises the discard rate from $93.55\\%$ to $99.16\\%$. The logical error rate after postselection rises by about two orders of magnitude, from $3.97\\times 10^{-7}$ to $3.59\\times 10^{-5}$.",
+   "genre_ids": [
+    "ft",
+    "sim"
+   ]
+  },
   {
    "arxiv_id": "2612.48597",
    "title": "Digitizing $SU(N)$ Lattice Gauge Fields for Quantum Simulation",
@@ -438,51 +509,6 @@
    "abstract": "We demonstrate the generation of Bogoliubov modes in the motion of a single trapped ion. By applying a detuned single-mode squeezing drive, we resolve signal and idler motional sidebands and observe that the idler transitions obey selection rules opposite to those of the signal transitions. We further demonstrate phase-dependent quantum interference between signal and idler sideband transitions. Extending this approach to two-mode squeezing, we perform indirect motional thermometry by extracting the phonon occupation of one mode from the idler sideband asymmetry of another. Our results establish trapped-ion motion as a platform for probing and controlling Bogoliubov excitations, with potential applications in synthetic-dimensional quantum simulation and thermometry of modes inaccessible to direct spectroscopy.",
    "genre_ids": [
     "sim"
-   ]
-  },
-  {
-   "arxiv_id": "2612.44958",
-   "title": "Learning Fermion-to-Qubit Mappings with Stochastic Invertible Circuits",
-   "authors": [
-    "Thilo R. M\\\"uller",
-    "Patrick McClure",
-    "Sergii Strelchuk"
-   ],
-   "published_at": "2026-12-28T14:52:23Z",
-   "abstract": "The choice of fermion-to-qubit mapping can substantially affect the resources required to simulate a fermionic Hamiltonian on a quantum computer. We formulate mapping design as a discrete learning problem in which the encoding is tailored to the Hamiltonian and the connectivity of the target device. Starting from a reference encoding, we learn a probability distribution over finite-depth controlled-NOT (CNOT) circuits. Every sampled circuit defines an exact mapping and preserves the computational-basis representation of occupation-number states. Unbiased stochastic gradient estimation allows us to optimize non-differentiable mapping objectives, while bit-parallel propagation of Pauli operators enables efficient evaluation of large batches of candidate mappings. We benchmark the approach on two-dimensional Fermi-Hubbard systems with up to 1,250 fermionic modes and molecular Hamiltonians containing up to 183,029 Pauli terms. The learned mappings reduce mean Pauli weight by 1.6-9.5% across all investigated Hubbard lattice sizes and improve upon the best available reference mapping for six of seven molecules in each of two basis sets. Optimizing a connectivity-aware routing objective reduces compiled CNOT counts by 9.3-20.6% across the four Hubbard circuit benchmarks on grid and heavy-hex layouts. The corresponding changes in two-qubit depth depend on the hardware topology. These results demonstrate that gradient-based learning over exact discrete encodings can adapt fermion-to-qubit mappings to both Hamiltonian structure and downstream circuit requirements.",
-   "genre_ids": [
-    "sim"
-   ]
-  },
-  {
-   "arxiv_id": "2612.44244",
-   "title": "Cluster method for the dipole-conserving Bose-Hubbard model",
-   "authors": [
-    "Binayyak Roy",
-    "Hrushikesh Sable",
-    "Sumanta Tewari",
-    "and Vito Scarola"
-   ],
-   "published_at": "2026-12-28T04:42:38Z",
-   "abstract": "We apply a cluster Gutzwiller mean-field (CGMF) approach to determine quantum phases of the dipole-conserving Bose-Hubbard model, treating correlated hopping processes within finite clusters exactly while incorporating intercluster processes through self-consistent bond fields. This framework captures short-range quantum correlations associated with dipole-conserving hopping while remaining computationally tractable in one and two dimensions. In one dimension, we characterize the ground-state phase diagram, identifying a dipole Mott (d-Mott) phase, an integer-filling dipole-coherent regime consistent with a dipole Luttinger liquid, and a noninteger-filling dipole supersolid phase exhibiting dipolar coherence and periodic density modulation. Cluster-size scaling reveals the systematic evolution of the d-Mott phase boundary as the fraction of exactly treated correlated hopping processes increases. Extending the analysis to two dimensions, we identify d-Mott, integer-filling dipole-condensed, and noninteger-filling dipole-coherent regimes. The finite-cluster calculations further reveal substantial shifts in the phase boundaries with increasing cluster size, highlighting the role of intracluster quantum correlations. Our results demonstrate the applicability of CGMF method to exotic dipole-conserving lattice models, and provide a systematic framework for investigating their ground-state phase structure beyond conventional mean-field theories.",
-   "genre_ids": [
-    "sim"
-   ]
-  },
-  {
-   "arxiv_id": "2612.42053",
-   "title": "Discrete $k$-gap solitons in a trapped-ion quantum phononic time crystal",
-   "authors": [
-    "Yiming Pan",
-    "Danni Chen",
-    "Hongtao Xu",
-    "Jie Zhang"
-   ],
-   "published_at": "2026-12-25T11:18:16Z",
-   "abstract": "Photonic time crystals open momentum gaps ($k$-gaps) and support nonlinear temporal localization, yet ultrafast modulation requirements and optical losses limit access to the quantum regime. Here we propose a trapped-ion quantum phononic time crystal that hosts discrete $k$-gap solitons and entangled phonon-pair dynamics. In a $^{40}\\mathrm{Ca}^+$ chain, Coulomb coupling mediates kilohertz radial-phonon hopping, percent-level trap modulation near twice the 3 MHz confinement frequency drives resonant phonon-pair creation, and an optical standing wave supplies local Kerr nonlinearity. For a seeded lattice wave, Kerr phase shifts arrest and reverse parametric growth, forming a sub-millisecond discrete $k$-gap soliton. When the lattice starts in the motional vacuum, parametric driving generates entangled counterpropagating phonon pairs. Kerr-induced phase diffusion prevents a complete return to the vacuum and drives burst-and-revival oscillations. A minimal quantum dimer captures this temporal localization and exhibits parity-locked site correlations that phonon-number-resolved readout can reveal. Our work thus opens a quantum-simulation route to nonlinear dynamics and active wave control via momentum gaps.",
-   "genre_ids": [
-    "sim",
-    "hardware"
    ]
   }
  ]

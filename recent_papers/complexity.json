@@ -1,6 +1,32 @@
 {
- "generated_at": "2026-12-31T15:10:48Z",
+ "generated_at": "2027-01-01T08:18:07Z",
  "papers": [
+  {
+   "arxiv_id": "2612.50285",
+   "title": "Causal-Switch Quantum Automata and an Exact Parity Law",
+   "authors": [
+    "Carlo Comin"
+   ],
+   "published_at": null,
+   "abstract": "A stream of pairs of unknown quantum gates encodes a binary word. A commuting pair represents zero and an anticommuting pair represents one. Each gate can be used once. A causal-switch quantum automaton reads one pair at a time and stores the parity of the labels exactly on a single control qubit. How well can a circuit with arbitrary quantum memory do when its choice of the next gate is classical? If its best guaranteed success on one pair is $p^*$, its optimal worst-case success on the parity of $m$ pairs is $[1+(2p^*-1)^m]/2$. The result holds even when calls to different pairs are interleaved adaptively. We prove a general version for labelled blocks of finitely many channels without shared internal memory, allowing all combinations of block inputs. We then characterize the languages recognized with fixed memory. General quantum updates give exactly the regular languages at a uniform positive margin. With unitary updates and no further access to the probe, the two letters must act by permutations of the minimal automaton, and reading one then undoing zero must square to the identity. These conditions suffice for zero error. For a family of word problems on regular polygons with a prime number $p$ of vertices, the required quantum dimension is $\\Theta(\\log p)$ at any fixed error tolerance strictly between zero and one half, even with resets. For switches with more than two gates we give a spectral criterion for exact recognition of group word problems.",
+   "genre_ids": [
+    "complexity"
+   ]
+  },
+  {
+   "arxiv_id": "2612.50019",
+   "title": "Exponential decay of the entangled bias of three-player XOR games",
+   "authors": [
+    "Yafei Zhao",
+    "Yuanyi Wang",
+    "Minyi Huang"
+   ],
+   "published_at": null,
+   "abstract": "We prove that for every finite three-player XOR game \\(G\\) with \\(\\q(G)<1\\), the entangled bias \\(\\q(G^{\\oplus n})\\) decays exponentially in \\(n\\). Perfect repetition fails even for a symmetric game with two questions per player and full support. These results answer a question of Palazuelos and Vidick on XOR repetition. For a family of uniformly sampled games \\(G_m\\) on odd cycles of length \\(m\\), we show that \\(\\q(G_m^{\\oplus 2})=\\q(G_m)=\\cos(\\pi/(2m))\\). The classical and entangled exponential rates both equal \\(1-\\pi^2/(16m^2)+O(m^{-4})\\) as \\(m\\to\\infty\\). A single three-qubit GHZ state suffices to attain the optimal entangled rate to first order in \\(m^{-2}\\), independently of the number of copies.",
+   "genre_ids": [
+    "complexity"
+   ]
+  },
   {
    "arxiv_id": "2612.48792",
    "title": "Optimal Number of Queries for Deterministic and Exact Unitary Transposition",
@@ -288,33 +314,6 @@
    "published_at": "2026-12-26T15:10:24Z",
    "abstract": "We prove that quantum finite automata can recognize non-context-free languages on a unary alphabet with bounded error, resolving a question that has been open since 2013. For this purpose, we provide computable-amplitude, bounded-error, quadratic-time two-way finite automata with quantum and classical states (2QCFAs) for all members of a family $\\mathcal{F}$ of languages introduced by Bertoni, Bianchi and D'Alessandro. Emblematically, the set \\textit{FIBONACCI} of all strings whose lengths are Fibonacci numbers is a member of $\\mathcal{F}$. We then prove that no sublogarithmic-space probabilistic Turing machine can recognize \\textit{FIBONACCI} with bounded error, even when unlimited runtime budgets and unrestricted transition probabilities are allowed. This lets us conclude that polynomial-time quantum computers are superior to their classical counterparts when operating under any common space bound in $o(\\log n)$, improving over previous work that settled the $o(\\log \\log n)$-space case.",
    "genre_ids": [
-    "complexity"
-   ]
-  },
-  {
-   "arxiv_id": "2612.44523",
-   "title": "Krylov complexity runs late. Part I. The wormhole of double-scaled SYK",
-   "authors": [
-    "Ajit Prasad Mahapatra",
-    "Abhishek Chowdhury"
-   ],
-   "published_at": "2026-12-28T09:07:44Z",
-   "abstract": "Krylov complexity is the mean position of a quantum state on the chain that a time-independent Hamiltonian generates from the initial state. When the hoppings along the chain level off fast enough, the complexity grows at late times as $K(t)=vt+\\Delta+o(1)$, where $v$ is the group velocity of the distant chain averaged over the energies of the state. We ask what fixes the constant $\\Delta$ and what the constant measures. The first sites, where the hoppings still change, act as a soft wall. A reflected packet crosses the wall twice and a state launched from the first site only once, so each energy component falls behind free motion by half the distance that belongs to the Wigner time delay of a reflection. This lag follows from the energy distribution of the state by a dispersion relation, and $\\Delta$ is minus the average lag. In double-scaled SYK the position on the chain of the infinite-temperature state is proportional to the length of the wormhole between the two sides of a black hole. The phase of a $q$-Gamma function gives the late-time constant of this length exactly, at every coupling and temperature, and in the limit of Jackiw-Teitelboim gravity the lag is that of a particle leaving an exponential wall. The loop expansion diverges, and for a cold wormhole even the best partial sum misses the constant by order one. The mean of the two Borel sums, above and below the positive axis, is still exact, up to exponentially small terms at low temperature. The constant shows where complexity and length differ. The complexity of a thermal state stays $\\beta|\\langle H\\rangle|/2$ sites behind the state's position on the chain that gives the length, with the energy measured from the centre of the band, and in the Jackiw-Teitelboim limit the difference grows without bound in time. A relation between complexity and geometry therefore has to specify the reference state.",
-   "genre_ids": [
-    "complexity",
-    "foundations"
-   ]
-  },
-  {
-   "arxiv_id": "2612.43050",
-   "title": "Quantum advantage in indivisible stochastic terms",
-   "authors": [
-    "Eilon Poem-Kalogerakis"
-   ],
-   "published_at": "2026-12-26T21:52:47Z",
-   "abstract": "According to the indivisible stochastic interpretation of quantum mechanics, a quantum system occupies a definite configuration at all times, yet its transition law over a time interval need not factor through the configuration it occupies within that interval. This is possible only while no interaction carries configuration information out of the system (registers it); the system then holds hidden configuration information. We argue that this hidden information is necessary for quantum computational advantage: it lets the outcome respond directly to relations among a function's values, rather than only to their average over the configurations passed through. Using it beyond classical simulation requires more. Affine computations (XOR and NOT only) can be simulated classically, so non-affine functions are needed, and they must be evaluated without registration. Since irreversible gates register their inputs, this calls for non-affine reversible dynamics, which gives hidden configuration information a second role: without it, reversible two-body gates are affine. We lower-bound how much of it is needed and how long it must persist. It is not sufficient: many classically simulable circuits hold it. Their known classes, read as restrictions on hidden information, add two necessary conditions: non-Gaussianity and correlation beyond bounded entanglement.",
-   "genre_ids": [
-    "foundations",
     "complexity"
    ]
   }

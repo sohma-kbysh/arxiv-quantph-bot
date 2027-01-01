@@ -1,6 +1,80 @@
 {
- "generated_at": "2026-12-31T15:10:48Z",
+ "generated_at": "2027-01-01T08:18:07Z",
  "papers": [
+  {
+   "arxiv_id": "2612.51020",
+   "title": "SOFT v3: Fast and Exact Simulation of Fault-Tolerant Quantum Circuits under Coherent Noise",
+   "authors": [
+    "Riling Li",
+    "Xiaoming Sun"
+   ],
+   "published_at": null,
+   "abstract": "Coherent noise complicates the classical simulation of fault-tolerant quantum circuits. In our model, residual $ZZ$ interactions during CNOT gates add 2,150 non-Clifford rotations to the 42-qubit circuit for magic state cultivation at distance $d=5$. We resent SOFT v3, an exact simulator for circuits that compile to commuting $X$-type rotations with deferrable measurements. We combine the generalized stabilizer tableau with tensor network contraction to reduce the readout space and reuse conditional states. We benchmark magic state cultivation and surface-code memory at $d=3$ and $5$ on CPUs and a GPU. Our speedups measure steady-state throughput for long runs that amortize precomputation. With stochastic Pauli noise at $p=0.1\\%$ and $\\exp(0.02\\mathrm{i}ZZ)$ rotations, SOFT v3 returns complete cultivation records $875\\times$ and $321\\times$ as fast as the fastest competing simulator tested on 64 CPU cores at $d=3$ and $5$, respectively. On one core the corresponding speedups are $785\\times$ and $272\\times$ for cultivation and $461\\times$ and $49.9\\times$ for memory. For $d=5$ cultivation at $p=0.1\\%$, replacing $\\exp(0.01\\mathrm{i}ZZ)$ with $\\exp(0.02\\mathrm{i}ZZ)$ raises the discard rate from $93.55\\%$ to $99.16\\%$. The logical error rate after postselection rises by about two orders of magnitude, from $3.97\\times 10^{-7}$ to $3.59\\times 10^{-5}$.",
+   "genre_ids": [
+    "ft",
+    "sim"
+   ]
+  },
+  {
+   "arxiv_id": "2612.50595",
+   "title": "Syndrome-based estimation of low logical error rates by error-stratified sampling with dynamic programming",
+   "authors": [
+    "Kun Tang",
+    "Zichen He",
+    "Pei Zeng"
+   ],
+   "published_at": null,
+   "abstract": "Logical error rates $p_L$ of well-protected qubits are too small to measure directly, since a failure is observed only once in about $1/p_L$ shots. A noise model can instead be learned from syndrome data, but converting it into a logical error rate is again a rare-event problem. We present a syndrome-based method that closes this loop. In this method, we first learn a Pauli noise model with nonuniform coefficients from syndrome data. The errors of the learned model are then divided into strata, and strata that contain only correctable errors are skipped. Dynamic programming computes the stratum probabilities and draws conditional samples within each stratum. We prove that, for a family of $[[n,k,d]]$ stabilizer codes, when all local Pauli error probabilities are of the same order as their maximum $\\tau$, our method requires $O(C_{\\mathrm{syn}}(n,d)/(\\tau\\varepsilon^2))$ syndrome records and $O(C_{\\mathrm{MC}}(n,d)/\\varepsilon^2)$ classical samples for a target relative accuracy $\\varepsilon$, whereas direct logical counting requires $O(1/(p_L\\varepsilon^2))$ shots. For code families with $O(n)$ local noise sources of bounded support and minimum failure order $\\Theta(d)$, we obtain $C_{\\mathrm{syn}}(n,d)=O(nd^2\\log n)$ in the uniform low-noise regime. When $n\\tau/d\\ll1$, the number of classical samples is reduced exponentially with $d$ relative to direct sampling. In simulations of a distance-15 surface-code memory with $p_L\\approx2.9\\times10^{-10}$, syndrome learning reached a $10\\%$ relative error with $10^6$ syndrome records, whereas direct counting required $6.71\\times10^{12}$ shots.",
+   "genre_ids": [
+    "qec",
+    "ft"
+   ]
+  },
+  {
+   "arxiv_id": "2612.50206",
+   "title": "Unitary synthesis with optimal T and total gate counts",
+   "authors": [
+    "Dominic W. Berry",
+    "Abhishek S. Rawat",
+    "Sophia Simon",
+    "Guang Hao Low"
+   ],
+   "published_at": null,
+   "abstract": "We show that an arbitrary unitary of dimension $N=2^n$ can be implemented to fixed accuracy using only $\\mathcal{O}(N)$ $T$ gates. This closes the gap between the $\\widetilde{\\mathcal{O}}(N^{8/7})$ upper bound of Liu \\emph{et al.}\\ and the $\\Omega(N)$ lower bound of Gosset, Kothari and Wu. Our adaptive Clifford+$T$ circuits use $\\mathcal{O}(N^2/\\log N)$ elementary operations in total and $\\mathcal{O}(N)$ qubits. We also show that achieving a $T$ count of $\\mathcal{O}(N)$ at fixed accuracy requires $\\Omega(N)$ qubits in the worst case. More generally, we show that the worst-case $T$ count for unitary synthesis to diamond-norm error $\\epsilon\\le1/2$ is $\\Theta\\big(N\\sqrt{\\log(1/\\epsilon)}+\\log(1/\\epsilon)\\big)$. We achieve this bound and the asymptotically optimal total gate count simultaneously using $\\mathcal{O}\\big(N\\sqrt{\\log(1/\\epsilon)}\\big)$ qubits. Given the matrix elements of the unitary to sufficient precision, our classical algorithm constructs the circuit in expected time polynomial in $N$ and $\\log(1/\\epsilon)$.",
+   "genre_ids": [
+    "ft"
+   ]
+  },
+  {
+   "arxiv_id": "2612.49942",
+   "title": "Architectures for Fault-Tolerant Photonic Quantum Computing",
+   "authors": [
+    "Prabha Prasad Nair",
+    "Mathew McClure",
+    "Walid Redjem"
+   ],
+   "published_at": null,
+   "abstract": "Photons carry quantum information over long distances with low decoherence and support high-bandwidth, non-local connections. Weak photon-photon interactions and optical loss, however, make fault-tolerant photonic quantum computing difficult. Several architectures have been proposed in response, differing in how quantum information is encoded, entangled, processed, and protected from errors. In this review, we organize these architectures by information carrier, encoding, entanglement primitive, computational model, and quantum-error-correction strategy. We consider three main families. All-photonic discrete-variable architectures use photonic resource states and fusion measurements. Matter-photon architectures introduce stationary quantum systems to generate photons, mediate interactions, participate in the computational resource, or store quantum information. Continuous-variable architectures use Gaussian optical states together with bosonic encodings such as the Gottesman-Kitaev-Preskill (GKP) code and non-Gaussian resource states. We compare how these architectures address photon loss, probabilistic operations, resource overhead, matter coherence, squeezing, connectivity, and photonic integration. Rather than removing the physical requirements of fault tolerance, each architecture places them on different components of the quantum computer. Understanding these trade-offs is therefore essential for identifying scalable photonic quantum-computing architectures.",
+   "genre_ids": [
+    "ft",
+    "hardware"
+   ]
+  },
+  {
+   "arxiv_id": "2612.49403",
+   "title": "iQuantum2: An Integrated Toolkit with Multi-Architecture, Networking and Fault-Tolerance for Next-Generation Quantum Computing",
+   "authors": [
+    "Koustav Kumar Mondal",
+    "Rajkumar Buyya"
+   ],
+   "published_at": null,
+   "abstract": "Quantum processing units (QPUs) of different architectures are offered as cloud services, quantum networks link them, error correction protects their workloads and quantum key distribution (QKD) secures links. Each existing simulator covers one part: iQuantum, a CloudSim-based toolkit for quantum clouds, describes every QPU by a few attributes and models neither networks nor failures, while network and error-correction simulators keep separate clocks. We have developed models for multi-architecture QPUs, quantum networking and fault tolerance and integrated them with iQuantum as iQuantum2, which now supports all of CloudSim~7 and its examples. Quantum tasks run on calibration-faithful digital twins of seven commercial QPUs, repeater networks, qubit-level communication and QKD links share the event clock with the cloud, and QPU failures, recovery and surface-code planning act on the same workloads. It also audits every accepted QKD key against what the eavesdropper learned. In three case studies and comparisons with seven tools and theory, iQuantum2 reproduces iQuantum, runs up to 95 times faster once two inherited quadratic list operations are made linear, and computes swapped fidelities exactly where SeQUeNCe errs by up to 0.245. The attribute model departs from the twins' hardware-time estimates by up to 6.7 times, a photon-number-splitting attack hides behind an accepted key, and checkpoints cut wasted QPU time from 2,604 to 0.72 s. Against GHZ states measured on four processors, the twins miss absolute fidelities by $-0.18$ to $+0.61$ and rank IQM Emerald below IBM Nighthawk, the reverse of the hardware, so their results are predictions of calibrated models.",
+   "genre_ids": [
+    "ft",
+    "network",
+    "crypto"
+   ]
+  },
   {
    "arxiv_id": "2612.48678",
    "title": "Trading magic for measurements in quantum error correction",
@@ -367,95 +441,6 @@
    "abstract": "Modular architectures are a promising route to large-scale fault-tolerant quantum computers. However, the links between modules are much noisier than the gates within a module, so the number of inter-module links and rounds should be kept small. In the surface code, conventional inter-module lattice surgery requires $2d$ noisy links per round and $d$ rounds of syndrome extraction to preserve the full fault distance $d$. Although extensive efforts have been made to reduce the number of links, they cannot preserve the full fault distance, require more than $d$ links, or require $d$ syndrome-extraction rounds. Moreover, the existing literature mainly focuses on inter-module lattice surgery, and the applicability of these techniques to boundary-connected surface codes has not been well studied. Here, we propose inter-module surface-code communication protocols that require only $d$ noisy links per round and $d/2$ syndrome-extraction rounds while preserving the full fault distance. To reduce noisy links and syndrome-extraction rounds, we use the hex-grid implementation of the surface code and temporally encoded lattice surgery. This combination also keeps the decoding graphs matchable. We also show that our interfaces can be applied to boundary-connected surface codes to implement hyperbolic surface codes. Although there are weight-six and weight-eight stabilizers that span multiple modules, we provide syndrome-extraction circuits on a hex-grid lattice that preserve the fault distance with only four layers of CNOT gates. We numerically evaluate their logical error rates under circuit-level noise models and explore several physical interfaces, such as long-range couplers with direct CNOT gates and Bell-pair links that support asynchronous Bell-pair generation or Bell measurements.",
    "genre_ids": [
     "qec",
-    "ft"
-   ]
-  },
-  {
-   "arxiv_id": "2612.44092",
-   "title": "HollowReset: Semantics-Preserving Attacks on Dynamic Qubit-Reuse Compilers",
-   "authors": [
-    "Ben Dong",
-    "Anan Zhou",
-    "Yuntao Liu",
-    "Qian Wang"
-   ],
-   "published_at": "2026-12-28T01:39:49Z",
-   "abstract": "Dynamic quantum circuits rely on mid-circuit measurement and classical feed-forward to recycle physical qubits mid-execution. Users who delegate this optimization to an untrusted compiler typically validate the compiled binary through noiseless output-equivalence checking. We show that a malicious quantum compiler can exploit this verification boundary to preserve ideal circuit correctness while deliberately reducing execution reliability on real hardware. We present STALE, a malicious qubit-reuse compiler that replaces atomic measurement- and-reset boundaries with a semantics-preserving Stale-Reset Gadget. Specifically, STALE lowers unconditional hardware resets into classical feed-forward corrections (Xr ) driven by a saved measurement record and inserts redundant same-basis measurements into private classical workspace. Under ideal semantics, projector invariance preserves the declared public output distribution, allowing sabotaged binaries to pass equivalence checks and survive standard optimization passes. On ibm_fez, however, removing active reset disables physical state recovery, allowing thermal relaxation and measurement-induced disturbance to desynchronize the qubit from its saved record and degrade output accuracy by up to 62.3 percentage points ( pp) across ten dynamic workloads.",
-   "genre_ids": [
-    "ft",
-    "nisq"
-   ]
-  },
-  {
-   "arxiv_id": "2612.45178",
-   "title": "Decoding high-rate quantum LDPC codes by Pauli-frame adjudication",
-   "authors": [
-    "Yuguo Shao",
-    "Zimu Li",
-    "Zhengyi Han",
-    "Zi-Wen Liu"
-   ],
-   "published_at": "2026-12-28T17:18:02Z",
-   "abstract": "Quantum low-density parity-check (qLDPC) codes promise scalable, low-overhead quantum memories, yet fast and accurate decoding remains a key bottleneck. In multi-round decoding, a significant source of logical errors is the difficulty of identifying the correct logical class among available candidates. Here we introduce Pauli-frame adjudication, a general spacetime scheme for boosting decoding accuracy under circuit-level noise. Rather than requiring a more accurate underlying decoder, it refines candidate error configurations in the Pauli frame, both within and across logical classes, before comparing their costs. Combined with lightweight tiered belief propagation (BP), it yields a single training-free decoder that lowers the circuit-level logical error rate on the bivariate bicycle $[\\![144,12,12]\\!]$ code by up to $40\\times$ relative to Relay-BP, reaching $8.7\\times10^{-10}$ per cycle at $p=0.1\\%$ (0.76 ms one-shot). For recent ultrahigh-rate codes, this decoder reaches $7.9\\times10^{-10}$ per cycle on the Mitten $[\\![300,60,14]\\!]$ code ($p=0.2\\%$, 3.6 ms one-shot), a factor of $39$ below the rate reported for the telescoping decoder with integer programming, and $1.0\\times10^{-10}$ logical errors per logical qubit per round on the Kasai $[\\![1152,580]\\!]$ code under phenomenological noise ($p=1.5\\%$, 0.73 ms one-shot), below the recently reported neural triage rate.",
-   "genre_ids": [
-    "qec",
-    "ft"
-   ]
-  },
-  {
-   "arxiv_id": "2612.44122",
-   "title": "Optimal Stopping Times for Syndrome Extraction in Two Planar Non-Pauli Codes",
-   "authors": [
-    "Chunxing Yan",
-    "Haoqian Pan"
-   ],
-   "published_at": "2026-12-28T02:23:48Z",
-   "abstract": "A quantum memory repeats noisy checks to identify errors, delaying the next operation. How much of this delay can be avoided if the next device can finish recovery? We study two planar non-Pauli codes with 300 data qubits each and two measurement orders per round. We allow up to two circuit faults in total or up to two phase errors per region, with a budget $B\\ge6$ for the three largest readout error counts in a region with two phase errors. We construct stopping rules and prove matching lower bounds using histories that give identical reports but require incompatible corrections. If an ideal receiver may finish recovery without the earlier reports, the optimal worst-case release time is $B+8$ rounds. It rises to $2B+7$ if the controller must also restore the state at release whenever the final round is fault-free in the two-fault model. Saving $B-1$ rounds at release need not shorten the time to full recovery.",
-   "genre_ids": [
-    "qec",
-    "ft"
-   ]
-  },
-  {
-   "arxiv_id": "2612.43117",
-   "title": "Probing Magic-State Complexity with the Critical Transverse-Field Ising Chain",
-   "authors": [
-    "Mian Zhu",
-    "Jianhong He",
-    "Yan He"
-   ],
-   "published_at": "2026-12-27T01:57:39Z",
-   "abstract": "Stabilizer states make quantum matter classically simulable but carry no magic. Whether superposing a few of them can capture a critical ground state is unknown. For the transverse-field Ising chain, we prove that subexponential stabilizer expansions beat the single-stabilizer energy bound for fixed gain per spin if and only if $n$ copies of the magic state $|T\\rangle$ admit a subexponential-rank approximation. Unconditionally, expansions with $o(N^2/\\log N)$ terms are locked to that bound, so a continuous transition appears as a spurious first-order jump. Energy thus becomes a tomography-free probe of magic-state complexity.",
-   "genre_ids": [
-    "ft",
-    "qit"
-   ]
-  },
-  {
-   "arxiv_id": "2612.42545",
-   "title": "Physical $Z$-Rotations Suffice to Transversally Realize Logical Diagonal Gates in CSS Codes",
-   "authors": [
-    "K. Sai Mineesh Reddy",
-    "Navin Kashyap"
-   ],
-   "published_at": "2026-12-26T05:34:20Z",
-   "abstract": "Many known constructions of Calderbank--Shor--Steane (CSS) codes realize logical diagonal gates via transversal physical gates---that is, tensor products of single-qubit unitaries. Such code constructions typically restrict the physical operators to be transversal $Z$-rotations, where each tensor factor is a single-qubit $Z$-rotation. We show that this restriction incurs no loss of generality. Specifically, let $(C_1,C_2)_{\\mathrm{CSS}}$ be a CSS code of length $n$ with $C_2 \\subseteq C_1$, and suppose a transversal physical gate $U = U_1 \\otimes \\cdots \\otimes U_n$, with arbitrary single-qubit unitaries $U_i$, realizes a logical gate that is diagonal in the coset-state basis. We prove that the same logical diagonal gate can be realized on $(C_1,C_2)_{\\mathrm{CSS}}$ by a transversal physical $Z$-rotation, which can be chosen to replace every factor $U_i$ that is neither diagonal nor anti-diagonal by the identity or the Pauli-$Z$ gate. When the $Z$-distance $d_Z$ of the code is at least $2$, we further construct a transversal physical $Z$-rotation that realizes the same logical gate using rotation angles that are integer multiples of $\\pi/2^{k_1-2}$, where $k_1 = \\dim(C_1)$. Thus, transversal physical dyadic $Z$-rotations suffice whenever $d_Z \\ge 2$, even though a realizing transversal physical $Z$-rotation need not itself have dyadic angles. As a corollary, for CSS codes with $Z$-distance at least $2$, every logical diagonal gate realizable via a transversal physical gate is a product of logical single-qubit and multi-controlled $Z$-rotations with dyadic angles.",
-   "genre_ids": [
-    "qec",
-    "ft"
-   ]
-  },
-  {
-   "arxiv_id": "2612.41496",
-   "title": "Climbing the Clifford Hierarchy II",
-   "authors": [
-    "Akash Bhople",
-    "Tefjol Pllaha",
-    "Diego Romero"
-   ],
-   "published_at": "2026-12-24T19:37:29Z",
-   "abstract": "The Clifford hierarchy plays a fundamental role in fault-tolerant quantum computation, yet its structure beyond the first few levels remains only partially understood. This paper significantly extends the framework of Bastioni et al. [6] by investigating successive square roots and controlled operations as mechanisms for constructing gates in higher levels. For a Hermitian gate $U$, the gate ${\\sf sq}_m(U) = {\\sf exp}(i\\pi U/2^{m+1})$ generalizes the square root operation $\\widehat{U} = {\\sf sq}_1(U)$ considered in the earlier work. Sufficient conditions for hierarchy membership are established for successive square roots of Hermitian Clifford gates, together with bounds involving the residue space of their associated symplectic transformations. For Hermitian diagonal gates, an integer-valued representation of Boolean phase polynomials yields an exact characterization of the hierarchy levels attained by successive square roots, including bounds and attainability results. The interaction between successive square roots and controlled operations is also investigated. Beyond Clifford gates, controlled third-level permutation gates are studied, with exact-level results for certain staircase permutations reaching the fifth and sixth levels. Finally, a group-theoretic approach based on finite 2-groups and nilpotency establishes that every triangular permutation, and hence its controlled version, belongs to a finite level of the Clifford hierarchy.",
-   "genre_ids": [
     "ft"
    ]
   }

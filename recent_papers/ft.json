@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T11:11:11Z",
+ "generated_at": "2027-01-02T14:19:45Z",
  "papers": [
   {
    "arxiv_id": "2612.50999",
@@ -367,47 +367,6 @@
    "genre_ids": [
     "ft",
     "qec"
-   ]
-  },
-  {
-   "arxiv_id": "2612.47138",
-   "title": "Projective Quantum Phase Estimation and Corresponding Fault Tolerant Cost",
-   "authors": [
-    "Hussain Ali Razvi",
-    "Vysakh Sajeevkumar",
-    "I-Chi Chen",
-    "Ivana Mih\\'alikov\\'a"
-   ],
-   "published_at": null,
-   "abstract": "In this work, we combine symmetry projection with quantum phase estimation (QPE) and its iterative version (IQPE) to estimate the ground-state energies of many-body systems. The projection algorithm was originally formulated for spin systems. Here, we extend it to fermionic systems, where both spin and charge degrees of freedom need to be considered. The extension includes modified spin filters and rotations as well as an additional particle-number projection. The resulting algorithm is formulated using both the Jordan-Wigner and Derby-Klassen encodings. For the antiferromagnetic Heisenberg model on a $2\\times4$ lattice, the probability of obtaining the ground-state energy in QPE increases from $35.7\\%$ to $89.3\\%$ after successful projection. For the half-filled Fermi-Hubbard model on a $2\\times2$ lattice, this probability increases from $13.6\\%$ to $95.5\\%$. A comparison of QPE and IQPE under depolarizing noise on the estimation register shows that both algorithms yield identical energy distributions when noise is restricted to the active estimation qubit, while IQPE avoids the additional noise accumulated by idle estimation qubits in standard QPE. We also estimate the physical-qubit requirements and execution times of projective QPE for both models on $6\\times6$ lattices using surface-code and bivariate bicycle code architectures. The results show that not all parts of the circuit need to be executed in parallel. By combining serial symmetry projection and inverse quantum Fourier transform with parallel STAR-based controlled time evolution, the estimated number of physical qubits is reduced by approximately $71$-$84\\%$ compared to the fully parallel STAR-based implementation, with execution times of a few seconds per accepted shot under the considered architectural assumptions.",
-   "genre_ids": [
-    "algo",
-    "ft"
-   ]
-  },
-  {
-   "arxiv_id": "2612.46505",
-   "title": "No free lunch: what Willow's error-correction data teach about scaling",
-   "authors": [
-    "Amit Hagar"
-   ],
-   "published_at": null,
-   "abstract": "I reanalyze three public records of error-correction runs on Google Quantum AI's Willow processors for guidance on how to build larger machines. All three runs protect idle qubits with a stream of microwave pulses (dynamical decoupling). The records show two problems that to my knowledge are still absent from resource estimates for transmon-based active quantum error correction: first, decoupling draws cooling power, its heat alone limits one refrigerator to far fewer logical qubits than those estimated to be required by factoring; second, the same check (running the same circuit on the same qubits) fails more often if the code around it is larger. Google expects this rise in physical error rate to saturate, but the rise, which appears in all three records, survives calibration by reinforcement learning on one side of the chip and shows no saturation up to 97 qubits. If it continues, enlarging the code stops lowering the logical error within the code distances used by estimates for factoring. I propose a simple rule for that limit from two measured numbers. Both problems can be studied on present and near-future hardware, and the paper lists measurements that would locate their causes.",
-   "genre_ids": [
-    "qec",
-    "ft"
-   ]
-  },
-  {
-   "arxiv_id": "2612.45627",
-   "title": "Distilling Magic States from Heterogeneous Inputs",
-   "authors": [
-    "Songqinghao Yang"
-   ],
-   "published_at": null,
-   "abstract": "Can distillation match the cleanest of several independent magic states? Without a bound on the spread of their errors, no fixed stabilizer protocol can guarantee this in prime dimension. Even a finite error factor forces the acceptance rate to vanish as identical inputs approach perfection. For qubit $T$ states with bounded infidelity spread, I find the leading cost of unequal errors at fixed minimum acceptance rate. For independent errors, I give sharp output error bounds at every success rate of the qubit Reed--Muller codes.",
-   "genre_ids": [
-    "ft"
    ]
   }
  ]

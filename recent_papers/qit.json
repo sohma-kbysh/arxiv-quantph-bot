@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T07:39:50Z",
+ "generated_at": "2027-01-02T11:11:11Z",
  "papers": [
   {
    "arxiv_id": "2612.50991",
@@ -749,105 +749,6 @@
    "abstract": "How much quantum communication is required to estimate a joint observable across two laboratories while matching the sample complexity of a global measurement? For $N=\\Theta(\\varepsilon^{-2})$ pairs of $n$-qubit registers with $2^n\\geq\\varepsilon^{-2}$, we show that estimating a bounded observable to accuracy $\\varepsilon$ requires $\\Theta(nN)$ qubits in the worst case under one-way communication, even if all samples are encoded jointly. With coherent access to all samples, adding classical feedback reduces the optimal cost to $\\Theta(n\\sqrt N)$ qubits. Our protocol coherently encodes information from the quantum samples as relative phases for quantum counting, while uniformly random classical replies specify the phase corrections needed to preserve interference. For a family of separable states, we identify a high-dimensional regime in which the optimal Fisher information at zero correlation grows linearly with the per-execution communication budget under one-way protocols and quadratically with feedback, up to saturation. Retaining $99\\%$ of the quantum Fisher information with feedback requires only $\\Theta(n\\sqrt N)$ qubits, whereas full retention requires exactly $nN$ qubits.",
    "genre_ids": [
     "network",
-    "qit"
-   ]
-  },
-  {
-   "arxiv_id": "2612.45680",
-   "title": "How many circuits does randomized quantum synthesis need?",
-   "authors": [
-    "Harvey Dam"
-   ],
-   "published_at": "2026-12-28T23:52:25Z",
-   "abstract": "A quantum compiler draws a circuit privately from a fixed library on each use. How many distinct circuits must it retain to approximate a target operation? We allow arbitrary probabilities and measure the error of the average channel in half-diamond distance, the largest absolute change in acceptance probability of a binary test that may use an entangled reference. Consider preserving $n$ qubits, with or without appending a flag qubit in state $|0\\rangle$. If the best achievable error is $1/n$, either task can require exponentially many circuits at the optimum. Allowing $50\\%$ more error reduces the worst-case minimum to $\\Theta(n^2)$ circuits for identity and $\\Theta(n^3/\\log n)$ with the flag. For each task, one library attains both extremes. A separate construction realizes both relaxed rates by keeping or discarding the flag on the same circuits. The uniform distribution is optimal either way. In general, independent draws from an optimal distribution, weighted equally, achieve the relaxed bounds with high probability. What must the flag reveal when it forces the longer list? Draw a circuit from any mixture within $25\\%$ of the best error. A tester learns a uniformly random Pauli string and prepares an input. A fair coin decides whether to apply the string before running the circuit. The tester guesses the coin from the circuit label and one $X$ measurement of the flag. If the label arrives after measurement, low error alone forces the advantage over chance to vanish as $n$ grows. We prove that whenever the larger order is necessary, learning the label before preparation gives a constant advantage. This advantage can also occur with just $2n$ circuits, so it cannot certify a long list. If each circuit has a partner differing only by a final phase flip on the flag, $O(n^2)$ circuits suffice at error $3/(2n)$.",
-   "genre_ids": [
-    "complexity",
-    "qit"
-   ]
-  },
-  {
-   "arxiv_id": "2612.46661",
-   "title": "Error Exponents for Classical-Quantum Channels via the Cost-Constrained Petz-Augustin Capacity",
-   "authors": [
-    "Gonzalo Vazquez-Vilar"
-   ],
-   "published_at": null,
-   "abstract": "We derive both random-coding and sphere-packing bounds for memoryless classical-quantum channels under average and maximal input cost constraints. The optimality conditions for the cost-constrained Petz-Augustin capacity identify the exponential tilt used in random coding and bound the divergence of each codeword from an auxiliary state in the converse. For a range of rates below capacity, the two bounds coincide, establishing the exact reliability function under both cost constraints and show that relaxing a maximal to an average cost constraint yields no improvement in the error exponent.",
-   "genre_ids": [
-    "qit"
-   ]
-  },
-  {
-   "arxiv_id": "2612.46386",
-   "title": "Invariant-Characterized Dissipation Immune Dynamics and Quantum Encoding in Cascaded Quantum Systems",
-   "authors": [
-    "Da-Wei Wang",
-    "Chengsong Zhao",
-    "Tao Shui",
-    "Wen-Xing Yang",
-    "Yu-xi Liu"
-   ],
-   "published_at": null,
-   "abstract": "Dissipation is the major obstacle for the quantum computation and communication. Here, we develop a theory for dynamically protecting dark state spaces in cascaded bosonic networks without additional Hamiltonian controls. For an \\(N\\)-node network, dynamically complete protection reveals a universal structure of \\(N-2\\) independent invariants that governs the evolution of the dark parameter space and provides a general framework for quantum information manipulation, while imposing fundamental constraints on quantum information transfer. We find that these constraints can be relaxed by reducing the protected dimensions of the dark space. We further show that, in a four-node network as an example, complete protection of the three-dimensional dark parameter space allows only one independent transmission channel of information, whereas reducing the protected three-dimension to two-dimension enables the protected transfer of an arbitrarily encoded two-dimensional quantum state. Our results reveal that a higher protection rank does not necessarily lead to greater capability of quantum information transfer.",
-   "genre_ids": [
-    "qit"
-   ]
-  },
-  {
-   "arxiv_id": "2612.45422",
-   "title": "Fermionic mixed-state entanglement from correlations alone",
-   "authors": [
-    "Ali G. Moghaddam",
-    "Saeed H. Abedinpour",
-    "Teemu Ojanen"
-   ],
-   "published_at": null,
-   "abstract": "Entanglement is a central resource in quantum information science and a key diagnostic of many-body systems, yet quantifying it for mixed states remains a formidable challenge. Even computable measures such as the logarithmic negativity require the full many-body density matrix. Two-point correlations, by contrast, are efficiently computable with standard many-body methods and routinely measured in quantum simulators. Here we develop a framework for detecting and estimating mixed-state entanglement in interacting fermionic systems from two-point correlations alone, and obtain easily computable expressions in terms of the correlation matrix that apply to any fermionic state. The indicators form three families, parameterized by a R\\'enyi index, which are non-negative, vanish if and only if the inter-subsystem correlations vanish, and are independent of the Fock basis choice. For suitable index ranges, all indicators are provably monotone under non-selective local orbital measurements for arbitrary states, and one family is moreover non-increasing under general local Gaussian channels. A no-go result shows that no such indicator can be monotone under selective local orbital measurements, so our indicators attain the strongest monotonicity possible within this framework. Simulations of free and interacting fermionic chains, including topological and strongly correlated regimes, show how well the indicators capture mixed-state entanglement. Our results clarify both the power and the fundamental limits of the correlation matrix as a probe of entanglement beyond pure states, turning it, already available from standard calculations and experiments, into a practical tool for studying mixed-state entanglement in many-body systems, quantum simulators and quantum computers.",
-   "genre_ids": [
-    "qit"
-   ]
-  },
-  {
-   "arxiv_id": "2612.45406",
-   "title": "Detecting bound and unbound entanglement in GKP states",
-   "authors": [
-    "E. Shchukin",
-    "P. van Loock"
-   ],
-   "published_at": null,
-   "abstract": "Standard approaches to detecting Gaussian entanglement exploit second-moment EPR-type correlations of phase-space variables via local, variance-based uncertainty relations. We extend these concepts to non-Gaussian states, specifically targeting Gottesman-Kitaev-Preskill (GKP) states. Starting from higher-moment uncertainty relations for characteristic functions, we develop a mathematical framework yielding a general family of state-optimizable entanglement witnesses. By construction, these witnesses are never triggered by Gaussian entanglement, regardless of its strength. Moreover, our optimized witnesses can detect arbitrarily weak entanglement in physical pure GKP Bell states and successfully identify entanglement in pure or lossy GKP Bell states where Gaussian witnesses always fail and existing non-Gaussian witnesses sometimes fail. We show that the optimal bound for states with a positive partial transpose (PPT) can exceed the separability bound. We construct physical two-mode PPT states for which two values of the characteristic function suffice to detect bound entanglement.",
-   "genre_ids": [
-    "qit"
-   ]
-  },
-  {
-   "arxiv_id": "2612.46988",
-   "title": "Quantum key distribution using high-dimensional photonic entanglement in the presence of broadband noise",
-   "authors": [
-    "Vera Uzunova",
-    "Konrad Banaszek",
-    "Marcin Jarzyna"
-   ],
-   "published_at": null,
-   "abstract": "We investigate the information-theoretic limits on the efficiency of entanglement-based quantum key distribution (QKD) protocols employing high-dimensional encoding under realistic noise conditions. Operating in $d$-dimensional (qudit) Hilbert spaces, such protocols enable the extraction of multiple secret key bits from individual photon-pair detection events. This approach is particularly relevant in the photon-starved communication regime, typical to satellite communication, where the performance is limited by the received photon flux and the inherently present background radiation generates uncorrelated detection events. By optimizing the photon key efficiency (PKE), defined as the amount of secret key distributed per one detected signal photon pair, we show that in the presence of broadband background noise one can identify an optimal qudit dimension for the QKD protocol as well as an optimal brightness of sources of entangled photon pairs. An approximate analytical expression for the optimized PKE is derived.",
-   "genre_ids": [
-    "crypto",
-    "qit"
-   ]
-  },
-  {
-   "arxiv_id": "2612.46624",
-   "title": "Quantum-classical Correspondence and Independence of Input Preparation for All-Unitary Linear Computing",
-   "authors": [
-    "Ihar Babushkin",
-    "Oliver Melchert",
-    "Ayhan Demircan",
-    "Uwe Morgner"
-   ],
-   "published_at": null,
-   "abstract": "Here we notice a remarkable quantum-classical correspondence: if a linear network performs a quantum computation (without postselection), the same linear network or a closely related one performs a classical computation. We use this correspondence to derive general no-go theorems and error bounds for quantum computation. For this, we also revisit the results for the classical case. We find it useful to explicitly separate the computing power of a linear network from the expressive power of the input preparation. This allows us to obtain constant, resource-independent error bounds for the general classical case, whereas our lower bound on the minimum error in the general quantum case remains strictly positive but resource-dependent.",
-   "genre_ids": [
-    "complexity",
     "qit"
    ]
   }

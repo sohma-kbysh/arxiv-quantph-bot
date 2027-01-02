@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T07:39:50Z",
+ "generated_at": "2027-01-02T11:11:11Z",
  "papers": [
   {
    "arxiv_id": "2612.50571",
@@ -472,62 +472,6 @@
    "genre_ids": [
     "sim",
     "algo"
-   ]
-  },
-  {
-   "arxiv_id": "2612.47144",
-   "title": "Query-Optimal Simulation of Non-Unitary Dynamics with Noncommuting Transport and Dissipation via Passive Quantum Feedback",
-   "authors": [
-    "Xiantao Li"
-   ],
-   "published_at": null,
-   "abstract": "Real-time evolution $e^{-iHT}$ and imaginary-time evolution $e^{-KT}$ each admit efficient quantum algorithms. Can a single circuit simulate $e^{-(iH+K)T}$ while retaining their individual query complexities when $H$ and $K$ do not commute? Low and Somma [arXiv:2508.19238] posed whether a linear combination of Hamiltonian simulations can achieve a square-root dependence on the dissipation scale given square-root access to $K$. Using passive quantum feedback, we attain their proposed query bound and sharpen its precision dependence, even for time-dependent generators. For Hermitian $H(t)$ with $\\|H(t)\\|\\le\\alpha$ and $0\\preceq K(t)\\preceq\\beta I$, we block encode the propagator of $-iH(t)-K(t)$ with unit normalization and error $\\varepsilon$. At fixed accuracy, our circuit uses $O(1+\\alpha T)$ queries to $H/\\alpha$ and $O(1+\\sqrt{\\beta T})$ queries to $I-K/\\beta$ or $C/\\sqrt{\\beta}$ with $K=C^\\dagger C$. Both bounds are individually optimal for scales of at least one. For standard advection-diffusion discretizations, both costs grow at most linearly with the inverse mesh spacing. We also prove the bounded polynomial approximation degree $\\Theta(\\beta T\\log(1/\\varepsilon))$ predicted by Low and Somma, establishing the optimal total query complexity $\\Theta(\\alpha T+\\beta T\\log(1/\\varepsilon))$ for ordinary $K/\\beta$ access at normalization two when $\\beta T\\ge1$. Finally, for coupling to a sector with prescribed decay $\\Gamma=\\gamma I$, we characterize the crossover between coherent and dissipative query costs.",
-   "genre_ids": [
-    "sim"
-   ]
-  },
-  {
-   "arxiv_id": "2612.46488",
-   "title": "Quantum integrability of the family of interaction round-a-face circuits",
-   "authors": [
-    "Chiara Paletta",
-    "Toma\\v{z} Prosen"
-   ],
-   "published_at": null,
-   "abstract": "We construct the integrability structure of the four-parameter deformation of the Rule 54 quantum cellular automaton in the interaction round-a-face formalism for periodic and open chains. A star-triangle relation and an intertwiner prove conservation and commutativity of the transfer matrices, yielding local conserved charges as well as the inverse evolution and net soliton current at special spectral points. For open chains with unconditional boundary flips, an exact similarity transformation maps the dynamics to an open six-vertex brickwork circuit. Finally, dressing a six-vertex reflection matrix yields integrable boundaries on an arbitrary even number of sites.",
-   "genre_ids": [
-    "sim"
-   ]
-  },
-  {
-   "arxiv_id": "2612.46399",
-   "title": "Sampling and Product-Space Limits in Quantum Diagonalization of Lead-Iodide Clusters",
-   "authors": [
-    "Rinka Miura",
-    "Takashi Tsuchiya",
-    "Hideyuki Kishida",
-    "Tsubasa Itoga",
-    "Masahiko Kiminami"
-   ],
-   "published_at": null,
-   "abstract": "In sample-based quantum diagonalization (SQD), how much of the final accuracy depends on which configurations a quantum processor samples? We tested active-sampling SQD in three lead-iodide perovskite clusters by varying the initial configurations at fixed Epstein-Nesbet selection and determinant count, using archived 16-32-qubit measurements as configuration labels and orbital-mapped ideal samples in a separate test. At 256 determinants, measured frequencies gave a lower mean energy error than diagonal-energy ranking for the tetramer and a higher one for the trimer, but the differences vanished at 4096 determinants, where the tetramer recovered 96.93% of its active-space correlation energy. A bound derived from the full configuration interaction wave function shows that, in all 18 comparisons below the full active-space dimension, perturbative and heat-bath selection of individual determinants achieved higher fidelity than any equally sized square product of spin strings in the same orbitals.",
-   "genre_ids": [
-    "sim",
-    "nisq"
-   ]
-  },
-  {
-   "arxiv_id": "2612.45847",
-   "title": "Explicit Circuits for a Quantum BPX Preconditioner and Benchmarks on Solving Poisson Equations",
-   "authors": [
-    "Chuwen Ma",
-    "Zihao Tang"
-   ],
-   "published_at": null,
-   "abstract": "We construct explicit quantum circuits and derive exact gate counts to assess how Bramble--Pasciak--Xu (BPX) preconditioning affects the cost of solving the $d$-dimensional Poisson equation by finite differences. We prove that the condition number of the preconditioned matrix on its positive spectrum is $O(d)$ uniformly in the mesh size $h=2^{-L}$. This bound is sharp when $dh^2\\le 1$. Applying quantum singular value transformation (QSVT) to the preconditioned gradient and its adjoint, we prepare the normalized multilevel coefficient state to accuracy $\\epsilon$ with constant success probability. Including amplitude amplification, the algorithm uses $O(d)$ calls to the preparation oracle for the preconditioned right-hand side or its adjoint and $O(d^{5/2}\\sqrt{L}\\,(L+\\log d)\\log(d/\\epsilon))$ additional elementary gates. We compare the oracle requirements and query costs of representative quantum linear solvers. Circuit simulations show second-order spatial convergence. In our benchmarks, BPX--QSVT makes substantially fewer matrix queries than direct QSVT, reducing their total gate count despite the higher cost per query.",
-   "genre_ids": [
-    "algo",
-    "sim"
    ]
   }
  ]

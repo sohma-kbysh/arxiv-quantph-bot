@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T07:39:50Z",
+ "generated_at": "2027-01-02T11:11:11Z",
  "papers": [
   {
    "arxiv_id": "2612.51182",
@@ -291,34 +291,6 @@
    "genre_ids": [
     "algo",
     "ft"
-   ]
-  },
-  {
-   "arxiv_id": "2612.47042",
-   "title": "Universal Exact Unitary Synthesis with Programmable Multi-Qubit Gates",
-   "authors": [
-    "Taiqi Zhou",
-    "Chen Huang",
-    "Zhiding Liang"
-   ],
-   "published_at": null,
-   "abstract": "With single-qubit gates and two-qubit controlled gates, exact three-qubit synthesis without ancillas requires at least 11 entangling steps in the worst case. We show that eight entangling steps suffice when the three pairwise $ZZ$ couplings can act simultaneously with independently tunable angles. Our Coplanar-$ZZ$ Decomposition (CZZD) realizes every $U\\in\\mathrm{SU}(8)$ exactly without ancillas. By choosing suitable bases and coplanar rotation axes, we fold one two-qubit rotation from each outer block of the cosine--sine decomposition into the middle block. The fixed circuit uses 63 real parameters, matching the dimension of $\\mathrm{SU}(8)$. Given a sufficiently accurate $O(p)$-bit input, our deterministic compiler attains an operator-norm error below $2^{-p}$ in $\\widetilde O(p)$ bit operations without numerical optimization. The encoding uses $63p+O(\\log(p+1))$ bits, with an optimal leading term. For $n\\ge3$, recursive synthesis uses at most $4^{n-1}-2^n$ calls to a three-qubit parallel-$ZZ$ layer. We simulated Haar-random three-qubit targets at a reference two-qubit error rate of $0.5\\%$. Compared with serial Block-ZXZ, CZZD reduced the median average gate infidelity by $41.32\\%$ for trapped ions and $20.26\\%$ for neutral atoms.",
-   "genre_ids": [
-    "algo"
-   ]
-  },
-  {
-   "arxiv_id": "2612.45847",
-   "title": "Explicit Circuits for a Quantum BPX Preconditioner and Benchmarks on Solving Poisson Equations",
-   "authors": [
-    "Chuwen Ma",
-    "Zihao Tang"
-   ],
-   "published_at": null,
-   "abstract": "We construct explicit quantum circuits and derive exact gate counts to assess how Bramble--Pasciak--Xu (BPX) preconditioning affects the cost of solving the $d$-dimensional Poisson equation by finite differences. We prove that the condition number of the preconditioned matrix on its positive spectrum is $O(d)$ uniformly in the mesh size $h=2^{-L}$. This bound is sharp when $dh^2\\le 1$. Applying quantum singular value transformation (QSVT) to the preconditioned gradient and its adjoint, we prepare the normalized multilevel coefficient state to accuracy $\\epsilon$ with constant success probability. Including amplitude amplification, the algorithm uses $O(d)$ calls to the preparation oracle for the preconditioned right-hand side or its adjoint and $O(d^{5/2}\\sqrt{L}\\,(L+\\log d)\\log(d/\\epsilon))$ additional elementary gates. We compare the oracle requirements and query costs of representative quantum linear solvers. Circuit simulations show second-order spatial convergence. In our benchmarks, BPX--QSVT makes substantially fewer matrix queries than direct QSVT, reducing their total gate count despite the higher cost per query.",
-   "genre_ids": [
-    "algo",
-    "sim"
    ]
   }
  ]

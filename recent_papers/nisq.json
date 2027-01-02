@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T07:39:50Z",
+ "generated_at": "2027-01-02T11:11:11Z",
  "papers": [
   {
    "arxiv_id": "2612.49959",
@@ -350,109 +350,6 @@
    "abstract": "Quantum Boltzmann Machines (QBMs) generalize classical energy-based models by replacing classical energy functions with parameterized quantum Hamiltonians. Existing QBM approaches commonly increase expressivity by adding hidden units, but this directly increases the required number of qubits and is therefore challenging for early fault-tolerant quantum computing architectures. Early work on classical Boltzmann machines by Sejnowski suggested an alternative route, showing that higher-order interactions could enable significantly faster learning of internal representations than conventional second-order models. Despite this potential, higher-order models have remained comparatively underexplored, partly because of the difficulties associated with their training. Motivated by advances in QBMs and the Generalized Quantum Eigenvalue Transformation (GQET), we therefore investigate how the analogous extension to higher-order interaction terms affects the performance of quantum models. We refer to the resulting model class as Higher-Order Quantum Boltzmann Machines (HOQBMs). We study this model-level extension in supervised classification tasks and discuss GQET as a potential algorithm for Gibbs-state preparation. Using a particularly efficient classical simulation of the target function implemented by GQET, we compare models incorporating third-order interactions with conventional second-order models on a synthetic dataset and the UCI Cleveland Heart Disease dataset. Our results show that higher-order interactions can reduce the number of training epochs while preserving strong expressiveness and nonlinear decision-making capabilities with fewer units and, consequently, fewer qubits.",
    "genre_ids": [
     "qml",
-    "nisq"
-   ]
-  },
-  {
-   "arxiv_id": "2612.46788",
-   "title": "Projective Constrained Quantum Imaginary-Time Evolution",
-   "authors": [
-    "Luis Cort Barrada",
-    "Daniele Cuomo",
-    "Robert van Leeuwen",
-    "Micha{\\l} Studzi\\'nski"
-   ],
-   "published_at": null,
-   "abstract": "Shifting a Hermitian generator by a multiple of the identity changes only the global phase of a quantum state and leaves all observables invariant. Yet when imaginary-time evolution is approximated by a restricted pool of unitary generators, optimizing that phase rate jointly with the generator coefficients can alter the physical trajectory, and even the limiting state. Starting from the constrained imaginary-time dynamics of Ref. [Phys. Rev. A 112, 032815 (2025)], which preserve prescribed expectation values, we derive a projective variational principle for constrained quantum imaginary-time evolution (CQITE) via Duhamel's identity, state the resulting hybrid algorithm, and prove that joint phase optimization strictly reduces the local state-derivative error if and only if the zero-phase optimal generator has nonzero expectation value. In an analytically solvable two-spin XXZ model, this freedom can accelerate descent along an orbit or lift a spurious conservation law, raising the limiting ground-state fidelity from $4/5$ to unity with the same two spin operators. For a linear $\\mathrm{H}_4$ chain with three prescribed orbital occupations, one-body rotations cannot reach the ground state from our initial state because they preserve the spectrum of the one-particle density matrix. Adding two-body generators recovers the ground-state energy numerically. Without constraints, the method reduces to projective QITE.",
-   "genre_ids": [
-    "nisq"
-   ]
-  },
-  {
-   "arxiv_id": "2612.46399",
-   "title": "Sampling and Product-Space Limits in Quantum Diagonalization of Lead-Iodide Clusters",
-   "authors": [
-    "Rinka Miura",
-    "Takashi Tsuchiya",
-    "Hideyuki Kishida",
-    "Tsubasa Itoga",
-    "Masahiko Kiminami"
-   ],
-   "published_at": null,
-   "abstract": "In sample-based quantum diagonalization (SQD), how much of the final accuracy depends on which configurations a quantum processor samples? We tested active-sampling SQD in three lead-iodide perovskite clusters by varying the initial configurations at fixed Epstein-Nesbet selection and determinant count, using archived 16-32-qubit measurements as configuration labels and orbital-mapped ideal samples in a separate test. At 256 determinants, measured frequencies gave a lower mean energy error than diagonal-energy ranking for the tetramer and a higher one for the trimer, but the differences vanished at 4096 determinants, where the tetramer recovered 96.93% of its active-space correlation energy. A bound derived from the full configuration interaction wave function shows that, in all 18 comparisons below the full active-space dimension, perturbative and heat-bath selection of individual determinants achieved higher fidelity than any equally sized square product of spin strings in the same orbitals.",
-   "genre_ids": [
-    "sim",
-    "nisq"
-   ]
-  },
-  {
-   "arxiv_id": "2612.46345",
-   "title": "Hybrid Quantum and Chaotic Cryptographic Random Number Generator: KURNAZ-32",
-   "authors": [
-    "Hakan \\\"O. G\\\"uneyi (Research",
-    "Application Center for Space",
-    "Accelerating Technologies)",
-    "O. Bar{\\i}\\c{s} Malc{\\i}o\\u{g}lu (Research",
-    "Application Center for Space",
-    "Accelerating Technologies",
-    "Department of Physics",
-    "Middle East Technical University",
-    "Ankara",
-    "T\\\"urkiye)",
-    "M. Bilge Demirk\\\"oz (Research",
-    "Application Center for Space",
-    "Accelerating Technologies",
-    "Department of Physics",
-    "Middle East Technical University",
-    "Ankara",
-    "T\\\"urkiye)"
-   ],
-   "published_at": null,
-   "abstract": "Quantum Random Number Generators (QRNGs) provide physical unpredictability and true randomness; in this study, we took measurements of uniform superposition states on Quantum Processing Units (QPUs) to generate quantum seeds. However, QPUs face hardware restrictions, such as decoherence, one- and two-qubit gate errors, and readout errors, that degrade quantum behavior in the Noisy Intermediate-Scale Quantum (NISQ) era. Conversely, chaotic systems are deterministic sources that offer rapid statistical mixing but lose physical unpredictability if initial conditions are known. To resolve both limitations simultaneously, this paper presents a quantum-chaotic hybrid framework, KURNAZ-32, on an IBM heavy-hex processor. The quantum circuit consists of eight physically connected Hadamard-Controlled-NOT (CNOT) pairs, each separated by at least one passive qubit. This study is part of a broader project and the CNOT gate measurements belong to another experiment on the same circuit. To avoid additional quantum measurement costs, CNOT measurements are included in the circuit but excluded in this paper. These seed chunks were then fed into a 4D chaotic map, expanding each 1 MiB stream to 32 MiB. Evaluations were conducted via NIST SP 800-90B for independent and identically distributed (IID)/non-IID track decision and entropy estimation, and NIST SP 800-22 Rev. 1a for statistical randomness. Raw data were shown to be non-IID in two of the four samples with a Min-Entropy estimate sample mean of 7.3396 bits/byte (worst-case 7.3301 bits/byte). After the chaotic layer, the data passed IID tests in 125/128 chunks and achieved a Most Common Value estimate sample mean of 7.8811 bits/byte, a sufficient estimate for IID sources, providing high-entropy IID random numbers.",
-   "genre_ids": [
-    "crypto",
-    "nisq"
-   ]
-  },
-  {
-   "arxiv_id": "2612.46490",
-   "title": "Quantum Equilibrium Propagation without Waiting for a Steady State",
-   "authors": [
-    "Shi-Gen Li",
-    "Shengjun Wu",
-    "Hua-Lei Yin",
-    "Zeng-Bing Chen"
-   ],
-   "published_at": null,
-   "abstract": "Quantum equilibrium propagation probes the full training gradient with one output perturbation. We show that a single interaction between a maximally mixed system and a ground-state ancilla qubit suffices without waiting for a steady state. When the ancilla couples through a fixed Hermitian unitary that anticommutes with the system Hamiltonian, reciprocity is exact at any interaction time and after any finite number of rounds. This condition permits universal approximation even in a single round. Our method could substantially ease the experimental demands of training quantum neural networks.",
-   "genre_ids": [
-    "qml",
-    "nisq"
-   ]
-  },
-  {
-   "arxiv_id": "2612.45824",
-   "title": "Learning the quantum information geometry of QAOA",
-   "authors": [
-    "Cong Luo"
-   ],
-   "published_at": null,
-   "abstract": "The quantum Fisher information matrix (QFIM) describes the local distinguishability of parameterized quantum states and supplies the geometry underlying quantum natural gradient for optimization. Acquiring this matrix during optimization, however, introduces additional quantum circuit evaluation overhead. We investigate whether the normalized QFIM of the Quantum Approximate Optimization Algorithm (QAOA) can be learned on small systems and predicted at larger system sizes and an unseen intermediate circuit depth. Our model combines a graph representation of the problem Hamiltonian with QAOA parameter embeddings through cross-attention, and constructs a symmetric positive semidefinite matrix. Shared network weights accommodate different numbers of qubits and circuit parameters. Trained on data from statevector simulations of 6, 8, and 10 qubits and QAOA depths 10 and 20, the model transfers without retraining to systems of up to 18 qubits at those depths. It also predicts geometry at the unseen intermediate depth 15, including at unseen system sizes. On larger systems at the training depths, matrix cosine similarity ranges from 0.91 to 0.96 when averaged over Trotterized quantum annealing initializations and early optimization checkpoints. We assess matrix reconstruction and preconditioned gradient alignment separately from downstream optimization tasks. Experiments on spin-glass and Max-Cut Hamiltonians demonstrate useful learned preconditioning under logical quantum query budgets, while showing that geometric accuracy alone does not necessarily translate into greater one-step energy decrease at a fixed Euclidean step length. These results suggest that QAOA geometry learned on small systems can guide optimization on larger systems without additional evaluation for estimating the QFIM during optimization.",
-   "genre_ids": [
-    "nisq",
-    "qml"
-   ]
-  },
-  {
-   "arxiv_id": "2612.45580",
-   "title": "Twisted ring encoding for discrete angular optimization",
-   "authors": [
-    "Mitchell M. Bordelon"
-   ],
-   "published_at": null,
-   "abstract": "We present a method for encoding discrete angles with $2n$ levels in $n$ qubits using a frustrated Ising ring and apply it to quantum optimization. The ring consists of $n-1$ ferromagnetic bonds and one antiferromagnetic twist bond, which create $2n$ degenerate ground states that form a cycle under single spin flips. These states are the codewords of the Johnson (twisted ring, or M\\\"obius) code and map to the vertices of a $2n$-sided zonogon, one per angle. We show that the phase factor $e^{i\\theta}$ is an exact linear function of the $n$ spins. Consequently, any pairwise cost built only from odd harmonics of each angle, together with arbitrary single-angle costs, compiles to an exact two-body Ising Hamiltonian with $n$ qubits per variable. We prove that two-body terms on twisted ring registers express exactly this class, and that no ancilla-free encoding with one codeword per value, one register per variable, and two-body couplers can represent it with fewer qubits. When $2n$ is a power of two or $n$ is an odd prime, the same bound holds for first-harmonic costs alone, as in PSK MIMO detection, phase-only beamforming, and phase synchronization. Such costs also leave every ground state valid at any positive ring strength, as invalid states map strictly inside the zonogon. We also give a constraint-preserving mixer with an exactly solvable spectrum and an $O(n)$ state-preparation circuit. As an initial test, we compare the twisted ring with binary, domain wall, and one-hot encodings in noiseless QAOA simulations of 8-PSK MIMO detection, a gate-model setting that favors binary encoding. The twisted ring matches the approximation ratios of one-hot with half the qubits and, for the circuits tested, about a third of the CNOTs. With the twisted ring mixer, binary reaches the same ratios with fewer qubits, but it cannot represent these costs with two-body couplers alone.",
-   "genre_ids": [
-    "qec",
     "nisq"
    ]
   }

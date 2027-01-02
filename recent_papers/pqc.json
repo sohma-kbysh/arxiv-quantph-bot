@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T15:42:42Z",
+ "generated_at": "2027-01-02T07:39:50Z",
  "papers": [
   {
    "arxiv_id": "2612.50982",
@@ -130,33 +130,6 @@
    "abstract": "We propose a practical and efficient verifiable FHE scheme ''Verifast'' for boolean circuits. Building upon the construction via garbled circuits (GC) by Gennaro et al. Crypto '10. Verifast combines (a) an XOR-free FHE scheme, e.g., BFV or BGV operating on one-bit plaintext space, or FreeXOR TFHE of Chen et al. '24, and (b) a GC scheme ''MinimalistGC'', which we tailor for efficient evaluation. The security of MinimalistGC is provably based on a new assumption ''extended one-time pad'' (EOTP) that we also define here. This simple primitive is interesting, as we show it to be fully capable to build a garbled circuit with obliviousness and authenticity properties. This contrasts sharply to previous garbled circuit research that builds upon high multiplicative complexity primitives such as pseudorandom functions. Further, to propose a refined candidate EOTP scheme, we exploit Wagner's post-quantum secure Generalized Birthday Problem (also known as k-XOR) by an optimized design and a fine-tuned parameter selection. This candidate enables GC evaluation with only 1 AND gate per gate of the outsourced function. Put together, Verifast has orders of magnitute lower evaluation cost compared to impractical state-of-the-art verifiable FHE schemes.",
    "genre_ids": [
     "pqc"
-   ]
-  },
-  {
-   "arxiv_id": "2612.43959",
-   "title": "Iterated Generative Grammars as Cryptographic Keys: A Non-Algebraic Post-Quantum Symmetric Scheme Anchored on Symbolic Path Inversion",
-   "authors": [
-    "Filippo A. Pretolani",
-    "Francesco Maria De Collibus"
-   ],
-   "published_at": "2026-12-27T20:52:01Z",
-   "abstract": "We propose a symmetric encryption scheme whose key is neither an integer nor a lattice vector, but an iterated generative grammar: a parametric discrete dynamical system $F_\\theta:X\\to X$ whose orbits exhibit a stable fractal attractor of non-integer dimension. Plaintexts are masked by the iterated orbit; legitimate decryption is linear in message length, while an adversary observing only ciphertext faces the inverse problem of grammatical inference from sampled orbits. We state this asymmetry as a forward-easy / inverse-hard hypothesis and anchor a conservative security claim to the Symbolic Path Inversion Problem (SPIP) of Bouke (2025), proved #P-hard and PSPACE-hard, together with its key-recovery extension HFKR, which covers exactly the subclass of contractive affine IFS over $\\mathbb{Z}^2$. We then map five candidate families of iterated grammars (complex polynomial iteration, IFS, stochastic L-systems, cellular automata, expanding toral maps) against five selection criteria, distinguishing the case where security reduces directly to SPIP from the cases where it rests on independent hardness conjectures rooted in classical grammatical inference. The proposal is explicitly distinguished from the Alvarez-Li critique of chaos-based cryptography. We present a pilot toy model (a deterministic context-free L-system cipher with a known-plaintext brute-force attacker), in which the ratio of attack time to encryption time is measured up to about 5 orders of magnitude and extrapolated to more than 16. We close with three open problems: stochastic productions and smarter attackers, a hardness reduction for stochastic context-free L-systems, and a metric characterization of proximity between IFS.",
-   "genre_ids": [
-    "pqc"
-   ]
-  },
-  {
-   "arxiv_id": "2612.45071",
-   "title": "Beyond the Error Weight: Sequential Monte Carlo Lower Bounds on HQC's Decoding Failure Rate",
-   "authors": [
-    "Yunfan Zhang",
-    "Weijun Fang"
-   ],
-   "published_at": "2026-12-28T16:01:19Z",
-   "abstract": "At the target decoding failure rates (DFRs) of $2^{-127}$, $2^{-192}$, and $2^{-256}$ for Hamming Quasi-Cyclic (HQC, v5.1), direct Monte Carlo simulation cannot observe a failure. We develop a sequential Monte Carlo (SMC) method on finite fixed-weight spaces that guides particles through increasing decoder-margin thresholds, tests terminal failures with the reference decoder on fresh uniform messages, and converts independent runs into one-sided lower confidence bounds via a grouped product Markov inequality. Joint SMC over all five sparse vectors certifies simultaneous 99% overall DFR lower bounds of $2^{-121.38}$, $2^{-172.72}$, and $2^{-229.48}$ for HQC-1, HQC-3, and HQC-5, exceeding the targets by 5.62, 19.28, and 26.52 bits. To explain why failure rates vary sharply beyond total error weight, we derive the exact conditional block-weight mean vector and covariance matrix $\\Sigma$ for fixed keys and fixed encryption randomness. Across 384 uniform draws, the largest single-block variance $S_{\\mathrm{blk}} = \\max_i \\Sigma_{ii}$ ranks conditional DFRs with Spearman correlations 0.904--0.965, versus -0.083--0.258 for total-weight variance. Screening $10^8$ candidates per set with $S_{\\mathrm{blk}}$ yields simultaneous 99% lower bounds reaching $2^{-109.28}$, $2^{-169.54}$, and $2^{-235.94}$ for weak keys and $2^{-110.50}$, $2^{-169.55}$, and $2^{-235.08}$ for weak ciphertexts (16.5--22.5 bits above the limits), beating same-pool total-weight-variance and short-interval-density baselines. Finally, one fixed public coordinate permutation per set preserves total error weight identically yet collapses $S_{\\mathrm{blk}}$ dispersion, suppresses these weak instances, and lowers overall DFR point estimates to $2^{-130.90}$, $2^{-198.49}$, and $2^{-262.02}$ at 5--9% KEM and 8--16% PKE overhead; certifying an upper bound remains open.",
-   "genre_ids": [
-    "pqc",
-    "qec"
    ]
   }
  ]

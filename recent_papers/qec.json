@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T15:42:42Z",
+ "generated_at": "2027-01-02T07:39:50Z",
  "papers": [
   {
    "arxiv_id": "2612.51143",
@@ -522,33 +522,6 @@
    "abstract": "Topological quantum error correcting codes are among the leading candidates for fault-tolerant large-scale quantum computation. Lattice surgery has emerged as a core paradigm for performing logical operations on two-dimensional architectures with nearest-neighbor connectivity using topological codes in general. Yet compilation efforts in this context have so far focused almost exclusively on the surface code. The color code, however, offers advantages over the surface code in this setting - in particular, the more flexible structure of its logical operators and the availability of transversal single-qubit Clifford gates. Yet color code compilation remains largely underexplored. In this work, we utilize the flexibility to move logical qubits during the measurement-based execution of the CNOT gate, applied to color codes. While this offers substantial potential, existing compilers utilize this degree of freedom just in a \"coarse-grained\" fashion, i.e., they do not explicitly specify the position of the auxiliary qubit during CNOT execution, effectively treating the entire path as blocked throughout as a simplifying assumption. Here, we leverage this flexibility: by separating the two phases of the lattice surgery CNOT, many crossing paths can be routed in parallel by a suitable choice of auxiliary qubit positions. This \"fine-grained\" routing applies directly to static logical qubit allocations, where control and target qubits remain fixed, and the auxiliary qubit is chosen somewhere along the shortest available path. Furthermore, the flexibility to place the auxiliary qubit can naturally be extended beyond the path itself, leading to the exploitation of movable logical qubits. Evaluations demonstrate that the \"fine-grained\" approach substantially reduces routed circuit depth compared to both the static and dynamic \"coarse-grained\" compilation schemes.",
    "genre_ids": [
     "ft",
-    "qec"
-   ]
-  },
-  {
-   "arxiv_id": "2612.45071",
-   "title": "Beyond the Error Weight: Sequential Monte Carlo Lower Bounds on HQC's Decoding Failure Rate",
-   "authors": [
-    "Yunfan Zhang",
-    "Weijun Fang"
-   ],
-   "published_at": "2026-12-28T16:01:19Z",
-   "abstract": "At the target decoding failure rates (DFRs) of $2^{-127}$, $2^{-192}$, and $2^{-256}$ for Hamming Quasi-Cyclic (HQC, v5.1), direct Monte Carlo simulation cannot observe a failure. We develop a sequential Monte Carlo (SMC) method on finite fixed-weight spaces that guides particles through increasing decoder-margin thresholds, tests terminal failures with the reference decoder on fresh uniform messages, and converts independent runs into one-sided lower confidence bounds via a grouped product Markov inequality. Joint SMC over all five sparse vectors certifies simultaneous 99% overall DFR lower bounds of $2^{-121.38}$, $2^{-172.72}$, and $2^{-229.48}$ for HQC-1, HQC-3, and HQC-5, exceeding the targets by 5.62, 19.28, and 26.52 bits. To explain why failure rates vary sharply beyond total error weight, we derive the exact conditional block-weight mean vector and covariance matrix $\\Sigma$ for fixed keys and fixed encryption randomness. Across 384 uniform draws, the largest single-block variance $S_{\\mathrm{blk}} = \\max_i \\Sigma_{ii}$ ranks conditional DFRs with Spearman correlations 0.904--0.965, versus -0.083--0.258 for total-weight variance. Screening $10^8$ candidates per set with $S_{\\mathrm{blk}}$ yields simultaneous 99% lower bounds reaching $2^{-109.28}$, $2^{-169.54}$, and $2^{-235.94}$ for weak keys and $2^{-110.50}$, $2^{-169.55}$, and $2^{-235.08}$ for weak ciphertexts (16.5--22.5 bits above the limits), beating same-pool total-weight-variance and short-interval-density baselines. Finally, one fixed public coordinate permutation per set preserves total error weight identically yet collapses $S_{\\mathrm{blk}}$ dispersion, suppresses these weak instances, and lowers overall DFR point estimates to $2^{-130.90}$, $2^{-198.49}$, and $2^{-262.02}$ at 5--9% KEM and 8--16% PKE overhead; certifying an upper bound remains open.",
-   "genre_ids": [
-    "pqc",
-    "qec"
-   ]
-  },
-  {
-   "arxiv_id": "2612.42186",
-   "title": "On the classification of rigid LCD codes",
-   "authors": [
-    "Kanat Abdukhalikov",
-    "Duy Ho"
-   ],
-   "published_at": "2026-12-25T14:41:56Z",
-   "abstract": "A linear complementary dual (LCD) code is rigid if every monomially equivalent code is also LCD. We classify rigid Hermitian LCD codes over $\\mathbb{F}_{q^2}$ for all prime powers $q$. For $q=2$, every Hermitian LCD code is rigid. For $q>2$, the rigid Hermitian LCD codes are precisely the coordinate subspaces. We use orthogonal projection matrices to classify rigid Hermitian LCD codes and to show how to rescale any non-coordinate Hermitian LCD code to an equivalent code with one-dimensional hull. We give bounds on the maximum attainable Hermitian hull dimension and on the minimum number of coordinates that must be rescaled to attain a prescribed hull dimension. We obtain analogous results in the Euclidean case for even $q\\ge4$, extending earlier results of Chen and of Bhowmick, Dalai and Mesnager. As an application, we obtain new qutrit entanglement-assisted quantum error-correcting codes that improve on the corresponding entries in Grassl's table.",
-   "genre_ids": [
     "qec"
    ]
   }
